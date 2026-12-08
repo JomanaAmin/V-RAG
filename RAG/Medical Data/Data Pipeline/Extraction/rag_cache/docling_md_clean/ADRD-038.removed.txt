@@ -1,0 +1,36 @@
+[note] HTML entities decoded (e.g. &amp; -> &)
+[promo_or_banner] #### Notice
+[promo_or_banner] Per [*Executive Order 14434*](https://www.whitehouse.gov/presidential-actions/20
+[image_caption] Grandmother with Alzheimer's disease talking with her family
+[image_placeholder] <!-- image -->
+[promo_or_banner] Understanding Different Types of Dementia infographic. Click through for transcr
+[image_placeholder] <!-- image -->
+[promo_or_banner] [Read and share this infographic](https://www.nia.nih.gov/health/infographics/un
+[promo_or_banner] Watch this video to see how Alzheimer's disease changes the brain.
+[promo_or_banner] ## Find a clinical trial for Alzheimer's disease
+[promo_or_banner] Researchers need volunteers for studies exploring new treatments, early detectio
+[promo_or_banner] Need help? Contact NIA by phone at [800-438-4380](tel:800-438-4380) or by [email
+[redirect_sentence] inside: Specialists may conduct additional tests to measure Alzheime
+[redirect_sentence] inside: There is currently no cure for Alzheimer's, though there are
+[redirect_sentence] Learn more about mild cognitive impairment.
+[section_dropped(16 blocks)] ## Find More Resources on Alzheimer's Disease
+[  in_section] Explore the resources on this website and linked below to find more information 
+[  in_section] National Institute on Aging (NIA), National Institutes of Health [Alzheimer's an
+[  in_section] Explore free publications from NIA on Alzheimer's and related dementias, caregiv
+[  in_section] National Institute on Aging (NIA), National Institutes of Health [Alzheimer's an
+[  in_section] Learn about Alzheimer's and dementia, treatment and management, and providing ca
+[  in_section] National Institute of Neurological Disorders and Stroke (NINDS), National Instit
+[  in_section] Find information on Alzheimer's disease diagnosis and treatment, as well as clin
+[  in_section] MedlinePlus [Alzheimer's Disease Health Topic on MedlinePlus](https://medlineplu
+[  in_section] Find information on the basics of Alzheimer's disease and links to more resource
+[  in_section] Centers for Disease Control and Prevention (CDC) [Alzheimer's Disease and Dement
+[  in_section] Get an overview of Alzheimer's disease and dementia, with information on signs, 
+[  in_section] ## Other Articles in This Section
+[  in_section] - [Alzheimer's & Related Dementias](/alzheimers-dementias) - [What Is Dementia?]
+[  in_section] ### Questions? Contact the ADEAR Center
+[  in_section] The Alzheimer's & related Dementias Education & Referral (ADEAR) Center is a ser
+[footer] **Last updated:** September 21, 2026
+[footer] *This content is provided by the National Institute on Aging (NIA), part of the 
+[footer] [alzheimers.gov](https://www.alzheimers.gov/)
+[footer] *An official website of the U.S. government, managed by the* [National Institute
+[empty_heading] ## Understanding Different Types of Dementia

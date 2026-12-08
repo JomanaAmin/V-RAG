@@ -1,0 +1,14 @@
+[promo_or_banner] - Clinical trials on diet and Alzheimer's disease Volunteers are needed for clin
+[image_caption] salmon with vegetables
+[image_placeholder] <!-- image -->
+[redirect_sentence] inside: For more information, visit the National Center for Compleme
+[section_dropped(8 blocks)] ### You may also be interested in
+[  in_section] - Learning more about [vitamins and supplements](/health/vitamins-and-supplement
+[  in_section] ### For more information about Alzheimer's prevention
+[  in_section] **NIA Alzheimer's and related Dementias Education and Referral (ADEAR) Center** 
+[  in_section] **Alzheimers.gov** [www.alzheimers.gov](http://www.alzheimers.gov/) Explore the 
+[  in_section] **Alzheimer's Association** 800-272-3900   866-403-3073 (TTY) [info@alz.org](mai
+[  in_section] **Alzheimer's Foundation of America** 866-232-8484 [info@alzfdn.org](mailto:info
+[  in_section] **ClinicalTrials.gov** [www.clinicaltrials.gov](http://www.clinicaltrials.gov/)
+[footer] This content is provided by the NIH National Institute on Aging (NIA). NIA scien
+[footer] Content reviewed: November 20, 2023

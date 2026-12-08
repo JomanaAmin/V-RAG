@@ -1,0 +1,14 @@
+{
+  "url": "https://www.nia.nih.gov/health/frontotemporal-disorders/what-are-frontotemporal-disorders-causes-symptoms-and-treatment",
+  "final_url": "https://www.nia.nih.gov/health/frontotemporal-disorders/what-are-frontotemporal-disorders-causes-symptoms-and-treatment",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "etag": "\"1795648985-gzip\"",
+  "last_modified": "Wed, 25 Nov 2026 23:23:05 GMT",
+  "size": 82864,
+  "sha256": "7b8334f39ef3aed886f454dfe40ea81e790c1fa575c530e6a56d1544c729085f",
+  "raw_file_path": "rag_cache/raw_files/ADRD-086.html",
+  "kind": "html",
+  "fetched_at": "2026-11-28T19:08:55+00:00",
+  "checked_at": "2026-11-28T19:08:55+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "url": "https://www.nia.nih.gov/health/alzheimers-treatment/next-steps-after-alzheimers-diagnosis",
+  "final_url": "https://www.nia.nih.gov/health/alzheimers-treatment/next-steps-after-alzheimers-diagnosis",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "etag": "\"1795649063-gzip\"",
+  "last_modified": "Wed, 25 Nov 2026 23:24:23 GMT",
+  "size": 67882,
+  "sha256": "f11059049abc04b0d422f54c30f8affabc315745aee90cc9c148968859ef85b1",
+  "raw_file_path": "rag_cache/raw_files/ADRD-103.html",
+  "kind": "html",
+  "fetched_at": "2026-11-28T19:09:17+00:00",
+  "checked_at": "2026-11-28T19:09:17+00:00"
+}

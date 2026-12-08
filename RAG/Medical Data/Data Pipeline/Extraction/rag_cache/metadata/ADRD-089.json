@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "source_id": "ADRD-089",
+  "rag_metadata": {
+    "source_id": "ADRD-089",
+    "title": "Preventing Alzheimer's Disease: What Do We Know?",
+    "url": "https://www.nia.nih.gov/health/alzheimers-and-dementia/preventing-alzheimers-disease-what-do-we-know",
+    "organization": "NIA (NIH)",
+    "document_type": "Patient education web page",
+    "publication_date": "unverified",
+    "last_updated": "unverified",
+    "categories": "1. Condition Overview & Progression; 6. Physical Health & Comorbidities",
+    "audience": "Patient; Caregiver",
+    "kb_categories": "C1 Condition Overview & Progression; C6 Physical Health & Comorbidities",
+    "specific_topics": "Evidence on prevention: what is known (title-based)",
+    "conditions_covered": "Alzheimer's disease (prevention)",
+    "source_type": "Official educational resource (web page)"
+  },
+  "source_management": {
+    "credibility_notes": "T3. NIA (federal agency) patient education page; no review date retrievable.",
+    "credibility_notes_reassessed": "NIA/NIH (US federal research agency). Plain-language consumer page; no methods or reference list reviewed. Limitations: US-centric; pages are revised in place, so capture 'last reviewed' date at download. Topics inferred from title/URL until full text is read.",
+    "decision": "Include",
+    "local_file": null,
+    "extraction_status": "Pending",
+    "user_note": null,
+    "academic_decision": "REVIEW",
+    "academic_reason": "Summarises prevention evidence; useful pointer to literature.",
+    "rag_decision": "INCLUDE",
+    "rag_reason": "Official, actionable plain-language guidance for patients/caregivers.",
+    "screening_notes": "Publication date: not shown by NIA (pages carry a 'content reviewed' date only). Decision copied from rag_decision (original 'decision' was blank).",
+    "verification_status": "NOT VERIFIED – URL supplied by user; not accessed in this session. | 2026-11-24: metadata read from page – page shows no date.",
+    "categories_previous": "Condition Overview & Progression",
+    "_original_column_names": {
+      "user_note": "user_note (unnamed in original)"
+    }
+  },
+  "extraction": {
+    "final_url": "https://www.nia.nih.gov/health/alzheimers-and-dementia/preventing-alzheimers-disease-what-do-we-know",
+    "extraction_status": "EXTRACTED",
+    "extraction_method": "bs4-main-content+docling-html",
+    "extraction_date": "2026-12-06T21:34:32+00:00",
+    "raw_file_path": "rag_cache/raw_files/ADRD-089.html",
+    "markdown_path": "rag_cache/docling_md/ADRD-089.md",
+    "structured_json_path": "rag_cache/docling_json/ADRD-089.json",
+    "content_hash": "a49049df7b58857781a9a778d61e6bdc807fe14185f38ff2a3d333b19b95a51f",
+    "extracted_characters": 15309,
+    "duplicate_of": null,
+    "quality_review_status": "OK",
+    "quality_flags": [],
+    "extraction_notes": "No quality flags.",
+    "page_count": null,
+    "docling_version": "2.145.0",
+    "pipeline_version": "1.1",
+    "reused_from_previous_run": false,
+    "fingerprint": "76012cdbb9bfa53a75d23e908341e290ad882560067020d7505d0536b6a073a2",
+    "quality_details": {
+      "main_container": "main",
+      "link_text_ratio": 0.094,
+      "cleaned_html_chars": 12428,
+      "layout_tables_unwrapped": 0,
+      "data_tables_kept": 0
+    },
+    "raw_sha256": "d62f075811c361ddc81c7e52c0d4513c06a5dc9e03977528081909a2b087ffc6"
+  },
+  "access_check": {
+    "check_date": "2026-12-06T21:34:32+00:00",
+    "source_kind": "url",
+    "access_status": "OK_HTML",
+    "access_note": "HTML page. 12,428 chars of main text (container: main). From cache; last live check 2026-11-28T19:09:00+00:00.",
+    "needs_manual_retrieval": false,
+    "ready_for_extraction": true,
+    "http_status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "file_size_bytes": 74427,
+    "detected_type": "html",
+    "pdf_signature_valid": null,
+    "final_url": "https://www.nia.nih.gov/health/alzheimers-and-dementia/preventing-alzheimers-disease-what-do-we-know",
+    "redirected": false,
+    "cache_status": "cache_fresh",
+    "raw_file_path": "rag_cache/raw_files/ADRD-089.html",
+    "content_sha256": "d62f075811c361ddc81c7e52c0d4513c06a5dc9e03977528081909a2b087ffc6",
+    "flags": []
+  },
+  "extracted_candidates": {
+    "extracted_title": "Preventing Alzheimer's Disease: What Do We Know?",
+    "extracted_last_updated": null,
+    "extracted_publication_date": null
+  },
+  "chunking_hints": {
+    "inherit_to_chunks": [
+      "source_id",
+      "title",
+      "url",
+      "organization",
+      "document_type",
+      "publication_date",
+      "last_updated",
+      "categories",
+      "audience",
+      "kb_categories",
+      "specific_topics",
+      "conditions_covered",
+      "source_type"
+    ],
+    "chunk_level_fields": [
+      "chunk_index",
+      "section_path",
+      "page_numbers"
+    ],
+    "page_numbers_available": false,
+    "section_headings_available": true,
+    "structured_json_path": "rag_cache/docling_json/ADRD-089.json",
+    "note": "Derive section/page from the Docling JSON at chunking time; leave null when not available. source_management fields are intentionally not inherited by chunks."
+  }
+}

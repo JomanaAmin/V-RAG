@@ -1,0 +1,14 @@
+{
+  "url": "https://www.nia.nih.gov/health/sleep/managing-sleep-problems-alzheimers-disease",
+  "final_url": "https://www.nia.nih.gov/health/sleep/managing-sleep-problems-alzheimers-disease",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "etag": "\"1795648500-gzip\"",
+  "last_modified": "Wed, 25 Nov 2026 23:15:00 GMT",
+  "size": 61254,
+  "sha256": "7f445ed4b80df9a7089a4f7ca492eccc92baf80c747cbd001e7f5c0f9c5d4e95",
+  "raw_file_path": "rag_cache/raw_files/ADRD-114.html",
+  "kind": "html",
+  "fetched_at": "2026-11-28T19:09:33+00:00",
+  "checked_at": "2026-11-28T19:09:33+00:00"
+}

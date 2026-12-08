@@ -1,0 +1,14 @@
+{
+  "url": "https://www.nia.nih.gov/health/alzheimers-symptoms-and-diagnosis/what-are-signs-alzheimers-disease",
+  "final_url": "https://www.nia.nih.gov/health/alzheimers-symptoms-and-diagnosis/what-are-signs-alzheimers-disease",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "etag": "\"1795648773-gzip\"",
+  "last_modified": "Wed, 25 Nov 2026 23:19:33 GMT",
+  "size": 66414,
+  "sha256": "4ea7bc98f0b9282bb49d8795ecc5a1fefc0e10e21a9b70e0a7f0f4f86739f41a",
+  "raw_file_path": "rag_cache/raw_files/ADRD-101.html",
+  "kind": "html",
+  "fetched_at": "2026-11-28T19:09:14+00:00",
+  "checked_at": "2026-11-28T19:09:14+00:00"
+}

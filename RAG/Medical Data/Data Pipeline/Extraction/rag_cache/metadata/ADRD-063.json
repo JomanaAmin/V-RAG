@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0",
+  "source_id": "ADRD-063",
+  "rag_metadata": {
+    "source_id": "ADRD-063",
+    "title": "Leqembi (lecanemab) – EU product information (EMA EPAR)",
+    "url": "https://www.ema.europa.eu/en/documents/product-information/leqembi-epar-product-information_en.pdf",
+    "organization": "EMA",
+    "document_type": "Product information (SmPC)",
+    "publication_date": "unverified",
+    "last_updated": "unverified",
+    "categories": "3. Medications",
+    "audience": "Clinician",
+    "kb_categories": "C3 Medications",
+    "specific_topics": "EU lecanemab product information",
+    "conditions_covered": "MCI/mild dementia due to AD",
+    "source_type": "Regulatory drug label (PDF)"
+  },
+  "source_management": {
+    "credibility_notes": "T1 for the EU. Indication/ApoE restrictions differ from the US label; tag by jurisdiction if you include it.",
+    "credibility_notes_reassessed": "EMA.",
+    "decision": "Include",
+    "local_file": null,
+    "extraction_status": "Pending",
+    "user_note": null,
+    "academic_decision": "REVIEW",
+    "academic_reason": "Non-US regulatory perspective.",
+    "rag_decision": "EXCLUDE",
+    "rag_reason": "EU indication differs; duplicate of US label.",
+    "screening_notes": null,
+    "verification_status": "PARTIAL – not re-fetched in this pass; page title/excerpt was returned by live search on 2026-11-23. Accessibility not directly confirmed.",
+    "categories_previous": "Treatment – Anti-amyloid mAbs; Drug Labeling & Safety",
+    "_original_column_names": {
+      "user_note": "user_note (unnamed in original)"
+    }
+  },
+  "extraction": {
+    "final_url": "https://www.ema.europa.eu/en/documents/product-information/leqembi-epar-product-information_en.pdf",
+    "extraction_status": "EXTRACTED",
+    "extraction_method": "docling-pdf",
+    "extraction_date": "2026-11-29T00:09:44+00:00",
+    "raw_file_path": "rag_cache/raw_files/ADRD-063.pdf",
+    "markdown_path": "rag_cache/docling_md/ADRD-063.md",
+    "structured_json_path": "rag_cache/docling_json/ADRD-063.json",
+    "content_hash": "4ca6e19156586ebb6ebfeb3c8d89298a6e8501238c0d5eec9efd43701af50058",
+    "extracted_characters": 73733,
+    "duplicate_of": null,
+    "quality_review_status": "OK",
+    "quality_flags": [],
+    "extraction_notes": "Low-text pages: [21, 22, 26]",
+    "page_count": 34,
+    "docling_version": "2.145.0",
+    "pipeline_version": "1.1",
+    "reused_from_previous_run": true,
+    "fingerprint": "14a2e92ffc94d5f92cd5bdb703776f9a3fa1870e0580b866fe13e24ef16651f8",
+    "quality_details": {
+      "expected_pages": 34,
+      "processed_pages": 34,
+      "low_text_pages": [
+        21,
+        22,
+        26
+      ]
+    },
+    "raw_sha256": "b5b97a1240d6c003d96cd8b3294bef8b3b5d33af33f6be54cfceee548b126f2d"
+  },
+  "access_check": {
+    "check_date": "2026-12-06T21:34:28+00:00",
+    "source_kind": "url",
+    "access_status": "OK_PDF",
+    "access_note": "Valid PDF signature (477,534 bytes). From cache; last live check 2026-12-02T23:23:55+00:00.",
+    "needs_manual_retrieval": false,
+    "ready_for_extraction": true,
+    "http_status": 200,
+    "content_type": "application/pdf",
+    "file_size_bytes": 477534,
+    "detected_type": "pdf",
+    "pdf_signature_valid": true,
+    "final_url": "https://www.ema.europa.eu/en/documents/product-information/leqembi-epar-product-information_en.pdf",
+    "redirected": false,
+    "cache_status": "cache_fresh",
+    "raw_file_path": "rag_cache/raw_files/ADRD-063.pdf",
+    "content_sha256": "b5b97a1240d6c003d96cd8b3294bef8b3b5d33af33f6be54cfceee548b126f2d",
+    "flags": []
+  },
+  "extracted_candidates": {
+    "extracted_title": "ANNEX I",
+    "extracted_last_updated": null,
+    "extracted_publication_date": null
+  },
+  "chunking_hints": {
+    "inherit_to_chunks": [
+      "source_id",
+      "title",
+      "url",
+      "organization",
+      "document_type",
+      "publication_date",
+      "last_updated",
+      "categories",
+      "audience",
+      "kb_categories",
+      "specific_topics",
+      "conditions_covered",
+      "source_type"
+    ],
+    "chunk_level_fields": [
+      "chunk_index",
+      "section_path",
+      "page_numbers"
+    ],
+    "page_numbers_available": true,
+    "section_headings_available": true,
+    "structured_json_path": "rag_cache/docling_json/ADRD-063.json",
+    "note": "Derive section/page from the Docling JSON at chunking time; leave null when not available. source_management fields are intentionally not inherited by chunks."
+  }
+}

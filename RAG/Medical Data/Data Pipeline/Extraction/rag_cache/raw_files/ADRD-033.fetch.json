@@ -1,0 +1,14 @@
+{
+  "url": "https://www.nia.nih.gov/health/alzheimers-and-dementia/alzheimers-disease-fact-sheet",
+  "final_url": "https://www.nia.nih.gov/health/alzheimers-and-dementia/alzheimers-disease-fact-sheet",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "etag": "\"1795649012-gzip\"",
+  "last_modified": "Wed, 25 Nov 2026 23:23:32 GMT",
+  "size": 82057,
+  "sha256": "8ca7b9efa745de127ccfd8b85eae09236df48a4ddd5ed391420cd9cf0f0f83d0",
+  "raw_file_path": "rag_cache/raw_files/ADRD-033.html",
+  "kind": "html",
+  "fetched_at": "2026-11-28T19:08:16+00:00",
+  "checked_at": "2026-11-28T19:08:16+00:00"
+}

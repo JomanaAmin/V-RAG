@@ -1,0 +1,47 @@
+[image_caption] - Types of dementia - Risk factors - Diagnosis and treatment - Current research
+[image_placeholder] <!-- image -->
+[resource_blurb] NINDS is the nation's leading funder of research on the brain and nervous system
+[resource_blurb] NIA leads the federal government effort to conduct and support research on aging
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[resource_blurb] There are no treatments that can stop the progression of AD, but certain drugs c
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[resource_blurb] The National Plan to Address Alzheimer's Disease was created in response to the 
+[redirect_sentence] inside: - The Longitudinal Early-onset Alzheimer's Disease Study (LE
+[redirect_sentence] inside: - M2OVE-AD (Molecular Mechanisms of the Vascular Etiology of
+[resource_blurb] Additional NIH-funded research projects on dementia can be found using NIH RePOR
+[resource_blurb] To learn more about research progress and scientific advances, visit www.alzheim
+[image_placeholder] <!-- image -->
+[resource_blurb] go to www.alzheimers.gov/clinical-trials or www.clinicaltrials.gov.
+[resource_blurb] Donating one's brain after death provides an opportunity to better understand de
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[section_dropped(1 blocks)] ## Resources
+[link_dense] [National Institute of Neurological Disorders and Stroke](http://www.ninds.nih.g
+[resource_blurb] 1-800-352-9424 www.ninds.nih.gov/contact-us
+[resource_blurb] [www.ninds.nih.gov](https://www.ninds.nih.gov/)
+[resource_blurb] 1-800-438-4380 adear@nia.nih.gov www.alzheimers.gov
+[resource_blurb] National Library of Medicine www.medlineplus.gov www.medlineplus.gov/spanish
+[resource_blurb] 1-800-272-3900 (24-Hour Helpline) 1-312-335-8700 www.alz.org
+[link_dense] [Alzheimer's Drug Discovery Foundation](http://www.alzdiscovery.org/)
+[resource_blurb] 1-212-901-8000 info@alzdiscovery.org www.alzdiscovery.org
+[resource_blurb] Family Caregiver Alliance 1-800-445-8106 www.caregiver.org
+[resource_blurb] National Academy of Elder Law Attorneys 1-703-942-5711 naela@naela.org www.naela
+[image_caption] Well Spouse Association 1-732-577-8898 info@wellspouse.org www.wellspouse.org NIH Publication No. 21-NS-2252 August 2021
+[image_placeholder] <!-- image -->
+[empty_heading] ## What Can You Do?
+[empty_heading] ## Consider Brain Donation
+[empty_heading] ## Federal Government
+[empty_heading] ## National Institute on Aging Alzheimer's and related Dementias Education and R
+[empty_heading] ## MedlinePlus
+[empty_heading] ## Organizations
+[empty_heading] ## Caregiver Support

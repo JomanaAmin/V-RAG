@@ -1,0 +1,14 @@
+{
+  "url": "https://www.nia.nih.gov/health/alzheimers-caregiving/adapting-activities-people-alzheimers-disease",
+  "final_url": "https://www.nia.nih.gov/health/alzheimers-caregiving/adapting-activities-people-alzheimers-disease",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "etag": "\"1795649065-gzip\"",
+  "last_modified": "Wed, 25 Nov 2026 23:24:25 GMT",
+  "size": 68500,
+  "sha256": "f4eda5081fd73ce575c48cd73a9d22a0a66126196256457133c8858215271803",
+  "raw_file_path": "rag_cache/raw_files/ADRD-104.html",
+  "kind": "html",
+  "fetched_at": "2026-11-28T19:09:18+00:00",
+  "checked_at": "2026-11-28T19:09:18+00:00"
+}

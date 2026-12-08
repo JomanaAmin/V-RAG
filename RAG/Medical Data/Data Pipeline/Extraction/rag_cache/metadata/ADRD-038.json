@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0",
+  "source_id": "ADRD-038",
+  "rag_metadata": {
+    "source_id": "ADRD-038",
+    "title": "Alzheimer's Disease (Alzheimers.gov – HHS/NIA)",
+    "url": "https://www.alzheimers.gov/alzheimers-dementias/alzheimers-disease",
+    "organization": "HHS / NIA (Alzheimers.gov)",
+    "document_type": "Patient education web page",
+    "publication_date": "unverified",
+    "last_updated": "unverified",
+    "categories": "1. Condition Overview & Progression",
+    "audience": "Patient; Caregiver",
+    "kb_categories": "C1 Condition Overview & Progression",
+    "specific_topics": "Alzheimer's overview (mirror of NIA content)",
+    "conditions_covered": "Alzheimer's disease",
+    "source_type": "Official educational resource (web page)"
+  },
+  "source_management": {
+    "credibility_notes": "T3. Federal portal; content attributed to NIA. Overlaps heavily with nia.nih.gov; likely duplicate chunks.",
+    "credibility_notes_reassessed": "HHS/NIA portal.",
+    "decision": "Include",
+    "local_file": null,
+    "extraction_status": "Pending",
+    "user_note": null,
+    "academic_decision": "EXCLUDE",
+    "academic_reason": "Educational.",
+    "rag_decision": "REVIEW",
+    "rag_reason": "Likely duplicate of NIA pages.",
+    "screening_notes": null,
+    "verification_status": "PARTIAL – not re-fetched in this pass; page title/excerpt was returned by live search on 2026-11-23. Accessibility not directly confirmed.",
+    "categories_previous": "Patient Education; Dementia Types (general)",
+    "_original_column_names": {
+      "user_note": "user_note (unnamed in original)"
+    }
+  },
+  "extraction": {
+    "final_url": "https://www.alzheimers.gov/alzheimers-dementias/alzheimers-disease",
+    "extraction_status": "EXTRACTED_NEEDS_REVIEW",
+    "extraction_method": "bs4-main-content+docling-html",
+    "extraction_date": "2026-12-06T21:34:24+00:00",
+    "raw_file_path": "rag_cache/raw_files/ADRD-038.html",
+    "markdown_path": "rag_cache/docling_md/ADRD-038.md",
+    "structured_json_path": "rag_cache/docling_json/ADRD-038.json",
+    "content_hash": "b3e399751b9a95b5af71af467ae77ec7b3a1a171dae6f7e646c14ad85c2ae214",
+    "extracted_characters": 10564,
+    "duplicate_of": null,
+    "quality_review_status": "NEEDS_REVIEW",
+    "quality_flags": [
+      "HTML_BODY_FALLBACK"
+    ],
+    "extraction_notes": "No <main>/<article> found; whole body used, boilerplate may remain.",
+    "page_count": null,
+    "docling_version": "2.145.0",
+    "pipeline_version": "1.1",
+    "reused_from_previous_run": false,
+    "fingerprint": "15f899d8a0f4c5b2f85e44172bb6e8cdf3081b2136864d28d1f29d977e4915bf",
+    "quality_details": {
+      "main_container": "body_fallback",
+      "link_text_ratio": 0.085,
+      "cleaned_html_chars": 9220,
+      "layout_tables_unwrapped": 0,
+      "data_tables_kept": 0
+    },
+    "raw_sha256": "8b58f7b7103bbee91d4a21a68636eedc5f7bf2439485f9638e3a58fb9c48db3c"
+  },
+  "access_check": {
+    "check_date": "2026-12-06T21:34:24+00:00",
+    "source_kind": "url",
+    "access_status": "OK_HTML",
+    "access_note": "HTML page. 9,220 chars of main text (container: body_fallback). From cache; last live check 2026-11-28T19:08:20+00:00.",
+    "needs_manual_retrieval": false,
+    "ready_for_extraction": true,
+    "http_status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "file_size_bytes": 136714,
+    "detected_type": "html",
+    "pdf_signature_valid": null,
+    "final_url": "https://www.alzheimers.gov/alzheimers-dementias/alzheimers-disease",
+    "redirected": false,
+    "cache_status": "cache_fresh",
+    "raw_file_path": "rag_cache/raw_files/ADRD-038.html",
+    "content_sha256": "8b58f7b7103bbee91d4a21a68636eedc5f7bf2439485f9638e3a58fb9c48db3c",
+    "flags": []
+  },
+  "extracted_candidates": {
+    "extracted_title": "What Is Alzheimer’s Disease?",
+    "extracted_last_updated": null,
+    "extracted_publication_date": null
+  },
+  "chunking_hints": {
+    "inherit_to_chunks": [
+      "source_id",
+      "title",
+      "url",
+      "organization",
+      "document_type",
+      "publication_date",
+      "last_updated",
+      "categories",
+      "audience",
+      "kb_categories",
+      "specific_topics",
+      "conditions_covered",
+      "source_type"
+    ],
+    "chunk_level_fields": [
+      "chunk_index",
+      "section_path",
+      "page_numbers"
+    ],
+    "page_numbers_available": false,
+    "section_headings_available": true,
+    "structured_json_path": "rag_cache/docling_json/ADRD-038.json",
+    "note": "Derive section/page from the Docling JSON at chunking time; leave null when not available. source_management fields are intentionally not inherited by chunks."
+  }
+}

@@ -1,0 +1,17 @@
+i want you to do the following:
+I have three spreadsheets
+chunks: has every chunk_id and contextualized_text
+query_template: has every expected chunk_id, and query
+per_query_by_model: has every query, and top 5 retrieved chunks' chunk_id for 4 different embedding models, and also has the query's expected_chunk_id (from query_template)
+
+When i checked the text of the retrieved chunks, i found that some match the query better than the expected chunk
+
+Therefore, I want to:
+
+extract the contextualized_text for every retrieved chunk_id by every embedding model for every query. 
+Pass the contextualized_text for all retrieved chunks (eliminate duplicates), along with the query to an LLM
+Have the LLM assess which chunks out of the passed chunks should serve as the grounding chunk instead.
+
+Do you need me to upload the spreadsheets first so you can see their formatting
+
+LLM USED: gemini-3.8-flash or gemini-4-hydrogen / gemini-2.5-flash

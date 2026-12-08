@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "source_id": "ADRD-111",
+  "rag_metadata": {
+    "source_id": "ADRD-111",
+    "title": "Common Medical Problems in Alzheimer’s Disease: Information for Caregivers",
+    "url": "https://www.nia.nih.gov/health/alzheimers-caregiving/common-medical-problems-alzheimers-disease-information-caregivers",
+    "organization": "NIA (NIH)",
+    "document_type": "Patient education web page",
+    "publication_date": "unverified",
+    "last_updated": "2024-07-11",
+    "categories": "6. Physical Health & Comorbidities; 7. Safety, Risks & Emergencies",
+    "audience": "Caregiver",
+    "kb_categories": "C6 Physical Health & Comorbidities; C7 Safety, Risks & Emergencies",
+    "specific_topics": "Common medical problems: infections, pain, dehydration, etc. (title-based)",
+    "conditions_covered": "Alzheimer's disease",
+    "source_type": "Official educational resource (web page)"
+  },
+  "source_management": {
+    "credibility_notes": "T3. NIA (federal agency) patient education page; content last reviewed 2024-07-11.",
+    "credibility_notes_reassessed": "NIA/NIH (US federal research agency). Plain-language consumer page; no methods or reference list reviewed. Limitations: US-centric; pages are revised in place, so capture 'last reviewed' date at download. Topics inferred from title/URL until full text is read.",
+    "decision": "Include",
+    "local_file": null,
+    "extraction_status": "Pending",
+    "user_note": null,
+    "academic_decision": "EXCLUDE",
+    "academic_reason": "Educational resource, not research; RAG use only.",
+    "rag_decision": "INCLUDE",
+    "rag_reason": "Official, actionable plain-language guidance for patients/caregivers.",
+    "screening_notes": "Publication date: not shown by NIA (pages carry a 'content reviewed' date only). Decision copied from rag_decision (original 'decision' was blank).",
+    "verification_status": "NOT VERIFIED – URL supplied by user; not accessed in this session. | 2026-11-24: metadata read from page – Content reviewed: Jul 11, 2024.",
+    "categories_previous": null,
+    "_original_column_names": {
+      "user_note": "user_note (unnamed in original)"
+    }
+  },
+  "extraction": {
+    "final_url": "https://www.nia.nih.gov/health/alzheimers-caregiving/common-medical-problems-alzheimers-disease-information-caregivers",
+    "extraction_status": "EXTRACTED",
+    "extraction_method": "bs4-main-content+docling-html",
+    "extraction_date": "2026-12-06T21:34:39+00:00",
+    "raw_file_path": "rag_cache/raw_files/ADRD-111.html",
+    "markdown_path": "rag_cache/docling_md/ADRD-111.md",
+    "structured_json_path": "rag_cache/docling_json/ADRD-111.json",
+    "content_hash": "7e25ac196e95b87eb49ebc431faa1f03846a6f7c16d8c278b26b746e20e43bd5",
+    "extracted_characters": 11860,
+    "duplicate_of": null,
+    "quality_review_status": "OK",
+    "quality_flags": [],
+    "extraction_notes": "No quality flags.",
+    "page_count": null,
+    "docling_version": "2.145.0",
+    "pipeline_version": "1.1",
+    "reused_from_previous_run": false,
+    "fingerprint": "6bf1e69dd61b7ca81c4f3e8a57cd0b1712fadcccbcd266fdc24aab1a024d8cbb",
+    "quality_details": {
+      "main_container": "main",
+      "link_text_ratio": 0.084,
+      "cleaned_html_chars": 9626,
+      "layout_tables_unwrapped": 0,
+      "data_tables_kept": 0
+    },
+    "raw_sha256": "c6ad11685f9a45771183ca0cdb6eb32bc9e5c89b0d1e8bee94030ed7c2fc00f7"
+  },
+  "access_check": {
+    "check_date": "2026-12-06T21:34:39+00:00",
+    "source_kind": "url",
+    "access_status": "OK_HTML",
+    "access_note": "HTML page. 9,626 chars of main text (container: main). From cache; last live check 2026-11-28T19:09:29+00:00.",
+    "needs_manual_retrieval": false,
+    "ready_for_extraction": true,
+    "http_status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "file_size_bytes": 71272,
+    "detected_type": "html",
+    "pdf_signature_valid": null,
+    "final_url": "https://www.nia.nih.gov/health/alzheimers-caregiving/common-medical-problems-alzheimers-disease-information-caregivers",
+    "redirected": false,
+    "cache_status": "cache_fresh",
+    "raw_file_path": "rag_cache/raw_files/ADRD-111.html",
+    "content_sha256": "c6ad11685f9a45771183ca0cdb6eb32bc9e5c89b0d1e8bee94030ed7c2fc00f7",
+    "flags": []
+  },
+  "extracted_candidates": {
+    "extracted_title": "Common Medical Problems in Alzheimer’s Disease: Information for Caregivers",
+    "extracted_last_updated": null,
+    "extracted_publication_date": null
+  },
+  "chunking_hints": {
+    "inherit_to_chunks": [
+      "source_id",
+      "title",
+      "url",
+      "organization",
+      "document_type",
+      "publication_date",
+      "last_updated",
+      "categories",
+      "audience",
+      "kb_categories",
+      "specific_topics",
+      "conditions_covered",
+      "source_type"
+    ],
+    "chunk_level_fields": [
+      "chunk_index",
+      "section_path",
+      "page_numbers"
+    ],
+    "page_numbers_available": false,
+    "section_headings_available": true,
+    "structured_json_path": "rag_cache/docling_json/ADRD-111.json",
+    "note": "Derive section/page from the Docling JSON at chunking time; leave null when not available. source_management fields are intentionally not inherited by chunks."
+  }
+}

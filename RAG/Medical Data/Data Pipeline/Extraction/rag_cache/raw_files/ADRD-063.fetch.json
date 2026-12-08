@@ -1,0 +1,14 @@
+{
+  "url": "https://www.ema.europa.eu/en/documents/product-information/leqembi-epar-product-information_en.pdf",
+  "final_url": "https://www.ema.europa.eu/en/documents/product-information/leqembi-epar-product-information_en.pdf",
+  "http_status": 200,
+  "content_type": "application/pdf",
+  "etag": "W/\"45ba96d26138824c3170206246f523c81f9cb55cc1b351f8814e4a6a20881b4a\"",
+  "last_modified": "Thu, 08 Oct 2026 09:51:45 GMT",
+  "size": 477534,
+  "sha256": "b5b97a1240d6c003d96cd8b3294bef8b3b5d33af33f6be54cfceee548b126f2d",
+  "raw_file_path": "rag_cache/raw_files/ADRD-063.pdf",
+  "kind": "pdf",
+  "fetched_at": "2026-11-28T19:08:46+00:00",
+  "checked_at": "2026-12-02T23:23:55+00:00"
+}

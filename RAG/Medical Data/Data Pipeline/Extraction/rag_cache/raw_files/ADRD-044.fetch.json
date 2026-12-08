@@ -1,0 +1,14 @@
+{
+  "url": "https://www.ninds.nih.gov/sites/default/files/2025-05/21-NS-2252.pdf",
+  "final_url": "https://www.ninds.nih.gov/sites/default/files/2025-05/21-NS-2252.pdf",
+  "http_status": 200,
+  "content_type": "application/pdf",
+  "etag": "\"7359b-635d32d0e0cb8\"",
+  "last_modified": "Fri, 23 May 2025 20:09:30 GMT",
+  "size": 472475,
+  "sha256": "4239e2506110ce10e62083f5e4bb359a7edd38be4669e77053a4917cd8e69350",
+  "raw_file_path": "rag_cache/raw_files/ADRD-044.pdf",
+  "kind": "pdf",
+  "fetched_at": "2026-11-28T19:08:24+00:00",
+  "checked_at": "2026-11-28T19:08:24+00:00"
+}

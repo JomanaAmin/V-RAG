@@ -1,0 +1,40 @@
+[note] HTML entities decoded (e.g. &amp; -> &)
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[citation_markers] 1  in: lems and rely on specialists (although recognizing
+[citation_markers] 32  in: This executive summary distills the core elements 
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[citation_markers] 19  in: - See Dickerson BC et al. 32 for specialists for r
+[image_placeholder] <!-- image -->
+[image_caption] Abbreviations: DSM-5, Diagnostic and StatisticalManual ofMental Disorders FifthEdition; NIA-AA, National Institute onAging-Alzheimer'sAssociation.
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[citation_markers] 47, 47  in: Accruing evidence indicates that there are a varie
+[citation_markers] 49, 44, 50  in: Although a small group of studies suggest that pri
+[citation_markers] 52, 49  in: We recommend that primary care clinicians work tow
+[citation_markers] 56  in: Any middle-aged or older patient who self-reports-
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[citation_markers] 71  in: In most cases, the goal of the evaluation process 
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[citation_markers] 80  in: TABLE 3 NIA-AAcore diagnostic criteria for probabl
+[citation_markers] 73  in: *As this manuscript was in press, an international
+[citation_markers] 40  in: Delirium (also known as encephalopathy, confusiona
+[citation_markers] 59  in: The DETeCD-ADRD Workgroup aimed to provide practic
+[citation_markers] 79  in: diseases.
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[resource_blurb] [https://doi.org/10.1002/alz.14333](https://doi.org/10.1002/alz.14333)
+[empty_heading] ## PERSPECT I VE
+[empty_heading] ## TABLE 1 Diagnostic criteria formild cognitive impairment anddementia.
+[empty_heading] ## 2.2 DETeCD-ADRD core elements of diagnostic and disclosure process and recomm
+[empty_heading] ## Diagnostic criteria for AD

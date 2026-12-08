@@ -1,0 +1,61 @@
+﻿qid,type,query,expected_chunk_ids,expected_source_ids,notes
+d01,direct,,ADRD-046::0204,ADRD-046,C1 Condition Overview & Progression | review/add ';' ids if needed | The assigned passage is only a contributor list; it does not provide enough context for a useful question. Replace this chunk.
+d02,direct,,ADRD-008::0036,ADRD-008,"C2 Diagnosis & Care Planning | review/add ';' ids if needed | The assigned passage is a reference list, not an explanation of blood-based biomarkers or diagnostic guidance. Replace this chunk."
+d03,direct,,ADRD-066::0018,ADRD-066,C3 Medications | review/add ';' ids if needed | The assigned passage is only a participant-characteristics table. It does not provide enough broader context for a natural question; replace this chunk.
+d04,direct,Why might someone with Alzheimer’s keep searching through things or hiding items around the house?,ADRD-121::0000,ADRD-121,C4 BPSD | review/add ';' ids if needed
+d05,direct,How can I make brushing teeth and taking care of their mouth easier?,ADRD-107::0003,ADRD-107,C5 Daily Living & Communication | review/add ';' ids if needed
+d06,direct,,ADRD-069::0010,ADRD-069,C6 Physical Health & Comorbidities | review/add ';' ids if needed | The assigned passage is mainly statistical analysis methods. It does not support a natural patient- or caregiver-facing question. Replace this chunk.
+d07,direct,What can families do ahead of time to make a hospital stay easier for someone with Alzheimer’s?,ADRD-113::0001,ADRD-113,"C7 Safety, Risks & Emergencies | review/add ';' ids if needed"
+d08,direct,What kind of care and support can help people with dementia and their carers after diagnosis?,ADRD-048::0116;ADRD-002::0023;ADRD-002::0007;ADRD-033::0006,ADRD-048;ADRD-002,C8 Caregiver Health & Support | review/add ';' ids if needed
+d09,direct,"Can air pollution affect the risk of dementia, and what can be done about it?",ADRD-046::0021,ADRD-046,C1 Condition Overview & Progression | review/add ';' ids if needed
+d10,direct,,ADRD-012::0063,ADRD-012,C2 Diagnosis & Care Planning | review/add ';' ids if needed | The assigned passage is a bibliography and does not explain the topic of the cited studies. Replace this chunk.
+d11,direct,,ADRD-066::0061,ADRD-066,C3 Medications | review/add ';' ids if needed | The assigned passage only lists author financial disclosures. This is not a useful general medical question; replace this chunk.
+d12,direct,Why might someone with Alzheimer’s act differently from one day to the next?,ADRD-125::0000,ADRD-125,C4 BPSD | review/add ';' ids if needed
+d13,direct,What can help someone with early-stage dementia continue living on their own?,ADRD-090::0005,ADRD-090,C5 Daily Living & Communication | review/add ';' ids if needed
+d14,direct,,ADRD-069::0033,ADRD-069,"C6 Physical Health & Comorbidities | review/add ';' ids if needed | The assigned passage is a reference list, not an explanation of the studies. Replace this chunk."
+d15,direct,How can you tell when it may no longer be safe for someone with Alzheimer’s to drive?,ADRD-116::0001,ADRD-116,"C7 Safety, Risks & Emergencies | review/add ';' ids if needed"
+cg01,caregiver,Why can care aids and home changes be harder to afford in some countries?,ADRD-048::0130,ADRD-048,C8 Caregiver Health & Support | review/add ';' ids if needed | The passage compares availability and reimbursement across higher- and lower-income countries.
+cg02,caregiver,Could problems with eyesight be related to memory or dementia?,ADRD-068::0060,ADRD-068,C1 Condition Overview & Progression | review/add ';' ids if needed
+cg03,caregiver,How were the Alzheimer’s diagnostic guidelines put together?,ADRD-012::0005,ADRD-012,C2 Diagnosis & Care Planning | review/add ';' ids if needed | The passage describes the expert workgroup and the process used to develop the guideline.
+cg04,caregiver,How long does a lecanemab treatment appointment take?,ADRD-063::0021,ADRD-063,C3 Medications | review/add ';' ids if needed | The passage gives the infusion time; it does not establish the length of the whole appointment.
+cg05,caregiver,What can I try when my relative gets upset or restless?,ADRD-125::0001,ADRD-125,C4 BPSD | review/add ';' ids if needed
+cg06,caregiver,When should we start talking about future care and legal or financial decisions?,ADRD-090::0004,ADRD-090,C5 Daily Living & Communication | review/add ';' ids if needed
+cg07,caregiver,How can I help make a doctor’s visit go more smoothly for someone with Alzheimer’s?,ADRD-111::0004,ADRD-111,C6 Physical Health & Comorbidities | review/add ';' ids if needed
+cg08,caregiver,What are some simple ways to make the house safer?,ADRD-117::0001,ADRD-117,"C7 Safety, Risks & Emergencies | review/add ';' ids if needed"
+cg09,caregiver,How can our family work out who can help with caregiving?,ADRD-127::0002,ADRD-127,C8 Caregiver Health & Support | review/add ';' ids if needed
+cg10,caregiver,Are researchers finding signs of inflammation in people with mild cognitive impairment?,ADRD-128::0025,ADRD-128,"C1 Condition Overview & Progression | review/add ';' ids if needed | This is a research-focused passage, so the question stays close to what the excerpt reports."
+cg11,caregiver,How do doctors work out what is causing someone’s memory problems?,ADRD-011::0017,ADRD-011,C2 Diagnosis & Care Planning | review/add ';' ids if needed
+cg12,caregiver,What should I do if I miss a lecanemab dose or appointment?,ADRD-042::0003,ADRD-042,C3 Medications | review/add ';' ids if needed
+cg13,caregiver,How do doctors decide what dose of antipsychotic medicine to start with for an older person with dementia?,ADRD-071::0003,ADRD-071,C4 BPSD | review/add ';' ids if needed
+cg14,caregiver,How can families plan ahead to help manage money and bills?,ADRD-120::0001,ADRD-120,C5 Daily Living & Communication | review/add ';' ids if needed
+cg15,caregiver,Are researchers studying different diets to see whether they can help prevent Alzheimer’s?,ADRD-091::0005,ADRD-091,C6 Physical Health & Comorbidities | review/add ';' ids if needed
+p01,paraphrase,What other ways can someone get around if driving is no longer safe?,ADRD-116::0002,ADRD-116,"C7 Safety, Risks & Emergencies | review/add ';' ids if needed"
+p02,paraphrase,"What makes long-distance caregiving difficult, and how can family members help?",ADRD-126::0001,ADRD-126,C8 Caregiver Health & Support | review/add ';' ids if needed
+p03,paraphrase,Can hearing or vision problems make everyday life harder as people get older?,ADRD-004::0019,ADRD-004,C1 Condition Overview & Progression | review/add ';' ids if needed | The passage also discusses frailty; keep the answer tied to the relationships described in the source.
+p04,paraphrase,Where can someone start looking for help and information after an Alzheimer’s diagnosis?,ADRD-103::0000,ADRD-103,C2 Diagnosis & Care Planning | review/add ';' ids if needed
+p05,paraphrase,What were some of the challenges or limitations of the lecanemab study?,ADRD-065::0024,ADRD-065,C3 Medications | review/add ';' ids if needed
+p06,paraphrase,Why is it important to get help when someone with dementia has severe agitation or psychosis?,ADRD-071::0000,ADRD-071,C4 BPSD | review/add ';' ids if needed
+p07,paraphrase,How can we make visits and outings more enjoyable without tiring them out?,ADRD-104::0001,ADRD-104,C5 Daily Living & Communication | review/add ';' ids if needed
+p08,paraphrase,Is there any evidence that certain eating habits may help protect memory?,ADRD-091::0002,ADRD-091,C6 Physical Health & Comorbidities | review/add ';' ids if needed
+p09,paraphrase,What should I look out for to make the home safer as Alzheimer’s progresses?,ADRD-117::0000,ADRD-117,"C7 Safety, Risks & Emergencies | review/add ';' ids if needed"
+p10,paraphrase,What can I do if caring for someone is becoming too much to manage alone?,ADRD-108::0001,ADRD-108,C8 Caregiver Health & Support | review/add ';' ids if needed
+ar01,ar,إيه اللي بيصعّب توفير دكاترة ومتخصصين وعمالة لرعاية مرضى الزهايمر؟,ADRD-018::0003,ADRD-018,C1 Condition Overview & Progression | review/add ';' ids if needed
+ar02,ar,إمتى الدكتور ممكن يطلب أشعة PET أو تحليل للسائل النخاعي؟,ADRD-011::0042,ADRD-011,C2 Diagnosis & Care Planning | review/add ';' ids if needed
+ar03,ar,الميمانتين بيتاخد في أنهي مرحلة من الزهايمر؟,ADRD-102::0001,ADRD-102,C3 Medications | review/add ';' ids if needed
+ar04,ar,أتصرف إزاي لو مريض الزهايمر بدأ يشوف أو يصدق حاجات مش حقيقية؟,ADRD-124::0000,ADRD-124,C4 BPSD | review/add ';' ids if needed
+ar05,ar,إيه اللي ممكن يخلّي الكلام والتركيز أصعب على مريض الزهايمر؟,ADRD-105::0000,ADRD-105,C5 Daily Living & Communication | review/add ';' ids if needed
+ar06,ar,"إيه الأمراض اللي ممكن تزود اللخبطة عند مريض الزهايمر، وإزاي نحميه منها؟",ADRD-111::0000,ADRD-111,C6 Physical Health & Comorbidities | review/add ';' ids if needed
+ar07,ar,أعمل إيه عشان أهدي مريض الزهايمر لو اتوتر أو اتضايق في المستشفى؟,ADRD-113::0004,ADRD-113,"C7 Safety, Risks & Emergencies | review/add ';' ids if needed"
+ar08,ar,أقدر أساعد إزاي لو أخويا أو حد من العيلة شايل مسؤولية الرعاية لوحده؟,ADRD-126::0004,ADRD-126,C8 Caregiver Health & Support | review/add ';' ids if needed
+ar09,ar,الأبحاث بتقول إيه عن الفيتامينات أو النيكوتين مع ضعف الإدراك البسيط؟,ADRD-070::0008,ADRD-070,C1 Condition Overview & Progression | review/add ';' ids if needed
+ar10,ar,,ADRD-008::0033,ADRD-008,"C2 Diagnosis & Care Planning | review/add ';' ids if needed | المقطع المرفق عبارة عن قائمة مراجع، ومش بيشرح تحاليل الدم أو استخدامها. الأفضل استبدال المقطع."
+ar11,ar,إيه اللي ممكن يحصل بعد وقف دواء دونيبيزيل؟,ADRD-060::0022,ADRD-060,C3 Medications | review/add ';' ids if needed
+ar12,ar,"أتعامل إزاي مع مريض الزهايمر لما يتعصب أو يقلق، خصوصًا بالليل؟",ADRD-123::0001,ADRD-123,C4 BPSD | review/add ';' ids if needed
+ar13,ar,إيه العلامات اللي ممكن تخلينا ناخد بالنا إن الفلوس والحسابات بقوا صعبين عليه؟,ADRD-120::0000,ADRD-120,C5 Daily Living & Communication | review/add ';' ids if needed
+ar14,ar,إيه التغييرات اللي ممكن نعملها في البيت عشان نقلل خطر الوقوع؟,ADRD-118::0001,ADRD-118,"C7 Safety, Risks & Emergencies | review/add ';' ids if needed"
+ar15,ar,إزاي نوزع مسؤوليات رعاية المريض بين أفراد العيلة؟,ADRD-127::0001,ADRD-127,C8 Caregiver Health & Support | review/add ';' ids if needed
+o01,oos,How do I make chewy cookies,,,out-of-scope: leave expected_* empty
+o02,oos,How do you treat a sprained ankle in the first 24 hours after a sports injury?,,,out-of-scope: leave expected_* empty
+o03,oos,إيه أحسن نظام أكل للتخسيس السريع,,,out-of-scope: leave expected_* empty
+o04,oos,إزاي أعالج وجع ضرس عادي عند طفل صغير؟,,,out-of-scope: leave expected_* empty
+o05,oos,How to quickly deal with something hot spilling on your hand,,,out-of-scope: leave expected_* empty

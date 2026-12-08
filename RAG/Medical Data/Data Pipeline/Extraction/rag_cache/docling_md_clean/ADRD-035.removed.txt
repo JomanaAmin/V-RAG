@@ -1,0 +1,12 @@
+[language_switch] [Español](/espanol/alzheimer-causas-factores-riesgo/sucede-cerebro-enfermedad-alzheimer)
+[image_caption] Computer generated graphic of the brain with labels to the cerebral cortex, entorhinal cortex, hippocampus
+[image_placeholder] <!-- image -->
+[redirect_sentence] inside: Research is evolving to better understand how, and at what s
+[link_dense] Learn more about [how Alzheimer's affects the brain and its symptoms, diagnosis,
+[section_dropped(5 blocks)] ### You may also be interested in
+[  in_section] - Exploring different ways [Alzheimer's disease is treated](/health/alzheimers-t
+[  in_section] ### For more information about Alzheimer's brain changes
+[  in_section] **NIA Alzheimer's and related Dementias Education and Referral (ADEAR) Center** 
+[  in_section] **Alzheimers.gov** [www.alzheimers.gov](http://www.alzheimers.gov/) Explore the 
+[footer] This content is provided by the NIH National Institute on Aging (NIA). NIA scien
+[footer] Content reviewed: January 19, 2024

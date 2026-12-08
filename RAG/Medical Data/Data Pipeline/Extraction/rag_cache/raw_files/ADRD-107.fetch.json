@@ -1,0 +1,14 @@
+{
+  "url": "https://www.nia.nih.gov/health/alzheimers-caregiving/alzheimers-caregiving-bathing-dressing-and-grooming",
+  "final_url": "https://www.nia.nih.gov/health/alzheimers-caregiving/alzheimers-caregiving-bathing-dressing-and-grooming",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "etag": "\"1795649069-gzip\"",
+  "last_modified": "Wed, 25 Nov 2026 23:24:29 GMT",
+  "size": 66863,
+  "sha256": "fe37516f8b5fb5dd9df9c2b8c512ac90fd0c26e4471e116f114d1afc7e4802b5",
+  "raw_file_path": "rag_cache/raw_files/ADRD-107.html",
+  "kind": "html",
+  "fetched_at": "2026-11-28T19:09:22+00:00",
+  "checked_at": "2026-11-28T19:09:22+00:00"
+}

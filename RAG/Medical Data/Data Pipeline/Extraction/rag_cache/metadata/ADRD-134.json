@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "source_id": "ADRD-134",
+  "rag_metadata": {
+    "source_id": "ADRD-134",
+    "title": "Reducing Risk for Dementia",
+    "url": "https://www.cdc.gov/alzheimers-dementia/prevention/index.html",
+    "organization": "CDC",
+    "document_type": "Patient education web page",
+    "publication_date": "2024-09-16",
+    "last_updated": "2024-08-27",
+    "categories": "1. Condition Overview & Progression; 5. Daily Living & Communication; 6. Physical Health & Comorbidities",
+    "audience": "Patient; Caregiver",
+    "kb_categories": "C1 Condition Overview & Progression",
+    "specific_topics": null,
+    "conditions_covered": null,
+    "source_type": null
+  },
+  "source_management": {
+    "credibility_notes": "T3. US federal agency (CDC) plain-language page on dementia risk factors and five lifestyle habits. CDC page metadata: first published 16 Sep 2024, last reviewed 27 Aug 2024. Cites the 2024 Lancet Commission (ADRD-068 in this inventory) for the ~45% preventable figure.",
+    "credibility_notes_reassessed": null,
+    "decision": "Include",
+    "local_file": null,
+    "extraction_status": "Pending",
+    "user_note": null,
+    "academic_decision": null,
+    "academic_reason": null,
+    "rag_decision": null,
+    "rag_reason": null,
+    "screening_notes": null,
+    "verification_status": "VERIFIED – fetched directly 2026-11-25; URL accessible and title matches. Dates read from CDC page metadata (first_published / last_reviewed).",
+    "categories_previous": null,
+    "_original_column_names": {
+      "user_note": "user_note (unnamed in original)"
+    }
+  },
+  "extraction": {
+    "final_url": "https://www.cdc.gov/alzheimers-dementia/prevention/index.html",
+    "extraction_status": "EXTRACTED",
+    "extraction_method": "bs4-main-content+docling-html",
+    "extraction_date": "2026-12-06T21:34:46+00:00",
+    "raw_file_path": "rag_cache/raw_files/ADRD-134.html",
+    "markdown_path": "rag_cache/docling_md/ADRD-134.md",
+    "structured_json_path": "rag_cache/docling_json/ADRD-134.json",
+    "content_hash": "9fb613e8537cecafa07340374137ca0ca1cae4d84f2cf747747cde5bfc4a30c7",
+    "extracted_characters": 5123,
+    "duplicate_of": null,
+    "quality_review_status": "OK",
+    "quality_flags": [],
+    "extraction_notes": "No quality flags.",
+    "page_count": null,
+    "docling_version": "2.145.0",
+    "pipeline_version": "1.1",
+    "reused_from_previous_run": false,
+    "fingerprint": "f1bbf822f1a462803c3232cffb2e37996e260787c1d64c435ff77d33998db9a5",
+    "quality_details": {
+      "main_container": "main",
+      "link_text_ratio": 0.096,
+      "cleaned_html_chars": 4226,
+      "layout_tables_unwrapped": 0,
+      "data_tables_kept": 0
+    },
+    "raw_sha256": "4440f736321269e044cdeaf871fbced9072ada06c3cc1fae4022ee80ad510ab2"
+  },
+  "access_check": {
+    "check_date": "2026-12-06T21:34:46+00:00",
+    "source_kind": "url",
+    "access_status": "OK_HTML",
+    "access_note": "HTML page. 4,226 chars of main text (container: main). From cache; last live check 2026-11-28T19:09:57+00:00.",
+    "needs_manual_retrieval": false,
+    "ready_for_extraction": true,
+    "http_status": 200,
+    "content_type": "text/html",
+    "file_size_bytes": 55236,
+    "detected_type": "html",
+    "pdf_signature_valid": null,
+    "final_url": "https://www.cdc.gov/alzheimers-dementia/prevention/index.html",
+    "redirected": false,
+    "cache_status": "cache_fresh",
+    "raw_file_path": "rag_cache/raw_files/ADRD-134.html",
+    "content_sha256": "4440f736321269e044cdeaf871fbced9072ada06c3cc1fae4022ee80ad510ab2",
+    "flags": []
+  },
+  "extracted_candidates": {
+    "extracted_title": "Reducing Risk for Dementia",
+    "extracted_last_updated": "2024-10-25T10:38:49-04:00",
+    "extracted_publication_date": null
+  },
+  "chunking_hints": {
+    "inherit_to_chunks": [
+      "source_id",
+      "title",
+      "url",
+      "organization",
+      "document_type",
+      "publication_date",
+      "last_updated",
+      "categories",
+      "audience",
+      "kb_categories",
+      "specific_topics",
+      "conditions_covered",
+      "source_type"
+    ],
+    "chunk_level_fields": [
+      "chunk_index",
+      "section_path",
+      "page_numbers"
+    ],
+    "page_numbers_available": false,
+    "section_headings_available": true,
+    "structured_json_path": "rag_cache/docling_json/ADRD-134.json",
+    "note": "Derive section/page from the Docling JSON at chunking time; leave null when not available. source_management fields are intentionally not inherited by chunks."
+  }
+}

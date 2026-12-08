@@ -1,0 +1,14 @@
+{
+  "url": "https://www.nia.nih.gov/health/alzheimers-caregiving/alzheimers-caregiving-caring-yourself",
+  "final_url": "https://www.nia.nih.gov/health/alzheimers-caregiving/alzheimers-caregiving-caring-yourself",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "etag": "\"1795648767-gzip\"",
+  "last_modified": "Wed, 25 Nov 2026 23:19:27 GMT",
+  "size": 71332,
+  "sha256": "f41a0fa4411c0b1047cd4d2df9405c6ed5c5d757cc098592f4ab5f9bd33f787d",
+  "raw_file_path": "rag_cache/raw_files/ADRD-108.html",
+  "kind": "html",
+  "fetched_at": "2026-11-28T19:09:25+00:00",
+  "checked_at": "2026-11-28T19:09:25+00:00"
+}

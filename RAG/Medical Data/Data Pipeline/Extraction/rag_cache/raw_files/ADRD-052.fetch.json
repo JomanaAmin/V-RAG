@@ -1,0 +1,14 @@
+{
+  "url": "https://dailymed.nlm.nih.gov/dailymed/medguide.cfm?setid=9d1ff786-e577-410a-a273-c4d7d0e4e975",
+  "final_url": "https://dailymed.nlm.nih.gov/dailymed/medguide.cfm?setid=9d1ff786-e577-410a-a273-c4d7d0e4e975",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "etag": "",
+  "last_modified": "",
+  "size": 15590,
+  "sha256": "f4df3ffd84331d2dcaa04b9bc0b710c3f6ba959104ab93c9313f69c6529f40eb",
+  "raw_file_path": "rag_cache/raw_files/ADRD-052.html",
+  "kind": "html",
+  "fetched_at": "2026-11-28T19:08:40+00:00",
+  "checked_at": "2026-11-28T19:08:40+00:00"
+}

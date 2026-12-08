@@ -1,0 +1,8 @@
+[note] HTML entities decoded (e.g. &amp; -> &)
+[resource_blurb] Manufactured by:   Eisai Inc.   Nutley, NJ 07110   U.S. License No. 1862   LEQEM
+[footer] Revised: 7/2026
+[footer] Document Id: 5bf59fb4-34d6-40dd-9061-a74173f14f58
+[footer] Set id: 9d1ff786-e577-410a-a273-c4d7d0e4e975
+[footer] Version: 24
+[footer] Effective Time: 20260721
+[footer] Eisai Inc.

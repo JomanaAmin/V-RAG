@@ -1,0 +1,1691 @@
+{
+  "schema_name": "DoclingDocument",
+  "version": "1.10.0",
+  "name": "ADRD-096.clean",
+  "origin": {
+    "mimetype": "text/html",
+    "binary_hash": 17284426614801600606,
+    "filename": "ADRD-096.clean.html"
+  },
+  "furniture": {
+    "self_ref": "#/furniture",
+    "children": [],
+    "content_layer": "furniture",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "body": {
+    "self_ref": "#/body",
+    "children": [
+      {
+        "$ref": "#/texts/0"
+      },
+      {
+        "$ref": "#/texts/1"
+      },
+      {
+        "$ref": "#/texts/2"
+      },
+      {
+        "$ref": "#/texts/13"
+      },
+      {
+        "$ref": "#/texts/73"
+      }
+    ],
+    "content_layer": "body",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "$ref": "#/texts/2"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/4"
+        },
+        {
+          "$ref": "#/texts/5"
+        },
+        {
+          "$ref": "#/texts/6"
+        },
+        {
+          "$ref": "#/texts/7"
+        },
+        {
+          "$ref": "#/texts/8"
+        },
+        {
+          "$ref": "#/texts/9"
+        },
+        {
+          "$ref": "#/texts/10"
+        },
+        {
+          "$ref": "#/texts/11"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/1",
+      "parent": {
+        "$ref": "#/texts/12"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/14"
+        },
+        {
+          "$ref": "#/texts/15"
+        },
+        {
+          "$ref": "#/texts/16"
+        },
+        {
+          "$ref": "#/texts/17"
+        },
+        {
+          "$ref": "#/texts/18"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/2",
+      "parent": {
+        "$ref": "#/texts/21"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/22"
+        },
+        {
+          "$ref": "#/texts/23"
+        },
+        {
+          "$ref": "#/texts/24"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/3",
+      "parent": {
+        "$ref": "#/texts/25"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/28"
+        },
+        {
+          "$ref": "#/texts/29"
+        },
+        {
+          "$ref": "#/texts/30"
+        },
+        {
+          "$ref": "#/texts/31"
+        },
+        {
+          "$ref": "#/texts/32"
+        },
+        {
+          "$ref": "#/texts/33"
+        },
+        {
+          "$ref": "#/texts/34"
+        },
+        {
+          "$ref": "#/texts/35"
+        },
+        {
+          "$ref": "#/texts/36"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/4",
+      "parent": {
+        "$ref": "#/texts/37"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/39"
+        },
+        {
+          "$ref": "#/texts/40"
+        },
+        {
+          "$ref": "#/texts/41"
+        },
+        {
+          "$ref": "#/texts/42"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/5",
+      "parent": {
+        "$ref": "#/texts/45"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/46"
+        },
+        {
+          "$ref": "#/texts/47"
+        },
+        {
+          "$ref": "#/texts/48"
+        },
+        {
+          "$ref": "#/texts/49"
+        },
+        {
+          "$ref": "#/texts/50"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/6",
+      "parent": {
+        "$ref": "#/texts/51"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/52"
+        },
+        {
+          "$ref": "#/texts/53"
+        },
+        {
+          "$ref": "#/texts/54"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/7",
+      "parent": {
+        "$ref": "#/texts/55"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/56"
+        },
+        {
+          "$ref": "#/texts/57"
+        },
+        {
+          "$ref": "#/texts/58"
+        },
+        {
+          "$ref": "#/texts/59"
+        },
+        {
+          "$ref": "#/texts/60"
+        },
+        {
+          "$ref": "#/texts/61"
+        },
+        {
+          "$ref": "#/texts/62"
+        },
+        {
+          "$ref": "#/texts/63"
+        },
+        {
+          "$ref": "#/texts/64"
+        },
+        {
+          "$ref": "#/texts/65"
+        },
+        {
+          "$ref": "#/texts/66"
+        },
+        {
+          "$ref": "#/texts/67"
+        },
+        {
+          "$ref": "#/texts/68"
+        },
+        {
+          "$ref": "#/texts/69"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    }
+  ],
+  "texts": [
+    {
+      "self_ref": "#/texts/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "title",
+      "prov": [],
+      "orig": "Down Syndrome and Alzheimer's | Symptoms & Treatments | alz.org",
+      "text": "Down Syndrome and Alzheimer's | Symptoms & Treatments | alz.org"
+    },
+    {
+      "self_ref": "#/texts/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "title",
+      "prov": [],
+      "orig": "Down Syndrome and Alzheimer's Disease",
+      "text": "Down Syndrome and Alzheimer's Disease"
+    },
+    {
+      "self_ref": "#/texts/2",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/3"
+        },
+        {
+          "$ref": "#/groups/0"
+        },
+        {
+          "$ref": "#/texts/12"
+        },
+        {
+          "$ref": "#/texts/19"
+        },
+        {
+          "$ref": "#/texts/21"
+        },
+        {
+          "$ref": "#/texts/25"
+        },
+        {
+          "$ref": "#/texts/37"
+        },
+        {
+          "$ref": "#/texts/43"
+        },
+        {
+          "$ref": "#/texts/45"
+        },
+        {
+          "$ref": "#/texts/51"
+        },
+        {
+          "$ref": "#/texts/55"
+        },
+        {
+          "$ref": "#/texts/70"
+        },
+        {
+          "$ref": "#/texts/71"
+        },
+        {
+          "$ref": "#/texts/74"
+        },
+        {
+          "$ref": "#/texts/76"
+        },
+        {
+          "$ref": "#/texts/78"
+        },
+        {
+          "$ref": "#/texts/80"
+        },
+        {
+          "$ref": "#/texts/82"
+        },
+        {
+          "$ref": "#/texts/84"
+        }
+      ],
+      "content_layer": "body",
+      "label": "title",
+      "prov": [],
+      "orig": "Down Syndrome and Alzheimer's Disease",
+      "text": "Down Syndrome and Alzheimer's Disease"
+    },
+    {
+      "self_ref": "#/texts/3",
+      "parent": {
+        "$ref": "#/texts/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "As they age, those affected by Down syndrome have a greatly increased risk of developing a type of dementia that's either the same as or very similar to Alzheimer's disease.",
+      "text": "As they age, those affected by Down syndrome have a greatly increased risk of developing a type of dementia that's either the same as or very similar to Alzheimer's disease."
+    },
+    {
+      "self_ref": "#/texts/4",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "About",
+      "text": "About",
+      "hyperlink": "#about",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/5",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "Prevalence",
+      "text": "Prevalence",
+      "hyperlink": "#prevalence",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/6",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "Causes and risk factors",
+      "text": "Causes and risk factors",
+      "hyperlink": "#causes",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/7",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "Symptoms",
+      "text": "Symptoms",
+      "hyperlink": "#symptoms",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/8",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "Diagnosis",
+      "text": "Diagnosis",
+      "hyperlink": "#diagnosis",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/9",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "Outcomes",
+      "text": "Outcomes",
+      "hyperlink": "#outcomes",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/10",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "Treatment",
+      "text": "Treatment",
+      "hyperlink": "#treatments",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "Research",
+      "text": "Research",
+      "hyperlink": "#research",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "$ref": "#/texts/2"
+      },
+      "children": [
+        {
+          "$ref": "#/pictures/0"
+        },
+        {
+          "$ref": "#/groups/1"
+        }
+      ],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [],
+      "orig": "About Down syndrome and Alzheimer's",
+      "text": "About Down syndrome and Alzheimer's",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "caption",
+      "prov": [],
+      "orig": "Photo of an older man who has Down syndrome",
+      "text": "Photo of an older man who has Down syndrome"
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Down syndrome \u2014 also known as trisomy 21 \u2014 is a condition in which a person is born with extra genetic material from chromosome 21, one of the 23 human chromosomes. All human chromosomes usually occur in pairs, with one copy inherited from a person\u2019s mother and one from the father. Most people with Down syndrome have a full extra copy of chromosome 21, and so they have three copies instead of the usual two. Scientists think the extra copy results from a random error in the specialized cell division that produces eggs and sperm.\n\nHuman chromosomes carry about 30,000 genes coding a person\u2019s entire biological blueprint. Genes tell the body how to build proteins \u2014 the key molecules underlying all the body\u2019s structures and functions. Researchers have so far identified more than 400 genes on chromosome 21, and they expect to find more.\n\nIn ways that scientists don't yet understand, the extra copies of genes present in Down syndrome cause developmental problems and health issues even though all three copies of the genes usually carry \u201cnormal\u201d protein codes. Down syndrome nearly always affects learning, language and memory, but its impact varies from person to person. Other common health issues include heart defects present at birth, conditions affecting bones and muscles, and problems with vision and hearing. A core goal of Down syndrome research is to understand how the extra copy of chromosome 21 and its genes cause problems just by existing.\n\nAdvances in function, well-being and life span for people with Down syndrome have revealed an additional health risk: As they age, individuals affected by Down syndrome have a greatly increased risk of developing a type of dementia that\u2019s either the same as or very similar to",
+      "text": "Down syndrome - also known as trisomy 21 - is a condition in which a person is born with extra genetic material from chromosome 21, one of the 23 human chromosomes. All human chromosomes usually occur in pairs, with one copy inherited from a person's mother and one from the father. Most people with Down syndrome have a full extra copy of chromosome 21, and so they have three copies instead of the usual two. Scientists think the extra copy results from a random error in the specialized cell division that produces eggs and sperm.\n\nHuman chromosomes carry about 30,000 genes coding a person's entire biological blueprint. Genes tell the body how to build proteins - the key molecules underlying all the body's structures and functions. Researchers have so far identified more than 400 genes on chromosome 21, and they expect to find more.\n\nIn ways that scientists don't yet understand, the extra copies of genes present in Down syndrome cause developmental problems and health issues even though all three copies of the genes usually carry \"normal\" protein codes. Down syndrome nearly always affects learning, language and memory, but its impact varies from person to person. Other common health issues include heart defects present at birth, conditions affecting bones and muscles, and problems with vision and hearing. A core goal of Down syndrome research is to understand how the extra copy of chromosome 21 and its genes cause problems just by existing.\n\nAdvances in function, well-being and life span for people with Down syndrome have revealed an additional health risk: As they age, individuals affected by Down syndrome have a greatly increased risk of developing a type of dementia that's either the same as or very similar to"
+    },
+    {
+      "self_ref": "#/texts/15",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Alzheimer\u2019s disease",
+      "text": "Alzheimer's disease",
+      "hyperlink": "\\alzheimers-dementia\\what-is-alzheimers"
+    },
+    {
+      "self_ref": "#/texts/16",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": ".\n\nAutopsy studies show that by age 40, the brains of almost all individuals with Down syndrome have significant levels of",
+      "text": ".\n\nAutopsy studies show that by age 40, the brains of almost all individuals with Down syndrome have significant levels of"
+    },
+    {
+      "self_ref": "#/texts/17",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "beta-amyloid plaques and tau tangles",
+      "text": "beta-amyloid plaques and tau tangles",
+      "hyperlink": "\\alzheimers-dementia\\what-is-alzheimers?#plaquestangles"
+    },
+    {
+      "self_ref": "#/texts/18",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": ", abnormal protein deposits considered Alzheimer's hallmarks. Despite the presence of these brain changes, not everyone with Down syndrome develops Alzheimer's symptoms.\n\nOne of the many questions researchers hope to answer about Down syndrome is why some people develop dementia symptoms and others don't. Researchers are working to answer a similar key question about those who don't have Down syndrome: Why do some people with brain changes characteristic of Alzheimer's never show symptoms of the disease?",
+      "text": ", abnormal protein deposits considered Alzheimer's hallmarks. Despite the presence of these brain changes, not everyone with Down syndrome develops Alzheimer's symptoms.\n\nOne of the many questions researchers hope to answer about Down syndrome is why some people develop dementia symptoms and others don't. Researchers are working to answer a similar key question about those who don't have Down syndrome: Why do some people with brain changes characteristic of Alzheimer's never show symptoms of the disease?"
+    },
+    {
+      "self_ref": "#/texts/19",
+      "parent": {
+        "$ref": "#/texts/2"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/20"
+        }
+      ],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [],
+      "orig": "Prevalence",
+      "text": "Prevalence",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/20",
+      "parent": {
+        "$ref": "#/texts/19"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "As with all adults, advancing age also increases the chances a person with Down syndrome will develop Alzheimer's disease. According to the National Down Syndrome Society, about 30% of people with Down syndrome who are in their 50s have Alzheimer\u2019s dementia. About 50% of people with Down syndrome in their 60s have Alzheimer\u2019s dementia.",
+      "text": "As with all adults, advancing age also increases the chances a person with Down syndrome will develop Alzheimer's disease. According to the National Down Syndrome Society, about 30% of people with Down syndrome who are in their 50s have Alzheimer's dementia. About 50% of people with Down syndrome in their 60s have Alzheimer's dementia."
+    },
+    {
+      "self_ref": "#/texts/21",
+      "parent": {
+        "$ref": "#/texts/2"
+      },
+      "children": [
+        {
+          "$ref": "#/groups/2"
+        }
+      ],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [],
+      "orig": "Causes and risk factors",
+      "text": "Causes and risk factors",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/22",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Scientists think that the increased risk of dementia \u2014 like other health issues associated with Down syndrome \u2014 results from the extra genes present. One of the chromosome 21 genes of greatest interest in the Down syndrome/Alzheimer's connection codes amyloid precursor protein (APP).\n\nScientists don't yet know APP's function, but they've learned that day-to-day brain activity involves continuous \"processing\" of APP into shorter pieces. One of the brain's APP processing pathways produces beta-amyloid, a fragment that's the chief component of plaques and a prime suspect in",
+      "text": "Scientists think that the increased risk of dementia - like other health issues associated with Down syndrome - results from the extra genes present. One of the chromosome 21 genes of greatest interest in the Down syndrome/Alzheimer's connection codes amyloid precursor protein (APP).\n\nScientists don't yet know APP's function, but they've learned that day-to-day brain activity involves continuous \"processing\" of APP into shorter pieces. One of the brain's APP processing pathways produces beta-amyloid, a fragment that's the chief component of plaques and a prime suspect in"
+    },
+    {
+      "self_ref": "#/texts/23",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Alzheimer's-related brain changes",
+      "text": "Alzheimer's-related brain changes",
+      "hyperlink": "\\alzheimers-dementia\\what-is-alzheimers\\brain_tour"
+    },
+    {
+      "self_ref": "#/texts/24",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": ". Having an extra copy of the APP gene may increase production of beta-amyloid, triggering the chain of biological events leading to Alzheimer's.\n\nThe APP gene is also linked to Alzheimer's through its connection to rare inherited forms of Alzheimer\u2019s disease. Certain small variations in the APP chemical code were the first genetic changes scientists identified that guarantee people will develop Alzheimer\u2019s if they inherit such a change from either parent. Like other genetic variations that ensure a person will develop Alzheimer\u2019s, these APP variations are extremely rare. Few, if any, people with Down syndrome have them.\n\nThe fact that APP is strongly implicated in Alzheimer's through two different mechanisms \u2014 one involving a whole extra copy of the normal gene and the other involving specific minor changes in the gene\u2019s chemical code \u2014 makes the intersection of Down syndrome and Alzheimer's a strong focus of research.",
+      "text": ". Having an extra copy of the APP gene may increase production of beta-amyloid, triggering the chain of biological events leading to Alzheimer's.\n\nThe APP gene is also linked to Alzheimer's through its connection to rare inherited forms of Alzheimer's disease. Certain small variations in the APP chemical code were the first genetic changes scientists identified that guarantee people will develop Alzheimer's if they inherit such a change from either parent. Like other genetic variations that ensure a person will develop Alzheimer's, these APP variations are extremely rare. Few, if any, people with Down syndrome have them.\n\nThe fact that APP is strongly implicated in Alzheimer's through two different mechanisms - one involving a whole extra copy of the normal gene and the other involving specific minor changes in the gene's chemical code - makes the intersection of Down syndrome and Alzheimer's a strong focus of research."
+    },
+    {
+      "self_ref": "#/texts/25",
+      "parent": {
+        "$ref": "#/texts/2"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/26"
+        },
+        {
+          "$ref": "#/texts/27"
+        },
+        {
+          "$ref": "#/groups/3"
+        }
+      ],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [],
+      "orig": "Symptoms",
+      "text": "Symptoms",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/26",
+      "parent": {
+        "$ref": "#/texts/25"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "In people with Down syndrome, changes in overall function, personality and behavior may be more common early signs of Alzheimer's than memory loss and forgetfulness.",
+      "text": "In people with Down syndrome, changes in overall function, personality and behavior may be more common early signs of Alzheimer's than memory loss and forgetfulness."
+    },
+    {
+      "self_ref": "#/texts/27",
+      "parent": {
+        "$ref": "#/texts/25"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Early symptoms may include:",
+      "text": "Early symptoms may include:"
+    },
+    {
+      "self_ref": "#/texts/28",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "Reduced interest in being sociable, conversing or expressing thoughts.",
+      "text": "Reduced interest in being sociable, conversing or expressing thoughts.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/29",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "Decreased enthusiasm for usual activities.",
+      "text": "Decreased enthusiasm for usual activities.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/30",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "Decline in ability to pay attention.",
+      "text": "Decline in ability to pay attention.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/31",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "Sadness, fearfulness or anxiety.",
+      "text": "Sadness, fearfulness or anxiety.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/32",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "Irritability, uncooperativeness or aggression.",
+      "text": "Irritability, uncooperativeness or aggression.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/33",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "Restlessness or sleep disturbances.",
+      "text": "Restlessness or sleep disturbances.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/34",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "Seizures that begin in adulthood.",
+      "text": "Seizures that begin in adulthood.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/35",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "Changes in coordination and walking.",
+      "text": "Changes in coordination and walking.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/36",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "Increased noisiness or excitability.",
+      "text": "Increased noisiness or excitability.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/37",
+      "parent": {
+        "$ref": "#/texts/2"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/38"
+        },
+        {
+          "$ref": "#/groups/4"
+        }
+      ],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [],
+      "orig": "\u200b Diagnosis",
+      "text": " Diagnosis",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/38",
+      "parent": {
+        "$ref": "#/texts/37"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Most adults with Down syndrome will not self-report concerns about memory. Diagnosing dementia in a person with Down syndrome can be difficult because of the challenges involved in assessing thinking-skill changes in those with intellectual disabilities.\n\nYet, recognition of adult cognitive change is important for providing appropriate services and support for individuals with Down syndrome and their caregivers. Experts recommend the following principles as key to person-centered diagnosis in those with Down syndrome:",
+      "text": "Most adults with Down syndrome will not self-report concerns about memory. Diagnosing dementia in a person with Down syndrome can be difficult because of the challenges involved in assessing thinking-skill changes in those with intellectual disabilities.\n\nYet, recognition of adult cognitive change is important for providing appropriate services and support for individuals with Down syndrome and their caregivers. Experts recommend the following principles as key to person-centered diagnosis in those with Down syndrome:"
+    },
+    {
+      "self_ref": "#/texts/39",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "Document baseline adult function by age 35. Ongoing evaluation of intellectual, behavioral and social function is important for everyone with Down syndrome. By age 35, each individual's medical record should ideally include detailed information on his or her adult abilities. The person with Down syndrome, family members, and other reliable individuals are helpful sources for this information.",
+      "text": "Document baseline adult function by age 35. Ongoing evaluation of intellectual, behavioral and social function is important for everyone with Down syndrome. By age 35, each individual's medical record should ideally include detailed information on his or her adult abilities. The person with Down syndrome, family members, and other reliable individuals are helpful sources for this information.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/40",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "Watch for changes in day-to-day function. Reduced enthusiasm for daily activities, loss of interest in social interactions, and changes in personality and behavior are often early signs of an underlying decline in thinking skills.",
+      "text": "Watch for changes in day-to-day function. Reduced enthusiasm for daily activities, loss of interest in social interactions, and changes in personality and behavior are often early signs of an underlying decline in thinking skills.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/41",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "Consider professional assessment by a dementia expert. A variety of cognitive tests have been used to evaluate thinking changes in adults with Down syndrome. However, experts caution that cognitive tests should never be used as the only benchmark to diagnose dementia.",
+      "text": "Consider professional assessment by a dementia expert. A variety of cognitive tests have been used to evaluate thinking changes in adults with Down syndrome. However, experts caution that cognitive tests should never be used as the only benchmark to diagnose dementia.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/42",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "Rule out other causes of symptoms. It\u2019s important to rule out other medical conditions commonly associated with Down syndrome as the cause of changes in thinking and function, including thyroid problems, depression, chronic ear and sinus infections, vision loss, and sleep apnea.",
+      "text": "Rule out other causes of symptoms. It's important to rule out other medical conditions commonly associated with Down syndrome as the cause of changes in thinking and function, including thyroid problems, depression, chronic ear and sinus infections, vision loss, and sleep apnea.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/43",
+      "parent": {
+        "$ref": "#/texts/2"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/44"
+        }
+      ],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [],
+      "orig": "Outcomes",
+      "text": "Outcomes",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/44",
+      "parent": {
+        "$ref": "#/texts/43"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Despite modern improvements in quality and length of life, Down syndrome remains a condition that shortens life span. People with Down syndrome experience earlier-than-usual onset of a variety of conditions linked to aging in addition to Alzheimer's disease. People with Down syndrome currently live an average of 60 years, although some live into their seventies and, rarely, into their eighties.",
+      "text": "Despite modern improvements in quality and length of life, Down syndrome remains a condition that shortens life span. People with Down syndrome experience earlier-than-usual onset of a variety of conditions linked to aging in addition to Alzheimer's disease. People with Down syndrome currently live an average of 60 years, although some live into their seventies and, rarely, into their eighties."
+    },
+    {
+      "self_ref": "#/texts/45",
+      "parent": {
+        "$ref": "#/texts/2"
+      },
+      "children": [
+        {
+          "$ref": "#/groups/5"
+        }
+      ],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [],
+      "orig": "Treatment",
+      "text": "Treatment",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/46",
+      "parent": {
+        "$ref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "The U.S. Food and Drug Administration (FDA) has not approved any drugs specifically to treat dementia associated with Down syndrome. In the United Kingdom,",
+      "text": "The U.S. Food and Drug Administration (FDA) has not approved any drugs specifically to treat dementia associated with Down syndrome. In the United Kingdom,"
+    },
+    {
+      "self_ref": "#/texts/47",
+      "parent": {
+        "$ref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "cholinesterase inhibitors",
+      "text": "cholinesterase inhibitors",
+      "hyperlink": "\\alzheimers-dementia\\treatments\\medications-for-memory#Cholinesterase"
+    },
+    {
+      "self_ref": "#/texts/48",
+      "parent": {
+        "$ref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": ", a class of drugs approved in the United States and many other countries to treat Alzheimer's, are approved to treat dementia in people with Down syndrome. An analysis by the Cochrane Reviews, an extensive series of reports by international experts evaluating treatment effectiveness, found that there isn\u2019t enough evidence to reach a conclusive judgment about the benefit of cholinesterase inhibitors for people with Down syndrome.\n\nAn international randomized trial has shown no benefit for the Alzheimer's drug",
+      "text": ", a class of drugs approved in the United States and many other countries to treat Alzheimer's, are approved to treat dementia in people with Down syndrome. An analysis by the Cochrane Reviews, an extensive series of reports by international experts evaluating treatment effectiveness, found that there isn't enough evidence to reach a conclusive judgment about the benefit of cholinesterase inhibitors for people with Down syndrome.\n\nAn international randomized trial has shown no benefit for the Alzheimer's drug"
+    },
+    {
+      "self_ref": "#/texts/49",
+      "parent": {
+        "$ref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "memantine",
+      "text": "memantine",
+      "hyperlink": "\\alzheimers-dementia\\treatments\\medications-for-memory#memantine"
+    },
+    {
+      "self_ref": "#/texts/50",
+      "parent": {
+        "$ref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "in adults with Down syndrome. Experts urge more research and clinical studies to identify effective treatments for dementia in those with Down syndrome. Because there may be differences in the way people with Down syndrome process medications, experts advise caution about using any drug that has not specifically been shown to be safe and effective in this group.",
+      "text": "in adults with Down syndrome. Experts urge more research and clinical studies to identify effective treatments for dementia in those with Down syndrome. Because there may be differences in the way people with Down syndrome process medications, experts advise caution about using any drug that has not specifically been shown to be safe and effective in this group."
+    },
+    {
+      "self_ref": "#/texts/51",
+      "parent": {
+        "$ref": "#/texts/2"
+      },
+      "children": [
+        {
+          "$ref": "#/groups/6"
+        }
+      ],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [],
+      "orig": "Research",
+      "text": "Research",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/52",
+      "parent": {
+        "$ref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "In November 2015, the National Institutes of Health launched a $37 million initiative to identify biomarkers in the blood and brain that can help identify and track Alzheimer\u2019s in people with Down syndrome. The Alzheimer\u2019s Association, the Linda Crnic Institute for Down Syndrome and the Global Down Syndrome Foundation convened scientific workshops addressing Alzheimer\u2019s and Down syndrome, and are funding efforts to develop a blood test to identify individuals at high risk for developing Alzheimer\u2019s.\n\nIn October 2017, Biogen committed more than $500,000 and additional in-kind resources to the Crnic Institute to investigate the genome and epigenome of specific cell types in the blood that could inform the development of Alzheimer\u2019s disease.",
+      "text": "In November 2015, the National Institutes of Health launched a $37 million initiative to identify biomarkers in the blood and brain that can help identify and track Alzheimer's in people with Down syndrome. The Alzheimer's Association, the Linda Crnic Institute for Down Syndrome and the Global Down Syndrome Foundation convened scientific workshops addressing Alzheimer's and Down syndrome, and are funding efforts to develop a blood test to identify individuals at high risk for developing Alzheimer's.\n\nIn October 2017, Biogen committed more than $500,000 and additional in-kind resources to the Crnic Institute to investigate the genome and epigenome of specific cell types in the blood that could inform the development of Alzheimer's disease."
+    },
+    {
+      "self_ref": "#/texts/53",
+      "parent": {
+        "$ref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Find a complete list",
+      "text": "Find a complete list",
+      "hyperlink": "https://www.nia.nih.gov/alzheimers/clinical-trials"
+    },
+    {
+      "self_ref": "#/texts/54",
+      "parent": {
+        "$ref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "of Alzheimer\u2019s trials involving people with Down syndrome.",
+      "text": "of Alzheimer's trials involving people with Down syndrome."
+    },
+    {
+      "self_ref": "#/texts/55",
+      "parent": {
+        "$ref": "#/texts/2"
+      },
+      "children": [
+        {
+          "$ref": "#/groups/7"
+        }
+      ],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [],
+      "orig": "Help is available",
+      "text": "Help is available",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/56",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "National Down Syndrome Society (NDSS)",
+      "text": "National Down Syndrome Society (NDSS)",
+      "hyperlink": "https://www.ndss.org/"
+    },
+    {
+      "self_ref": "#/texts/57",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "is a nonprofit organization that offers information and support to individuals with Down syndrome and their families. Call NDSS at 800.221.4602 or view their",
+      "text": "is a nonprofit organization that offers information and support to individuals with Down syndrome and their families. Call NDSS at 800.221.4602 or view their"
+    },
+    {
+      "self_ref": "#/texts/58",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Aging and Down Syndrome: A Health & Well-Being Guidebook",
+      "text": "Aging and Down Syndrome: A Health & Well-Being Guidebook",
+      "hyperlink": "https://ndss.org/resources/aging-and-down-syndrome-health-well-being-guidebook"
+    },
+    {
+      "self_ref": "#/texts/59",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "online.",
+      "text": "online."
+    },
+    {
+      "self_ref": "#/texts/60",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "The National Association for Down Syndrome (NADS)",
+      "text": "The National Association for Down Syndrome (NADS)",
+      "hyperlink": "https://www.nads.org/"
+    },
+    {
+      "self_ref": "#/texts/61",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "educates the public and offers information and support to people living with Down syndrome and their families.\n\nA nonprofit dedicated to improving the lives of people with Down syndrome, the",
+      "text": "educates the public and offers information and support to people living with Down syndrome and their families.\n\nA nonprofit dedicated to improving the lives of people with Down syndrome, the"
+    },
+    {
+      "self_ref": "#/texts/62",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Global Down Syndrome Foundation",
+      "text": "Global Down Syndrome Foundation",
+      "hyperlink": "https://www.globaldownsyndrome.org/"
+    },
+    {
+      "self_ref": "#/texts/63",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "supports the",
+      "text": "supports the"
+    },
+    {
+      "self_ref": "#/texts/64",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Linda Crnic Institute for Down Syndrome",
+      "text": "Linda Crnic Institute for Down Syndrome",
+      "hyperlink": "https://www.ucdenver.edu/academics/colleges/medicalschool/institutes/lindacrnic/Pages/lindacrnic.aspx"
+    },
+    {
+      "self_ref": "#/texts/65",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": ", which focuses on research and medical care for those with Down syndrome.\n\nThe",
+      "text": ", which focuses on research and medical care for those with Down syndrome.\n\nThe"
+    },
+    {
+      "self_ref": "#/texts/66",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "National Down Syndrome Congress (NDSC)",
+      "text": "National Down Syndrome Congress (NDSC)",
+      "hyperlink": "https://www.ndsccenter.org/"
+    },
+    {
+      "self_ref": "#/texts/67",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "raises awareness and advocates for those impacted by Down syndrome.\n\nThe",
+      "text": "raises awareness and advocates for those impacted by Down syndrome.\n\nThe"
+    },
+    {
+      "self_ref": "#/texts/68",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Alzheimer's Association",
+      "text": "Alzheimer's Association",
+      "hyperlink": "\\local_resources\\find_your_local_chapter"
+    },
+    {
+      "self_ref": "#/texts/69",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "can help you learn more about Alzheimer's disease and other dementias, and help you find local support services. Call our 24/7 Helpline at 800.272.3900.",
+      "text": "can help you learn more about Alzheimer's disease and other dementias, and help you find local support services. Call our 24/7 Helpline at 800.272.3900."
+    },
+    {
+      "self_ref": "#/texts/70",
+      "parent": {
+        "$ref": "#/texts/2"
+      },
+      "children": [
+        {
+          "$ref": "#/pictures/1"
+        }
+      ],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [],
+      "orig": "Related Pages",
+      "text": "Related Pages",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/71",
+      "parent": {
+        "$ref": "#/texts/2"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/72"
+        },
+        {
+          "$ref": "#/pictures/2"
+        }
+      ],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [],
+      "orig": "Creutzfeldt-Jakob Disease",
+      "text": "Creutzfeldt-Jakob Disease",
+      "hyperlink": "\\alzheimers-dementia\\what-is-dementia\\types-of-dementia\\creutzfeldt-jakob-disease",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/72",
+      "parent": {
+        "$ref": "#/texts/71"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Learn about CJD symptoms, diagnosis, causes and treatments and how this disorder relates to Alzheimer's and other dementias.",
+      "text": "Learn about CJD symptoms, diagnosis, causes and treatments and how this disorder relates to Alzheimer's and other dementias.",
+      "hyperlink": "\\alzheimers-dementia\\what-is-dementia\\types-of-dementia\\creutzfeldt-jakob-disease"
+    },
+    {
+      "self_ref": "#/texts/73",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "caption",
+      "prov": [],
+      "orig": "Three older adults sitting together outdoors, reflecting caregiving support, companionship, and resilience in aging.",
+      "text": "Three older adults sitting together outdoors, reflecting caregiving support, companionship, and resilience in aging.",
+      "hyperlink": "\\help-support\\caregiving"
+    },
+    {
+      "self_ref": "#/texts/74",
+      "parent": {
+        "$ref": "#/texts/2"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/75"
+        },
+        {
+          "$ref": "#/pictures/3"
+        }
+      ],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [],
+      "orig": "Caregiving",
+      "text": "Caregiving",
+      "hyperlink": "\\help-support\\caregiving",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/75",
+      "parent": {
+        "$ref": "#/texts/74"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Caring for someone with Alzheimer\u2019s or dementia requires a support system. Get comprehensive Alzheimer\u2019s and dementia care resources and caregiver tips.",
+      "text": "Caring for someone with Alzheimer's or dementia requires a support system. Get comprehensive Alzheimer's and dementia care resources and caregiver tips.",
+      "hyperlink": "\\help-support\\caregiving"
+    },
+    {
+      "self_ref": "#/texts/76",
+      "parent": {
+        "$ref": "#/texts/2"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/77"
+        },
+        {
+          "$ref": "#/pictures/4"
+        }
+      ],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [],
+      "orig": "Dementia with Lewy Bodies",
+      "text": "Dementia with Lewy Bodies",
+      "hyperlink": "\\alzheimers-dementia\\what-is-dementia\\types-of-dementia\\dementia-with-lewy-bodies",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/77",
+      "parent": {
+        "$ref": "#/texts/76"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "DLB is a type of progressive dementia that leads to a decline in thinking, reasoning and independent function.",
+      "text": "DLB is a type of progressive dementia that leads to a decline in thinking, reasoning and independent function.",
+      "hyperlink": "\\alzheimers-dementia\\what-is-dementia\\types-of-dementia\\dementia-with-lewy-bodies"
+    },
+    {
+      "self_ref": "#/texts/78",
+      "parent": {
+        "$ref": "#/texts/2"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/79"
+        },
+        {
+          "$ref": "#/pictures/5"
+        }
+      ],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [],
+      "orig": "Frontotemporal Dementia",
+      "text": "Frontotemporal Dementia",
+      "hyperlink": "\\alzheimers-dementia\\what-is-dementia\\types-of-dementia\\frontotemporal-dementia",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/79",
+      "parent": {
+        "$ref": "#/texts/78"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "FTD refers to a group of disorders caused by progressive nerve cell loss in the brain.",
+      "text": "FTD refers to a group of disorders caused by progressive nerve cell loss in the brain.",
+      "hyperlink": "\\alzheimers-dementia\\what-is-dementia\\types-of-dementia\\frontotemporal-dementia"
+    },
+    {
+      "self_ref": "#/texts/80",
+      "parent": {
+        "$ref": "#/texts/2"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/81"
+        },
+        {
+          "$ref": "#/pictures/6"
+        }
+      ],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [],
+      "orig": "The Alzheimer\u2019s Association is in your community.",
+      "text": "The Alzheimer's Association is in your community.",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/81",
+      "parent": {
+        "$ref": "#/texts/80"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Find Your Local Chapter",
+      "text": "Find Your Local Chapter",
+      "hyperlink": "\\local_resources\\find_your_local_chapter"
+    },
+    {
+      "self_ref": "#/texts/82",
+      "parent": {
+        "$ref": "#/texts/2"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/83"
+        },
+        {
+          "$ref": "#/pictures/7"
+        }
+      ],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [],
+      "orig": "Learn how Alzheimer\u2019s disease affects the brain.",
+      "text": "Learn how Alzheimer's disease affects the brain.",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/83",
+      "parent": {
+        "$ref": "#/texts/82"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Take the Brain Tour",
+      "text": "Take the Brain Tour",
+      "hyperlink": "\\alzheimers-dementia\\what-is-alzheimers\\brain-tour"
+    },
+    {
+      "self_ref": "#/texts/84",
+      "parent": {
+        "$ref": "#/texts/2"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/85"
+        }
+      ],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [],
+      "orig": "Don't just hope for a cure. Help us find one.",
+      "text": "Don't just hope for a cure. Help us find one.",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/85",
+      "parent": {
+        "$ref": "#/texts/84"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Learn More",
+      "text": "Learn More",
+      "hyperlink": "\\alzheimers-dementia\\research-and-progress\\clinical-trials"
+    }
+  ],
+  "pictures": [
+    {
+      "self_ref": "#/pictures/0",
+      "parent": {
+        "$ref": "#/texts/12"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [],
+      "captions": [
+        {
+          "$ref": "#/texts/13"
+        }
+      ],
+      "references": [],
+      "footnotes": [],
+      "annotations": []
+    },
+    {
+      "self_ref": "#/pictures/1",
+      "parent": {
+        "$ref": "#/texts/70"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "annotations": []
+    },
+    {
+      "self_ref": "#/pictures/2",
+      "parent": {
+        "$ref": "#/texts/71"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [],
+      "captions": [
+        {
+          "$ref": "#/texts/73"
+        }
+      ],
+      "references": [],
+      "footnotes": [],
+      "annotations": []
+    },
+    {
+      "self_ref": "#/pictures/3",
+      "parent": {
+        "$ref": "#/texts/74"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "annotations": []
+    },
+    {
+      "self_ref": "#/pictures/4",
+      "parent": {
+        "$ref": "#/texts/76"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "annotations": []
+    },
+    {
+      "self_ref": "#/pictures/5",
+      "parent": {
+        "$ref": "#/texts/78"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "annotations": []
+    },
+    {
+      "self_ref": "#/pictures/6",
+      "parent": {
+        "$ref": "#/texts/80"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "annotations": []
+    },
+    {
+      "self_ref": "#/pictures/7",
+      "parent": {
+        "$ref": "#/texts/82"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "annotations": []
+    }
+  ],
+  "tables": [],
+  "key_value_items": [],
+  "form_items": [],
+  "pages": {}
+}

@@ -1,0 +1,14 @@
+{
+  "url": "https://www.nia.nih.gov/health/falls-and-falls-prevention/preventing-falls-home-room-room",
+  "final_url": "https://www.nia.nih.gov/health/falls-and-falls-prevention/preventing-falls-home-room-room",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "etag": "\"1795649086-gzip\"",
+  "last_modified": "Wed, 25 Nov 2026 23:24:46 GMT",
+  "size": 62771,
+  "sha256": "e69fb46b8b6b8727849f517c103c296d0d5c7b31a7a2c8140ea353b70ef1024f",
+  "raw_file_path": "rag_cache/raw_files/ADRD-118.html",
+  "kind": "html",
+  "fetched_at": "2026-11-28T19:09:40+00:00",
+  "checked_at": "2026-11-28T19:09:40+00:00"
+}

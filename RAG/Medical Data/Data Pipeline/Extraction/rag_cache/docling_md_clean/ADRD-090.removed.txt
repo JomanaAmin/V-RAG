@@ -1,0 +1,25 @@
+[note] HTML entities decoded (e.g. &amp; -> &)
+[image_caption] memory bench with piles for each day
+[image_placeholder] <!-- image -->
+[image_caption] Read and share this infographic about home safety tips for older adults.
+[image_placeholder] <!-- image -->
+[redirect_sentence] inside: - **Get rid of unused items and extra furniture.** If there 
+[image_caption] Share this infographic about steps to take after a dementia diagnosis.
+[image_placeholder] <!-- image -->
+[redirect_sentence] inside: - **Get legal and financial matters in order as soon as poss
+[image_caption] Older adult woman with early dementia talking with family and friends.
+[image_placeholder] <!-- image -->
+[redirect_sentence] inside: - **Identify family and friends who can help.** Talk to them
+[image_caption] Older woman, with dementia, in the garden holding a pot of red flowers.
+[image_placeholder] <!-- image -->
+[redirect_sentence] inside: - **Exercise.** You don't have to join a gym or spend a lot 
+[section_dropped(8 blocks)] ### You may also be interested in
+[  in_section] - Reading more about [aging in place](/health/aging-place/aging-place-growing-ol
+[  in_section] ### For More Information on Living With Dementia
+[  in_section] **NIA Alzheimer's and related Dementias Education and Referral (ADEAR) Center** 
+[  in_section] **Alzheimers.gov** [www.alzheimers.gov](http://www.alzheimers.gov/) Explore the 
+[  in_section] **Alzheimer's Association** 800-272-3900   866-403-3073 (TTY) [info@alz.org](mai
+[  in_section] **Alzheimer's Foundation of America** 866-232-8484 [info@alzfdn.org](mailto:info
+[  in_section] **Eldercare Locator** 800-677-1116 [eldercarelocator@USAging.org](mailto:elderca
+[footer] This content is provided by the NIH National Institute on Aging (NIA). NIA scien
+[footer] Content reviewed: October 4, 2023

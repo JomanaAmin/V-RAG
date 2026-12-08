@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "source_id": "ADRD-035",
+  "rag_metadata": {
+    "source_id": "ADRD-035",
+    "title": "What Happens to the Brain in Alzheimer's Disease? (NIA)",
+    "url": "https://www.nia.nih.gov/health/alzheimers-causes-and-risk-factors/what-happens-brain-alzheimers-disease",
+    "organization": "NIA (NIH)",
+    "document_type": "Patient education web page",
+    "publication_date": "unverified",
+    "last_updated": "unverified",
+    "categories": "1. Condition Overview & Progression",
+    "audience": "Patient; Caregiver",
+    "kb_categories": "C1 Condition Overview & Progression",
+    "specific_topics": "Brain changes: amyloid, tau, vascular contributions",
+    "conditions_covered": "Alzheimer's disease",
+    "source_type": "Official educational resource (web page)"
+  },
+  "source_management": {
+    "credibility_notes": "T3. Plain-language pathophysiology (amyloid, tau, vascular contributors).",
+    "credibility_notes_reassessed": "NIA/NIH (US federal research agency). Plain-language consumer page; no methods or reference list reviewed. US-centric; pages are revised in place, so capture 'last reviewed' date at download. Topics inferred from title/URL until full text is read.",
+    "decision": "Include",
+    "local_file": null,
+    "extraction_status": "Pending",
+    "user_note": null,
+    "academic_decision": "EXCLUDE",
+    "academic_reason": "Educational resource.",
+    "rag_decision": "INCLUDE",
+    "rag_reason": "Lay pathophysiology.",
+    "screening_notes": null,
+    "verification_status": "PARTIAL – not re-fetched in this pass; page title/excerpt was returned by live search on 2026-11-23. Accessibility not directly confirmed.",
+    "categories_previous": "Genetics & Pathophysiology; Patient Education",
+    "_original_column_names": {
+      "user_note": "user_note (unnamed in original)"
+    }
+  },
+  "extraction": {
+    "final_url": "https://www.nia.nih.gov/health/alzheimers-causes-and-risk-factors/what-happens-brain-alzheimers-disease",
+    "extraction_status": "EXTRACTED",
+    "extraction_method": "bs4-main-content+docling-html",
+    "extraction_date": "2026-12-06T21:34:24+00:00",
+    "raw_file_path": "rag_cache/raw_files/ADRD-035.html",
+    "markdown_path": "rag_cache/docling_md/ADRD-035.md",
+    "structured_json_path": "rag_cache/docling_json/ADRD-035.json",
+    "content_hash": "b696816ce443f21b989f50eb3f2f3b20086c8ecfcf71621afee15ee545611929",
+    "extracted_characters": 14741,
+    "duplicate_of": null,
+    "quality_review_status": "OK",
+    "quality_flags": [],
+    "extraction_notes": "No quality flags.",
+    "page_count": null,
+    "docling_version": "2.145.0",
+    "pipeline_version": "1.1",
+    "reused_from_previous_run": false,
+    "fingerprint": "7cecd820e81547080bac6c0aa2796cec3ced1455e9e24cea2b7cd2dbf4724444",
+    "quality_details": {
+      "main_container": "main",
+      "link_text_ratio": 0.028,
+      "cleaned_html_chars": 13581,
+      "layout_tables_unwrapped": 0,
+      "data_tables_kept": 0
+    },
+    "raw_sha256": "153092a8fa48cf4d7485e3054effb545f177f511d9ac6ba7b66cf4e6abf5774b"
+  },
+  "access_check": {
+    "check_date": "2026-12-06T21:34:23+00:00",
+    "source_kind": "url",
+    "access_status": "OK_HTML",
+    "access_note": "HTML page. 13,581 chars of main text (container: main). From cache; last live check 2026-11-28T19:08:18+00:00.",
+    "needs_manual_retrieval": false,
+    "ready_for_extraction": true,
+    "http_status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "file_size_bytes": 71335,
+    "detected_type": "html",
+    "pdf_signature_valid": null,
+    "final_url": "https://www.nia.nih.gov/health/alzheimers-causes-and-risk-factors/what-happens-brain-alzheimers-disease",
+    "redirected": false,
+    "cache_status": "cache_fresh",
+    "raw_file_path": "rag_cache/raw_files/ADRD-035.html",
+    "content_sha256": "153092a8fa48cf4d7485e3054effb545f177f511d9ac6ba7b66cf4e6abf5774b",
+    "flags": []
+  },
+  "extracted_candidates": {
+    "extracted_title": "What Happens to the Brain in Alzheimer's Disease?",
+    "extracted_last_updated": null,
+    "extracted_publication_date": null
+  },
+  "chunking_hints": {
+    "inherit_to_chunks": [
+      "source_id",
+      "title",
+      "url",
+      "organization",
+      "document_type",
+      "publication_date",
+      "last_updated",
+      "categories",
+      "audience",
+      "kb_categories",
+      "specific_topics",
+      "conditions_covered",
+      "source_type"
+    ],
+    "chunk_level_fields": [
+      "chunk_index",
+      "section_path",
+      "page_numbers"
+    ],
+    "page_numbers_available": false,
+    "section_headings_available": true,
+    "structured_json_path": "rag_cache/docling_json/ADRD-035.json",
+    "note": "Derive section/page from the Docling JSON at chunking time; leave null when not available. source_management fields are intentionally not inherited by chunks."
+  }
+}

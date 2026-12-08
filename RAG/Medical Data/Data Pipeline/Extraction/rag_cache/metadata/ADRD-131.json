@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0",
+  "source_id": "ADRD-131",
+  "rag_metadata": {
+    "source_id": "ADRD-131",
+    "title": "Alzheimer's Disease: Treatment Challenges for the Future",
+    "url": "file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Treatment%20Challenges%20for%20the%20Future.pdf",
+    "organization": "Journal of Neurochemistry (Wiley)",
+    "document_type": "Review article (type not confirmed)",
+    "publication_date": "2025-08",
+    "last_updated": "2025-08",
+    "categories": "3. Medications",
+    "audience": "Clinician",
+    "kb_categories": "C3 Medications",
+    "specific_topics": "Current limitations of Alzheimer's therapeutics and future treatment challenges (abstract not read)",
+    "conditions_covered": "Alzheimer's disease",
+    "source_type": "Review/perspective (peer-reviewed; type unconfirmed)"
+  },
+  "source_management": {
+    "credibility_notes": "T2. Peer-reviewed article by J. Hardy. J Neurochem 2025;169:e70176. doi:10.1111/jnc.70176 (DOI from Wiley URL). PMID 40739944; PMC12311557. Abstract and exact online date not retrieved.",
+    "credibility_notes_reassessed": "Peer-reviewed; content not read in this pass.",
+    "decision": "Include",
+    "local_file": null,
+    "extraction_status": "Pending",
+    "user_note": null,
+    "academic_decision": "REVIEW",
+    "academic_reason": "Content not read; confirm article type and scope before including.",
+    "rag_decision": "REVIEW",
+    "rag_reason": "Expected clinician/research-facing; confirm scope before use.",
+    "screening_notes": "Added 2026-11-24 at user request. publication_date is the issue month from a journal listing, not the online date.",
+    "verification_status": "PARTIAL – PubMed, PMC and Wiley pages blocked (reCAPTCHA / client error) 2026-11-24. Citation, PMID and article number from AMEDEO J Neurochem listing; title from search result; DOI from Wiley URL.",
+    "categories_previous": "Treatment – Pharmacological",
+    "_original_column_names": {
+      "user_note": "user_note (unnamed in original)"
+    }
+  },
+  "extraction": {
+    "final_url": null,
+    "extraction_status": "EXTRACTED",
+    "extraction_method": "docling-pdf",
+    "extraction_date": "2026-11-29T00:27:41+00:00",
+    "raw_file_path": "rag_cache/raw_files/ADRD-131.pdf",
+    "markdown_path": "rag_cache/docling_md/ADRD-131.md",
+    "structured_json_path": "rag_cache/docling_json/ADRD-131.json",
+    "content_hash": "c0ecb924869ff5acf5050d6b081a64f550e9326d8772d25900d480b28824f523",
+    "extracted_characters": 17579,
+    "duplicate_of": null,
+    "quality_review_status": "OK",
+    "quality_flags": [],
+    "extraction_notes": "No quality flags.",
+    "page_count": 4,
+    "docling_version": "2.145.0",
+    "pipeline_version": "1.1",
+    "reused_from_previous_run": true,
+    "fingerprint": "ed76a1dfb2f7f59e7c378b6a45e1ae77fb0e9bf006e8032cefce4a75e9f6b47b",
+    "quality_details": {
+      "expected_pages": 4,
+      "processed_pages": 4,
+      "low_text_pages": []
+    },
+    "raw_sha256": "161625b795b31c9a33b0ddee2619c92c6caa0669de1abb396c955d1c6fbb91ed"
+  },
+  "access_check": {
+    "check_date": "2026-12-06T21:34:46+00:00",
+    "source_kind": "local (file:// value in url column)",
+    "access_status": "OK_PDF",
+    "access_note": "Valid PDF signature (218,141 bytes). Source: Y:\\Grad\\GRAD1\\Methodology\\medical data collection\\Data Collection\\Data Inventory\\PDF\\include\\Treatment Challenges for the Future.pdf (file:// value in url column).",
+    "needs_manual_retrieval": false,
+    "ready_for_extraction": true,
+    "http_status": null,
+    "content_type": "",
+    "file_size_bytes": 218141,
+    "detected_type": "pdf",
+    "pdf_signature_valid": true,
+    "final_url": "",
+    "redirected": null,
+    "cache_status": "local",
+    "raw_file_path": "rag_cache/raw_files/ADRD-131.pdf",
+    "content_sha256": "161625b795b31c9a33b0ddee2619c92c6caa0669de1abb396c955d1c6fbb91ed",
+    "flags": []
+  },
+  "extracted_candidates": {
+    "extracted_title": "Alzheimer's Disease: Treatment Challenges for the Future",
+    "extracted_last_updated": null,
+    "extracted_publication_date": null
+  },
+  "chunking_hints": {
+    "inherit_to_chunks": [
+      "source_id",
+      "title",
+      "url",
+      "organization",
+      "document_type",
+      "publication_date",
+      "last_updated",
+      "categories",
+      "audience",
+      "kb_categories",
+      "specific_topics",
+      "conditions_covered",
+      "source_type"
+    ],
+    "chunk_level_fields": [
+      "chunk_index",
+      "section_path",
+      "page_numbers"
+    ],
+    "page_numbers_available": true,
+    "section_headings_available": true,
+    "structured_json_path": "rag_cache/docling_json/ADRD-131.json",
+    "note": "Derive section/page from the Docling JSON at chunking time; leave null when not available. source_management fields are intentionally not inherited by chunks."
+  }
+}

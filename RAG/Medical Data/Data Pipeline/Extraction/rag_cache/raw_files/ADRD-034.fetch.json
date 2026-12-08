@@ -1,0 +1,14 @@
+{
+  "url": "https://www.nia.nih.gov/health/alzheimers-causes-and-risk-factors/what-causes-alzheimers-disease",
+  "final_url": "https://www.nia.nih.gov/health/alzheimers-causes-and-risk-factors/what-causes-alzheimers-disease",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "etag": "\"1795648559-gzip\"",
+  "last_modified": "Wed, 25 Nov 2026 23:15:59 GMT",
+  "size": 67281,
+  "sha256": "6cfd7ee3f0cfdc824dec37d4f9abefc32604aa2e544614cb1e47dfa28a8061b3",
+  "raw_file_path": "rag_cache/raw_files/ADRD-034.html",
+  "kind": "html",
+  "fetched_at": "2026-11-28T19:08:17+00:00",
+  "checked_at": "2026-11-28T19:08:17+00:00"
+}

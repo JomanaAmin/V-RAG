@@ -1,0 +1,2587 @@
+{
+  "schema_name": "DoclingDocument",
+  "version": "1.10.0",
+  "name": "ADRD-089.clean",
+  "origin": {
+    "mimetype": "text/html",
+    "binary_hash": 1329144893191150540,
+    "filename": "ADRD-089.clean.html"
+  },
+  "furniture": {
+    "self_ref": "#/furniture",
+    "children": [],
+    "content_layer": "furniture",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "body": {
+    "self_ref": "#/body",
+    "children": [
+      {
+        "$ref": "#/texts/0"
+      },
+      {
+        "$ref": "#/texts/1"
+      },
+      {
+        "$ref": "#/texts/7"
+      },
+      {
+        "$ref": "#/texts/65"
+      }
+    ],
+    "content_layer": "body",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "$ref": "#/texts/1"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/2"
+        },
+        {
+          "$ref": "#/texts/3"
+        },
+        {
+          "$ref": "#/texts/4"
+        },
+        {
+          "$ref": "#/texts/5"
+        },
+        {
+          "$ref": "#/texts/6"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/1",
+      "parent": {
+        "$ref": "#/texts/1"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/8"
+        },
+        {
+          "$ref": "#/texts/9"
+        },
+        {
+          "$ref": "#/texts/10"
+        },
+        {
+          "$ref": "#/texts/11"
+        },
+        {
+          "$ref": "#/texts/12"
+        },
+        {
+          "$ref": "#/texts/13"
+        },
+        {
+          "$ref": "#/texts/14"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/2",
+      "parent": {
+        "$ref": "#/texts/1"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/15"
+        },
+        {
+          "$ref": "#/texts/16"
+        },
+        {
+          "$ref": "#/texts/17"
+        },
+        {
+          "$ref": "#/texts/18"
+        },
+        {
+          "$ref": "#/texts/19"
+        },
+        {
+          "$ref": "#/texts/20"
+        },
+        {
+          "$ref": "#/texts/21"
+        },
+        {
+          "$ref": "#/texts/22"
+        },
+        {
+          "$ref": "#/texts/23"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/3",
+      "parent": {
+        "$ref": "#/texts/25"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/26"
+        },
+        {
+          "$ref": "#/texts/27"
+        },
+        {
+          "$ref": "#/texts/28"
+        },
+        {
+          "$ref": "#/texts/29"
+        },
+        {
+          "$ref": "#/texts/30"
+        },
+        {
+          "$ref": "#/texts/31"
+        },
+        {
+          "$ref": "#/texts/32"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/4",
+      "parent": {
+        "$ref": "#/texts/25"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/33"
+        },
+        {
+          "$ref": "#/texts/34"
+        },
+        {
+          "$ref": "#/texts/35"
+        },
+        {
+          "$ref": "#/texts/36"
+        },
+        {
+          "$ref": "#/texts/37"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/5",
+      "parent": {
+        "$ref": "#/texts/25"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/38"
+        },
+        {
+          "$ref": "#/texts/39"
+        },
+        {
+          "$ref": "#/texts/40"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/6",
+      "parent": {
+        "$ref": "#/texts/25"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/41"
+        },
+        {
+          "$ref": "#/texts/42"
+        },
+        {
+          "$ref": "#/texts/43"
+        },
+        {
+          "$ref": "#/texts/44"
+        },
+        {
+          "$ref": "#/texts/45"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/7",
+      "parent": {
+        "$ref": "#/texts/25"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/46"
+        },
+        {
+          "$ref": "#/texts/47"
+        },
+        {
+          "$ref": "#/texts/48"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/8",
+      "parent": {
+        "$ref": "#/texts/25"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/49"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/9",
+      "parent": {
+        "$ref": "#/texts/49"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/50"
+        },
+        {
+          "$ref": "#/texts/51"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/10",
+      "parent": {
+        "$ref": "#/texts/53"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/54"
+        },
+        {
+          "$ref": "#/texts/55"
+        },
+        {
+          "$ref": "#/texts/56"
+        },
+        {
+          "$ref": "#/texts/57"
+        },
+        {
+          "$ref": "#/texts/58"
+        },
+        {
+          "$ref": "#/texts/59"
+        },
+        {
+          "$ref": "#/texts/60"
+        },
+        {
+          "$ref": "#/texts/61"
+        },
+        {
+          "$ref": "#/texts/62"
+        },
+        {
+          "$ref": "#/texts/63"
+        },
+        {
+          "$ref": "#/texts/64"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/11",
+      "parent": {
+        "$ref": "#/texts/53"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/66"
+        },
+        {
+          "$ref": "#/texts/67"
+        },
+        {
+          "$ref": "#/texts/68"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/12",
+      "parent": {
+        "$ref": "#/texts/53"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/69"
+        },
+        {
+          "$ref": "#/texts/70"
+        },
+        {
+          "$ref": "#/texts/71"
+        },
+        {
+          "$ref": "#/texts/72"
+        },
+        {
+          "$ref": "#/texts/73"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/13",
+      "parent": {
+        "$ref": "#/texts/53"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/74"
+        },
+        {
+          "$ref": "#/texts/75"
+        },
+        {
+          "$ref": "#/texts/76"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/14",
+      "parent": {
+        "$ref": "#/texts/53"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/78"
+        },
+        {
+          "$ref": "#/texts/79"
+        },
+        {
+          "$ref": "#/texts/80"
+        },
+        {
+          "$ref": "#/texts/81"
+        },
+        {
+          "$ref": "#/texts/82"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/15",
+      "parent": {
+        "$ref": "#/texts/83"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/85"
+        },
+        {
+          "$ref": "#/texts/86"
+        },
+        {
+          "$ref": "#/texts/87"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/16",
+      "parent": {
+        "$ref": "#/texts/83"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/88"
+        },
+        {
+          "$ref": "#/texts/89"
+        },
+        {
+          "$ref": "#/texts/90"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/17",
+      "parent": {
+        "$ref": "#/texts/83"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/92"
+        },
+        {
+          "$ref": "#/texts/93"
+        },
+        {
+          "$ref": "#/texts/94"
+        },
+        {
+          "$ref": "#/texts/95"
+        },
+        {
+          "$ref": "#/texts/96"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/18",
+      "parent": {
+        "$ref": "#/texts/83"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/97"
+        },
+        {
+          "$ref": "#/texts/98"
+        },
+        {
+          "$ref": "#/texts/99"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/19",
+      "parent": {
+        "$ref": "#/texts/83"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/100"
+        },
+        {
+          "$ref": "#/texts/101"
+        },
+        {
+          "$ref": "#/texts/102"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/20",
+      "parent": {
+        "$ref": "#/texts/103"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/106"
+        },
+        {
+          "$ref": "#/texts/107"
+        },
+        {
+          "$ref": "#/texts/108"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/21",
+      "parent": {
+        "$ref": "#/texts/103"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/109"
+        },
+        {
+          "$ref": "#/texts/110"
+        },
+        {
+          "$ref": "#/texts/111"
+        },
+        {
+          "$ref": "#/texts/112"
+        },
+        {
+          "$ref": "#/texts/113"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/22",
+      "parent": {
+        "$ref": "#/texts/114"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/115"
+        },
+        {
+          "$ref": "#/texts/118"
+        },
+        {
+          "$ref": "#/texts/121"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/23",
+      "parent": {
+        "$ref": "#/texts/115"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/116"
+        },
+        {
+          "$ref": "#/texts/117"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/24",
+      "parent": {
+        "$ref": "#/texts/118"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/119"
+        },
+        {
+          "$ref": "#/texts/120"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/25",
+      "parent": {
+        "$ref": "#/texts/121"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/122"
+        },
+        {
+          "$ref": "#/texts/123"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/26",
+      "parent": {
+        "$ref": "#/texts/124"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/125"
+        },
+        {
+          "$ref": "#/texts/126"
+        },
+        {
+          "$ref": "#/texts/127"
+        },
+        {
+          "$ref": "#/texts/128"
+        },
+        {
+          "$ref": "#/texts/129"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/27",
+      "parent": {
+        "$ref": "#/texts/124"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/130"
+        },
+        {
+          "$ref": "#/texts/131"
+        },
+        {
+          "$ref": "#/texts/132"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    }
+  ],
+  "texts": [
+    {
+      "self_ref": "#/texts/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "title",
+      "prov": [],
+      "orig": "Preventing Alzheimer's Disease: What Do We Know? | National Institute on Aging",
+      "text": "Preventing Alzheimer's Disease: What Do We Know? | National Institute on Aging"
+    },
+    {
+      "self_ref": "#/texts/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/groups/0"
+        },
+        {
+          "$ref": "#/pictures/0"
+        },
+        {
+          "$ref": "#/groups/1"
+        },
+        {
+          "$ref": "#/groups/2"
+        },
+        {
+          "$ref": "#/texts/24"
+        },
+        {
+          "$ref": "#/texts/25"
+        },
+        {
+          "$ref": "#/texts/52"
+        },
+        {
+          "$ref": "#/texts/53"
+        },
+        {
+          "$ref": "#/texts/83"
+        },
+        {
+          "$ref": "#/texts/103"
+        }
+      ],
+      "content_layer": "body",
+      "label": "title",
+      "prov": [],
+      "orig": "Preventing Alzheimer's Disease: What Do We Know?",
+      "text": "Preventing Alzheimer's Disease: What Do We Know?"
+    },
+    {
+      "self_ref": "#/texts/2",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Changes in the brain occur many years before the first symptoms of",
+      "text": "Changes in the brain occur many years before the first symptoms of"
+    },
+    {
+      "self_ref": "#/texts/3",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Alzheimer\u2019s disease",
+      "text": "Alzheimer's disease",
+      "hyperlink": "\\health\\alzheimers-disease-fact-sheet"
+    },
+    {
+      "self_ref": "#/texts/4",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "appear. These early",
+      "text": "appear. These early"
+    },
+    {
+      "self_ref": "#/texts/5",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "brain changes",
+      "text": "brain changes",
+      "hyperlink": "\\health\\what-happens-brain-alzheimers-disease"
+    },
+    {
+      "self_ref": "#/texts/6",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "point to a possible window of opportunity to prevent or delay memory loss and other symptoms of dementia. While nothing has been proven yet to prevent Alzheimer\u2019s, researchers have identified promising strategies and are learning more about what might \u2014 and might not \u2014 work.",
+      "text": "point to a possible window of opportunity to prevent or delay memory loss and other symptoms of dementia. While nothing has been proven yet to prevent Alzheimer's, researchers have identified promising strategies and are learning more about what might - and might not - work."
+    },
+    {
+      "self_ref": "#/texts/7",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "caption",
+      "prov": [],
+      "orig": "Read and share this infographic and help spread the word about healthy lifestyle activities that may help reduce your risk of dementia.",
+      "text": "Read and share this infographic and help spread the word about healthy lifestyle activities that may help reduce your risk of dementia."
+    },
+    {
+      "self_ref": "#/texts/8",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "A 2017",
+      "text": "A 2017"
+    },
+    {
+      "self_ref": "#/texts/9",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "review of research",
+      "text": "review of research",
+      "hyperlink": "http://nationalacademies.org/dementia"
+    },
+    {
+      "self_ref": "#/texts/10",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "looked carefully at the evidence from clinical research on ways to prevent, delay, or slow Alzheimer\u2019s and",
+      "text": "looked carefully at the evidence from clinical research on ways to prevent, delay, or slow Alzheimer's and"
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "mild cognitive impairment (MCI)",
+      "text": "mild cognitive impairment (MCI)",
+      "hyperlink": "\\health\\what-mild-cognitive-impairment"
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "or delay or slow",
+      "text": "or delay or slow"
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "age-related cognitive decline",
+      "text": "age-related cognitive decline",
+      "hyperlink": "\\health\\how-aging-brain-affects-thinking"
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": ". Clinical trials are often considered to be the \u201cgold standard\u201d for providing the strongest level of evidence that a treatment or medical approach works. Led by a committee of experts from the National Academies of Sciences, Engineering, and Medicine (NASEM), the review found \u201cencouraging but inconclusive\u201d evidence for three types of interventions: blood pressure management in people with high blood pressure, increased physical activity, and cognitive training.",
+      "text": ". Clinical trials are often considered to be the \"gold standard\" for providing the strongest level of evidence that a treatment or medical approach works. Led by a committee of experts from the National Academies of Sciences, Engineering, and Medicine (NASEM), the review found \"encouraging but inconclusive\" evidence for three types of interventions: blood pressure management in people with high blood pressure, increased physical activity, and cognitive training."
+    },
+    {
+      "self_ref": "#/texts/15",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Within the context of this study, this meant that the three areas showed promise, but more results from clinical trials would be needed to determine whether these interventions could help prevent these conditions. Researchers are also continuing to explore other possible preventive and risk reduction strategies, including",
+      "text": "Within the context of this study, this meant that the three areas showed promise, but more results from clinical trials would be needed to determine whether these interventions could help prevent these conditions. Researchers are also continuing to explore other possible preventive and risk reduction strategies, including"
+    },
+    {
+      "self_ref": "#/texts/16",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "certain foods and diets",
+      "text": "certain foods and diets",
+      "hyperlink": "\\health\\what-do-we-know-about-diet-and-prevention-alzheimers-disease"
+    },
+    {
+      "self_ref": "#/texts/17",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": ",",
+      "text": ","
+    },
+    {
+      "self_ref": "#/texts/18",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "diabetes management",
+      "text": "diabetes management",
+      "hyperlink": "\\health\\diabetes-older-people#managing"
+    },
+    {
+      "self_ref": "#/texts/19",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": ",",
+      "text": ","
+    },
+    {
+      "self_ref": "#/texts/20",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "sleep quality",
+      "text": "sleep quality",
+      "hyperlink": "\\health\\good-nights-sleep"
+    },
+    {
+      "self_ref": "#/texts/21",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "interventions, and",
+      "text": "interventions, and"
+    },
+    {
+      "self_ref": "#/texts/22",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "hearing restorative devices",
+      "text": "hearing restorative devices",
+      "hyperlink": "\\health\\hearing-loss-common-problem-older-adults#health"
+    },
+    {
+      "self_ref": "#/texts/23",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": ", for which we have some but not as much evidence.",
+      "text": ", for which we have some but not as much evidence."
+    },
+    {
+      "self_ref": "#/texts/24",
+      "parent": {
+        "$ref": "#/texts/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "The video below highlights conclusions and recommendations from the NASEM review, and the following sections go into more depth on what we know about the most promising interventions to date.",
+      "text": "The video below highlights conclusions and recommendations from the NASEM review, and the following sections go into more depth on what we know about the most promising interventions to date."
+    },
+    {
+      "self_ref": "#/texts/25",
+      "parent": {
+        "$ref": "#/texts/1"
+      },
+      "children": [
+        {
+          "$ref": "#/groups/3"
+        },
+        {
+          "$ref": "#/groups/4"
+        },
+        {
+          "$ref": "#/groups/5"
+        },
+        {
+          "$ref": "#/groups/6"
+        },
+        {
+          "$ref": "#/groups/7"
+        },
+        {
+          "$ref": "#/groups/8"
+        }
+      ],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [],
+      "orig": "Blood pressure management",
+      "text": "Blood pressure management",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/26",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Controlling",
+      "text": "Controlling"
+    },
+    {
+      "self_ref": "#/texts/27",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "high blood pressure",
+      "text": "high blood pressure",
+      "hyperlink": "\\health\\high-blood-pressure-and-older-adults"
+    },
+    {
+      "self_ref": "#/texts/28",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "is known to reduce a person's risk for",
+      "text": "is known to reduce a person's risk for"
+    },
+    {
+      "self_ref": "#/texts/29",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "heart disease",
+      "text": "heart disease",
+      "hyperlink": "\\health\\heart-health-and-aging#heart-disease"
+    },
+    {
+      "self_ref": "#/texts/30",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "and",
+      "text": "and"
+    },
+    {
+      "self_ref": "#/texts/31",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "stroke",
+      "text": "stroke",
+      "hyperlink": "\\health\\stroke"
+    },
+    {
+      "self_ref": "#/texts/32",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": ", and it also might help prevent or delay Alzheimer's. High blood pressure, particularly in midlife, is considered a risk factor for later-life cognitive decline.",
+      "text": ", and it also might help prevent or delay Alzheimer's. High blood pressure, particularly in midlife, is considered a risk factor for later-life cognitive decline."
+    },
+    {
+      "self_ref": "#/texts/33",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "A large, multiyear clinical trial called",
+      "text": "A large, multiyear clinical trial called"
+    },
+    {
+      "self_ref": "#/texts/34",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "SPRINT-MIND",
+      "text": "SPRINT-MIND",
+      "hyperlink": "\\news\\does-intensive-blood-pressure-control-reduce-dementia"
+    },
+    {
+      "self_ref": "#/texts/35",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "(Systolic Blood Pressure Intervention Trial: Memory and Cognition in Decreased Hypertension) looked at the effects of lowering blood pressure in more than 8,000 older adults who were 50 years or older and at high risk for cardiovascular disease. Results showed that lowering systolic blood pressure (i.e., the \u201ctop\u201d blood pressure number) to below 120 mmHg, rather than the standard 140 mmHg, significantly reduced the risk of MCI. Further, brain scans also showed that this intensive lowering",
+      "text": "(Systolic Blood Pressure Intervention Trial: Memory and Cognition in Decreased Hypertension) looked at the effects of lowering blood pressure in more than 8,000 older adults who were 50 years or older and at high risk for cardiovascular disease. Results showed that lowering systolic blood pressure (i.e., the \"top\" blood pressure number) to below 120 mmHg, rather than the standard 140 mmHg, significantly reduced the risk of MCI. Further, brain scans also showed that this intensive lowering"
+    },
+    {
+      "self_ref": "#/texts/36",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "slowed the buildup of white matter lesions",
+      "text": "slowed the buildup of white matter lesions",
+      "hyperlink": "\\news\\intensive-blood-pressure-control-may-slow-age-related-brain-damage"
+    },
+    {
+      "self_ref": "#/texts/37",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "\u2014 abnormal changes in the brain associated with dementia.",
+      "text": "- abnormal changes in the brain associated with dementia."
+    },
+    {
+      "self_ref": "#/texts/38",
+      "parent": {
+        "$ref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "In a study that reviewed data from six individual community-based cohorts, researchers examined the long-term data (average follow-up between seven and 22 years) from roughly 31,000 adults over age 55 that provided",
+      "text": "In a study that reviewed data from six individual community-based cohorts, researchers examined the long-term data (average follow-up between seven and 22 years) from roughly 31,000 adults over age 55 that provided"
+    },
+    {
+      "self_ref": "#/texts/39",
+      "parent": {
+        "$ref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "further evidence",
+      "text": "further evidence",
+      "hyperlink": "\\news\\further-evidence-controlling-high-blood-pressure-can-reduce-dementia-alzheimers-risk"
+    },
+    {
+      "self_ref": "#/texts/40",
+      "parent": {
+        "$ref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "to support the potential of this strategy. The study results showed that managing high blood pressure with blood pressure medication reduced the risk of dementia to the level of a person with normal blood pressure not on blood pressure medication.",
+      "text": "to support the potential of this strategy. The study results showed that managing high blood pressure with blood pressure medication reduced the risk of dementia to the level of a person with normal blood pressure not on blood pressure medication."
+    },
+    {
+      "self_ref": "#/texts/41",
+      "parent": {
+        "$ref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "However, an observational study of more than 17,000 adults showed that higher systolic blood pressure (particularly at about 185 mmHg) was",
+      "text": "However, an observational study of more than 17,000 adults showed that higher systolic blood pressure (particularly at about 185 mmHg) was"
+    },
+    {
+      "self_ref": "#/texts/42",
+      "parent": {
+        "$ref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "associated with a",
+      "text": "associated with a",
+      "hyperlink": "\\news\\high-blood-pressure-may-lower-or-raise-dementia-risk-among-older-adults-depending-age"
+    },
+    {
+      "self_ref": "#/texts/43",
+      "parent": {
+        "$ref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "lower",
+      "text": "lower",
+      "formatting": {
+        "bold": false,
+        "italic": true,
+        "underline": false,
+        "strikethrough": false,
+        "script": "baseline"
+      },
+      "hyperlink": "\\news\\high-blood-pressure-may-lower-or-raise-dementia-risk-among-older-adults-depending-age"
+    },
+    {
+      "self_ref": "#/texts/44",
+      "parent": {
+        "$ref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "risk",
+      "text": "risk",
+      "hyperlink": "\\news\\high-blood-pressure-may-lower-or-raise-dementia-risk-among-older-adults-depending-age"
+    },
+    {
+      "self_ref": "#/texts/45",
+      "parent": {
+        "$ref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "of dementia among those age 60 to 70, which is inconsistent with the findings from SPRINT-MIND. Among those 75 years and older, data showed what\u2019s called a U-shaped association, in which both high and low blood pressure were associated with lower risk. These findings and others point to the need for further research in how blood pressure levels relate to dementia risk at different ages, as well as cardiovascular risk factors.",
+      "text": "of dementia among those age 60 to 70, which is inconsistent with the findings from SPRINT-MIND. Among those 75 years and older, data showed what's called a U-shaped association, in which both high and low blood pressure were associated with lower risk. These findings and others point to the need for further research in how blood pressure levels relate to dementia risk at different ages, as well as cardiovascular risk factors."
+    },
+    {
+      "self_ref": "#/texts/46",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "While research continues, experts recommend that people control high blood pressure to lower their risk of other serious health problems. Learn more about",
+      "text": "While research continues, experts recommend that people control high blood pressure to lower their risk of other serious health problems. Learn more about"
+    },
+    {
+      "self_ref": "#/texts/47",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "ways to control your blood pressure",
+      "text": "ways to control your blood pressure",
+      "hyperlink": "\\health\\high-blood-pressure-and-older-adults#how"
+    },
+    {
+      "self_ref": "#/texts/48",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": ".",
+      "text": "."
+    },
+    {
+      "self_ref": "#/texts/49",
+      "parent": {
+        "$ref": "#/groups/8"
+      },
+      "children": [
+        {
+          "$ref": "#/groups/9"
+        }
+      ],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "",
+      "text": "",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/50",
+      "parent": {
+        "$ref": "#/groups/9"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Clinical trials on Alzheimer's disease Researchers need volunteers to take part in the hundreds of active clinical trials and studies that are testing ways to better understand, diagnose, treat, and prevent Alzheimer\u2019s. Researchers need people of different ages, sexes, races, and ethnicities to ensure that their studies apply to wide groups of people. By joining a study, you can learn more about Alzheimer\u2019s and help researchers learn more about causes and risk factors for the disease.",
+      "text": "Clinical trials on Alzheimer's disease Researchers need volunteers to take part in the hundreds of active clinical trials and studies that are testing ways to better understand, diagnose, treat, and prevent Alzheimer's. Researchers need people of different ages, sexes, races, and ethnicities to ensure that their studies apply to wide groups of people. By joining a study, you can learn more about Alzheimer's and help researchers learn more about causes and risk factors for the disease."
+    },
+    {
+      "self_ref": "#/texts/51",
+      "parent": {
+        "$ref": "#/groups/9"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Find a clinical trial near you",
+      "text": "Find a clinical trial near you",
+      "hyperlink": "https://www.alzheimers.gov/clinical-trials/find-clinical-trials#how-can-i-find-a-clinical-trial-near-me"
+    },
+    {
+      "self_ref": "#/texts/52",
+      "parent": {
+        "$ref": "#/texts/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [],
+      "orig": "What do we know about diet and Alzheimer\u2019s prevention?",
+      "text": "What do we know about diet and Alzheimer's prevention?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/53",
+      "parent": {
+        "$ref": "#/texts/1"
+      },
+      "children": [
+        {
+          "$ref": "#/groups/10"
+        },
+        {
+          "$ref": "#/pictures/1"
+        },
+        {
+          "$ref": "#/groups/11"
+        },
+        {
+          "$ref": "#/groups/12"
+        },
+        {
+          "$ref": "#/groups/13"
+        },
+        {
+          "$ref": "#/texts/77"
+        },
+        {
+          "$ref": "#/groups/14"
+        }
+      ],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [],
+      "orig": "Increased physical activity",
+      "text": "Increased physical activity",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/54",
+      "parent": {
+        "$ref": "#/groups/10"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Physical activity has many health benefits, such as reducing",
+      "text": "Physical activity has many health benefits, such as reducing"
+    },
+    {
+      "self_ref": "#/texts/55",
+      "parent": {
+        "$ref": "#/groups/10"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "falls",
+      "text": "falls",
+      "hyperlink": "\\health\\prevent-falls-and-fractures"
+    },
+    {
+      "self_ref": "#/texts/56",
+      "parent": {
+        "$ref": "#/groups/10"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": ", maintaining mobility and independence, and promoting heart health. It reduces the risk of",
+      "text": ", maintaining mobility and independence, and promoting heart health. It reduces the risk of"
+    },
+    {
+      "self_ref": "#/texts/57",
+      "parent": {
+        "$ref": "#/groups/10"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "depression",
+      "text": "depression",
+      "hyperlink": "\\health\\depression-and-older-adults"
+    },
+    {
+      "self_ref": "#/texts/58",
+      "parent": {
+        "$ref": "#/groups/10"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": ",",
+      "text": ","
+    },
+    {
+      "self_ref": "#/texts/59",
+      "parent": {
+        "$ref": "#/groups/10"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "diabetes",
+      "text": "diabetes",
+      "hyperlink": "\\health\\diabetes-older-people"
+    },
+    {
+      "self_ref": "#/texts/60",
+      "parent": {
+        "$ref": "#/groups/10"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": ",",
+      "text": ","
+    },
+    {
+      "self_ref": "#/texts/61",
+      "parent": {
+        "$ref": "#/groups/10"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "high blood pressure",
+      "text": "high blood pressure",
+      "hyperlink": "\\health\\high-blood-pressure-and-older-adults"
+    },
+    {
+      "self_ref": "#/texts/62",
+      "parent": {
+        "$ref": "#/groups/10"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": ", and",
+      "text": ", and"
+    },
+    {
+      "self_ref": "#/texts/63",
+      "parent": {
+        "$ref": "#/groups/10"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "stroke",
+      "text": "stroke",
+      "hyperlink": "\\health\\stroke"
+    },
+    {
+      "self_ref": "#/texts/64",
+      "parent": {
+        "$ref": "#/groups/10"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "\u2014 health conditions that can contribute to age-related cognitive decline.",
+      "text": "- health conditions that can contribute to age-related cognitive decline."
+    },
+    {
+      "self_ref": "#/texts/65",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "caption",
+      "prov": [],
+      "orig": "Older woman hiking in nature",
+      "text": "Older woman hiking in nature"
+    },
+    {
+      "self_ref": "#/texts/66",
+      "parent": {
+        "$ref": "#/groups/11"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Years of animal and human observational studies suggest that exercise may help with brain health and cognitive performance, or how well you think, learn, and remember. No clear link between physical activity and preventing Alzheimer\u2019s",
+      "text": "Years of animal and human observational studies suggest that exercise may help with brain health and cognitive performance, or how well you think, learn, and remember. No clear link between physical activity and preventing Alzheimer's"
+    },
+    {
+      "self_ref": "#/texts/67",
+      "parent": {
+        "$ref": "#/groups/11"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "has been documented",
+      "text": "has been documented",
+      "hyperlink": "\\news\\national-academies-committee-sees-promising-inconclusive-evidence-interventions-prevent"
+    },
+    {
+      "self_ref": "#/texts/68",
+      "parent": {
+        "$ref": "#/groups/11"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": ". However, preliminary research findings suggest that physical activity may help reduce the risk of age-related cognitive decline.",
+      "text": ". However, preliminary research findings suggest that physical activity may help reduce the risk of age-related cognitive decline."
+    },
+    {
+      "self_ref": "#/texts/69",
+      "parent": {
+        "$ref": "#/groups/12"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "One study compared cognitive performance in 454 older adults two years prior to death, on average at age 90, and found that higher levels of physical activity were",
+      "text": "One study compared cognitive performance in 454 older adults two years prior to death, on average at age 90, and found that higher levels of physical activity were"
+    },
+    {
+      "self_ref": "#/texts/70",
+      "parent": {
+        "$ref": "#/groups/12"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "associated with better cognitive function",
+      "text": "associated with better cognitive function",
+      "hyperlink": "\\news\\physical-activity-and-motor-ability-associated-better-cognition-older-adults-even-dementia"
+    },
+    {
+      "self_ref": "#/texts/71",
+      "parent": {
+        "$ref": "#/groups/12"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": ", even after accounting for signs of Alzheimer\u2019s in participants\u2019 brain tissue. In another study of 1,159 adults age 65 and older that included participants with high levels of tau protein (a hallmark of Alzheimer\u2019s), those who engaged in more physical activity had a",
+      "text": ", even after accounting for signs of Alzheimer's in participants' brain tissue. In another study of 1,159 adults age 65 and older that included participants with high levels of tau protein (a hallmark of Alzheimer's), those who engaged in more physical activity had a"
+    },
+    {
+      "self_ref": "#/texts/72",
+      "parent": {
+        "$ref": "#/groups/12"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "slower rate of cognitive decline",
+      "text": "slower rate of cognitive decline",
+      "hyperlink": "\\news\\physical-activity-associated-slower-cognitive-decline-people-high-levels-tau-protein"
+    },
+    {
+      "self_ref": "#/texts/73",
+      "parent": {
+        "$ref": "#/groups/12"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": ".",
+      "text": "."
+    },
+    {
+      "self_ref": "#/texts/74",
+      "parent": {
+        "$ref": "#/groups/13"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "While there is not enough evidence from clinical trials to conclude that exercise can prevent or slow MCI or Alzheimer\u2019s, some studies suggest that it may help delay or slow age-related cognitive decline. For example, one study compared aerobic exercise, such as brisk walking or running on a treadmill, to stretching and balance exercises in 65 participants age 50 to 89 with MCI and",
+      "text": "While there is not enough evidence from clinical trials to conclude that exercise can prevent or slow MCI or Alzheimer's, some studies suggest that it may help delay or slow age-related cognitive decline. For example, one study compared aerobic exercise, such as brisk walking or running on a treadmill, to stretching and balance exercises in 65 participants age 50 to 89 with MCI and"
+    },
+    {
+      "self_ref": "#/texts/75",
+      "parent": {
+        "$ref": "#/groups/13"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "prediabetes",
+      "text": "prediabetes",
+      "hyperlink": "\\health\\diabetes-older-people#prediabetes"
+    },
+    {
+      "self_ref": "#/texts/76",
+      "parent": {
+        "$ref": "#/groups/13"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": ". After six months, the aerobic group had better executive function \u2014 the ability to plan and organize \u2014 than the stretching/balance group, but not better short-term memory.",
+      "text": ". After six months, the aerobic group had better executive function - the ability to plan and organize - than the stretching/balance group, but not better short-term memory."
+    },
+    {
+      "self_ref": "#/texts/77",
+      "parent": {
+        "$ref": "#/texts/53"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Researchers continue to explore physical activity as a possible way to help prevent or delay Alzheimer\u2019s. Many questions remain, including whether physical activity can prevent dementia, which types of physical activity, how much, and how often.",
+      "text": "Researchers continue to explore physical activity as a possible way to help prevent or delay Alzheimer's. Many questions remain, including whether physical activity can prevent dementia, which types of physical activity, how much, and how often."
+    },
+    {
+      "self_ref": "#/texts/78",
+      "parent": {
+        "$ref": "#/groups/14"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "In the meantime, it\u2019s safe to say that experts already encourage exercise for its many benefits. Read more about",
+      "text": "In the meantime, it's safe to say that experts already encourage exercise for its many benefits. Read more about"
+    },
+    {
+      "self_ref": "#/texts/79",
+      "parent": {
+        "$ref": "#/groups/14"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "exercise and physical activity for older adults",
+      "text": "exercise and physical activity for older adults",
+      "hyperlink": "\\health\\topics\\exercise-and-physical-activity"
+    },
+    {
+      "self_ref": "#/texts/80",
+      "parent": {
+        "$ref": "#/groups/14"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "or watch a",
+      "text": "or watch a"
+    },
+    {
+      "self_ref": "#/texts/81",
+      "parent": {
+        "$ref": "#/groups/14"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "video on the progress of research on exercise and brain health",
+      "text": "video on the progress of research on exercise and brain health",
+      "hyperlink": "https://www.youtube.com/watch?v=c17tQX-fvzo&list=PLmk21KJuZUM5en04l9gF08T74EMmFSkY5&index=5"
+    },
+    {
+      "self_ref": "#/texts/82",
+      "parent": {
+        "$ref": "#/groups/14"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": ".",
+      "text": "."
+    },
+    {
+      "self_ref": "#/texts/83",
+      "parent": {
+        "$ref": "#/texts/1"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/84"
+        },
+        {
+          "$ref": "#/groups/15"
+        },
+        {
+          "$ref": "#/groups/16"
+        },
+        {
+          "$ref": "#/texts/91"
+        },
+        {
+          "$ref": "#/groups/17"
+        },
+        {
+          "$ref": "#/groups/18"
+        },
+        {
+          "$ref": "#/groups/19"
+        }
+      ],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [],
+      "orig": "Cognitive training",
+      "text": "Cognitive training",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/84",
+      "parent": {
+        "$ref": "#/texts/83"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "There is evidence suggesting cognitive training may help delay or slow age-related cognitive decline. Cognitive training involves structured activities designed to enhance memory, reasoning, and speed of processing.",
+      "text": "There is evidence suggesting cognitive training may help delay or slow age-related cognitive decline. Cognitive training involves structured activities designed to enhance memory, reasoning, and speed of processing."
+    },
+    {
+      "self_ref": "#/texts/85",
+      "parent": {
+        "$ref": "#/groups/15"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Studies, such as the",
+      "text": "Studies, such as the"
+    },
+    {
+      "self_ref": "#/texts/86",
+      "parent": {
+        "$ref": "#/groups/15"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Advanced Cognitive Training for Independent and Vital Elderly (ACTIVE)",
+      "text": "Advanced Cognitive Training for Independent and Vital Elderly (ACTIVE)",
+      "hyperlink": "\\news\\cognitive-training-shows-staying-power"
+    },
+    {
+      "self_ref": "#/texts/87",
+      "parent": {
+        "$ref": "#/groups/15"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "clinical trial, have shown that specific cognitive training can improve cognitive performance. ACTIVE was a large clinical trial which found that cognitive training improved the abilities of healthy older adults over age 65 (with an average age of 73 years at the start of the study), in the area in which they were trained: memory, reasoning, or speed of processing. Improvements remained in reasoning and speed of processing up to 10 years after the training was completed. It is still unknown whether the long-term benefits of cognitive training can help enable older people to live independently longer.",
+      "text": "clinical trial, have shown that specific cognitive training can improve cognitive performance. ACTIVE was a large clinical trial which found that cognitive training improved the abilities of healthy older adults over age 65 (with an average age of 73 years at the start of the study), in the area in which they were trained: memory, reasoning, or speed of processing. Improvements remained in reasoning and speed of processing up to 10 years after the training was completed. It is still unknown whether the long-term benefits of cognitive training can help enable older people to live independently longer."
+    },
+    {
+      "self_ref": "#/texts/88",
+      "parent": {
+        "$ref": "#/groups/16"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "A separate",
+      "text": "A separate"
+    },
+    {
+      "self_ref": "#/texts/89",
+      "parent": {
+        "$ref": "#/groups/16"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "analysis of 215 cognitive training clinical trials",
+      "text": "analysis of 215 cognitive training clinical trials",
+      "hyperlink": "https://pubmed.ncbi.nlm.nih.gov/32011155/"
+    },
+    {
+      "self_ref": "#/texts/90",
+      "parent": {
+        "$ref": "#/groups/16"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "involving roughly 12,500 older adults showed that cognitive training improved cognition in cognitively healthy older adults and in those who have MCI. Additionally, participants who received training in multiple cognitive areas also improved in cognitive areas in which they had not received training. Cognitive training areas included memory, reasoning, speed of processing, executive functioning, everyday functioning, and general knowledge. Despite the promise of cognitive training, important questions remain around what types and aspects of trainings may be effective and how long the benefits last.",
+      "text": "involving roughly 12,500 older adults showed that cognitive training improved cognition in cognitively healthy older adults and in those who have MCI. Additionally, participants who received training in multiple cognitive areas also improved in cognitive areas in which they had not received training. Cognitive training areas included memory, reasoning, speed of processing, executive functioning, everyday functioning, and general knowledge. Despite the promise of cognitive training, important questions remain around what types and aspects of trainings may be effective and how long the benefits last."
+    },
+    {
+      "self_ref": "#/texts/91",
+      "parent": {
+        "$ref": "#/texts/83"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Be wary of claims that playing certain computer and online games can improve your memory and other types of thinking. There is currently not enough evidence available to suggest that any of the commercially offered computer-based brain training applications have the same impact on cognitive abilities as those seen in clinical trials. NIA and other organizations are supporting research to determine whether different types of cognitive training may have lasting effects.",
+      "text": "Be wary of claims that playing certain computer and online games can improve your memory and other types of thinking. There is currently not enough evidence available to suggest that any of the commercially offered computer-based brain training applications have the same impact on cognitive abilities as those seen in clinical trials. NIA and other organizations are supporting research to determine whether different types of cognitive training may have lasting effects."
+    },
+    {
+      "self_ref": "#/texts/92",
+      "parent": {
+        "$ref": "#/groups/17"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Informal or unstructured cognitively stimulating activities, such as reading, may offer cognitive benefits, as well, according to findings from long-term observational studies. For example, a",
+      "text": "Informal or unstructured cognitively stimulating activities, such as reading, may offer cognitive benefits, as well, according to findings from long-term observational studies. For example, a"
+    },
+    {
+      "self_ref": "#/texts/93",
+      "parent": {
+        "$ref": "#/groups/17"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "study",
+      "text": "study",
+      "hyperlink": "https://www.ncbi.nlm.nih.gov/pubmed/28135351"
+    },
+    {
+      "self_ref": "#/texts/94",
+      "parent": {
+        "$ref": "#/groups/17"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "of nearly 2,000 cognitively normal adults 70 and older found that playing games and engaging in craft, computer, and social activities were associated with a lower risk of MCI. The same research group",
+      "text": "of nearly 2,000 cognitively normal adults 70 and older found that playing games and engaging in craft, computer, and social activities were associated with a lower risk of MCI. The same research group"
+    },
+    {
+      "self_ref": "#/texts/95",
+      "parent": {
+        "$ref": "#/groups/17"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "also found",
+      "text": "also found",
+      "hyperlink": "https://pubmed.ncbi.nlm.nih.gov/31292224/"
+    },
+    {
+      "self_ref": "#/texts/96",
+      "parent": {
+        "$ref": "#/groups/17"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "that playing games and engaging in social activities in both midlife and late life and having a higher number of mentally stimulating activities in late life were associated with reduced MCI risk.",
+      "text": "that playing games and engaging in social activities in both midlife and late life and having a higher number of mentally stimulating activities in late life were associated with reduced MCI risk."
+    },
+    {
+      "self_ref": "#/texts/97",
+      "parent": {
+        "$ref": "#/groups/18"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Furthermore, an",
+      "text": "Furthermore, an"
+    },
+    {
+      "self_ref": "#/texts/98",
+      "parent": {
+        "$ref": "#/groups/18"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "analysis of 19 cognitive leisure activity studies",
+      "text": "analysis of 19 cognitive leisure activity studies",
+      "hyperlink": "https://pubmed.ncbi.nlm.nih.gov/27502691/"
+    },
+    {
+      "self_ref": "#/texts/99",
+      "parent": {
+        "$ref": "#/groups/18"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "showed a link between participation in unstructured cognitively stimulating activities and a reduced risk of cognitive impairment and dementia.",
+      "text": "showed a link between participation in unstructured cognitively stimulating activities and a reduced risk of cognitive impairment and dementia."
+    },
+    {
+      "self_ref": "#/texts/100",
+      "parent": {
+        "$ref": "#/groups/19"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Many studies are ongoing to explore cognitive training as a possible way to prevent cognitive decline and dementia. For now, experts encourage people to make healthy lifestyle choices for cognitive health. Learn more about",
+      "text": "Many studies are ongoing to explore cognitive training as a possible way to prevent cognitive decline and dementia. For now, experts encourage people to make healthy lifestyle choices for cognitive health. Learn more about"
+    },
+    {
+      "self_ref": "#/texts/101",
+      "parent": {
+        "$ref": "#/groups/19"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "keeping your mind active",
+      "text": "keeping your mind active",
+      "hyperlink": "\\health\\cognitive-health-and-older-adults#mind"
+    },
+    {
+      "self_ref": "#/texts/102",
+      "parent": {
+        "$ref": "#/groups/19"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": ".",
+      "text": "."
+    },
+    {
+      "self_ref": "#/texts/103",
+      "parent": {
+        "$ref": "#/texts/1"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/104"
+        },
+        {
+          "$ref": "#/texts/105"
+        },
+        {
+          "$ref": "#/groups/20"
+        },
+        {
+          "$ref": "#/groups/21"
+        },
+        {
+          "$ref": "#/texts/114"
+        },
+        {
+          "$ref": "#/texts/124"
+        }
+      ],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [],
+      "orig": "What does this mean for Alzheimer's prevention?",
+      "text": "What does this mean for Alzheimer's prevention?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/104",
+      "parent": {
+        "$ref": "#/texts/103"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Alzheimer\u2019s is complex, and the best strategy to prevent it may turn out to be a combination of interventions based on a person\u2019s risk. In the meantime, generally leading a healthy lifestyle, including controlling high blood pressure, being physically active, and making healthy dietary choices, will help reduce your risk of many chronic health conditions and may help reduce your risk of dementia.",
+      "text": "Alzheimer's is complex, and the best strategy to prevent it may turn out to be a combination of interventions based on a person's risk. In the meantime, generally leading a healthy lifestyle, including controlling high blood pressure, being physically active, and making healthy dietary choices, will help reduce your risk of many chronic health conditions and may help reduce your risk of dementia."
+    },
+    {
+      "self_ref": "#/texts/105",
+      "parent": {
+        "$ref": "#/texts/103"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Social connections are another important part of leading a healthy lifestyle. Staying connected with friends and family can improve your mental well-being and support healthy aging.",
+      "text": "Social connections are another important part of leading a healthy lifestyle. Staying connected with friends and family can improve your mental well-being and support healthy aging."
+    },
+    {
+      "self_ref": "#/texts/106",
+      "parent": {
+        "$ref": "#/groups/20"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Researchers can\u2019t say for certain whether making healthy lifestyle changes will protect against dementia, but taking these steps may help reduce your risk. Visit Alzheimers.gov to learn more about",
+      "text": "Researchers can't say for certain whether making healthy lifestyle changes will protect against dementia, but taking these steps may help reduce your risk. Visit Alzheimers.gov to learn more about"
+    },
+    {
+      "self_ref": "#/texts/107",
+      "parent": {
+        "$ref": "#/groups/20"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "reducing your risk of dementia",
+      "text": "reducing your risk of dementia",
+      "hyperlink": "https://www.alzheimers.gov/life-with-dementia/can-i-prevent-dementia#what-can-you-do"
+    },
+    {
+      "self_ref": "#/texts/108",
+      "parent": {
+        "$ref": "#/groups/20"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": ".",
+      "text": "."
+    },
+    {
+      "self_ref": "#/texts/109",
+      "parent": {
+        "$ref": "#/groups/21"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "You also can help researchers learn more by participating in research. Clinical trials and studies are looking for",
+      "text": "You also can help researchers learn more by participating in research. Clinical trials and studies are looking for"
+    },
+    {
+      "self_ref": "#/texts/110",
+      "parent": {
+        "$ref": "#/groups/21"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "all kinds of people",
+      "text": "all kinds of people",
+      "hyperlink": "\\health\\clinical-trials-and-studies\\could-you-make-difference-dementia-research"
+    },
+    {
+      "self_ref": "#/texts/111",
+      "parent": {
+        "$ref": "#/groups/21"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "\u2014 healthy volunteers, cognitively normal participants with a family history of Alzheimer\u2019s, people with mild cognitive impairment, and people diagnosed with Alzheimer\u2019s or a related dementia. Search the",
+      "text": "- healthy volunteers, cognitively normal participants with a family history of Alzheimer's, people with mild cognitive impairment, and people diagnosed with Alzheimer's or a related dementia. Search the"
+    },
+    {
+      "self_ref": "#/texts/112",
+      "parent": {
+        "$ref": "#/groups/21"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Alzheimers.gov Clinical Trials Finder",
+      "text": "Alzheimers.gov Clinical Trials Finder",
+      "hyperlink": "https://www.alzheimers.gov/clinical-trials/find-clinical-trials"
+    },
+    {
+      "self_ref": "#/texts/113",
+      "parent": {
+        "$ref": "#/groups/21"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "to find study sites near you.",
+      "text": "to find study sites near you."
+    },
+    {
+      "self_ref": "#/texts/114",
+      "parent": {
+        "$ref": "#/texts/103"
+      },
+      "children": [
+        {
+          "$ref": "#/groups/22"
+        }
+      ],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [],
+      "orig": "You may also be interested in",
+      "text": "You may also be interested in",
+      "level": 2
+    },
+    {
+      "self_ref": "#/texts/115",
+      "parent": {
+        "$ref": "#/groups/22"
+      },
+      "children": [
+        {
+          "$ref": "#/groups/23"
+        }
+      ],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "",
+      "text": "",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/116",
+      "parent": {
+        "$ref": "#/groups/23"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Learning more about",
+      "text": "Learning more about"
+    },
+    {
+      "self_ref": "#/texts/117",
+      "parent": {
+        "$ref": "#/groups/23"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "dementia prevention",
+      "text": "dementia prevention",
+      "hyperlink": "https://www.alzheimers.gov/life-with-dementia/can-i-prevent-dementia"
+    },
+    {
+      "self_ref": "#/texts/118",
+      "parent": {
+        "$ref": "#/groups/22"
+      },
+      "children": [
+        {
+          "$ref": "#/groups/24"
+        }
+      ],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "",
+      "text": "",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/119",
+      "parent": {
+        "$ref": "#/groups/24"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Exploring",
+      "text": "Exploring"
+    },
+    {
+      "self_ref": "#/texts/120",
+      "parent": {
+        "$ref": "#/groups/24"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "healthy lifestyle changes that may reduce your risk of dementia",
+      "text": "healthy lifestyle changes that may reduce your risk of dementia",
+      "hyperlink": "\\health\\infographics\\making-healthy-lifestyle-choices-may-reduce-your-risk-dementia"
+    },
+    {
+      "self_ref": "#/texts/121",
+      "parent": {
+        "$ref": "#/groups/22"
+      },
+      "children": [
+        {
+          "$ref": "#/groups/25"
+        }
+      ],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "",
+      "text": "",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/122",
+      "parent": {
+        "$ref": "#/groups/25"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Answering",
+      "text": "Answering"
+    },
+    {
+      "self_ref": "#/texts/123",
+      "parent": {
+        "$ref": "#/groups/25"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "five questions to consider your risk of Alzheimer\u2019s",
+      "text": "five questions to consider your risk of Alzheimer's",
+      "hyperlink": "\\health\\alzheimers-causes-and-risk-factors\\thinking-about-your-risk-alzheimers-disease-five"
+    },
+    {
+      "self_ref": "#/texts/124",
+      "parent": {
+        "$ref": "#/texts/103"
+      },
+      "children": [
+        {
+          "$ref": "#/groups/26"
+        },
+        {
+          "$ref": "#/groups/27"
+        },
+        {
+          "$ref": "#/texts/133"
+        },
+        {
+          "$ref": "#/texts/134"
+        }
+      ],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [],
+      "orig": "For more information about Alzheimer's",
+      "text": "For more information about Alzheimer's",
+      "level": 2
+    },
+    {
+      "self_ref": "#/texts/125",
+      "parent": {
+        "$ref": "#/groups/26"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "NIA Alzheimer\u2019s and related Dementias Education and Referral (ADEAR) Center",
+      "text": "NIA Alzheimer's and related Dementias Education and Referral (ADEAR) Center",
+      "formatting": {
+        "bold": true,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "baseline"
+      }
+    },
+    {
+      "self_ref": "#/texts/126",
+      "parent": {
+        "$ref": "#/groups/26"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "800-438-4380",
+      "text": "800-438-4380"
+    },
+    {
+      "self_ref": "#/texts/127",
+      "parent": {
+        "$ref": "#/groups/26"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "adear@nia.nih.gov",
+      "text": "adear@nia.nih.gov",
+      "hyperlink": "mailto:adear@nia.nih.gov"
+    },
+    {
+      "self_ref": "#/texts/128",
+      "parent": {
+        "$ref": "#/groups/26"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "www.nia.nih.gov/alzheimers",
+      "text": "www.nia.nih.gov/alzheimers",
+      "hyperlink": "https://www.nia.nih.gov/alzheimers"
+    },
+    {
+      "self_ref": "#/texts/129",
+      "parent": {
+        "$ref": "#/groups/26"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "The NIA ADEAR Center offers information and publications for download (PDF) about Alzheimer\u2019s and related dementias for families, caregivers, and health professionals. ADEAR Center staff answer telephone, email, and written requests and make referrals to local and national resources.",
+      "text": "The NIA ADEAR Center offers information and publications for download (PDF) about Alzheimer's and related dementias for families, caregivers, and health professionals. ADEAR Center staff answer telephone, email, and written requests and make referrals to local and national resources."
+    },
+    {
+      "self_ref": "#/texts/130",
+      "parent": {
+        "$ref": "#/groups/27"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Alzheimers.gov",
+      "text": "Alzheimers.gov",
+      "formatting": {
+        "bold": true,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "baseline"
+      }
+    },
+    {
+      "self_ref": "#/texts/131",
+      "parent": {
+        "$ref": "#/groups/27"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "www.alzheimers.gov",
+      "text": "www.alzheimers.gov",
+      "hyperlink": "http://www.alzheimers.gov/"
+    },
+    {
+      "self_ref": "#/texts/132",
+      "parent": {
+        "$ref": "#/groups/27"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Explore the Alzheimers.gov website for information and resources on Alzheimer\u2019s and related dementias from across the federal government.",
+      "text": "Explore the Alzheimers.gov website for information and resources on Alzheimer's and related dementias from across the federal government."
+    },
+    {
+      "self_ref": "#/texts/133",
+      "parent": {
+        "$ref": "#/texts/124"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "This content is provided by the NIH National Institute on Aging (NIA). NIA scientists and other experts review this content to ensure it is accurate and up to date.",
+      "text": "This content is provided by the NIH National Institute on Aging (NIA). NIA scientists and other experts review this content to ensure it is accurate and up to date."
+    },
+    {
+      "self_ref": "#/texts/134",
+      "parent": {
+        "$ref": "#/texts/124"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Content reviewed: October 10, 2023",
+      "text": "Content reviewed: October 10, 2023"
+    }
+  ],
+  "pictures": [
+    {
+      "self_ref": "#/pictures/0",
+      "parent": {
+        "$ref": "#/texts/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [],
+      "captions": [
+        {
+          "$ref": "#/texts/7"
+        }
+      ],
+      "references": [],
+      "footnotes": [],
+      "annotations": []
+    },
+    {
+      "self_ref": "#/pictures/1",
+      "parent": {
+        "$ref": "#/texts/53"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [],
+      "captions": [
+        {
+          "$ref": "#/texts/65"
+        }
+      ],
+      "references": [],
+      "footnotes": [],
+      "annotations": []
+    }
+  ],
+  "tables": [],
+  "key_value_items": [],
+  "form_items": [],
+  "pages": {}
+}

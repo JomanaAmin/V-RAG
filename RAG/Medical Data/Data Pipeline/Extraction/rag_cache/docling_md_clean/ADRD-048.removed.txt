@@ -1,0 +1,286 @@
+[note] HTML entities decoded (e.g. &amp; -> &)
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[resource_blurb] Any mediation relating to disputes arising under the licence shall be conducted 
+[resource_blurb] Cataloguing-in-Publication (CIP) data. CIP data are available at http://apps.who
+[resource_blurb] Sales, rights and licensing. To purchase WHO publications, see http://apps.who.i
+[image_caption] `
+[image_placeholder] <!-- image -->
+[image_caption] Dr Tedros Adhanom Ghebreyesus Director-General World Health Organization
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_caption] Dévora Kestel Director Department Mental Health and Substance Use World Health Organization
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_caption] ACTION AREA
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_caption] 1 The Global Dementia Observatory (GDO) Reference Guide, available here https://www.who.int/publications/i/item/whomsd-mer-18.1
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_caption] F I GURE 2 Global dementia prevalence rates by sex and age
+[image_placeholder] <!-- image -->
+[image_caption] (in million) by country income group
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_caption] F I GURE 5
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_caption] Deaths caused by Alzheimer's disease and other dementias worldwide, 2019
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_caption] World Bank income level
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_caption] Comparison of the percentages of number of people with dementia, informal care hours, informal care costs and total costs in HIC and LMICs.
+[image_placeholder] <!-- image -->
+[image_caption] "Women provide a disproportionate amount of informal care hours (roughly 70%), particularly in low-income countries (77%)."
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_caption] F I GURE 1 1 Types of policies into which dementia is integrated
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_caption] F I GURE 1 2 Cross-cutting principles included in dementia plan
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_caption] Towards a dementia plan: a WHO guide
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_caption] campaign for dementia Note: LMICs = Low- and middle-income countries; HICs = High-income countries.
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_caption] Number of countries with initiatives to improve accessibility of the physical and social environment
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_caption] F I GURE 1 7 Number of countries providing training and education on dementia to populations outside the health and social sector
+[image_placeholder] <!-- image -->
+[image_caption] Populations outside the health and social sector who receive training and education on dementia (% of countries)
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_caption] Alzheimer's and Related Disorders Society of India (ARDSI) provided support to carers via telephone, video-conferencing and social media platforms.
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_caption] - Improve the accuracy of the general public's knowledge about dementia; - Reduce stigma;
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[citation_markers] 3  in: While age is the strongest known risk factor for c
+[resource_blurb] 3 Alzheimer's Disease International developed an infographic highlighting the 12
+[image_placeholder] <!-- image -->
+[citation_markers] 2  in: Reducing the risk of dementia globally supports WH
+[resource_blurb] [4 Available here: https://anuadri.anu.edu.au/take-the-assessment.html?view=adri
+[image_placeholder] <!-- image -->
+[image_caption] F I GURE 2 1 World Bank income level
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_caption] [https://iris.wpro.who.int/handle/10665.1/14005](https://iris.wpro.who.int/handle/10665.1/14005)
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_caption] Participants of the dementia care pathways session of 2018 WHO mhGAP Forum
+[image_placeholder] <!-- image -->
+[image_caption] Model for integrated dementia care
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_caption] Number of countries providing community-based dementia services, by World Bank income classification
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_caption] higher coverage of community-based dementia services in rural areas for HICs compared to LMICs
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_caption] Number of countries providing routine dementia training to (all, some, or none) health professionals of relevant cadres
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[citation_markers] 5  in: - Develop national and local clinical guidelines f
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_caption] higher provision of carer support services in HICs
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_caption] F I GURE 30 Accessibility of carer services and supports
+[image_placeholder] <!-- image -->
+[image_caption] F I GURE 3 1 Majority provider of carer services, programmes and support
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_caption] Countries with legal provisions to end discrimination against carers of people with dementia
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[resource_blurb] [6 See: https://www.who.int/publications/i/item/isupport-for-dementia (accessed 
+[image_placeholder] <!-- image -->
+[resource_blurb] 7 See: www.isupportfordementia.org (accessed 11 July 2021).
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_caption] F I GURE 35 Extent of dementia monitoring and reporting in GDO countries by WHO region
+[image_placeholder] <!-- image -->
+[image_caption] F I GURE 36 Sources of data used in monitoring people with dementia
+[image_placeholder] <!-- image -->
+[resource_blurb] The strategy in its entirety and further information can be found at: https://ww
+[image_caption] F I GURE 37 Monitoring of services for people with dementia
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[resource_blurb] 8 See: https://www.who.int/data/data-collection-tools/score (accessed 11 July 20
+[resource_blurb] 9 See: https://www.who.int/data/gho/health-equity (accessed 11 July 2021).
+[resource_blurb] To support countries' responses, WHO recently launched the GDO Knowledge Exchang
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_caption] F I GURE 40 Existence of national or subnational research plans
+[image_placeholder] <!-- image -->
+[image_caption] F I GURE 4 1 Dementia research plan integrated into other research agendas
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_caption] Governamental funds allocated to dementia research
+[image_placeholder] <!-- image -->
+[resource_blurb] 10 See: https://www.who.int/observatories/global-observatory-on-health-research-
+[image_placeholder] <!-- image -->
+[image_caption] F I GURE 43 Global research output on selected NCDs (2007, 2017 and 2018)
+[image_placeholder] <!-- image -->
+[image_caption] Volume of dementia research by income level as % of total research
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_caption] Extent of involvement in the research process by people living with dementia as reported by countries
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[citation_markers] 14  in: Specifically, preventing dementia for those at ris
+[resource_blurb] - 2005: FCTC Framework Convention on Tobacco Control: https://www.who. int/fctc/
+[resource_blurb] 2010: Global Strategy to reduce the harmful use of alcohol: https://apps.who. in
+[resource_blurb] 2010: WHO Package of essential noncommunicable (PEN) disease interventions for p
+[resource_blurb] Global recommendations on physical activity for health. Geneva: WHO; 2010. http:
+[resource_blurb] https://www.un.org/en/ga/ncdmeeting2011/
+[resource_blurb] [https://undocs.org/en/A/66/L.1](https://undocs.org/en/A/66/L.1)
+[resource_blurb] The methodology for estimating dementia cost can be accessed via the following l
+[image_placeholder] <!-- image -->
+[empty_heading] ## Acknowledgements
+[empty_heading] ## Executive summary
+[empty_heading] ## 2% decrease in tobacco smoking and heavy episodic drinking and
+[empty_heading] ## 1. Introduction
+[empty_heading] ## BOX 1
+[empty_heading] ## CARER SUPPORT
+[empty_heading] ## TABL E 2
+[empty_heading] ## of total dementia costs are attributable to social care costs
+[empty_heading] ## "The greatest methodological challenge is the lack of research and evidence f
+[empty_heading] ## Progress to date
+[empty_heading] ## Government branches where dementia is included
+[empty_heading] ## BOX 3
+[empty_heading] ## Strategic action areas and principles of national dementia plans
+[empty_heading] ## TABL E 1 2
+[empty_heading] ## F I GURE 1 3
+[empty_heading] ## Proposed actions for Member States, identified barriers and accelerators
+[empty_heading] ## PROPOSED ACTIONS
+[empty_heading] ## BOX 4
+[empty_heading] ## BOX 5 Towards a dementia plan:
+[empty_heading] ## Progress to date
+[empty_heading] ## BOX 6
+[empty_heading] ## BOX 7 Susitikime muziejuje dementia-friendly arts programming in
+[empty_heading] ## BOX 9
+[empty_heading] ## Response type
+[empty_heading] ## Country/civil society examples
+[empty_heading] ## BOX 1 2
+[empty_heading] ## BOX 1 4
+[empty_heading] ## BOX 1 5
+[empty_heading] ## WHO guidelines on risk reduction of cognitive decline and dementia (2019)
+[empty_heading] ## BOX 1 7
+[empty_heading] ## BOX 1 8
+[empty_heading] ## "40% higher availability of social and financial protection schemes in rural 
+[empty_heading] ## BOX 20
+[empty_heading] ## TABL E 2 1
+[empty_heading] ## TABL E 22
+[empty_heading] ## BOX 2 1
+[empty_heading] ## TABL E 24
+[empty_heading] ## BOX 22
+[empty_heading] ## BOX 23
+[empty_heading] ## BOX 24 Dementia Intervention Team - responding to
+[empty_heading] ## 37% of GDO countries have guidelines on carer support
+[empty_heading] ## Digital health solutions to support carers of people with dementia
+[empty_heading] ## BOX 26
+[empty_heading] ## F I GURE 38
+[empty_heading] ## Routine monitoring of patient-level data (number of countries by World Bank i
+[empty_heading] ## B O X 2 7
+[empty_heading] ## BOX 30
+[empty_heading] ## Web annex Methodology for estimating dementia cost

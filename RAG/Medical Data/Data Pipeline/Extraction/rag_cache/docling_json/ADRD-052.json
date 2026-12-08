@@ -1,0 +1,1398 @@
+{
+  "schema_name": "DoclingDocument",
+  "version": "1.10.0",
+  "name": "ADRD-052.clean",
+  "origin": {
+    "mimetype": "text/html",
+    "binary_hash": 8606104201209961993,
+    "filename": "ADRD-052.clean.html"
+  },
+  "furniture": {
+    "self_ref": "#/furniture",
+    "children": [],
+    "content_layer": "furniture",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "body": {
+    "self_ref": "#/body",
+    "children": [
+      {
+        "$ref": "#/texts/0"
+      },
+      {
+        "$ref": "#/groups/0"
+      },
+      {
+        "$ref": "#/texts/4"
+      },
+      {
+        "$ref": "#/texts/5"
+      }
+    ],
+    "content_layer": "body",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/1"
+        },
+        {
+          "$ref": "#/texts/2"
+        },
+        {
+          "$ref": "#/texts/3"
+        }
+      ],
+      "content_layer": "furniture",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/1",
+      "parent": {
+        "$ref": "#/texts/5"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/8"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/2",
+      "parent": {
+        "$ref": "#/texts/5"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/21"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/3",
+      "parent": {
+        "$ref": "#/texts/5"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/23"
+        },
+        {
+          "$ref": "#/texts/24"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/4",
+      "parent": {
+        "$ref": "#/texts/5"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/27"
+        },
+        {
+          "$ref": "#/texts/28"
+        },
+        {
+          "$ref": "#/texts/29"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/5",
+      "parent": {
+        "$ref": "#/texts/5"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/31"
+        },
+        {
+          "$ref": "#/texts/32"
+        },
+        {
+          "$ref": "#/texts/33"
+        },
+        {
+          "$ref": "#/texts/34"
+        },
+        {
+          "$ref": "#/texts/35"
+        },
+        {
+          "$ref": "#/texts/36"
+        },
+        {
+          "$ref": "#/texts/37"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/6",
+      "parent": {
+        "$ref": "#/texts/5"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/39"
+        },
+        {
+          "$ref": "#/texts/40"
+        },
+        {
+          "$ref": "#/texts/41"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/7",
+      "parent": {
+        "$ref": "#/texts/5"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/51"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/8",
+      "parent": {
+        "$ref": "#/texts/5"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/53"
+        },
+        {
+          "$ref": "#/texts/54"
+        },
+        {
+          "$ref": "#/texts/55"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/9",
+      "parent": {
+        "$ref": "#/texts/5"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/58"
+        },
+        {
+          "$ref": "#/texts/59"
+        },
+        {
+          "$ref": "#/texts/60"
+        },
+        {
+          "$ref": "#/texts/61"
+        },
+        {
+          "$ref": "#/texts/62"
+        },
+        {
+          "$ref": "#/texts/63"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/10",
+      "parent": {
+        "$ref": "#/texts/5"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/70"
+        },
+        {
+          "$ref": "#/texts/71"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    }
+  ],
+  "texts": [
+    {
+      "self_ref": "#/texts/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "title",
+      "prov": [],
+      "orig": "These highlights do not include all the information needed to use LEQEMBI \u00ae safely and effectively. See full prescribing information for LEQEMBI \u00ae . LEQEMBI \u00ae (lecanemab-irmb) injection, for intravenous or subcutaneous use Initial U.S. Approval: 2023",
+      "text": "These highlights do not include all the information needed to use LEQEMBI \u00ae safely and effectively. See full prescribing information for LEQEMBI \u00ae . LEQEMBI \u00ae (lecanemab-irmb) injection, for intravenous or subcutaneous use Initial U.S. Approval: 2023"
+    },
+    {
+      "self_ref": "#/texts/1",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "text",
+      "prov": [],
+      "orig": "LEQEMBI- lecanemab injection, solution",
+      "text": "LEQEMBI- lecanemab injection, solution",
+      "formatting": {
+        "bold": true,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "baseline"
+      }
+    },
+    {
+      "self_ref": "#/texts/2",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "text",
+      "prov": [],
+      "orig": "LECANEMAB AUTOINJECTOR- lecanemab-irmb injection, solution",
+      "text": "LECANEMAB AUTOINJECTOR- lecanemab-irmb injection, solution",
+      "formatting": {
+        "bold": true,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "baseline"
+      }
+    },
+    {
+      "self_ref": "#/texts/3",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "text",
+      "prov": [],
+      "orig": "Eisai Inc.",
+      "text": "Eisai Inc."
+    },
+    {
+      "self_ref": "#/texts/4",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "text",
+      "prov": [],
+      "orig": "----------",
+      "text": "----------"
+    },
+    {
+      "self_ref": "#/texts/5",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/6"
+        },
+        {
+          "$ref": "#/texts/7"
+        },
+        {
+          "$ref": "#/groups/1"
+        },
+        {
+          "$ref": "#/texts/9"
+        },
+        {
+          "$ref": "#/texts/10"
+        },
+        {
+          "$ref": "#/texts/11"
+        },
+        {
+          "$ref": "#/texts/12"
+        },
+        {
+          "$ref": "#/texts/13"
+        },
+        {
+          "$ref": "#/texts/14"
+        },
+        {
+          "$ref": "#/texts/15"
+        },
+        {
+          "$ref": "#/texts/16"
+        },
+        {
+          "$ref": "#/texts/17"
+        },
+        {
+          "$ref": "#/texts/18"
+        },
+        {
+          "$ref": "#/texts/19"
+        },
+        {
+          "$ref": "#/texts/20"
+        },
+        {
+          "$ref": "#/groups/2"
+        },
+        {
+          "$ref": "#/texts/22"
+        },
+        {
+          "$ref": "#/groups/3"
+        },
+        {
+          "$ref": "#/texts/25"
+        },
+        {
+          "$ref": "#/texts/26"
+        },
+        {
+          "$ref": "#/groups/4"
+        },
+        {
+          "$ref": "#/texts/30"
+        },
+        {
+          "$ref": "#/groups/5"
+        },
+        {
+          "$ref": "#/texts/38"
+        },
+        {
+          "$ref": "#/groups/6"
+        },
+        {
+          "$ref": "#/texts/42"
+        },
+        {
+          "$ref": "#/texts/43"
+        },
+        {
+          "$ref": "#/texts/44"
+        },
+        {
+          "$ref": "#/texts/45"
+        },
+        {
+          "$ref": "#/texts/46"
+        },
+        {
+          "$ref": "#/texts/47"
+        },
+        {
+          "$ref": "#/texts/48"
+        },
+        {
+          "$ref": "#/texts/49"
+        },
+        {
+          "$ref": "#/texts/50"
+        },
+        {
+          "$ref": "#/groups/7"
+        },
+        {
+          "$ref": "#/texts/52"
+        },
+        {
+          "$ref": "#/groups/8"
+        },
+        {
+          "$ref": "#/texts/56"
+        },
+        {
+          "$ref": "#/texts/57"
+        },
+        {
+          "$ref": "#/groups/9"
+        },
+        {
+          "$ref": "#/texts/64"
+        },
+        {
+          "$ref": "#/texts/65"
+        },
+        {
+          "$ref": "#/texts/66"
+        },
+        {
+          "$ref": "#/texts/67"
+        },
+        {
+          "$ref": "#/texts/68"
+        },
+        {
+          "$ref": "#/texts/69"
+        },
+        {
+          "$ref": "#/groups/10"
+        },
+        {
+          "$ref": "#/texts/72"
+        },
+        {
+          "$ref": "#/texts/73"
+        },
+        {
+          "$ref": "#/texts/74"
+        },
+        {
+          "$ref": "#/texts/75"
+        }
+      ],
+      "content_layer": "body",
+      "label": "title",
+      "prov": [],
+      "orig": "",
+      "text": ""
+    },
+    {
+      "self_ref": "#/texts/6",
+      "parent": {
+        "$ref": "#/texts/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "MEDICATION GUIDE\nLEQEMBI \u00ae (leh-kem\u2019-bee)\n(lecanemab-irmb)\ninjection, for intravenous or subcutaneous use",
+      "text": "MEDICATION GUIDE\nLEQEMBI \u00ae (leh-kem'-bee)\n(lecanemab-irmb)\ninjection, for intravenous or subcutaneous use"
+    },
+    {
+      "self_ref": "#/texts/7",
+      "parent": {
+        "$ref": "#/texts/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "What is the most important information I should know about LEQEMBI?\nLEQEMBI can cause serious side effects including:",
+      "text": "What is the most important information I should know about LEQEMBI?\nLEQEMBI can cause serious side effects including:"
+    },
+    {
+      "self_ref": "#/texts/8",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "Amyloid Related Imaging Abnormalities or \u201cARIA\u201d. ARIA is a side effect that does not usually cause any symptoms but serious symptoms can occur. ARIA can be fatal. It is most commonly seen as temporary swelling in areas of the brain that usually resolves over time. Some people may also have small spots of bleeding in or on the surface of the brain, and infrequently, larger areas of bleeding in the brain can occur. Most people who develop ARIA do not get symptoms; however, some people may have symptoms, such as:",
+      "text": "Amyloid Related Imaging Abnormalities or \"ARIA\". ARIA is a side effect that does not usually cause any symptoms but serious symptoms can occur. ARIA can be fatal. It is most commonly seen as temporary swelling in areas of the brain that usually resolves over time. Some people may also have small spots of bleeding in or on the surface of the brain, and infrequently, larger areas of bleeding in the brain can occur. Most people who develop ARIA do not get symptoms; however, some people may have symptoms, such as:",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/9",
+      "parent": {
+        "$ref": "#/texts/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "\u25cb headache",
+      "text": "\u25cb headache"
+    },
+    {
+      "self_ref": "#/texts/10",
+      "parent": {
+        "$ref": "#/texts/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "\u25cb vision changes",
+      "text": "\u25cb vision changes"
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "$ref": "#/texts/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "\u25cb seizures",
+      "text": "\u25cb seizures"
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "$ref": "#/texts/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "\u25cb confusion",
+      "text": "\u25cb confusion"
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "$ref": "#/texts/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "\u25cb nausea",
+      "text": "\u25cb nausea"
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "$ref": "#/texts/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "\u25cb difficulty speaking",
+      "text": "\u25cb difficulty speaking"
+    },
+    {
+      "self_ref": "#/texts/15",
+      "parent": {
+        "$ref": "#/texts/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "\u25cb dizziness",
+      "text": "\u25cb dizziness"
+    },
+    {
+      "self_ref": "#/texts/16",
+      "parent": {
+        "$ref": "#/texts/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "\u25cb difficulty walking",
+      "text": "\u25cb difficulty walking"
+    },
+    {
+      "self_ref": "#/texts/17",
+      "parent": {
+        "$ref": "#/texts/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "\u25cb muscle weakness",
+      "text": "\u25cb muscle weakness"
+    },
+    {
+      "self_ref": "#/texts/18",
+      "parent": {
+        "$ref": "#/texts/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Some people have a genetic risk factor (homozygous apolipoprotein E gene carriers) that may cause an increased risk for ARIA. Talk to your healthcare provider about testing to see if you have this risk factor.\nYou may be at a higher risk of developing bleeding in the brain if you take medicines to reduce blood clots from forming (antithrombotic medicines) while receiving LEQEMBI.\nYour healthcare provider will do magnetic resonance imaging (MRI) scans before and during your treatment with LEQEMBI to check you for ARIA.\nYou should carry information that you are receiving LEQEMBI which can cause ARIA and that ARIA symptoms can look like stroke symptoms.\nCall your healthcare provider or go to the nearest hospital emergency room right away if you have any of the symptoms listed above.\nThere are registries that collect information on treatments for Alzheimer\u2019s disease. Your healthcare provider can help you become enrolled in these registries. For more information, call Eisai at 888-274-2378.",
+      "text": "Some people have a genetic risk factor (homozygous apolipoprotein E gene carriers) that may cause an increased risk for ARIA. Talk to your healthcare provider about testing to see if you have this risk factor.\nYou may be at a higher risk of developing bleeding in the brain if you take medicines to reduce blood clots from forming (antithrombotic medicines) while receiving LEQEMBI.\nYour healthcare provider will do magnetic resonance imaging (MRI) scans before and during your treatment with LEQEMBI to check you for ARIA.\nYou should carry information that you are receiving LEQEMBI which can cause ARIA and that ARIA symptoms can look like stroke symptoms.\nCall your healthcare provider or go to the nearest hospital emergency room right away if you have any of the symptoms listed above.\nThere are registries that collect information on treatments for Alzheimer's disease. Your healthcare provider can help you become enrolled in these registries. For more information, call Eisai at 888-274-2378."
+    },
+    {
+      "self_ref": "#/texts/19",
+      "parent": {
+        "$ref": "#/texts/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "What is LEQEMBI ?\nLEQEMBI is a prescription medicine used to treat people with Alzheimer\u2019s disease.\nIt is not known if LEQEMBI is safe and effective in children.",
+      "text": "What is LEQEMBI ?\nLEQEMBI is a prescription medicine used to treat people with Alzheimer's disease.\nIt is not known if LEQEMBI is safe and effective in children."
+    },
+    {
+      "self_ref": "#/texts/20",
+      "parent": {
+        "$ref": "#/texts/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Do not receive LEQEMBI if you:",
+      "text": "Do not receive LEQEMBI if you:"
+    },
+    {
+      "self_ref": "#/texts/21",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "have serious allergic reactions to lecanemab-irmb or to any of the ingredients. See the end of this Medication Guide for a complete list of ingredients in LEQEMBI or LEQEMBI IQLIK.",
+      "text": "have serious allergic reactions to lecanemab-irmb or to any of the ingredients. See the end of this Medication Guide for a complete list of ingredients in LEQEMBI or LEQEMBI IQLIK.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/22",
+      "parent": {
+        "$ref": "#/texts/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Before receiving LEQEMBI , tell your healthcare provider about all of your medical conditions, including if you:",
+      "text": "Before receiving LEQEMBI , tell your healthcare provider about all of your medical conditions, including if you:"
+    },
+    {
+      "self_ref": "#/texts/23",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "are pregnant or plan to become pregnant. It is not known if LEQEMBI will harm your unborn baby. Tell your healthcare provider if you become pregnant during your treatment with LEQEMBI.",
+      "text": "are pregnant or plan to become pregnant. It is not known if LEQEMBI will harm your unborn baby. Tell your healthcare provider if you become pregnant during your treatment with LEQEMBI.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/24",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "are breastfeeding or plan to breastfeed. It is not known if lecanemab-irmb (the active ingredient in LEQEMBI) passes into your breast milk. Talk to your healthcare provider about the best way to feed your baby while receiving LEQEMBI.",
+      "text": "are breastfeeding or plan to breastfeed. It is not known if lecanemab-irmb (the active ingredient in LEQEMBI) passes into your breast milk. Talk to your healthcare provider about the best way to feed your baby while receiving LEQEMBI.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/25",
+      "parent": {
+        "$ref": "#/texts/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Tell your healthcare provider about all of the medicines you take, including prescription and over-the-counter medicines, vitamins, and herbal supplements.\nEspecially tell your healthcare provider if you take medicines to reduce blood clots from forming (antithrombotic medicines, including aspirin). Ask your healthcare provider for a list of these medicines if you are not sure.\nKnow the medicines you take. Keep a list of them to show your healthcare provider and pharmacist when you get a new medicine.",
+      "text": "Tell your healthcare provider about all of the medicines you take, including prescription and over-the-counter medicines, vitamins, and herbal supplements.\nEspecially tell your healthcare provider if you take medicines to reduce blood clots from forming (antithrombotic medicines, including aspirin). Ask your healthcare provider for a list of these medicines if you are not sure.\nKnow the medicines you take. Keep a list of them to show your healthcare provider and pharmacist when you get a new medicine."
+    },
+    {
+      "self_ref": "#/texts/26",
+      "parent": {
+        "$ref": "#/texts/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "How will I receive LEQEMBI ?\nWhen given in a vein (intravenously)",
+      "text": "How will I receive LEQEMBI ?\nWhen given in a vein (intravenously)"
+    },
+    {
+      "self_ref": "#/texts/27",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "LEQEMBI is given by a healthcare provider through a needle placed in your vein (intravenous (IV) infusion) in your arm.",
+      "text": "LEQEMBI is given by a healthcare provider through a needle placed in your vein (intravenous (IV) infusion) in your arm.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/28",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "Your healthcare provider will tell you how often you should receive LEQEMBI. Each infusion will last about 1 hour.",
+      "text": "Your healthcare provider will tell you how often you should receive LEQEMBI. Each infusion will last about 1 hour.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/29",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "If you miss an infusion of LEQEMBI, you should receive your next dose as soon as possible.",
+      "text": "If you miss an infusion of LEQEMBI, you should receive your next dose as soon as possible.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/30",
+      "parent": {
+        "$ref": "#/texts/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "When given under the skin (subcutaneously)\nRead the detailed Instructions for Use that comes with your LEQEMBI IQLIK for information about the right way to prepare and give your LEQEMBI IQLIK injections at home.",
+      "text": "When given under the skin (subcutaneously)\nRead the detailed Instructions for Use that comes with your LEQEMBI IQLIK for information about the right way to prepare and give your LEQEMBI IQLIK injections at home."
+    },
+    {
+      "self_ref": "#/texts/31",
+      "parent": {
+        "$ref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "After at least 2 consecutive doses of LEQEMBI IQLIK are given under the direct guidance of your healthcare provider, they will decide if it is appropriate for you or a caregiver to give (administer) LEQEMBI IQLIK.",
+      "text": "After at least 2 consecutive doses of LEQEMBI IQLIK are given under the direct guidance of your healthcare provider, they will decide if it is appropriate for you or a caregiver to give (administer) LEQEMBI IQLIK.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/32",
+      "parent": {
+        "$ref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "Your healthcare provider will show you how to use LEQEMBI IQLIK and tell you how often you should use it. Use LEQEMBI IQLIK exactly as your healthcare provider tells you to.",
+      "text": "Your healthcare provider will show you how to use LEQEMBI IQLIK and tell you how often you should use it. Use LEQEMBI IQLIK exactly as your healthcare provider tells you to.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/33",
+      "parent": {
+        "$ref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "LEQEMBI IQLIK is given as an injection under your skin (subcutaneous injection), into the front of your thighs or stomach-area (abdomen) by you or a caregiver. A healthcare provider or a caregiver may also give you an injection of LEQEMBI IQLIK in the back of your upper arm.",
+      "text": "LEQEMBI IQLIK is given as an injection under your skin (subcutaneous injection), into the front of your thighs or stomach-area (abdomen) by you or a caregiver. A healthcare provider or a caregiver may also give you an injection of LEQEMBI IQLIK in the back of your upper arm.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/34",
+      "parent": {
+        "$ref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "Do not inject into moles, scars, bruises, tattoos, or into areas where the skin is red, hard, tender, or injured.",
+      "text": "Do not inject into moles, scars, bruises, tattoos, or into areas where the skin is red, hard, tender, or injured.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/35",
+      "parent": {
+        "$ref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "Use a different injection site at least 1 inch away from the last site each time you use LEQEMBI IQLIK.",
+      "text": "Use a different injection site at least 1 inch away from the last site each time you use LEQEMBI IQLIK.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/36",
+      "parent": {
+        "$ref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "Do not inject into the 2-inch area around the belly button.",
+      "text": "Do not inject into the 2-inch area around the belly button.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/37",
+      "parent": {
+        "$ref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "If you miss a dose of LEQEMBI IQLIK, inject the missed dose as soon as possible up to 6 days after the missed dose. Continue (resume) your next injection on your regularly scheduled day.",
+      "text": "If you miss a dose of LEQEMBI IQLIK, inject the missed dose as soon as possible up to 6 days after the missed dose. Continue (resume) your next injection on your regularly scheduled day.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/38",
+      "parent": {
+        "$ref": "#/texts/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "What are the possible side effects of LEQEMBI?\nLEQEMBI can cause serious side effects, including:",
+      "text": "What are the possible side effects of LEQEMBI?\nLEQEMBI can cause serious side effects, including:"
+    },
+    {
+      "self_ref": "#/texts/39",
+      "parent": {
+        "$ref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "see \u201cWhat is the most important information I should know about LEQEMBI?\u201d",
+      "text": "see \"What is the most important information I should know about LEQEMBI?\"",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/40",
+      "parent": {
+        "$ref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "serious allergic reactions. Swelling of the face, lips, mouth, or tongue, hives, or difficulty breathing have happened during treatment with LEQEMBI. Tell your healthcare provider and get medical help right away if you have any symptoms of a serious allergic reaction during or after treatment with LEQEMBI .",
+      "text": "serious allergic reactions. Swelling of the face, lips, mouth, or tongue, hives, or difficulty breathing have happened during treatment with LEQEMBI. Tell your healthcare provider and get medical help right away if you have any symptoms of a serious allergic reaction during or after treatment with LEQEMBI .",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/41",
+      "parent": {
+        "$ref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "infusion-related reactions. Infusion-related reactions are a common side effect with LEQEMBI injection into a vein (intravenously), which can be serious. You will receive your infusion at a healthcare facility. If a serious infusion reaction happens while you are receiving LEQEMBI, your infusion may be stopped. Serious infusion reactions can also occur after completion of the infusion. Tell your healthcare provider right away if you get these symptoms during an infusion or after completion of the LEQEMBI infusion:",
+      "text": "infusion-related reactions. Infusion-related reactions are a common side effect with LEQEMBI injection into a vein (intravenously), which can be serious. You will receive your infusion at a healthcare facility. If a serious infusion reaction happens while you are receiving LEQEMBI, your infusion may be stopped. Serious infusion reactions can also occur after completion of the infusion. Tell your healthcare provider right away if you get these symptoms during an infusion or after completion of the LEQEMBI infusion:",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/42",
+      "parent": {
+        "$ref": "#/texts/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "\u25cb fever",
+      "text": "\u25cb fever"
+    },
+    {
+      "self_ref": "#/texts/43",
+      "parent": {
+        "$ref": "#/texts/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "\u25cb dizziness or lightheadedness",
+      "text": "\u25cb dizziness or lightheadedness"
+    },
+    {
+      "self_ref": "#/texts/44",
+      "parent": {
+        "$ref": "#/texts/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "\u25cb flu-like symptoms (chills, body aches, feeling shaky, and joint pain)",
+      "text": "\u25cb flu-like symptoms (chills, body aches, feeling shaky, and joint pain)"
+    },
+    {
+      "self_ref": "#/texts/45",
+      "parent": {
+        "$ref": "#/texts/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "\u25cb changes in your heart rate or feel like your chest is pounding",
+      "text": "\u25cb changes in your heart rate or feel like your chest is pounding"
+    },
+    {
+      "self_ref": "#/texts/46",
+      "parent": {
+        "$ref": "#/texts/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "\u25cb nausea",
+      "text": "\u25cb nausea"
+    },
+    {
+      "self_ref": "#/texts/47",
+      "parent": {
+        "$ref": "#/texts/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "\u25cb difficulty breathing or shortness of breath",
+      "text": "\u25cb difficulty breathing or shortness of breath"
+    },
+    {
+      "self_ref": "#/texts/48",
+      "parent": {
+        "$ref": "#/texts/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "\u25cb vomiting",
+      "text": "\u25cb vomiting"
+    },
+    {
+      "self_ref": "#/texts/49",
+      "parent": {
+        "$ref": "#/texts/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "\u25cb changes in blood pressure",
+      "text": "\u25cb changes in blood pressure"
+    },
+    {
+      "self_ref": "#/texts/50",
+      "parent": {
+        "$ref": "#/texts/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "If you have an infusion-related reaction, your healthcare provider may give you medicines before your LEQEMBI infusions to decrease your chance of having an infusion-related reaction. These medicines may include antihistamines, anti-inflammatory medicines, or steroids.",
+      "text": "If you have an infusion-related reaction, your healthcare provider may give you medicines before your LEQEMBI infusions to decrease your chance of having an infusion-related reaction. These medicines may include antihistamines, anti-inflammatory medicines, or steroids."
+    },
+    {
+      "self_ref": "#/texts/51",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "injection - related reactions . Injection-related reactions may occur with LEQEMBI injection under the skin (subcutaneous injection with LEQEMBI IQLIK) . Redness, swelling, heat, pain, itching, rash, bump, bruising and blood collection under the skin at the injection site may be observed. Headache, chills, fatigue, or fever may also be observed after an injection. Tell your healthcare provider if you experience these symptoms during or after an injection.",
+      "text": "injection - related reactions . Injection-related reactions may occur with LEQEMBI injection under the skin (subcutaneous injection with LEQEMBI IQLIK) . Redness, swelling, heat, pain, itching, rash, bump, bruising and blood collection under the skin at the injection site may be observed. Headache, chills, fatigue, or fever may also be observed after an injection. Tell your healthcare provider if you experience these symptoms during or after an injection.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/52",
+      "parent": {
+        "$ref": "#/texts/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "The most common side effect s of LEQEMBI include :",
+      "text": "The most common side effect s of LEQEMBI include :"
+    },
+    {
+      "self_ref": "#/texts/53",
+      "parent": {
+        "$ref": "#/groups/8"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "infusion-related reactions with LEQEMBI injected into a vein",
+      "text": "infusion-related reactions with LEQEMBI injected into a vein",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/54",
+      "parent": {
+        "$ref": "#/groups/8"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "swelling in areas of the brain, with or without small spots of bleeding in or on the surface of the brain (ARIA)",
+      "text": "swelling in areas of the brain, with or without small spots of bleeding in or on the surface of the brain (ARIA)",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/55",
+      "parent": {
+        "$ref": "#/groups/8"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "headache",
+      "text": "headache",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/56",
+      "parent": {
+        "$ref": "#/texts/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "These are not all the possible side effects of LEQEMBI. For more information, ask your healthcare provider or pharmacist.\nCall your doctor for medical advice about side effects. You may report side effects to FDA at 1-800-FDA-1088.",
+      "text": "These are not all the possible side effects of LEQEMBI. For more information, ask your healthcare provider or pharmacist.\nCall your doctor for medical advice about side effects. You may report side effects to FDA at 1-800-FDA-1088."
+    },
+    {
+      "self_ref": "#/texts/57",
+      "parent": {
+        "$ref": "#/texts/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "How should I store LEQEMBI IQLIK ?",
+      "text": "How should I store LEQEMBI IQLIK ?"
+    },
+    {
+      "self_ref": "#/texts/58",
+      "parent": {
+        "$ref": "#/groups/9"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "Store LEQEMBI IQLIK autoinjectors in a refrigerator between 36\u00b0F to 46\u00b0F (2\u00b0C to 8\u00b0C).",
+      "text": "Store LEQEMBI IQLIK autoinjectors in a refrigerator between 36\u00b0F to 46\u00b0F (2\u00b0C to 8\u00b0C).",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/59",
+      "parent": {
+        "$ref": "#/groups/9"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "Do not freeze.",
+      "text": "Do not freeze.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/60",
+      "parent": {
+        "$ref": "#/groups/9"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "Keep LEQEMBI IQLIK autoinjectors in the original carton until ready to use, to protect from light.",
+      "text": "Keep LEQEMBI IQLIK autoinjectors in the original carton until ready to use, to protect from light.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/61",
+      "parent": {
+        "$ref": "#/groups/9"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "LEQEMBI IQLIK may be stored at room temperature up to 77\u00b0F (25\u00b0C) for up to 14 days in the original carton. Do not place it back in the refrigerator if it has been brought to room temperature.",
+      "text": "LEQEMBI IQLIK may be stored at room temperature up to 77\u00b0F (25\u00b0C) for up to 14 days in the original carton. Do not place it back in the refrigerator if it has been brought to room temperature.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/62",
+      "parent": {
+        "$ref": "#/groups/9"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "Do not shake LEQEMBI IQLIK.",
+      "text": "Do not shake LEQEMBI IQLIK.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/63",
+      "parent": {
+        "$ref": "#/groups/9"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "Throw away (dispose of) LEQEMBI IQLIK that is out of date, or if it is not stored the right way.",
+      "text": "Throw away (dispose of) LEQEMBI IQLIK that is out of date, or if it is not stored the right way.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/64",
+      "parent": {
+        "$ref": "#/texts/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Keep LEQEMBI IQLIK and all medicines out of the reach of children .",
+      "text": "Keep LEQEMBI IQLIK and all medicines out of the reach of children ."
+    },
+    {
+      "self_ref": "#/texts/65",
+      "parent": {
+        "$ref": "#/texts/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "General information about the safe and effective use of LEQEMBI .\nMedicines are sometimes prescribed for purposes other than those listed in a Medication Guide. Do not use LEQEMBI for a condition for which it was not prescribed. Do not give LEQEMBI to other people, even if they have the same symptoms that you have. It may harm them.\nYou can ask your pharmacist or healthcare provider for information about LEQEMBI that is written for health professionals.",
+      "text": "General information about the safe and effective use of LEQEMBI .\nMedicines are sometimes prescribed for purposes other than those listed in a Medication Guide. Do not use LEQEMBI for a condition for which it was not prescribed. Do not give LEQEMBI to other people, even if they have the same symptoms that you have. It may harm them.\nYou can ask your pharmacist or healthcare provider for information about LEQEMBI that is written for health professionals."
+    },
+    {
+      "self_ref": "#/texts/66",
+      "parent": {
+        "$ref": "#/texts/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "What are the ingredients in LEQEMBI ?\nActive ingredient: lecanemab-irmb.\nInactive ingredients (intravenous) : arginine hydrochloride, histidine, histidine hydrochloride monohydrate, polysorbate 80, and water for injection.\nInactive ingredients (subcutaneous) : arginine hydrochloride, histidine, histidine hydrochloride monohydrate, polysorbate 80, and water for injection.",
+      "text": "What are the ingredients in LEQEMBI ?\nActive ingredient: lecanemab-irmb.\nInactive ingredients (intravenous) : arginine hydrochloride, histidine, histidine hydrochloride monohydrate, polysorbate 80, and water for injection.\nInactive ingredients (subcutaneous) : arginine hydrochloride, histidine, histidine hydrochloride monohydrate, polysorbate 80, and water for injection."
+    },
+    {
+      "self_ref": "#/texts/67",
+      "parent": {
+        "$ref": "#/texts/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Manufactured by:\nEisai Inc.\nNutley, NJ 07110\nU.S. License No. 1862\nLEQEMBI \u00ae is a registered trademark of Eisai R&D Management Co., Ltd.\nLEQEMBI IQLIK \u00ae is a registered trademark of Eisai R&D Management Co., Ltd.\n\u00a9 2026 Eisai Inc. and Biogen\nFor more information, go to www.LEQEMBI.com or call 1-888-274-2378.",
+      "text": "Manufactured by:\nEisai Inc.\nNutley, NJ 07110\nU.S. License No. 1862\nLEQEMBI \u00ae is a registered trademark of Eisai R&D Management Co., Ltd.\nLEQEMBI IQLIK \u00ae is a registered trademark of Eisai R&D Management Co., Ltd.\n\u00a9 2026 Eisai Inc. and Biogen\nFor more information, go to www.LEQEMBI.com or call 1-888-274-2378."
+    },
+    {
+      "self_ref": "#/texts/68",
+      "parent": {
+        "$ref": "#/texts/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "This Medication Guide has been approved by the U.S. Food and Drug Administration. Revised: 7/2026",
+      "text": "This Medication Guide has been approved by the U.S. Food and Drug Administration. Revised: 7/2026"
+    },
+    {
+      "self_ref": "#/texts/69",
+      "parent": {
+        "$ref": "#/texts/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Revised: 7/2026",
+      "text": "Revised: 7/2026"
+    },
+    {
+      "self_ref": "#/texts/70",
+      "parent": {
+        "$ref": "#/groups/10"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Document Id:",
+      "text": "Document Id:",
+      "hyperlink": "javascript:toggleMixin();"
+    },
+    {
+      "self_ref": "#/texts/71",
+      "parent": {
+        "$ref": "#/groups/10"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "5bf59fb4-34d6-40dd-9061-a74173f14f58",
+      "text": "5bf59fb4-34d6-40dd-9061-a74173f14f58"
+    },
+    {
+      "self_ref": "#/texts/72",
+      "parent": {
+        "$ref": "#/texts/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Set id: 9d1ff786-e577-410a-a273-c4d7d0e4e975",
+      "text": "Set id: 9d1ff786-e577-410a-a273-c4d7d0e4e975"
+    },
+    {
+      "self_ref": "#/texts/73",
+      "parent": {
+        "$ref": "#/texts/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Version: 24",
+      "text": "Version: 24"
+    },
+    {
+      "self_ref": "#/texts/74",
+      "parent": {
+        "$ref": "#/texts/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Effective Time: 20260721",
+      "text": "Effective Time: 20260721"
+    },
+    {
+      "self_ref": "#/texts/75",
+      "parent": {
+        "$ref": "#/texts/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Eisai Inc.",
+      "text": "Eisai Inc."
+    }
+  ],
+  "pictures": [],
+  "tables": [],
+  "key_value_items": [],
+  "form_items": [],
+  "pages": {}
+}

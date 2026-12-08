@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0",
+  "source_id": "ADRD-044",
+  "rag_metadata": {
+    "source_id": "ADRD-044",
+    "title": "NINDS/NIA dementia booklet (publication 21-NS-2252; confirm exact title)",
+    "url": "https://www.ninds.nih.gov/sites/default/files/2025-05/21-NS-2252.pdf",
+    "organization": "NINDS and NIA (NIH)",
+    "document_type": "Patient education booklet (PDF)",
+    "publication_date": "2025-05 (file path)",
+    "last_updated": "unverified",
+    "categories": "1. Condition Overview & Progression; 2. Diagnosis & Care Planning; 3. Medications",
+    "audience": "Patient; Caregiver",
+    "kb_categories": "C1 Condition Overview & Progression; C2 Diagnosis & Care Planning; C3 Medications",
+    "specific_topics": "Federal dementia booklet: cognitive impairment, dementia types, risk factors, diagnosis, treatment (per search excerpt)",
+    "conditions_covered": "Dementia types",
+    "source_type": "Official educational resource (booklet PDF)"
+  },
+  "source_management": {
+    "credibility_notes": "T3. About 30+ page federal booklet covering cognitive impairment, dementia types, proteins, risk factors, diagnosis and treatment. I did not capture the title; confirm at download.",
+    "credibility_notes_reassessed": "NINDS and NIA; title not captured.",
+    "decision": "Include",
+    "local_file": null,
+    "extraction_status": "Pending",
+    "user_note": null,
+    "academic_decision": "EXCLUDE",
+    "academic_reason": "Educational.",
+    "rag_decision": "REVIEW",
+    "rag_reason": "Originally Include; title and content unread, so confirm before extraction.",
+    "screening_notes": "PDF not opened.",
+    "verification_status": "PARTIAL – not re-fetched in this pass; page title/excerpt was returned by live search on 2026-11-23. Accessibility not directly confirmed.",
+    "categories_previous": "Dementia Types (general); Diagnosis & Assessment; Treatment – Pharmacological; Patient Education",
+    "_original_column_names": {
+      "user_note": "user_note (unnamed in original)"
+    }
+  },
+  "extraction": {
+    "final_url": "https://www.ninds.nih.gov/sites/default/files/2025-05/21-NS-2252.pdf",
+    "extraction_status": "EXTRACTED",
+    "extraction_method": "docling-pdf",
+    "extraction_date": "2026-11-28T23:36:27+00:00",
+    "raw_file_path": "rag_cache/raw_files/ADRD-044.pdf",
+    "markdown_path": "rag_cache/docling_md/ADRD-044.md",
+    "structured_json_path": "rag_cache/docling_json/ADRD-044.json",
+    "content_hash": "adbe187994f6e1fa30e1b644a88e8dda6a5a2c808f4755eb5d48674e3c1dfb8d",
+    "extracted_characters": 55607,
+    "duplicate_of": null,
+    "quality_review_status": "OK",
+    "quality_flags": [],
+    "extraction_notes": "Low-text pages: [4, 39, 40]",
+    "page_count": 40,
+    "docling_version": "2.145.0",
+    "pipeline_version": "1.1",
+    "reused_from_previous_run": true,
+    "fingerprint": "c711cf769308d099aad78277d32c047cb6b974b1dee2ace995f282e57d738d2e",
+    "quality_details": {
+      "expected_pages": 40,
+      "processed_pages": 40,
+      "low_text_pages": [
+        4,
+        39,
+        40
+      ]
+    },
+    "raw_sha256": "4239e2506110ce10e62083f5e4bb359a7edd38be4669e77053a4917cd8e69350"
+  },
+  "access_check": {
+    "check_date": "2026-12-06T21:34:25+00:00",
+    "source_kind": "url",
+    "access_status": "OK_PDF",
+    "access_note": "Valid PDF signature (472,475 bytes). From cache; last live check 2026-11-28T19:08:24+00:00.",
+    "needs_manual_retrieval": false,
+    "ready_for_extraction": true,
+    "http_status": 200,
+    "content_type": "application/pdf",
+    "file_size_bytes": 472475,
+    "detected_type": "pdf",
+    "pdf_signature_valid": true,
+    "final_url": "https://www.ninds.nih.gov/sites/default/files/2025-05/21-NS-2252.pdf",
+    "redirected": false,
+    "cache_status": "cache_fresh",
+    "raw_file_path": "rag_cache/raw_files/ADRD-044.pdf",
+    "content_sha256": "4239e2506110ce10e62083f5e4bb359a7edd38be4669e77053a4917cd8e69350",
+    "flags": []
+  },
+  "extracted_candidates": {
+    "extracted_title": "THE DEMENTIAS",
+    "extracted_last_updated": null,
+    "extracted_publication_date": null
+  },
+  "chunking_hints": {
+    "inherit_to_chunks": [
+      "source_id",
+      "title",
+      "url",
+      "organization",
+      "document_type",
+      "publication_date",
+      "last_updated",
+      "categories",
+      "audience",
+      "kb_categories",
+      "specific_topics",
+      "conditions_covered",
+      "source_type"
+    ],
+    "chunk_level_fields": [
+      "chunk_index",
+      "section_path",
+      "page_numbers"
+    ],
+    "page_numbers_available": true,
+    "section_headings_available": true,
+    "structured_json_path": "rag_cache/docling_json/ADRD-044.json",
+    "note": "Derive section/page from the Docling JSON at chunking time; leave null when not available. source_management fields are intentionally not inherited by chunks."
+  }
+}

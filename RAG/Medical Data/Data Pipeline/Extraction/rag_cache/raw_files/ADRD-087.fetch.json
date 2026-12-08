@@ -1,0 +1,14 @@
+{
+  "url": "https://www.nia.nih.gov/health/vascular-dementia/vascular-dementia-causes-symptoms-and-treatments",
+  "final_url": "https://www.nia.nih.gov/health/vascular-dementia/vascular-dementia-causes-symptoms-and-treatments",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "etag": "\"1795649026-gzip\"",
+  "last_modified": "Wed, 25 Nov 2026 23:23:46 GMT",
+  "size": 69047,
+  "sha256": "fa7988901171d2223a146af4c162c3a084fc3519a9e978c4b571ac318fe0add4",
+  "raw_file_path": "rag_cache/raw_files/ADRD-087.html",
+  "kind": "html",
+  "fetched_at": "2026-11-28T19:08:56+00:00",
+  "checked_at": "2026-11-28T19:08:56+00:00"
+}

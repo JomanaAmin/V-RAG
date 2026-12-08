@@ -1,0 +1,14 @@
+{
+  "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=f2b7538d-8ca1-4ac7-a172-d268e2fa9a52&type=display",
+  "final_url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=f2b7538d-8ca1-4ac7-a172-d268e2fa9a52&type=display",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "etag": "",
+  "last_modified": "",
+  "size": 107317,
+  "sha256": "ca01d7ab3fb3ac3843783e599bb0d087645626761914851f8a8976e3b342b600",
+  "raw_file_path": "rag_cache/raw_files/ADRD-061.html",
+  "kind": "html",
+  "fetched_at": "2026-12-02T23:20:20+00:00",
+  "checked_at": "2026-12-02T23:20:20+00:00"
+}

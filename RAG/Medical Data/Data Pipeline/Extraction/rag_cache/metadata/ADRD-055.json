@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0",
+  "source_id": "ADRD-055",
+  "rag_metadata": {
+    "source_id": "ADRD-055",
+    "title": "KISUNLA Medication Guide (Lilly)",
+    "url": "https://pi.lilly.com/us/kisunla-us-mg.pdf?s=mg",
+    "organization": "Eli Lilly and Company",
+    "document_type": "Medication guide (patient)",
+    "publication_date": "unverified",
+    "last_updated": "unverified",
+    "categories": "3. Medications; 7. Safety, Risks & Emergencies",
+    "audience": "Patient; Caregiver",
+    "kb_categories": "C3 Medications; C7 Safety, Risks & Emergencies",
+    "specific_topics": "Patient Medication Guide: ARIA, what to tell clinicians (title-based)",
+    "conditions_covered": "MCI/mild dementia due to AD",
+    "source_type": "Regulatory patient leaflet (PDF)"
+  },
+  "source_management": {
+    "credibility_notes": "T2. FDA-required patient leaflet hosted by the manufacturer. Prefer the DailyMed copy for a version-controlled source.",
+    "credibility_notes_reassessed": "FDA-required leaflet, hosted by manufacturer.",
+    "decision": "Include",
+    "local_file": null,
+    "extraction_status": "Pending",
+    "user_note": null,
+    "academic_decision": "EXCLUDE",
+    "academic_reason": "Patient leaflet.",
+    "rag_decision": "REVIEW",
+    "rag_reason": "Duplicate of the DailyMed SPL's Medication Guide; ingest only one.",
+    "screening_notes": "PDF not opened.",
+    "verification_status": "PARTIAL – not re-fetched in this pass; page title/excerpt was returned by live search on 2026-11-23. Accessibility not directly confirmed.",
+    "categories_previous": "Treatment – Anti-amyloid mAbs; Drug Labeling & Safety; Patient Education",
+    "_original_column_names": {
+      "user_note": "user_note (unnamed in original)"
+    }
+  },
+  "extraction": {
+    "final_url": "https://pi.lilly.com/us/kisunla-us-mg.pdf?s=mg",
+    "extraction_status": "EXTRACTED",
+    "extraction_method": "docling-pdf",
+    "extraction_date": "2026-11-29T00:09:27+00:00",
+    "raw_file_path": "rag_cache/raw_files/ADRD-055.pdf",
+    "markdown_path": "rag_cache/docling_md/ADRD-055.md",
+    "structured_json_path": "rag_cache/docling_json/ADRD-055.json",
+    "content_hash": "70af48e1d0a73356cf610f32ffd8c1f64340cc08271a46d6250b90574eeacc5e",
+    "extracted_characters": 6032,
+    "duplicate_of": null,
+    "quality_review_status": "OK",
+    "quality_flags": [],
+    "extraction_notes": "No quality flags.",
+    "page_count": 2,
+    "docling_version": "2.145.0",
+    "pipeline_version": "1.1",
+    "reused_from_previous_run": true,
+    "fingerprint": "135755f07f1cc2b456992629d6ae1b919d4f88b5daa8ac2bcce0adb0375740c4",
+    "quality_details": {
+      "expected_pages": 2,
+      "processed_pages": 2,
+      "low_text_pages": []
+    },
+    "raw_sha256": "34db10045a508147d340e1153262f0d810e15f6a249f88b8f20743f34c8dc9bb"
+  },
+  "access_check": {
+    "check_date": "2026-12-06T21:34:26+00:00",
+    "source_kind": "url",
+    "access_status": "OK_PDF",
+    "access_note": "Valid PDF signature (184,543 bytes). From cache; last live check 2026-11-28T19:08:42+00:00.",
+    "needs_manual_retrieval": false,
+    "ready_for_extraction": true,
+    "http_status": 200,
+    "content_type": "application/pdf",
+    "file_size_bytes": 184543,
+    "detected_type": "pdf",
+    "pdf_signature_valid": true,
+    "final_url": "https://pi.lilly.com/us/kisunla-us-mg.pdf?s=mg",
+    "redirected": false,
+    "cache_status": "cache_fresh",
+    "raw_file_path": "rag_cache/raw_files/ADRD-055.pdf",
+    "content_sha256": "34db10045a508147d340e1153262f0d810e15f6a249f88b8f20743f34c8dc9bb",
+    "flags": []
+  },
+  "extracted_candidates": {
+    "extracted_title": "MEDICATION GUIDE",
+    "extracted_last_updated": null,
+    "extracted_publication_date": null
+  },
+  "chunking_hints": {
+    "inherit_to_chunks": [
+      "source_id",
+      "title",
+      "url",
+      "organization",
+      "document_type",
+      "publication_date",
+      "last_updated",
+      "categories",
+      "audience",
+      "kb_categories",
+      "specific_topics",
+      "conditions_covered",
+      "source_type"
+    ],
+    "chunk_level_fields": [
+      "chunk_index",
+      "section_path",
+      "page_numbers"
+    ],
+    "page_numbers_available": true,
+    "section_headings_available": true,
+    "structured_json_path": "rag_cache/docling_json/ADRD-055.json",
+    "note": "Derive section/page from the Docling JSON at chunking time; leave null when not available. source_management fields are intentionally not inherited by chunks."
+  }
+}

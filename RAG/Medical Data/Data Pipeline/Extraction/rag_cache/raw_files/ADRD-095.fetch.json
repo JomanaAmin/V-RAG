@@ -1,0 +1,14 @@
+{
+  "url": "https://order.nia.nih.gov/sites/default/files/2021-02/alzheimers-down-syndrome.pdf",
+  "final_url": "https://order.nia.nih.gov/sites/default/files/2021-02/alzheimers-down-syndrome.pdf",
+  "http_status": 200,
+  "content_type": "application/pdf",
+  "etag": "W/\"108385-5bad7a7f2de80\"",
+  "last_modified": "Mon, 08 Feb 2021 18:51:22 GMT",
+  "size": 1082245,
+  "sha256": "410a6b4375bf0d02a3e0483ee156b5687ec6cc51d2f3f5e2bb8a31eefbba53ff",
+  "raw_file_path": "rag_cache/raw_files/ADRD-095.pdf",
+  "kind": "pdf",
+  "fetched_at": "2026-11-28T19:09:08+00:00",
+  "checked_at": "2026-11-28T19:09:08+00:00"
+}

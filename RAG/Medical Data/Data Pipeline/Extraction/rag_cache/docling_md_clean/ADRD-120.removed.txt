@@ -1,0 +1,21 @@
+[language_switch] [Español](/health/asuntos-de-salud-legales-y-financieros-para-las-personas-que-tienen-la-enfermedad-de)
+[image_caption] Share this infographic about steps to take after a dementia diagnosis.
+[image_placeholder] <!-- image -->
+[image_caption] Man with dementia and his caregiver review finances together.
+[image_placeholder] <!-- image -->
+[redirect_sentence] inside: - **Establish consent to manage finances.** To prevent serio
+[redirect_sentence] Learn more about common scams .
+[section_dropped(2 blocks)] ### You may also be interested in
+[  in_section] - Learning more about [legal and financial planning for people with dementia](ht
+[resource_blurb] **NIA Alzheimer's and related Dementias Education and Referral (ADEAR) Center** 
+[resource_blurb] **Alzheimers.gov** [www.alzheimers.gov](http://www.alzheimers.gov/) Explore the 
+[resource_blurb] **Centers for Medicare and Medicaid Services** Fraud Prevention Toolkit [www.cms
+[resource_blurb] **Consumer Financial Protection Bureau** Office for Older Americans   855-411-23
+[resource_blurb] **Eldercare Locator** 800-677-1116 [eldercarelocator@USAging.org](mailto:elderca
+[resource_blurb] **Federal Financial Literacy and Education Commission** 800-FED-INFO [www.mymone
+[resource_blurb] **National Academy of Elder Law Attorneys** 703-942-5711 [naela@naela.org](mailt
+[resource_blurb] **National Center on Elder Abuse** 855-500-3537 [ncea-info@aoa.hhs.gov](mailto:n
+[resource_blurb] **National Elder Fraud Hotline** 833-FRAUD-11 for 833-372-8311 [https://ovc.ojp.
+[footer] This content is provided by the NIH National Institute on Aging (NIA). NIA scien
+[footer] Content reviewed: October 3, 2023
+[empty_heading] ### For more information

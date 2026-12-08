@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "source_id": "ADRD-125",
+  "rag_metadata": {
+    "source_id": "ADRD-125",
+    "title": "Alzheimer’s Caregiving: Managing Personality and Behavior Changes",
+    "url": "https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/alzheimers-caregiving-managing-personality-and",
+    "organization": "NIA (NIH)",
+    "document_type": "Patient education web page",
+    "publication_date": "unverified",
+    "last_updated": "2024-07-11",
+    "categories": "4. Behavioral & Psychological Symptoms (BPSD); 5. Daily Living & Communication",
+    "audience": "Caregiver",
+    "kb_categories": "C4 BPSD; C5 Daily Living & Communication",
+    "specific_topics": "Personality and behavior changes (title-based)",
+    "conditions_covered": "Alzheimer's disease",
+    "source_type": "Official educational resource (web page)"
+  },
+  "source_management": {
+    "credibility_notes": "T3. NIA (federal agency) patient education page; content last reviewed 2024-07-11.",
+    "credibility_notes_reassessed": "NIA/NIH (US federal research agency). Plain-language consumer page; no methods or reference list reviewed. Limitations: US-centric; pages are revised in place, so capture 'last reviewed' date at download. Topics inferred from title/URL until full text is read.",
+    "decision": "Include",
+    "local_file": null,
+    "extraction_status": "Pending",
+    "user_note": null,
+    "academic_decision": "EXCLUDE",
+    "academic_reason": "Educational resource, not research; RAG use only.",
+    "rag_decision": "INCLUDE",
+    "rag_reason": "Official, actionable plain-language guidance for patients/caregivers.",
+    "screening_notes": "Publication date: not shown by NIA (pages carry a 'content reviewed' date only). Decision copied from rag_decision (original 'decision' was blank).",
+    "verification_status": "NOT VERIFIED – URL supplied by user; not accessed in this session. | 2026-11-24: metadata read from page – Content reviewed: Jul 11, 2024.",
+    "categories_previous": null,
+    "_original_column_names": {
+      "user_note": "user_note (unnamed in original)"
+    }
+  },
+  "extraction": {
+    "final_url": "https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/alzheimers-caregiving-managing-personality-and",
+    "extraction_status": "EXTRACTED",
+    "extraction_method": "bs4-main-content+docling-html",
+    "extraction_date": "2026-12-06T21:34:44+00:00",
+    "raw_file_path": "rag_cache/raw_files/ADRD-125.html",
+    "markdown_path": "rag_cache/docling_md/ADRD-125.md",
+    "structured_json_path": "rag_cache/docling_json/ADRD-125.json",
+    "content_hash": "08a7801ef5ae11acb690a4f69ee4e1bc8095af3d43266019ca88c0971b753d0c",
+    "extracted_characters": 7545,
+    "duplicate_of": null,
+    "quality_review_status": "OK",
+    "quality_flags": [],
+    "extraction_notes": "No quality flags.",
+    "page_count": null,
+    "docling_version": "2.145.0",
+    "pipeline_version": "1.1",
+    "reused_from_previous_run": false,
+    "fingerprint": "7a5d4b0d563795751386b221845acfe1a8b124d1343b2cc6e0d6104684093319",
+    "quality_details": {
+      "main_container": "main",
+      "link_text_ratio": 0.144,
+      "cleaned_html_chars": 5224,
+      "layout_tables_unwrapped": 0,
+      "data_tables_kept": 0
+    },
+    "raw_sha256": "3f4f31eb0996a9ace11051e73eca48275da68a109f6a966b4e8c919ec57a770a"
+  },
+  "access_check": {
+    "check_date": "2026-12-06T21:34:44+00:00",
+    "source_kind": "url",
+    "access_status": "OK_HTML",
+    "access_note": "HTML page. 5,224 chars of main text (container: main). From cache; last live check 2026-11-28T19:09:50+00:00.",
+    "needs_manual_retrieval": false,
+    "ready_for_extraction": true,
+    "http_status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "file_size_bytes": 65826,
+    "detected_type": "html",
+    "pdf_signature_valid": null,
+    "final_url": "https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/alzheimers-caregiving-managing-personality-and",
+    "redirected": false,
+    "cache_status": "cache_fresh",
+    "raw_file_path": "rag_cache/raw_files/ADRD-125.html",
+    "content_sha256": "3f4f31eb0996a9ace11051e73eca48275da68a109f6a966b4e8c919ec57a770a",
+    "flags": []
+  },
+  "extracted_candidates": {
+    "extracted_title": "Alzheimer’s Caregiving: Managing Personality and Behavior Changes",
+    "extracted_last_updated": null,
+    "extracted_publication_date": null
+  },
+  "chunking_hints": {
+    "inherit_to_chunks": [
+      "source_id",
+      "title",
+      "url",
+      "organization",
+      "document_type",
+      "publication_date",
+      "last_updated",
+      "categories",
+      "audience",
+      "kb_categories",
+      "specific_topics",
+      "conditions_covered",
+      "source_type"
+    ],
+    "chunk_level_fields": [
+      "chunk_index",
+      "section_path",
+      "page_numbers"
+    ],
+    "page_numbers_available": false,
+    "section_headings_available": true,
+    "structured_json_path": "rag_cache/docling_json/ADRD-125.json",
+    "note": "Derive section/page from the Docling JSON at chunking time; leave null when not available. source_management fields are intentionally not inherited by chunks."
+  }
+}

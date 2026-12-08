@@ -1,0 +1,8 @@
+Below are passages from an ADRD (Alzheimer's disease and related dementias) knowledge base. Draft grounded questions strictly answerable from the provided passages without inventing facts.
+Rules:
+- Match the requested query style (direct medical, natural caregiver situation, everyday paraphrase, or genuine Egyptian colloquial Arabic).
+- Do NOT copy distinctive phrases verbatim; vary question length, specificity, and wording.
+- Avoid duplicate or superficial paraphrases.
+- For Egyptian Arabic (`ar`), write natural Egyptian dialect (e.g., ازاي، ليه، ممكن، في البيت), not English.
+
+Paste chunk_previews.md below this line.

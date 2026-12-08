@@ -1,0 +1,3099 @@
+{
+  "schema_name": "DoclingDocument",
+  "version": "1.10.0",
+  "name": "ADRD-091.clean",
+  "origin": {
+    "mimetype": "text/html",
+    "binary_hash": 14997932755115965330,
+    "filename": "ADRD-091.clean.html"
+  },
+  "furniture": {
+    "self_ref": "#/furniture",
+    "children": [],
+    "content_layer": "furniture",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "body": {
+    "self_ref": "#/body",
+    "children": [
+      {
+        "$ref": "#/texts/0"
+      },
+      {
+        "$ref": "#/texts/1"
+      },
+      {
+        "$ref": "#/texts/17"
+      }
+    ],
+    "content_layer": "body",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "$ref": "#/texts/1"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/3"
+        },
+        {
+          "$ref": "#/texts/4"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/1",
+      "parent": {
+        "$ref": "#/texts/1"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/5"
+        },
+        {
+          "$ref": "#/texts/6"
+        },
+        {
+          "$ref": "#/texts/7"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/2",
+      "parent": {
+        "$ref": "#/texts/1"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/8"
+        },
+        {
+          "$ref": "#/texts/9"
+        },
+        {
+          "$ref": "#/texts/10"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/3",
+      "parent": {
+        "$ref": "#/texts/1"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/11"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/4",
+      "parent": {
+        "$ref": "#/texts/11"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/12"
+        },
+        {
+          "$ref": "#/texts/13"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/5",
+      "parent": {
+        "$ref": "#/texts/14"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/18"
+        },
+        {
+          "$ref": "#/texts/22"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/6",
+      "parent": {
+        "$ref": "#/texts/18"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/19"
+        },
+        {
+          "$ref": "#/texts/20"
+        },
+        {
+          "$ref": "#/texts/21"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/7",
+      "parent": {
+        "$ref": "#/texts/22"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/23"
+        },
+        {
+          "$ref": "#/texts/24"
+        },
+        {
+          "$ref": "#/texts/25"
+        },
+        {
+          "$ref": "#/texts/26"
+        },
+        {
+          "$ref": "#/texts/27"
+        },
+        {
+          "$ref": "#/texts/28"
+        },
+        {
+          "$ref": "#/texts/29"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/8",
+      "parent": {
+        "$ref": "#/texts/14"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/31"
+        },
+        {
+          "$ref": "#/texts/32"
+        },
+        {
+          "$ref": "#/texts/33"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/9",
+      "parent": {
+        "$ref": "#/texts/14"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/36"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/10",
+      "parent": {
+        "$ref": "#/texts/36"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/37"
+        },
+        {
+          "$ref": "#/texts/38"
+        },
+        {
+          "$ref": "#/texts/39"
+        },
+        {
+          "$ref": "#/texts/40"
+        },
+        {
+          "$ref": "#/texts/41"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/11",
+      "parent": {
+        "$ref": "#/texts/36"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/42"
+        },
+        {
+          "$ref": "#/texts/46"
+        },
+        {
+          "$ref": "#/texts/50"
+        },
+        {
+          "$ref": "#/texts/54"
+        },
+        {
+          "$ref": "#/texts/58"
+        },
+        {
+          "$ref": "#/texts/62"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/12",
+      "parent": {
+        "$ref": "#/texts/42"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/43"
+        },
+        {
+          "$ref": "#/texts/44"
+        },
+        {
+          "$ref": "#/texts/45"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/13",
+      "parent": {
+        "$ref": "#/texts/46"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/47"
+        },
+        {
+          "$ref": "#/texts/48"
+        },
+        {
+          "$ref": "#/texts/49"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/14",
+      "parent": {
+        "$ref": "#/texts/50"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/51"
+        },
+        {
+          "$ref": "#/texts/52"
+        },
+        {
+          "$ref": "#/texts/53"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/15",
+      "parent": {
+        "$ref": "#/texts/54"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/55"
+        },
+        {
+          "$ref": "#/texts/56"
+        },
+        {
+          "$ref": "#/texts/57"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/16",
+      "parent": {
+        "$ref": "#/texts/58"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/59"
+        },
+        {
+          "$ref": "#/texts/60"
+        },
+        {
+          "$ref": "#/texts/61"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/17",
+      "parent": {
+        "$ref": "#/texts/62"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/63"
+        },
+        {
+          "$ref": "#/texts/64"
+        },
+        {
+          "$ref": "#/texts/65"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/18",
+      "parent": {
+        "$ref": "#/texts/66"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/68"
+        },
+        {
+          "$ref": "#/texts/69"
+        },
+        {
+          "$ref": "#/texts/70"
+        },
+        {
+          "$ref": "#/texts/71"
+        },
+        {
+          "$ref": "#/texts/72"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/19",
+      "parent": {
+        "$ref": "#/texts/66"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/73"
+        },
+        {
+          "$ref": "#/texts/74"
+        },
+        {
+          "$ref": "#/texts/75"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/20",
+      "parent": {
+        "$ref": "#/texts/76"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/79"
+        },
+        {
+          "$ref": "#/texts/80"
+        },
+        {
+          "$ref": "#/texts/81"
+        },
+        {
+          "$ref": "#/texts/82"
+        },
+        {
+          "$ref": "#/texts/83"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/21",
+      "parent": {
+        "$ref": "#/texts/76"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/84"
+        },
+        {
+          "$ref": "#/texts/85"
+        },
+        {
+          "$ref": "#/texts/86"
+        },
+        {
+          "$ref": "#/texts/87"
+        },
+        {
+          "$ref": "#/texts/88"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/22",
+      "parent": {
+        "$ref": "#/texts/76"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/90"
+        },
+        {
+          "$ref": "#/texts/91"
+        },
+        {
+          "$ref": "#/texts/92"
+        },
+        {
+          "$ref": "#/texts/93"
+        },
+        {
+          "$ref": "#/texts/94"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/23",
+      "parent": {
+        "$ref": "#/texts/76"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/95"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/24",
+      "parent": {
+        "$ref": "#/texts/95"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/96"
+        },
+        {
+          "$ref": "#/texts/97"
+        },
+        {
+          "$ref": "#/texts/98"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/25",
+      "parent": {
+        "$ref": "#/texts/99"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/101"
+        },
+        {
+          "$ref": "#/texts/102"
+        },
+        {
+          "$ref": "#/texts/103"
+        },
+        {
+          "$ref": "#/texts/104"
+        },
+        {
+          "$ref": "#/texts/105"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/26",
+      "parent": {
+        "$ref": "#/texts/99"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/106"
+        },
+        {
+          "$ref": "#/texts/107"
+        },
+        {
+          "$ref": "#/texts/108"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/27",
+      "parent": {
+        "$ref": "#/texts/99"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/110"
+        },
+        {
+          "$ref": "#/texts/113"
+        },
+        {
+          "$ref": "#/texts/116"
+        },
+        {
+          "$ref": "#/texts/119"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/28",
+      "parent": {
+        "$ref": "#/texts/110"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/111"
+        },
+        {
+          "$ref": "#/texts/112"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/29",
+      "parent": {
+        "$ref": "#/texts/113"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/114"
+        },
+        {
+          "$ref": "#/texts/115"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/30",
+      "parent": {
+        "$ref": "#/texts/116"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/117"
+        },
+        {
+          "$ref": "#/texts/118"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/31",
+      "parent": {
+        "$ref": "#/texts/119"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/120"
+        },
+        {
+          "$ref": "#/texts/121"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/32",
+      "parent": {
+        "$ref": "#/texts/122"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/123"
+        },
+        {
+          "$ref": "#/texts/126"
+        },
+        {
+          "$ref": "#/texts/129"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/33",
+      "parent": {
+        "$ref": "#/texts/123"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/124"
+        },
+        {
+          "$ref": "#/texts/125"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/34",
+      "parent": {
+        "$ref": "#/texts/126"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/127"
+        },
+        {
+          "$ref": "#/texts/128"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/35",
+      "parent": {
+        "$ref": "#/texts/129"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/130"
+        },
+        {
+          "$ref": "#/texts/131"
+        },
+        {
+          "$ref": "#/texts/132"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/36",
+      "parent": {
+        "$ref": "#/texts/133"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/134"
+        },
+        {
+          "$ref": "#/texts/135"
+        },
+        {
+          "$ref": "#/texts/136"
+        },
+        {
+          "$ref": "#/texts/137"
+        },
+        {
+          "$ref": "#/texts/138"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/37",
+      "parent": {
+        "$ref": "#/texts/133"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/139"
+        },
+        {
+          "$ref": "#/texts/140"
+        },
+        {
+          "$ref": "#/texts/141"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/38",
+      "parent": {
+        "$ref": "#/texts/133"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/142"
+        },
+        {
+          "$ref": "#/texts/143"
+        },
+        {
+          "$ref": "#/texts/144"
+        },
+        {
+          "$ref": "#/texts/145"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/39",
+      "parent": {
+        "$ref": "#/texts/133"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/146"
+        },
+        {
+          "$ref": "#/texts/147"
+        },
+        {
+          "$ref": "#/texts/148"
+        },
+        {
+          "$ref": "#/texts/149"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/40",
+      "parent": {
+        "$ref": "#/texts/133"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/150"
+        },
+        {
+          "$ref": "#/texts/151"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    }
+  ],
+  "texts": [
+    {
+      "self_ref": "#/texts/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "title",
+      "prov": [],
+      "orig": "What Do We Know About Diet and Prevention of Alzheimer\u2019s Disease? | National Institute on Aging",
+      "text": "What Do We Know About Diet and Prevention of Alzheimer's Disease? | National Institute on Aging"
+    },
+    {
+      "self_ref": "#/texts/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/2"
+        },
+        {
+          "$ref": "#/groups/0"
+        },
+        {
+          "$ref": "#/groups/1"
+        },
+        {
+          "$ref": "#/groups/2"
+        },
+        {
+          "$ref": "#/groups/3"
+        },
+        {
+          "$ref": "#/texts/14"
+        },
+        {
+          "$ref": "#/texts/66"
+        },
+        {
+          "$ref": "#/texts/76"
+        },
+        {
+          "$ref": "#/texts/99"
+        }
+      ],
+      "content_layer": "body",
+      "label": "title",
+      "prov": [],
+      "orig": "What Do We Know About Diet and Prevention of Alzheimer's Disease?",
+      "text": "What Do We Know About Diet and Prevention of Alzheimer's Disease?"
+    },
+    {
+      "self_ref": "#/texts/2",
+      "parent": {
+        "$ref": "#/texts/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Can eating a specific food or following a particular diet help prevent or delay dementia caused by Alzheimer\u2019s disease? Many studies suggest that what we eat affects the aging brain\u2019s ability to think and remember. These findings have led to research on general eating patterns and whether a person\u2019s diet might make a difference.",
+      "text": "Can eating a specific food or following a particular diet help prevent or delay dementia caused by Alzheimer's disease? Many studies suggest that what we eat affects the aging brain's ability to think and remember. These findings have led to research on general eating patterns and whether a person's diet might make a difference."
+    },
+    {
+      "self_ref": "#/texts/3",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Healthy eating patterns",
+      "text": "Healthy eating patterns",
+      "hyperlink": "\\health\\healthy-meal-planning-tips-older-adults"
+    },
+    {
+      "self_ref": "#/texts/4",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "have been associated with cognitive benefits in studies, but more research is needed \u2014 and is underway \u2014 to determine if what we eat can prevent or delay Alzheimer\u2019s or age-related cognitive decline.",
+      "text": "have been associated with cognitive benefits in studies, but more research is needed - and is underway - to determine if what we eat can prevent or delay Alzheimer's or age-related cognitive decline."
+    },
+    {
+      "self_ref": "#/texts/5",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "How could what we eat affect our brains? It\u2019s possible that eating a certain diet affects biological mechanisms, such as",
+      "text": "How could what we eat affect our brains? It's possible that eating a certain diet affects biological mechanisms, such as"
+    },
+    {
+      "self_ref": "#/texts/6",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "oxidative stress",
+      "text": "oxidative stress",
+      "hyperlink": "https://nccih.nih.gov/health/antioxidants/introduction.htm#about"
+    },
+    {
+      "self_ref": "#/texts/7",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "and inflammation, that underlie Alzheimer\u2019s. Eating a certain diet might increase specific nutrients that may protect the brain through anti-inflammatory and antioxidant properties. It may inhibit beta-amyloid deposits, which are found in the brains of people with Alzheimer\u2019s, or improve cellular metabolism in ways that protect against the disease.",
+      "text": "and inflammation, that underlie Alzheimer's. Eating a certain diet might increase specific nutrients that may protect the brain through anti-inflammatory and antioxidant properties. It may inhibit beta-amyloid deposits, which are found in the brains of people with Alzheimer's, or improve cellular metabolism in ways that protect against the disease."
+    },
+    {
+      "self_ref": "#/texts/8",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Or perhaps a person\u2019s diet works indirectly by affecting other Alzheimer\u2019s risk factors, such as diabetes, obesity, and heart disease. For example, the typical Western diet increases cardiovascular disease risk, possibly contributing to faster brain aging. A growing area of research focuses on the relationship between gut microbes \u2014 tiny organisms in the digestive system \u2014 and aging-related processes that lead to Alzheimer\u2019s. The important role of",
+      "text": "Or perhaps a person's diet works indirectly by affecting other Alzheimer's risk factors, such as diabetes, obesity, and heart disease. For example, the typical Western diet increases cardiovascular disease risk, possibly contributing to faster brain aging. A growing area of research focuses on the relationship between gut microbes - tiny organisms in the digestive system - and aging-related processes that lead to Alzheimer's. The important role of"
+    },
+    {
+      "self_ref": "#/texts/9",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "physical activity and exercise",
+      "text": "physical activity and exercise",
+      "hyperlink": "\\health\\real-life-benefits-exercise-and-physical-activity"
+    },
+    {
+      "self_ref": "#/texts/10",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": ", and how this interacts with diet, cardiovascular health, and brain health must also be considered.",
+      "text": ", and how this interacts with diet, cardiovascular health, and brain health must also be considered."
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [
+        {
+          "$ref": "#/groups/4"
+        }
+      ],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "",
+      "text": "",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Clinical trials on diet and Alzheimer\u2019s disease Volunteers are needed for clinical trials exploring the relationship between diet and Alzheimer\u2019s risk. By joining one of these studies, you can help older adults in the future and contribute to scientific discovery.",
+      "text": "Clinical trials on diet and Alzheimer's disease Volunteers are needed for clinical trials exploring the relationship between diet and Alzheimer's risk. By joining one of these studies, you can help older adults in the future and contribute to scientific discovery."
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Find clinical trials near you",
+      "text": "Find clinical trials near you",
+      "hyperlink": "https://www.alzheimers.gov/clinical-trials/find-clinical-trials"
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "$ref": "#/texts/1"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/15"
+        },
+        {
+          "$ref": "#/texts/16"
+        },
+        {
+          "$ref": "#/pictures/0"
+        },
+        {
+          "$ref": "#/groups/5"
+        },
+        {
+          "$ref": "#/texts/30"
+        },
+        {
+          "$ref": "#/groups/8"
+        },
+        {
+          "$ref": "#/texts/34"
+        },
+        {
+          "$ref": "#/texts/35"
+        },
+        {
+          "$ref": "#/groups/9"
+        }
+      ],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [],
+      "orig": "Understanding the Mediterranean and MIND diets",
+      "text": "Understanding the Mediterranean and MIND diets",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/15",
+      "parent": {
+        "$ref": "#/texts/14"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Before starting any dietary change, it\u2019s important to talk with your health care provider. They can provide personalized advice that accounts for your health history and medical conditions.",
+      "text": "Before starting any dietary change, it's important to talk with your health care provider. They can provide personalized advice that accounts for your health history and medical conditions."
+    },
+    {
+      "self_ref": "#/texts/16",
+      "parent": {
+        "$ref": "#/texts/14"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "With that in mind, there are two diets that research has shown may hold potential benefits for cognitive health, but the evidence is mixed.",
+      "text": "With that in mind, there are two diets that research has shown may hold potential benefits for cognitive health, but the evidence is mixed."
+    },
+    {
+      "self_ref": "#/texts/17",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "caption",
+      "prov": [],
+      "orig": "salmon with vegetables",
+      "text": "salmon with vegetables"
+    },
+    {
+      "self_ref": "#/texts/18",
+      "parent": {
+        "$ref": "#/groups/5"
+      },
+      "children": [
+        {
+          "$ref": "#/groups/6"
+        }
+      ],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "",
+      "text": "",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/19",
+      "parent": {
+        "$ref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "The",
+      "text": "The"
+    },
+    {
+      "self_ref": "#/texts/20",
+      "parent": {
+        "$ref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Mediterranean diet",
+      "text": "Mediterranean diet",
+      "formatting": {
+        "bold": true,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "baseline"
+      }
+    },
+    {
+      "self_ref": "#/texts/21",
+      "parent": {
+        "$ref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "emphasizes fruits, vegetables, whole grains, legumes, fish and other seafood, unsaturated fats such as olive oils, and low amounts of red meat, eggs, and sweets.",
+      "text": "emphasizes fruits, vegetables, whole grains, legumes, fish and other seafood, unsaturated fats such as olive oils, and low amounts of red meat, eggs, and sweets."
+    },
+    {
+      "self_ref": "#/texts/22",
+      "parent": {
+        "$ref": "#/groups/5"
+      },
+      "children": [
+        {
+          "$ref": "#/groups/7"
+        }
+      ],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "",
+      "text": "",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/23",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "The",
+      "text": "The"
+    },
+    {
+      "self_ref": "#/texts/24",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "MIND (Mediterranean\u2013DASH Intervention for Neurodegenerative Delay) diet",
+      "text": "MIND (Mediterranean-DASH Intervention for Neurodegenerative Delay) diet",
+      "formatting": {
+        "bold": true,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "baseline"
+      }
+    },
+    {
+      "self_ref": "#/texts/25",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "is a hybrid of the Mediterranean and the",
+      "text": "is a hybrid of the Mediterranean and the"
+    },
+    {
+      "self_ref": "#/texts/26",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "DASH",
+      "text": "DASH",
+      "hyperlink": "https://www.nhlbi.nih.gov/health/dash-eating-plan"
+    },
+    {
+      "self_ref": "#/texts/27",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "(Dietary Approaches to Stop Hypertension) diet. Several studies have shown that",
+      "text": "(Dietary Approaches to Stop Hypertension) diet. Several studies have shown that"
+    },
+    {
+      "self_ref": "#/texts/28",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "treating and reducing high blood pressure",
+      "text": "treating and reducing high blood pressure",
+      "hyperlink": "\\news\\further-evidence-controlling-high-blood-pressure-can-reduce-dementia-alzheimers-risk"
+    },
+    {
+      "self_ref": "#/texts/29",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "may help reduce the risk of dementia. Similar to the Mediterranean diet, the MIND diet features vegetables, especially green leafy vegetables; berries over other fruit; whole grains; beans; nuts; one or more weekly servings of fish; and olive oil. It also limits servings of red meat, sweets, cheese, butter/margarine, and fast/fried food.",
+      "text": "may help reduce the risk of dementia. Similar to the Mediterranean diet, the MIND diet features vegetables, especially green leafy vegetables; berries over other fruit; whole grains; beans; nuts; one or more weekly servings of fish; and olive oil. It also limits servings of red meat, sweets, cheese, butter/margarine, and fast/fried food."
+    },
+    {
+      "self_ref": "#/texts/30",
+      "parent": {
+        "$ref": "#/texts/14"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Some, but not all observational studies have shown that the Mediterranean and MIND diets are associated with a lower risk for dementia compared to a Western-style diet, which typically contains more red meat, saturated fats, and sugar.",
+      "text": "Some, but not all observational studies have shown that the Mediterranean and MIND diets are associated with a lower risk for dementia compared to a Western-style diet, which typically contains more red meat, saturated fats, and sugar."
+    },
+    {
+      "self_ref": "#/texts/31",
+      "parent": {
+        "$ref": "#/groups/8"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "However, a",
+      "text": "However, a"
+    },
+    {
+      "self_ref": "#/texts/32",
+      "parent": {
+        "$ref": "#/groups/8"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "recent clinical trial",
+      "text": "recent clinical trial",
+      "hyperlink": "https://pubmed.ncbi.nlm.nih.gov/37466280/"
+    },
+    {
+      "self_ref": "#/texts/33",
+      "parent": {
+        "$ref": "#/groups/8"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "assigned 600 older adults with a family history of dementia to either a MIND-diet group or a control-diet group. Results showed that participants who followed the MIND diet had only small improvements in cognition that were similar to those who followed a control diet of mild caloric restriction.",
+      "text": "assigned 600 older adults with a family history of dementia to either a MIND-diet group or a control-diet group. Results showed that participants who followed the MIND diet had only small improvements in cognition that were similar to those who followed a control diet of mild caloric restriction."
+    },
+    {
+      "self_ref": "#/texts/34",
+      "parent": {
+        "$ref": "#/texts/14"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Previous research on these diets points to their potential to slow cognitive decline, lower risk for dementia, and reduce related damage to the brain. Here\u2019s a look at the evidence:",
+      "text": "Previous research on these diets points to their potential to slow cognitive decline, lower risk for dementia, and reduce related damage to the brain. Here's a look at the evidence:"
+    },
+    {
+      "self_ref": "#/texts/35",
+      "parent": {
+        "$ref": "#/texts/14"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "To find out more on the diet and dementia connection, scientists continue to conduct clinical trials to shed more light on any cause and effect. (View a list of trials currently recruiting participants at the end of this article.)",
+      "text": "To find out more on the diet and dementia connection, scientists continue to conduct clinical trials to shed more light on any cause and effect. (View a list of trials currently recruiting participants at the end of this article.)"
+    },
+    {
+      "self_ref": "#/texts/36",
+      "parent": {
+        "$ref": "#/groups/9"
+      },
+      "children": [
+        {
+          "$ref": "#/groups/10"
+        },
+        {
+          "$ref": "#/groups/11"
+        }
+      ],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "",
+      "text": "",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/37",
+      "parent": {
+        "$ref": "#/groups/10"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Observational studies of more than 900 dementia-free older adults found that closely following the MIND diet was associated with a",
+      "text": "Observational studies of more than 900 dementia-free older adults found that closely following the MIND diet was associated with a"
+    },
+    {
+      "self_ref": "#/texts/38",
+      "parent": {
+        "$ref": "#/groups/10"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "reduced risk of Alzheimer\u2019s",
+      "text": "reduced risk of Alzheimer's",
+      "hyperlink": "https://pubmed.ncbi.nlm.nih.gov/25681666/"
+    },
+    {
+      "self_ref": "#/texts/39",
+      "parent": {
+        "$ref": "#/groups/10"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "and a",
+      "text": "and a"
+    },
+    {
+      "self_ref": "#/texts/40",
+      "parent": {
+        "$ref": "#/groups/10"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "slower rate of cognitive decline",
+      "text": "slower rate of cognitive decline",
+      "hyperlink": "https://pubmed.ncbi.nlm.nih.gov/26086182/"
+    },
+    {
+      "self_ref": "#/texts/41",
+      "parent": {
+        "$ref": "#/groups/10"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": ".",
+      "text": "."
+    },
+    {
+      "self_ref": "#/texts/42",
+      "parent": {
+        "$ref": "#/groups/11"
+      },
+      "children": [
+        {
+          "$ref": "#/groups/12"
+        }
+      ],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "",
+      "text": "",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/43",
+      "parent": {
+        "$ref": "#/groups/12"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "In March 2023, scientists completed",
+      "text": "In March 2023, scientists completed"
+    },
+    {
+      "self_ref": "#/texts/44",
+      "parent": {
+        "$ref": "#/groups/12"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "a study",
+      "text": "a study",
+      "hyperlink": "https://pubmed.ncbi.nlm.nih.gov/36889921/"
+    },
+    {
+      "self_ref": "#/texts/45",
+      "parent": {
+        "$ref": "#/groups/12"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "of the brains of about 600 older adults who died at an average age of 91. Brain autopsies found that people who had reported sticking to a Mediterranean or MIND diet showed less evidence of Alzheimer\u2019s pathologies, including tau tangles and amyloid plaques.",
+      "text": "of the brains of about 600 older adults who died at an average age of 91. Brain autopsies found that people who had reported sticking to a Mediterranean or MIND diet showed less evidence of Alzheimer's pathologies, including tau tangles and amyloid plaques."
+    },
+    {
+      "self_ref": "#/texts/46",
+      "parent": {
+        "$ref": "#/groups/11"
+      },
+      "children": [
+        {
+          "$ref": "#/groups/13"
+        }
+      ],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "",
+      "text": "",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/47",
+      "parent": {
+        "$ref": "#/groups/13"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "In one observational study of 116 cognitively normal adults, those who followed a Mediterranean diet had",
+      "text": "In one observational study of 116 cognitively normal adults, those who followed a Mediterranean diet had"
+    },
+    {
+      "self_ref": "#/texts/48",
+      "parent": {
+        "$ref": "#/groups/13"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "thicker cortical brain regions",
+      "text": "thicker cortical brain regions",
+      "hyperlink": "https://www.ncbi.nlm.nih.gov/pubmed/29574441"
+    },
+    {
+      "self_ref": "#/texts/49",
+      "parent": {
+        "$ref": "#/groups/13"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "than those who did not. These brain regions shrink in people with Alzheimer\u2019s, so having thicker regions could mean there\u2019s a cognitive benefit.",
+      "text": "than those who did not. These brain regions shrink in people with Alzheimer's, so having thicker regions could mean there's a cognitive benefit."
+    },
+    {
+      "self_ref": "#/texts/50",
+      "parent": {
+        "$ref": "#/groups/11"
+      },
+      "children": [
+        {
+          "$ref": "#/groups/14"
+        }
+      ],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "",
+      "text": "",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/51",
+      "parent": {
+        "$ref": "#/groups/14"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "A follow-up observational study showed",
+      "text": "A follow-up observational study showed"
+    },
+    {
+      "self_ref": "#/texts/52",
+      "parent": {
+        "$ref": "#/groups/14"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "lower glucose metabolism and higher levels of beta-amyloid protein",
+      "text": "lower glucose metabolism and higher levels of beta-amyloid protein",
+      "hyperlink": "https://www.ncbi.nlm.nih.gov/pubmed/29653991"
+    },
+    {
+      "self_ref": "#/texts/53",
+      "parent": {
+        "$ref": "#/groups/14"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "\u2014 both seen in Alzheimer\u2019s \u2014 in people who did not follow the Mediterranean diet closely, compared to those who did.",
+      "text": "- both seen in Alzheimer's - in people who did not follow the Mediterranean diet closely, compared to those who did."
+    },
+    {
+      "self_ref": "#/texts/54",
+      "parent": {
+        "$ref": "#/groups/11"
+      },
+      "children": [
+        {
+          "$ref": "#/groups/15"
+        }
+      ],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "",
+      "text": "",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/55",
+      "parent": {
+        "$ref": "#/groups/15"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "An analysis of diet and other factors found that, after an average of 4.5 years, people who adhered most closely to the MIND diet had a 53%",
+      "text": "An analysis of diet and other factors found that, after an average of 4.5 years, people who adhered most closely to the MIND diet had a 53%"
+    },
+    {
+      "self_ref": "#/texts/56",
+      "parent": {
+        "$ref": "#/groups/15"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "reduced rate of Alzheimer\u2019s",
+      "text": "reduced rate of Alzheimer's",
+      "hyperlink": "https://www.ncbi.nlm.nih.gov/pubmed/25681666"
+    },
+    {
+      "self_ref": "#/texts/57",
+      "parent": {
+        "$ref": "#/groups/15"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "compared to those who did not follow the diet closely.",
+      "text": "compared to those who did not follow the diet closely."
+    },
+    {
+      "self_ref": "#/texts/58",
+      "parent": {
+        "$ref": "#/groups/11"
+      },
+      "children": [
+        {
+          "$ref": "#/groups/16"
+        }
+      ],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "",
+      "text": "",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/59",
+      "parent": {
+        "$ref": "#/groups/16"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "In a similar study, following the MIND diet was associated with a",
+      "text": "In a similar study, following the MIND diet was associated with a"
+    },
+    {
+      "self_ref": "#/texts/60",
+      "parent": {
+        "$ref": "#/groups/16"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "substantial slowing of cognitive decline",
+      "text": "substantial slowing of cognitive decline",
+      "hyperlink": "https://www.ncbi.nlm.nih.gov/pubmed/26086182"
+    },
+    {
+      "self_ref": "#/texts/61",
+      "parent": {
+        "$ref": "#/groups/16"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "during an average of almost five years.",
+      "text": "during an average of almost five years."
+    },
+    {
+      "self_ref": "#/texts/62",
+      "parent": {
+        "$ref": "#/groups/11"
+      },
+      "children": [
+        {
+          "$ref": "#/groups/17"
+        }
+      ],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "",
+      "text": "",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/63",
+      "parent": {
+        "$ref": "#/groups/17"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "The",
+      "text": "The"
+    },
+    {
+      "self_ref": "#/texts/64",
+      "parent": {
+        "$ref": "#/groups/17"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Age-Related Eye Disease Studies",
+      "text": "Age-Related Eye Disease Studies",
+      "hyperlink": "https://pubmed.ncbi.nlm.nih.gov/32285590/"
+    },
+    {
+      "self_ref": "#/texts/65",
+      "parent": {
+        "$ref": "#/groups/17"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "originally looked at diet and eye disease. Further analysis by the researchers showed that people who followed the Mediterranean-style diet had a lower risk of developing cognitive problems while maintaining a higher level of cognitive function.",
+      "text": "originally looked at diet and eye disease. Further analysis by the researchers showed that people who followed the Mediterranean-style diet had a lower risk of developing cognitive problems while maintaining a higher level of cognitive function."
+    },
+    {
+      "self_ref": "#/texts/66",
+      "parent": {
+        "$ref": "#/texts/1"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/67"
+        },
+        {
+          "$ref": "#/groups/18"
+        },
+        {
+          "$ref": "#/groups/19"
+        }
+      ],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [],
+      "orig": "What do we know about individual foods?",
+      "text": "What do we know about individual foods?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/67",
+      "parent": {
+        "$ref": "#/texts/66"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Many foods \u2014 blueberries, leafy greens, and curcumin (found in the spice turmeric), to name a few \u2014 have been studied for their potential cognitive benefit. These foods have been thought to have anti-inflammatory, antioxidant, or other properties that might help protect the brain. However, so far, there is no evidence that eating or avoiding a specific food can prevent Alzheimer\u2019s or age-related cognitive decline.",
+      "text": "Many foods - blueberries, leafy greens, and curcumin (found in the spice turmeric), to name a few - have been studied for their potential cognitive benefit. These foods have been thought to have anti-inflammatory, antioxidant, or other properties that might help protect the brain. However, so far, there is no evidence that eating or avoiding a specific food can prevent Alzheimer's or age-related cognitive decline."
+    },
+    {
+      "self_ref": "#/texts/68",
+      "parent": {
+        "$ref": "#/groups/18"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Still, scientists continue to look for clues.",
+      "text": "Still, scientists continue to look for clues."
+    },
+    {
+      "self_ref": "#/texts/69",
+      "parent": {
+        "$ref": "#/groups/18"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "A recent study",
+      "text": "A recent study",
+      "hyperlink": "\\news\\study-green-tea-and-other-molecules-uncovers-new-therapeutic-strategy-alzheimers"
+    },
+    {
+      "self_ref": "#/texts/70",
+      "parent": {
+        "$ref": "#/groups/18"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "showed that a molecule in green tea breaks apart tangles of the protein tau, which builds up in the brain due to Alzheimer\u2019s. Based on this finding, the team identified other potential Alzheimer\u2019s drug candidates. Another study, based on older adults\u2019 reports of their eating habits, found that eating a daily serving of",
+      "text": "showed that a molecule in green tea breaks apart tangles of the protein tau, which builds up in the brain due to Alzheimer's. Based on this finding, the team identified other potential Alzheimer's drug candidates. Another study, based on older adults' reports of their eating habits, found that eating a daily serving of"
+    },
+    {
+      "self_ref": "#/texts/71",
+      "parent": {
+        "$ref": "#/groups/18"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "leafy green vegetables",
+      "text": "leafy green vegetables",
+      "hyperlink": "\\news\\leafy-greens-linked-slower-age-related-cognitive-decline"
+    },
+    {
+      "self_ref": "#/texts/72",
+      "parent": {
+        "$ref": "#/groups/18"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "such as spinach or kale was associated with slower age-related cognitive decline, perhaps due to the neuroprotective effects of certain nutrients.",
+      "text": "such as spinach or kale was associated with slower age-related cognitive decline, perhaps due to the neuroprotective effects of certain nutrients."
+    },
+    {
+      "self_ref": "#/texts/73",
+      "parent": {
+        "$ref": "#/groups/19"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Research has also shown that a diet that includes regular fish consumption is associated with higher cognitive function and slower cognitive decline with age. Another recent study, in mice, found that",
+      "text": "Research has also shown that a diet that includes regular fish consumption is associated with higher cognitive function and slower cognitive decline with age. Another recent study, in mice, found that"
+    },
+    {
+      "self_ref": "#/texts/74",
+      "parent": {
+        "$ref": "#/groups/19"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "consuming too much salt",
+      "text": "consuming too much salt",
+      "hyperlink": "https://www.ninds.nih.gov/News-Events/News-and-Press-Releases/Press-Releases/Pathogenic-tau-and-cognitive-impairment"
+    },
+    {
+      "self_ref": "#/texts/75",
+      "parent": {
+        "$ref": "#/groups/19"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "increased levels of the protein tau, found in the brains of people with Alzheimer\u2019s, and caused cognitive impairment.",
+      "text": "increased levels of the protein tau, found in the brains of people with Alzheimer's, and caused cognitive impairment."
+    },
+    {
+      "self_ref": "#/texts/76",
+      "parent": {
+        "$ref": "#/texts/1"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/77"
+        },
+        {
+          "$ref": "#/texts/78"
+        },
+        {
+          "$ref": "#/groups/20"
+        },
+        {
+          "$ref": "#/groups/21"
+        },
+        {
+          "$ref": "#/texts/89"
+        },
+        {
+          "$ref": "#/groups/22"
+        },
+        {
+          "$ref": "#/groups/23"
+        }
+      ],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [],
+      "orig": "What about vitamins and supplements?",
+      "text": "What about vitamins and supplements?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/77",
+      "parent": {
+        "$ref": "#/texts/76"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Observational study and clinical trial researchers have contemplated whether some over-the-counter vitamins and dietary supplements, including vitamins B and E and gingko biloba, might help prevent Alzheimer\u2019s or cognitive decline. The speculation is that these dietary add-ons might attack oxidative damage or inflammation, protect nerve cells, or influence other biological processes involved in Alzheimer\u2019s.",
+      "text": "Observational study and clinical trial researchers have contemplated whether some over-the-counter vitamins and dietary supplements, including vitamins B and E and gingko biloba, might help prevent Alzheimer's or cognitive decline. The speculation is that these dietary add-ons might attack oxidative damage or inflammation, protect nerve cells, or influence other biological processes involved in Alzheimer's."
+    },
+    {
+      "self_ref": "#/texts/78",
+      "parent": {
+        "$ref": "#/texts/76"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "But despite early findings of possible benefits for brain health, no vitamin or supplement has been proven to prevent Alzheimer\u2019s in people. Overall, evidence remains weak because many studies were too small or too brief to be conclusive.",
+      "text": "But despite early findings of possible benefits for brain health, no vitamin or supplement has been proven to prevent Alzheimer's in people. Overall, evidence remains weak because many studies were too small or too brief to be conclusive."
+    },
+    {
+      "self_ref": "#/texts/79",
+      "parent": {
+        "$ref": "#/groups/20"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "For example, studies of DHA (docosahexaenoic acid) in mice showed that this omega-3 fatty acid, found in salmon and certain other fish, reduced beta-amyloid plaques, a hallmark of Alzheimer\u2019s. However, clinical trials in humans have had mixed results. In a",
+      "text": "For example, studies of DHA (docosahexaenoic acid) in mice showed that this omega-3 fatty acid, found in salmon and certain other fish, reduced beta-amyloid plaques, a hallmark of Alzheimer's. However, clinical trials in humans have had mixed results. In a"
+    },
+    {
+      "self_ref": "#/texts/80",
+      "parent": {
+        "$ref": "#/groups/20"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "study of 485 older adults",
+      "text": "study of 485 older adults",
+      "hyperlink": "https://www.ncbi.nlm.nih.gov/pubmed/20434961"
+    },
+    {
+      "self_ref": "#/texts/81",
+      "parent": {
+        "$ref": "#/groups/20"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "with age-related cognitive decline, those who took a DHA supplement daily for 24 weeks showed improved learning and memory compared to those who took a placebo. Another",
+      "text": "with age-related cognitive decline, those who took a DHA supplement daily for 24 weeks showed improved learning and memory compared to those who took a placebo. Another"
+    },
+    {
+      "self_ref": "#/texts/82",
+      "parent": {
+        "$ref": "#/groups/20"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "study of 4,000 older adults",
+      "text": "study of 4,000 older adults",
+      "hyperlink": "https://www.ncbi.nlm.nih.gov/pubmed/26305649"
+    },
+    {
+      "self_ref": "#/texts/83",
+      "parent": {
+        "$ref": "#/groups/20"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "\u2014 conducted primarily to study eye disease \u2014 concluded that taking omega-3 supplements, alone or with other supplements, did not slow cognitive decline.",
+      "text": "- conducted primarily to study eye disease - concluded that taking omega-3 supplements, alone or with other supplements, did not slow cognitive decline."
+    },
+    {
+      "self_ref": "#/texts/84",
+      "parent": {
+        "$ref": "#/groups/21"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "At this time, no vitamin or supplement is recommended for preventing Alzheimer\u2019s or cognitive decline. However,",
+      "text": "At this time, no vitamin or supplement is recommended for preventing Alzheimer's or cognitive decline. However,"
+    },
+    {
+      "self_ref": "#/texts/85",
+      "parent": {
+        "$ref": "#/groups/21"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "a 2023 study",
+      "text": "a 2023 study",
+      "hyperlink": "https://pubmed.ncbi.nlm.nih.gov/37244291/"
+    },
+    {
+      "self_ref": "#/texts/86",
+      "parent": {
+        "$ref": "#/groups/21"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "showed that multivitamins helped boost memory test scores in older adults compared to participants who took a placebo. Additionally,",
+      "text": "showed that multivitamins helped boost memory test scores in older adults compared to participants who took a placebo. Additionally,"
+    },
+    {
+      "self_ref": "#/texts/87",
+      "parent": {
+        "$ref": "#/groups/21"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "a 2022 study",
+      "text": "a 2022 study",
+      "hyperlink": "\\news\\daily-multivitamin-may-improve-cognition-older-adults"
+    },
+    {
+      "self_ref": "#/texts/88",
+      "parent": {
+        "$ref": "#/groups/21"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "showed that participants who took a daily multivitamin did better on a wide range of cognitive tests, and had significant improvements in memory and executive function (attention, planning, and organization) compared to those who did not take a daily multivitamin. Even so, these findings are still preliminary and more research is needed.",
+      "text": "showed that participants who took a daily multivitamin did better on a wide range of cognitive tests, and had significant improvements in memory and executive function (attention, planning, and organization) compared to those who did not take a daily multivitamin. Even so, these findings are still preliminary and more research is needed."
+    },
+    {
+      "self_ref": "#/texts/89",
+      "parent": {
+        "$ref": "#/texts/76"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Despite ample availability, a broad range of other vitamins and supplements have not been tested for their effects on thinking. Their safety and effectiveness are largely unknown, and they may interact with other medications.",
+      "text": "Despite ample availability, a broad range of other vitamins and supplements have not been tested for their effects on thinking. Their safety and effectiveness are largely unknown, and they may interact with other medications."
+    },
+    {
+      "self_ref": "#/texts/90",
+      "parent": {
+        "$ref": "#/groups/22"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "For more information, visit the National Center for Complementary and Integrative Health\u2019s",
+      "text": "For more information, visit the National Center for Complementary and Integrative Health's"
+    },
+    {
+      "self_ref": "#/texts/91",
+      "parent": {
+        "$ref": "#/groups/22"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "page on dietary supplements and cognitive function",
+      "text": "page on dietary supplements and cognitive function",
+      "hyperlink": "https://www.nccih.nih.gov/health/providers/digest/dietary-supplements-and-cognitive-function-dementia-and-alzheimers-disease-science"
+    },
+    {
+      "self_ref": "#/texts/92",
+      "parent": {
+        "$ref": "#/groups/22"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": ". The U.S. Food and Drug Administration also has",
+      "text": ". The U.S. Food and Drug Administration also has"
+    },
+    {
+      "self_ref": "#/texts/93",
+      "parent": {
+        "$ref": "#/groups/22"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "consumer information on diet and Alzheimer\u2019s disease",
+      "text": "consumer information on diet and Alzheimer's disease",
+      "hyperlink": "https://www.fda.gov/consumers/consumer-updates/watch-out-false-promises-about-so-called-alzheimers-cures"
+    },
+    {
+      "self_ref": "#/texts/94",
+      "parent": {
+        "$ref": "#/groups/22"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": ".",
+      "text": "."
+    },
+    {
+      "self_ref": "#/texts/95",
+      "parent": {
+        "$ref": "#/groups/23"
+      },
+      "children": [
+        {
+          "$ref": "#/groups/24"
+        }
+      ],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "",
+      "text": "",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/96",
+      "parent": {
+        "$ref": "#/groups/24"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "The connection between the digestive system and the brain There is growing evidence for connections between the brain and the gut microbiome \u2014 the community of viruses, bacteria, and other microbes in the digestive system. NIA-funded investigators are analyzing how factors such as aging, diet, and the environment can change the conduit of neurons, proteins, and chemicals linking the digestive system and the brain, and how those changes may impact cognitive health. You can learn more about the latest research on how the gut microbiome relates to brain health in our recent feature article, \u201c",
+      "text": "The connection between the digestive system and the brain There is growing evidence for connections between the brain and the gut microbiome - the community of viruses, bacteria, and other microbes in the digestive system. NIA-funded investigators are analyzing how factors such as aging, diet, and the environment can change the conduit of neurons, proteins, and chemicals linking the digestive system and the brain, and how those changes may impact cognitive health. You can learn more about the latest research on how the gut microbiome relates to brain health in our recent feature article, \""
+    },
+    {
+      "self_ref": "#/texts/97",
+      "parent": {
+        "$ref": "#/groups/24"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Beyond the brain: The gut microbiome and Alzheimer\u2019s disease",
+      "text": "Beyond the brain: The gut microbiome and Alzheimer's disease",
+      "hyperlink": "\\news\\beyond-brain-gut-microbiome-and-alzheimers-disease"
+    },
+    {
+      "self_ref": "#/texts/98",
+      "parent": {
+        "$ref": "#/groups/24"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": ".\u201d",
+      "text": ".\""
+    },
+    {
+      "self_ref": "#/texts/99",
+      "parent": {
+        "$ref": "#/texts/1"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/100"
+        },
+        {
+          "$ref": "#/groups/25"
+        },
+        {
+          "$ref": "#/groups/26"
+        },
+        {
+          "$ref": "#/texts/109"
+        },
+        {
+          "$ref": "#/groups/27"
+        },
+        {
+          "$ref": "#/texts/122"
+        },
+        {
+          "$ref": "#/texts/133"
+        }
+      ],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [],
+      "orig": "Researchers continue to seek answers",
+      "text": "Researchers continue to seek answers",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/100",
+      "parent": {
+        "$ref": "#/texts/99"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Investigators continue to expand explorations into potential diet and cognitive health connections. There is growing interest in the idea of Alzheimer\u2019s as a metabolic disease that affects the brain, and the role of Alzheimer\u2019s biomarkers \u2014 measurable indicators of biological processes in the body \u2014 such as glucose metabolism. In addition to the Mediterranean diet and its variations, investigators are looking at other diets as well as individual foods and nutrients.",
+      "text": "Investigators continue to expand explorations into potential diet and cognitive health connections. There is growing interest in the idea of Alzheimer's as a metabolic disease that affects the brain, and the role of Alzheimer's biomarkers - measurable indicators of biological processes in the body - such as glucose metabolism. In addition to the Mediterranean diet and its variations, investigators are looking at other diets as well as individual foods and nutrients."
+    },
+    {
+      "self_ref": "#/texts/101",
+      "parent": {
+        "$ref": "#/groups/25"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "For example, the ketogenic diet is a high-fat, low-carbohydrate diet that prompts the production of ketones, chemicals that help brain cells work.",
+      "text": "For example, the ketogenic diet is a high-fat, low-carbohydrate diet that prompts the production of ketones, chemicals that help brain cells work."
+    },
+    {
+      "self_ref": "#/texts/102",
+      "parent": {
+        "$ref": "#/groups/25"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "A study",
+      "text": "A study",
+      "hyperlink": "https://pubmed.ncbi.nlm.nih.gov/35784855/"
+    },
+    {
+      "self_ref": "#/texts/103",
+      "parent": {
+        "$ref": "#/groups/25"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "in animal models and human tissue models showed that a ketogenic diet may help brain cells better use energy, improving their overall function. A recent,",
+      "text": "in animal models and human tissue models showed that a ketogenic diet may help brain cells better use energy, improving their overall function. A recent,"
+    },
+    {
+      "self_ref": "#/texts/104",
+      "parent": {
+        "$ref": "#/groups/25"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "small pilot study",
+      "text": "small pilot study",
+      "hyperlink": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6021549/"
+    },
+    {
+      "self_ref": "#/texts/105",
+      "parent": {
+        "$ref": "#/groups/25"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "of 10 participants who followed a keto diet for three months showed a statistically significant improvement in cognitive test scores among participants.",
+      "text": "of 10 participants who followed a keto diet for three months showed a statistically significant improvement in cognitive test scores among participants."
+    },
+    {
+      "self_ref": "#/texts/106",
+      "parent": {
+        "$ref": "#/groups/26"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "There is also ongoing scientific interest in the potential health and lifespan benefits of",
+      "text": "There is also ongoing scientific interest in the potential health and lifespan benefits of"
+    },
+    {
+      "self_ref": "#/texts/107",
+      "parent": {
+        "$ref": "#/groups/26"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "intermittent fasting or caloric restriction",
+      "text": "intermittent fasting or caloric restriction",
+      "hyperlink": "\\news\\calorie-restriction-and-fasting-diets-what-do-we-know"
+    },
+    {
+      "self_ref": "#/texts/108",
+      "parent": {
+        "$ref": "#/groups/26"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": ". More research is needed to better understand how these eating patterns may affect insulin resistance, and brain/cognitive health as we age.",
+      "text": ". More research is needed to better understand how these eating patterns may affect insulin resistance, and brain/cognitive health as we age."
+    },
+    {
+      "self_ref": "#/texts/109",
+      "parent": {
+        "$ref": "#/texts/99"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "These clinical trials are recruiting participants to test dietary interventions:",
+      "text": "These clinical trials are recruiting participants to test dietary interventions:"
+    },
+    {
+      "self_ref": "#/texts/110",
+      "parent": {
+        "$ref": "#/groups/27"
+      },
+      "children": [
+        {
+          "$ref": "#/groups/28"
+        }
+      ],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "",
+      "text": "",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/111",
+      "parent": {
+        "$ref": "#/groups/28"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Therapeutic Diets in Alzheimer\u2019s Disease (TDAD)",
+      "text": "Therapeutic Diets in Alzheimer's Disease (TDAD)",
+      "hyperlink": "https://clinicaltrials.gov/ct2/show/NCT03860792"
+    },
+    {
+      "self_ref": "#/texts/112",
+      "parent": {
+        "$ref": "#/groups/28"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "\u2014 Tracking the impact of a ketogenic diet on cognition in adults age 50 to 90.",
+      "text": "- Tracking the impact of a ketogenic diet on cognition in adults age 50 to 90."
+    },
+    {
+      "self_ref": "#/texts/113",
+      "parent": {
+        "$ref": "#/groups/27"
+      },
+      "children": [
+        {
+          "$ref": "#/groups/29"
+        }
+      ],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "",
+      "text": "",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/114",
+      "parent": {
+        "$ref": "#/groups/29"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Enhanced Mediterranean Diet for Alzheimer\u2019s Disease Prevention",
+      "text": "Enhanced Mediterranean Diet for Alzheimer's Disease Prevention",
+      "hyperlink": "\\alzheimers\\clinical-trials\\enhanced-mediterranean-diet-alzheimers-disease-prevention"
+    },
+    {
+      "self_ref": "#/texts/115",
+      "parent": {
+        "$ref": "#/groups/29"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "\u2014 Cognitively normal adults age 65 and older in Kansas City, Kansas, are randomly assigned to either a Mediterranean diet or a low-fat diet to gauge the impact on cognitive function, brain volume, and other measures.",
+      "text": "- Cognitively normal adults age 65 and older in Kansas City, Kansas, are randomly assigned to either a Mediterranean diet or a low-fat diet to gauge the impact on cognitive function, brain volume, and other measures."
+    },
+    {
+      "self_ref": "#/texts/116",
+      "parent": {
+        "$ref": "#/groups/27"
+      },
+      "children": [
+        {
+          "$ref": "#/groups/30"
+        }
+      ],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "",
+      "text": "",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/117",
+      "parent": {
+        "$ref": "#/groups/30"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Multicultural Healthy Diet to Reduce Cognitive Decline",
+      "text": "Multicultural Healthy Diet to Reduce Cognitive Decline",
+      "hyperlink": "\\alzheimers\\clinical-trials\\multicultural-healthy-diet-reduce-cognitive-decline"
+    },
+    {
+      "self_ref": "#/texts/118",
+      "parent": {
+        "$ref": "#/groups/30"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "\u2014 This 18-month trial will investigate whether an anti-inflammatory diet tailored to a multicultural population in Bronx, New York, can improve cognitive functioning.",
+      "text": "- This 18-month trial will investigate whether an anti-inflammatory diet tailored to a multicultural population in Bronx, New York, can improve cognitive functioning."
+    },
+    {
+      "self_ref": "#/texts/119",
+      "parent": {
+        "$ref": "#/groups/27"
+      },
+      "children": [
+        {
+          "$ref": "#/groups/31"
+        }
+      ],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "",
+      "text": "",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/120",
+      "parent": {
+        "$ref": "#/groups/31"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Brain Energy for Amyloid Transformation in Alzheimer\u2019s Disease",
+      "text": "Brain Energy for Amyloid Transformation in Alzheimer's Disease",
+      "hyperlink": "\\alzheimers\\clinical-trials\\brain-energy-amyloid-transformation-alzheimers-disease-beat-ad"
+    },
+    {
+      "self_ref": "#/texts/121",
+      "parent": {
+        "$ref": "#/groups/31"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "\u2014 Older adults with mild cognitive impairment in Winston-Salem, North Carolina, are randomly assigned to follow either a modified Mediterranean ketogenic (low-carbohydrate/high-fat) diet or an American Heart Association high-carb/low-fat diet for 16 weeks, with follow-up to assess effects on cognition and Alzheimer\u2019s biomarkers.",
+      "text": "- Older adults with mild cognitive impairment in Winston-Salem, North Carolina, are randomly assigned to follow either a modified Mediterranean ketogenic (low-carbohydrate/high-fat) diet or an American Heart Association high-carb/low-fat diet for 16 weeks, with follow-up to assess effects on cognition and Alzheimer's biomarkers."
+    },
+    {
+      "self_ref": "#/texts/122",
+      "parent": {
+        "$ref": "#/texts/99"
+      },
+      "children": [
+        {
+          "$ref": "#/groups/32"
+        }
+      ],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [],
+      "orig": "You may also be interested in",
+      "text": "You may also be interested in",
+      "level": 2
+    },
+    {
+      "self_ref": "#/texts/123",
+      "parent": {
+        "$ref": "#/groups/32"
+      },
+      "children": [
+        {
+          "$ref": "#/groups/33"
+        }
+      ],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "",
+      "text": "",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/124",
+      "parent": {
+        "$ref": "#/groups/33"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Learning more about",
+      "text": "Learning more about"
+    },
+    {
+      "self_ref": "#/texts/125",
+      "parent": {
+        "$ref": "#/groups/33"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "vitamins and supplements",
+      "text": "vitamins and supplements",
+      "hyperlink": "\\health\\vitamins-and-supplements"
+    },
+    {
+      "self_ref": "#/texts/126",
+      "parent": {
+        "$ref": "#/groups/32"
+      },
+      "children": [
+        {
+          "$ref": "#/groups/34"
+        }
+      ],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "",
+      "text": "",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/127",
+      "parent": {
+        "$ref": "#/groups/34"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Exploring",
+      "text": "Exploring"
+    },
+    {
+      "self_ref": "#/texts/128",
+      "parent": {
+        "$ref": "#/groups/34"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "healthy eating, nutrition, and diet",
+      "text": "healthy eating, nutrition, and diet",
+      "hyperlink": "\\health\\healthy-eating-nutrition-and-diet"
+    },
+    {
+      "self_ref": "#/texts/129",
+      "parent": {
+        "$ref": "#/groups/32"
+      },
+      "children": [
+        {
+          "$ref": "#/groups/35"
+        }
+      ],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "",
+      "text": "",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/130",
+      "parent": {
+        "$ref": "#/groups/35"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Understanding",
+      "text": "Understanding"
+    },
+    {
+      "self_ref": "#/texts/131",
+      "parent": {
+        "$ref": "#/groups/35"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "cognitive health",
+      "text": "cognitive health",
+      "hyperlink": "\\health\\brain-health\\cognitive-health-and-older-adults"
+    },
+    {
+      "self_ref": "#/texts/132",
+      "parent": {
+        "$ref": "#/groups/35"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "for older adults",
+      "text": "for older adults"
+    },
+    {
+      "self_ref": "#/texts/133",
+      "parent": {
+        "$ref": "#/texts/99"
+      },
+      "children": [
+        {
+          "$ref": "#/groups/36"
+        },
+        {
+          "$ref": "#/groups/37"
+        },
+        {
+          "$ref": "#/groups/38"
+        },
+        {
+          "$ref": "#/groups/39"
+        },
+        {
+          "$ref": "#/groups/40"
+        },
+        {
+          "$ref": "#/texts/152"
+        },
+        {
+          "$ref": "#/texts/153"
+        }
+      ],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [],
+      "orig": "For more information about Alzheimer\u2019s prevention",
+      "text": "For more information about Alzheimer's prevention",
+      "level": 2
+    },
+    {
+      "self_ref": "#/texts/134",
+      "parent": {
+        "$ref": "#/groups/36"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "NIA Alzheimer\u2019s and related Dementias Education and Referral (ADEAR) Center",
+      "text": "NIA Alzheimer's and related Dementias Education and Referral (ADEAR) Center",
+      "formatting": {
+        "bold": true,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "baseline"
+      }
+    },
+    {
+      "self_ref": "#/texts/135",
+      "parent": {
+        "$ref": "#/groups/36"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "800-438-4380",
+      "text": "800-438-4380"
+    },
+    {
+      "self_ref": "#/texts/136",
+      "parent": {
+        "$ref": "#/groups/36"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "adear@nia.nih.gov",
+      "text": "adear@nia.nih.gov",
+      "hyperlink": "mailto:adear@nia.nih.gov"
+    },
+    {
+      "self_ref": "#/texts/137",
+      "parent": {
+        "$ref": "#/groups/36"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "www.nia.nih.gov/alzheimers",
+      "text": "www.nia.nih.gov/alzheimers",
+      "hyperlink": "https://www.nia.nih.gov/alzheimers"
+    },
+    {
+      "self_ref": "#/texts/138",
+      "parent": {
+        "$ref": "#/groups/36"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "The NIA ADEAR Center offers information and publications for download (PDF) about Alzheimer\u2019s and related dementias for families, caregivers, and health professionals. ADEAR Center staff answer telephone, email, and written requests and make referrals to local and national resources.",
+      "text": "The NIA ADEAR Center offers information and publications for download (PDF) about Alzheimer's and related dementias for families, caregivers, and health professionals. ADEAR Center staff answer telephone, email, and written requests and make referrals to local and national resources."
+    },
+    {
+      "self_ref": "#/texts/139",
+      "parent": {
+        "$ref": "#/groups/37"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Alzheimers.gov",
+      "text": "Alzheimers.gov",
+      "formatting": {
+        "bold": true,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "baseline"
+      }
+    },
+    {
+      "self_ref": "#/texts/140",
+      "parent": {
+        "$ref": "#/groups/37"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "www.alzheimers.gov",
+      "text": "www.alzheimers.gov",
+      "hyperlink": "http://www.alzheimers.gov/"
+    },
+    {
+      "self_ref": "#/texts/141",
+      "parent": {
+        "$ref": "#/groups/37"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Explore the Alzheimers.gov website for information and resources on Alzheimer\u2019s and related dementias from across the federal government.",
+      "text": "Explore the Alzheimers.gov website for information and resources on Alzheimer's and related dementias from across the federal government."
+    },
+    {
+      "self_ref": "#/texts/142",
+      "parent": {
+        "$ref": "#/groups/38"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Alzheimer's Association",
+      "text": "Alzheimer's Association",
+      "formatting": {
+        "bold": true,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "baseline"
+      }
+    },
+    {
+      "self_ref": "#/texts/143",
+      "parent": {
+        "$ref": "#/groups/38"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "800-272-3900\n866-403-3073 (TTY)",
+      "text": "800-272-3900\n866-403-3073 (TTY)"
+    },
+    {
+      "self_ref": "#/texts/144",
+      "parent": {
+        "$ref": "#/groups/38"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "info@alz.org",
+      "text": "info@alz.org",
+      "hyperlink": "mailto:info@alz.org"
+    },
+    {
+      "self_ref": "#/texts/145",
+      "parent": {
+        "$ref": "#/groups/38"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "www.alz.org",
+      "text": "www.alz.org",
+      "hyperlink": "http://www.alz.org/"
+    },
+    {
+      "self_ref": "#/texts/146",
+      "parent": {
+        "$ref": "#/groups/39"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Alzheimer\u2019s Foundation of America",
+      "text": "Alzheimer's Foundation of America",
+      "formatting": {
+        "bold": true,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "baseline"
+      }
+    },
+    {
+      "self_ref": "#/texts/147",
+      "parent": {
+        "$ref": "#/groups/39"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "866-232-8484",
+      "text": "866-232-8484"
+    },
+    {
+      "self_ref": "#/texts/148",
+      "parent": {
+        "$ref": "#/groups/39"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "info@alzfdn.org",
+      "text": "info@alzfdn.org",
+      "hyperlink": "mailto:info@alzfdn.org"
+    },
+    {
+      "self_ref": "#/texts/149",
+      "parent": {
+        "$ref": "#/groups/39"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "www.alzfdn.org",
+      "text": "www.alzfdn.org",
+      "hyperlink": "http://www.alzfdn.org/"
+    },
+    {
+      "self_ref": "#/texts/150",
+      "parent": {
+        "$ref": "#/groups/40"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "ClinicalTrials.gov",
+      "text": "ClinicalTrials.gov",
+      "formatting": {
+        "bold": true,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "baseline"
+      }
+    },
+    {
+      "self_ref": "#/texts/151",
+      "parent": {
+        "$ref": "#/groups/40"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "www.clinicaltrials.gov",
+      "text": "www.clinicaltrials.gov",
+      "hyperlink": "http://www.clinicaltrials.gov/"
+    },
+    {
+      "self_ref": "#/texts/152",
+      "parent": {
+        "$ref": "#/texts/133"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "This content is provided by the NIH National Institute on Aging (NIA). NIA scientists and other experts review this content to ensure it is accurate and up to date.",
+      "text": "This content is provided by the NIH National Institute on Aging (NIA). NIA scientists and other experts review this content to ensure it is accurate and up to date."
+    },
+    {
+      "self_ref": "#/texts/153",
+      "parent": {
+        "$ref": "#/texts/133"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Content reviewed: November 20, 2023",
+      "text": "Content reviewed: November 20, 2023"
+    }
+  ],
+  "pictures": [
+    {
+      "self_ref": "#/pictures/0",
+      "parent": {
+        "$ref": "#/texts/14"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [],
+      "captions": [
+        {
+          "$ref": "#/texts/17"
+        }
+      ],
+      "references": [],
+      "footnotes": [],
+      "annotations": []
+    }
+  ],
+  "tables": [],
+  "key_value_items": [],
+  "form_items": [],
+  "pages": {}
+}

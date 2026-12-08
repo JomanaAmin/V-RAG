@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "source_id": "ADRD-045",
+  "rag_metadata": {
+    "source_id": "ADRD-045",
+    "title": "Dementia (WHO fact sheet)",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/dementia",
+    "organization": "WHO",
+    "document_type": "Fact sheet",
+    "publication_date": "unverified",
+    "last_updated": "unverified",
+    "categories": "1. Condition Overview & Progression; 8. Caregiver Health & Support",
+    "audience": "Patient; Clinician; Policymaker",
+    "kb_categories": "C1 Condition Overview & Progression; C8 Caregiver Health & Support",
+    "specific_topics": "Global dementia overview: symptoms, causes, treatment/care, carers, human rights",
+    "conditions_covered": "Dementia (all types)",
+    "source_type": "Official educational resource (fact sheet)"
+  },
+  "source_management": {
+    "credibility_notes": "T1/T3. Global authority; mentions the 2nd-edition risk-reduction guidelines and the global action plan extended to 2031. Fact sheets are updated in place, so capture the 'last updated' date at download.",
+    "credibility_notes_reassessed": "WHO; updated in place; capture date.",
+    "decision": "Include",
+    "local_file": null,
+    "extraction_status": "Pending",
+    "user_note": null,
+    "academic_decision": "REVIEW",
+    "academic_reason": "Global epidemiology citation.",
+    "rag_decision": "INCLUDE",
+    "rag_reason": "High-authority global overview; concise.",
+    "screening_notes": null,
+    "verification_status": "PARTIAL – not re-fetched in this pass; page title/excerpt was returned by live search on 2026-11-23. Accessibility not directly confirmed.",
+    "categories_previous": "Epidemiology & Statistics; Prevention & Risk Reduction; Public Health & Policy",
+    "_original_column_names": {
+      "user_note": "user_note (unnamed in original)"
+    }
+  },
+  "extraction": {
+    "final_url": "https://www.who.int/news-room/fact-sheets/detail/dementia",
+    "extraction_status": "EXTRACTED",
+    "extraction_method": "bs4-main-content+docling-html",
+    "extraction_date": "2026-12-06T21:34:25+00:00",
+    "raw_file_path": "rag_cache/raw_files/ADRD-045.html",
+    "markdown_path": "rag_cache/docling_md/ADRD-045.md",
+    "structured_json_path": "rag_cache/docling_json/ADRD-045.json",
+    "content_hash": "5cfc4a781a111d01d365e483059548fb6ce2f6bc31cf4118754a267942ad96d8",
+    "extracted_characters": 12750,
+    "duplicate_of": null,
+    "quality_review_status": "OK",
+    "quality_flags": [],
+    "extraction_notes": "No quality flags.",
+    "page_count": null,
+    "docling_version": "2.145.0",
+    "pipeline_version": "1.1",
+    "reused_from_previous_run": false,
+    "fingerprint": "e6d9321c98facdfce22b3ea836c34b307af33a9c9ede7befa8580d21a1e17e2c",
+    "quality_details": {
+      "main_container": "[role=main]",
+      "link_text_ratio": 0.055,
+      "cleaned_html_chars": 11495,
+      "layout_tables_unwrapped": 0,
+      "data_tables_kept": 0
+    },
+    "raw_sha256": "d31dc6a979440bd341f6077175c779187fa45a43c6c7ff5bebcbecac8fc62821"
+  },
+  "access_check": {
+    "check_date": "2026-12-06T21:34:25+00:00",
+    "source_kind": "url",
+    "access_status": "OK_HTML",
+    "access_note": "HTML page. 11,495 chars of main text (container: [role=main]). From cache; last live check 2026-11-28T19:08:25+00:00.",
+    "needs_manual_retrieval": false,
+    "ready_for_extraction": true,
+    "http_status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "file_size_bytes": 136944,
+    "detected_type": "html",
+    "pdf_signature_valid": null,
+    "final_url": "https://www.who.int/news-room/fact-sheets/detail/dementia",
+    "redirected": false,
+    "cache_status": "cache_fresh",
+    "raw_file_path": "rag_cache/raw_files/ADRD-045.html",
+    "content_sha256": "d31dc6a979440bd341f6077175c779187fa45a43c6c7ff5bebcbecac8fc62821",
+    "flags": []
+  },
+  "extracted_candidates": {
+    "extracted_title": "Dementia",
+    "extracted_last_updated": null,
+    "extracted_publication_date": null
+  },
+  "chunking_hints": {
+    "inherit_to_chunks": [
+      "source_id",
+      "title",
+      "url",
+      "organization",
+      "document_type",
+      "publication_date",
+      "last_updated",
+      "categories",
+      "audience",
+      "kb_categories",
+      "specific_topics",
+      "conditions_covered",
+      "source_type"
+    ],
+    "chunk_level_fields": [
+      "chunk_index",
+      "section_path",
+      "page_numbers"
+    ],
+    "page_numbers_available": false,
+    "section_headings_available": true,
+    "structured_json_path": "rag_cache/docling_json/ADRD-045.json",
+    "note": "Derive section/page from the Docling JSON at chunking time; leave null when not available. source_management fields are intentionally not inherited by chunks."
+  }
+}

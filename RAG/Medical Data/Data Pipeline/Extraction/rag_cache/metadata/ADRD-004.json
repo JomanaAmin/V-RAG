@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0",
+  "source_id": "ADRD-004",
+  "rag_metadata": {
+    "source_id": "ADRD-004",
+    "title": "Dementia, disability and frailty in later life – mid-life approaches to delay or prevent onset (NG16)",
+    "url": "https://www.nice.org.uk/guidance/ng16/resources/dementia-disability-and-frailty-in-later-life-midlife-approaches-to-delay-or-prevent-onset-pdf-1837274790085",
+    "organization": "NICE (UK)",
+    "document_type": "Guideline",
+    "publication_date": "2015-10-20",
+    "last_updated": "unverified (PDF footer shows © NICE 2023)",
+    "categories": "1. Condition Overview & Progression",
+    "audience": "Clinician; Patient; Policymaker",
+    "kb_categories": "C1 Condition Overview & Progression",
+    "specific_topics": "Mid-life risk reduction: stopping smoking, physical activity, alcohol, diet, healthy weight",
+    "conditions_covered": "Dementia (prevention), disability, frailty",
+    "source_type": "Public-health guideline"
+  },
+  "source_management": {
+    "credibility_notes": "T1. Public-health guideline on mid-life risk reduction. Older evidence base (2015); pair with Lancet Commission 2024 and WHO 2026 guidelines. Check © NICE Notice of Rights.",
+    "credibility_notes_reassessed": "NICE; fetched overview confirms scope; audience is commissioners/public-health practitioners and the public. Evidence base dates from 2015.",
+    "decision": "Include",
+    "local_file": null,
+    "extraction_status": "Pending",
+    "user_note": null,
+    "academic_decision": "INCLUDE",
+    "academic_reason": "Guideline for risk-reduction literature, though dated.",
+    "rag_decision": "REVIEW",
+    "rag_reason": "Prevention is not one of your eight categories (mapped to C1 as risk factors); 2015, commissioner-oriented; WHO 2026 and NIA prevention pages are better for 'can I lower my risk' questions.",
+    "screening_notes": "Last-updated unverified.",
+    "verification_status": "VERIFIED – fetched directly 2026-11-23; URL accessible and title matches. Overview text retrieved.",
+    "categories_previous": "Prevention & Risk Reduction; Public Health & Policy",
+    "_original_column_names": {
+      "user_note": "user_note (unnamed in original)"
+    }
+  },
+  "extraction": {
+    "final_url": "https://www.nice.org.uk/guidance/ng16/resources/dementia-disability-and-frailty-in-later-life-midlife-approaches-to-delay-or-prevent-onset-pdf-1837274790085",
+    "extraction_status": "EXTRACTED",
+    "extraction_method": "docling-pdf",
+    "extraction_date": "2026-11-28T23:31:56+00:00",
+    "raw_file_path": "rag_cache/raw_files/ADRD-004.pdf",
+    "markdown_path": "rag_cache/docling_md/ADRD-004.md",
+    "structured_json_path": "rag_cache/docling_json/ADRD-004.json",
+    "content_hash": "f4bef919775d66898acb8c57473b29f73a9de8d40bf4084027915cee3081aa91",
+    "extracted_characters": 100118,
+    "duplicate_of": null,
+    "quality_review_status": "OK",
+    "quality_flags": [],
+    "extraction_notes": "No quality flags.",
+    "page_count": 54,
+    "docling_version": "2.145.0",
+    "pipeline_version": "1.1",
+    "reused_from_previous_run": true,
+    "fingerprint": "ac0fce206b4ab641524b0afd06139c50050d4b02f747ea4aa92878e25b1820c2",
+    "quality_details": {
+      "expected_pages": 54,
+      "processed_pages": 54,
+      "low_text_pages": []
+    },
+    "raw_sha256": "e4a6b289c0c21f61fc97e9ccc3d7ddabb2c3bd79a1b6656879535133362c736f"
+  },
+  "access_check": {
+    "check_date": "2026-12-06T21:34:10+00:00",
+    "source_kind": "url",
+    "access_status": "OK_PDF",
+    "access_note": "Valid PDF signature (301,124 bytes). From cache; last live check 2026-11-28T19:08:07+00:00.",
+    "needs_manual_retrieval": false,
+    "ready_for_extraction": true,
+    "http_status": 200,
+    "content_type": "application/pdf",
+    "file_size_bytes": 301124,
+    "detected_type": "pdf",
+    "pdf_signature_valid": true,
+    "final_url": "https://www.nice.org.uk/guidance/ng16/resources/dementia-disability-and-frailty-in-later-life-midlife-approaches-to-delay-or-prevent-onset-pdf-1837274790085",
+    "redirected": false,
+    "cache_status": "cache_fresh",
+    "raw_file_path": "rag_cache/raw_files/ADRD-004.pdf",
+    "content_sha256": "e4a6b289c0c21f61fc97e9ccc3d7ddabb2c3bd79a1b6656879535133362c736f",
+    "flags": []
+  },
+  "extracted_candidates": {
+    "extracted_title": "Dementia, disability and frailty in later life - midlife approaches to delay or prevent onset",
+    "extracted_last_updated": null,
+    "extracted_publication_date": null
+  },
+  "chunking_hints": {
+    "inherit_to_chunks": [
+      "source_id",
+      "title",
+      "url",
+      "organization",
+      "document_type",
+      "publication_date",
+      "last_updated",
+      "categories",
+      "audience",
+      "kb_categories",
+      "specific_topics",
+      "conditions_covered",
+      "source_type"
+    ],
+    "chunk_level_fields": [
+      "chunk_index",
+      "section_path",
+      "page_numbers"
+    ],
+    "page_numbers_available": true,
+    "section_headings_available": true,
+    "structured_json_path": "rag_cache/docling_json/ADRD-004.json",
+    "note": "Derive section/page from the Docling JSON at chunking time; leave null when not available. source_management fields are intentionally not inherited by chunks."
+  }
+}

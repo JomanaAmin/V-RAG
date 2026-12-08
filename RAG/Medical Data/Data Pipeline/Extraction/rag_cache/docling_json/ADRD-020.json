@@ -1,0 +1,1568 @@
+{
+  "schema_name": "DoclingDocument",
+  "version": "1.10.0",
+  "name": "ADRD-020",
+  "origin": {
+    "mimetype": "application/pdf",
+    "binary_hash": 5307120124354285413,
+    "filename": "ADRD-020.pdf"
+  },
+  "furniture": {
+    "self_ref": "#/furniture",
+    "children": [],
+    "content_layer": "furniture",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "body": {
+    "self_ref": "#/body",
+    "children": [
+      {
+        "$ref": "#/texts/0"
+      },
+      {
+        "$ref": "#/texts/1"
+      },
+      {
+        "$ref": "#/texts/2"
+      },
+      {
+        "$ref": "#/texts/3"
+      },
+      {
+        "$ref": "#/texts/4"
+      },
+      {
+        "$ref": "#/texts/5"
+      },
+      {
+        "$ref": "#/texts/6"
+      },
+      {
+        "$ref": "#/groups/0"
+      },
+      {
+        "$ref": "#/texts/9"
+      },
+      {
+        "$ref": "#/texts/10"
+      },
+      {
+        "$ref": "#/texts/11"
+      },
+      {
+        "$ref": "#/texts/12"
+      },
+      {
+        "$ref": "#/texts/13"
+      },
+      {
+        "$ref": "#/texts/14"
+      },
+      {
+        "$ref": "#/texts/15"
+      },
+      {
+        "$ref": "#/texts/16"
+      },
+      {
+        "$ref": "#/texts/17"
+      },
+      {
+        "$ref": "#/groups/1"
+      },
+      {
+        "$ref": "#/texts/25"
+      },
+      {
+        "$ref": "#/texts/26"
+      },
+      {
+        "$ref": "#/texts/27"
+      },
+      {
+        "$ref": "#/texts/28"
+      },
+      {
+        "$ref": "#/texts/29"
+      },
+      {
+        "$ref": "#/texts/30"
+      },
+      {
+        "$ref": "#/texts/31"
+      },
+      {
+        "$ref": "#/texts/32"
+      },
+      {
+        "$ref": "#/texts/33"
+      },
+      {
+        "$ref": "#/texts/34"
+      },
+      {
+        "$ref": "#/texts/35"
+      },
+      {
+        "$ref": "#/texts/36"
+      },
+      {
+        "$ref": "#/texts/37"
+      },
+      {
+        "$ref": "#/texts/38"
+      },
+      {
+        "$ref": "#/texts/39"
+      },
+      {
+        "$ref": "#/texts/40"
+      },
+      {
+        "$ref": "#/texts/41"
+      },
+      {
+        "$ref": "#/texts/42"
+      },
+      {
+        "$ref": "#/texts/43"
+      },
+      {
+        "$ref": "#/texts/44"
+      },
+      {
+        "$ref": "#/texts/45"
+      },
+      {
+        "$ref": "#/texts/46"
+      },
+      {
+        "$ref": "#/texts/47"
+      }
+    ],
+    "content_layer": "body",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/7"
+        },
+        {
+          "$ref": "#/texts/8"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/18"
+        },
+        {
+          "$ref": "#/texts/19"
+        },
+        {
+          "$ref": "#/texts/20"
+        },
+        {
+          "$ref": "#/texts/21"
+        },
+        {
+          "$ref": "#/texts/22"
+        },
+        {
+          "$ref": "#/texts/23"
+        },
+        {
+          "$ref": "#/texts/24"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    }
+  ],
+  "texts": [
+    {
+      "self_ref": "#/texts/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 72.0,
+            "t": 711.8021541425,
+            "r": 347.00097924000005,
+            "b": 695.9012137079653,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            31
+          ]
+        }
+      ],
+      "orig": "Mild Cognitive Impairment (MCI)",
+      "text": "Mild Cognitive Impairment (MCI)",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 72.0,
+            "t": 673.463531345,
+            "r": 524.2441441799998,
+            "b": 631.1255998886436,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            242
+          ]
+        }
+      ],
+      "orig": "Mild cognitive impairment (MCI) is an early stage of memory loss or other cognitive ability loss (such as language or visual/spatial perception) in individuals who maintain the ability to independently perform most activities of daily living.",
+      "text": "Mild cognitive impairment (MCI) is an early stage of memory loss or other cognitive ability loss (such as language or visual/spatial perception) in individuals who maintain the ability to independently perform most activities of daily living."
+    },
+    {
+      "self_ref": "#/texts/2",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 72.0,
+            "t": 609.988924345,
+            "r": 537.5800817399999,
+            "b": 551.7823286386435,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            293
+          ]
+        }
+      ],
+      "orig": "MCI describes cognitive changes that are serious enough to be noticed by the person affected and by family members and friends but do not impact the individual's ability to carry out everyday activities. Studies estimate that approximately 12-18% of people age 60 or older are living with MCI.",
+      "text": "MCI describes cognitive changes that are serious enough to be noticed by the person affected and by family members and friends but do not impact the individual's ability to carry out everyday activities. Studies estimate that approximately 12-18% of people age 60 or older are living with MCI."
+    },
+    {
+      "self_ref": "#/texts/3",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 72.0,
+            "t": 530.645634345,
+            "r": 539.5429686599999,
+            "b": 472.43905063864355,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            280
+          ]
+        }
+      ],
+      "orig": "MCI can develop for multiple reasons, and individuals living with MCI may or may not go on to develop dementia. For neurodegenerative diseases, MCI can be an early stage of the disease continuum, including for Alzheimer's disease, if the hallmark changes in the brain are present.",
+      "text": "MCI can develop for multiple reasons, and individuals living with MCI may or may not go on to develop dementia. For neurodegenerative diseases, MCI can be an early stage of the disease continuum, including for Alzheimer's disease, if the hallmark changes in the brain are present."
+    },
+    {
+      "self_ref": "#/texts/4",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 72.0,
+            "t": 451.302364345,
+            "r": 536.9765642399999,
+            "b": 345.4898231386436,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            529
+          ]
+        }
+      ],
+      "orig": "Data from at least one community-based study suggests that, among those with MCI, approximately 15% develop Alzheimer's or another dementia after two years. In some individuals, however, MCI reverts to normal cognition or remains stable. In other cases, a medication or non-dementia disease may cause cognitive impairment in the absence of MCI, and symptoms may be reversed if the medication is ceased. It is important that people experiencing cognitive changes seek help as soon as possible for diagnosis and possible treatment.",
+      "text": "Data from at least one community-based study suggests that, among those with MCI, approximately 15% develop Alzheimer's or another dementia after two years. In some individuals, however, MCI reverts to normal cognition or remains stable. In other cases, a medication or non-dementia disease may cause cognitive impairment in the absence of MCI, and symptoms may be reversed if the medication is ceased. It is important that people experiencing cognitive changes seek help as soon as possible for diagnosis and possible treatment."
+    },
+    {
+      "self_ref": "#/texts/5",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 72.0,
+            "t": 324.3531543449999,
+            "r": 133.34765615999999,
+            "b": 313.75252738864356,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            8
+          ]
+        }
+      ],
+      "orig": "Symptoms",
+      "text": "Symptoms",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/6",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 72.0,
+            "t": 308.48449434500003,
+            "r": 489.9726579449999,
+            "b": 297.8838673886436,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            81
+          ]
+        }
+      ],
+      "orig": "Experts classify mild cognitive impairment based on the thinking skills affected:",
+      "text": "Experts classify mild cognitive impairment based on the thinking skills affected:"
+    },
+    {
+      "self_ref": "#/texts/7",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 90.0,
+            "t": 276.747194345,
+            "r": 529.3300761599999,
+            "b": 234.40926288864364,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            209
+          ]
+        }
+      ],
+      "orig": "\u25cf Amnestic MCI: MCI that primarily affects memory. A person may start to forget important information that he or she would previously have recalled easily, such as appointments, conversations or recent events.",
+      "text": "Amnestic MCI: MCI that primarily affects memory. A person may start to forget important information that he or she would previously have recalled easily, such as appointments, conversations or recent events.",
+      "enumerated": false,
+      "marker": "\u25cf"
+    },
+    {
+      "self_ref": "#/texts/8",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 90.0,
+            "t": 229.14123434499993,
+            "r": 534.2695309799998,
+            "b": 186.80330288864354,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            210
+          ]
+        }
+      ],
+      "orig": "\u25cf Nonamnestic MCI: MCI that affects thinking skills other than memory, including the ability to make sound decisions, judge the time or sequence of steps needed to complete a complex task, or visual perception.",
+      "text": "Nonamnestic MCI: MCI that affects thinking skills other than memory, including the ability to make sound decisions, judge the time or sequence of steps needed to complete a complex task, or visual perception.",
+      "enumerated": false,
+      "marker": "\u25cf"
+    },
+    {
+      "self_ref": "#/texts/9",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 72.0,
+            "t": 165.66662434499995,
+            "r": 129.34570284,
+            "b": 155.0659973886436,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            9
+          ]
+        }
+      ],
+      "orig": "Diagnosis",
+      "text": "Diagnosis",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/10",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 72.0,
+            "t": 149.79797434499994,
+            "r": 535.20117372,
+            "b": 107.46004288864356,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            247
+          ]
+        },
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 72.0,
+            "t": 713.135192345,
+            "r": 518.2499980199999,
+            "b": 670.7972608886436,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            248,
+            437
+          ]
+        }
+      ],
+      "orig": "Mild cognitive impairment is a clinical diagnosis representing a doctor's best professional judgment about the reason for a person's symptoms. Individuals living with MCI who have an abnormal brain positron emission tomography (PET) scan or spinal fluid test for amyloid beta protein, which is the protein in amyloid plaques (one of the two hallmarks of Alzheimer's), are considered to have a diagnosis of MCI due to Alzheimer's disease.",
+      "text": "Mild cognitive impairment is a clinical diagnosis representing a doctor's best professional judgment about the reason for a person's symptoms. Individuals living with MCI who have an abnormal brain positron emission tomography (PET) scan or spinal fluid test for amyloid beta protein, which is the protein in amyloid plaques (one of the two hallmarks of Alzheimer's), are considered to have a diagnosis of MCI due to Alzheimer's disease."
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 75.0,
+            "t": 50.09619140625,
+            "r": 199.593,
+            "b": 39.8955078125,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            24
+          ]
+        }
+      ],
+      "orig": "800.272.3900 | alz.org \u00ae",
+      "text": "800.272.3900 | alz.org \u00ae"
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 74.97505117187501,
+            "t": 33.8681640625,
+            "r": 474.49686328124994,
+            "b": 21.740234375,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            307
+          ]
+        }
+      ],
+      "orig": "\u00a92025 Alzheimer's Association\u00ae. All rights reserved. This is an official publication of the Alzheimer's Association but may be distributed by unaffiliated organizations and individuals. Such distribution does not constitute an endorsement of these parties or their activities by the Alzheimer's Association.",
+      "text": "\u00a92025 Alzheimer's Association\u00ae. All rights reserved. This is an official publication of the Alzheimer's Association but may be distributed by unaffiliated organizations and individuals. Such distribution does not constitute an endorsement of these parties or their activities by the Alzheimer's Association."
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 538.3301,
+            "t": 25.375973437499965,
+            "r": 544.9901,
+            "b": 18.095699999999965,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            1
+          ]
+        }
+      ],
+      "orig": "1",
+      "text": "1"
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 72.0,
+            "t": 650.7782613217461,
+            "r": 525.18749994,
+            "b": 591.4539988886436,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            281
+          ]
+        }
+      ],
+      "orig": "The Alzheimer's Association \u00ae partnered with the National Institute on Aging (NIA) to convene expert workgroups to update the diagnostic guidelines for MCI due to Alzheimer's disease in 2024, suggesting that, in some cases, MCI is an early stage of Alzheimer's or another dementia.",
+      "text": "The Alzheimer's Association \u00ae partnered with the National Institute on Aging (NIA) to convene expert workgroups to update the diagnostic guidelines for MCI due to Alzheimer's disease in 2024, suggesting that, in some cases, MCI is an early stage of Alzheimer's or another dementia."
+    },
+    {
+      "self_ref": "#/texts/15",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 72.0,
+            "t": 570.317323595,
+            "r": 536.24414058,
+            "b": 512.1107841386436,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            294
+          ]
+        }
+      ],
+      "orig": "The guidelines recommend finding a biomarker (a measurable biological factor, such as levels of a protein, that indicates the presence or absence of a disease) for people with MCI to learn whether they have brain changes that put them at high risk of developing Alzheimer's and other dementias.",
+      "text": "The guidelines recommend finding a biomarker (a measurable biological factor, such as levels of a protein, that indicates the presence or absence of a disease) for people with MCI to learn whether they have brain changes that put them at high risk of developing Alzheimer's and other dementias."
+    },
+    {
+      "self_ref": "#/texts/16",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 72.0,
+            "t": 490.974126095,
+            "r": 536.9648473199999,
+            "b": 448.6361991386435,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            223
+          ]
+        }
+      ],
+      "orig": "If it can be shown that changes in the brain, cerebrospinal fluid and/or blood are caused by physiologic processes associated with Alzheimer's, the revised guidelines recommend a diagnosis of MCI due to Alzheimer's disease.",
+      "text": "If it can be shown that changes in the brain, cerebrospinal fluid and/or blood are caused by physiologic processes associated with Alzheimer's, the revised guidelines recommend a diagnosis of MCI due to Alzheimer's disease."
+    },
+    {
+      "self_ref": "#/texts/17",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 72.0,
+            "t": 427.49951859500004,
+            "r": 408.81445290000005,
+            "b": 416.8988916386436,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            62
+          ]
+        }
+      ],
+      "orig": "A medical workup for MCI includes the following core elements:",
+      "text": "A medical workup for MCI includes the following core elements:"
+    },
+    {
+      "self_ref": "#/texts/18",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 90.0,
+            "t": 395.762204345,
+            "r": 520.87499796,
+            "b": 353.4242728886436,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            185
+          ]
+        }
+      ],
+      "orig": "\u25cf Thorough medical history, where the physician documents current symptoms, previous illnesses and medical conditions, and any family history of significant memory problems or dementia.",
+      "text": "Thorough medical history, where the physician documents current symptoms, previous illnesses and medical conditions, and any family history of significant memory problems or dementia.",
+      "enumerated": false,
+      "marker": "\u25cf"
+    },
+    {
+      "self_ref": "#/texts/19",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 90.0,
+            "t": 348.156254345,
+            "r": 523.57617366,
+            "b": 321.68697513864356,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            128
+          ]
+        }
+      ],
+      "orig": "\u25cf Assessment of independent function and daily activities, which focuses on any changes from a person's usual level of function.",
+      "text": "Assessment of independent function and daily activities, which focuses on any changes from a person's usual level of function.",
+      "enumerated": false,
+      "marker": "\u25cf"
+    },
+    {
+      "self_ref": "#/texts/20",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 90.0,
+            "t": 316.418944345,
+            "r": 533.5429686599999,
+            "b": 289.9496651386436,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            114
+          ]
+        }
+      ],
+      "orig": "\u25cf Input from a family member or trusted friend to provide additional perspective on how function may have changed.",
+      "text": "Input from a family member or trusted friend to provide additional perspective on how function may have changed.",
+      "enumerated": false,
+      "marker": "\u25cf"
+    },
+    {
+      "self_ref": "#/texts/21",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 90.0,
+            "t": 284.681644345,
+            "r": 511.97460936,
+            "b": 242.3437128886436,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            168
+          ]
+        }
+      ],
+      "orig": "\u25cf Assessment of mental status using brief tests designed to evaluate memory, planning, judgment, ability to understand visual information and other key thinking skills.",
+      "text": "Assessment of mental status using brief tests designed to evaluate memory, planning, judgment, ability to understand visual information and other key thinking skills.",
+      "enumerated": false,
+      "marker": "\u25cf"
+    },
+    {
+      "self_ref": "#/texts/22",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 90.0,
+            "t": 237.075684345,
+            "r": 530.6894548199999,
+            "b": 210.6064051386436,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            127
+          ]
+        }
+      ],
+      "orig": "\u25cf In-office neurological examination to assess the function of nerves and reflexes, movement, coordination, balance and senses.",
+      "text": "In-office neurological examination to assess the function of nerves and reflexes, movement, coordination, balance and senses.",
+      "enumerated": false,
+      "marker": "\u25cf"
+    },
+    {
+      "self_ref": "#/texts/23",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 90.0,
+            "t": 205.33837434499992,
+            "r": 528.2050762199999,
+            "b": 163.00044288864353,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            175
+          ]
+        }
+      ],
+      "orig": "\u25cf Evaluation of mood to detect depression; symptoms may include problems with memory or feeling \"foggy.\" Depression is widespread and may be especially common in older adults.",
+      "text": "Evaluation of mood to detect depression; symptoms may include problems with memory or feeling \"foggy.\" Depression is widespread and may be especially common in older adults.",
+      "enumerated": false,
+      "marker": "\u25cf"
+    },
+    {
+      "self_ref": "#/texts/24",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 90.0,
+            "t": 157.73242434500003,
+            "r": 499.8457047599999,
+            "b": 147.1317973886437,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            78
+          ]
+        }
+      ],
+      "orig": "\u25cf Laboratory tests including blood tests and imaging of the brain's structure.",
+      "text": "Laboratory tests including blood tests and imaging of the brain's structure.",
+      "enumerated": false,
+      "marker": "\u25cf"
+    },
+    {
+      "self_ref": "#/texts/25",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 75.0,
+            "t": 50.09619140625,
+            "r": 199.593,
+            "b": 39.8955078125,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            24
+          ]
+        }
+      ],
+      "orig": "800.272.3900 | alz.org \u00ae",
+      "text": "800.272.3900 | alz.org \u00ae"
+    },
+    {
+      "self_ref": "#/texts/26",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 74.97505117187501,
+            "t": 33.8681640625,
+            "r": 474.49686328124994,
+            "b": 21.740234375,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            307
+          ]
+        }
+      ],
+      "orig": "\u00a92025 Alzheimer's Association\u00ae. All rights reserved. This is an official publication of the Alzheimer's Association but may be distributed by unaffiliated organizations and individuals. Such distribution does not constitute an endorsement of these parties or their activities by the Alzheimer's Association.",
+      "text": "\u00a92025 Alzheimer's Association\u00ae. All rights reserved. This is an official publication of the Alzheimer's Association but may be distributed by unaffiliated organizations and individuals. Such distribution does not constitute an endorsement of these parties or their activities by the Alzheimer's Association."
+    },
+    {
+      "self_ref": "#/texts/27",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 538.3301,
+            "t": 25.375973437499965,
+            "r": 544.9901,
+            "b": 18.095699999999965,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            1
+          ]
+        }
+      ],
+      "orig": "2",
+      "text": "2"
+    },
+    {
+      "self_ref": "#/texts/28",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 72.0,
+            "t": 713.135254345,
+            "r": 526.21874994,
+            "b": 670.7973228886436,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            202
+          ]
+        }
+      ],
+      "orig": "If the workup doesn't create a clear clinical picture, the doctor may recommend neuropsychological testing, which involves a series of written or computerized tests to evaluate specific thinking skills.",
+      "text": "If the workup doesn't create a clear clinical picture, the doctor may recommend neuropsychological testing, which involves a series of written or computerized tests to evaluate specific thinking skills."
+    },
+    {
+      "self_ref": "#/texts/29",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 72.0,
+            "t": 649.6606443449999,
+            "r": 352.76366970000004,
+            "b": 639.0600173886436,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            52
+          ]
+        }
+      ],
+      "orig": "See alz.org/diagnosticcriteria for more information.",
+      "text": "See alz.org/diagnosticcriteria for more information."
+    },
+    {
+      "self_ref": "#/texts/30",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 72.0,
+            "t": 617.9233443449999,
+            "r": 170.71875027,
+            "b": 607.3227173886436,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "Causes and risks",
+      "text": "Causes and risks",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/31",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 72.0,
+            "t": 602.0546843449999,
+            "r": 536.23242366,
+            "b": 559.7167528886436,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            233
+          ]
+        }
+      ],
+      "orig": "The causes of MCI are not yet completely understood. Experts believe that many cases - but not all - result from brain changes occurring in the very early stages of Alzheimer's or other neurodegenerative diseases that cause dementia.",
+      "text": "The causes of MCI are not yet completely understood. Experts believe that many cases - but not all - result from brain changes occurring in the very early stages of Alzheimer's or other neurodegenerative diseases that cause dementia."
+    },
+    {
+      "self_ref": "#/texts/32",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 72.0,
+            "t": 538.580074345,
+            "r": 531.63281244,
+            "b": 480.37349063864355,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            250
+          ]
+        }
+      ],
+      "orig": "The risk factors most strongly linked to MCI when the underlying cause is neurodegenerative disease and not another cause are advancing age, family history of Alzheimer's or another dementia, and conditions that raise risk for cardiovascular disease.",
+      "text": "The risk factors most strongly linked to MCI when the underlying cause is neurodegenerative disease and not another cause are advancing age, family history of Alzheimer's or another dementia, and conditions that raise risk for cardiovascular disease."
+    },
+    {
+      "self_ref": "#/texts/33",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 72.0,
+            "t": 459.23681434499997,
+            "r": 214.03125012,
+            "b": 448.6361873886436,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            22
+          ]
+        }
+      ],
+      "orig": "Treatment and outcomes",
+      "text": "Treatment and outcomes",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/34",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 72.0,
+            "t": 444.4858370717461,
+            "r": 537.8437479599999,
+            "b": 416.8988828886436,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            172
+          ]
+        }
+      ],
+      "orig": "Donanemab (Kisunla \u2122 ) and lecanemab (Leqembi \u00ae ) have received traditional approval by the U.S. Food and Drug Administration for the treatment of early Alzheimer's disease",
+      "text": "Donanemab (Kisunla \u2122 ) and lecanemab (Leqembi \u00ae ) have received traditional approval by the U.S. Food and Drug Administration for the treatment of early Alzheimer's disease"
+    },
+    {
+      "self_ref": "#/texts/35",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 72.0,
+            "t": 395.762204345,
+            "r": 507.0820310999999,
+            "b": 337.5556206386436,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            299
+          ]
+        }
+      ],
+      "orig": "These therapies address the underlying biology of Alzheimer's and slow disease progression. They demonstrate that removing beta-amyloid plaques, one of the hallmarks of Alzheimer's, from the brain slows clinical decline with benefits to both cognition and function in people living with the disease.",
+      "text": "These therapies address the underlying biology of Alzheimer's and slow disease progression. They demonstrate that removing beta-amyloid plaques, one of the hallmarks of Alzheimer's, from the brain slows clinical decline with benefits to both cognition and function in people living with the disease."
+    },
+    {
+      "self_ref": "#/texts/36",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 72.0,
+            "t": 316.418944345,
+            "r": 518.90625366,
+            "b": 289.9496651386436,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            159
+          ]
+        }
+      ],
+      "orig": "The treatment landscape is rapidly changing. For the most up-to-date information on FDA-approved treatments for Alzheimer's disease, visit alz.org/medications.",
+      "text": "The treatment landscape is rapidly changing. For the most up-to-date information on FDA-approved treatments for Alzheimer's disease, visit alz.org/medications."
+    },
+    {
+      "self_ref": "#/texts/37",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 72.0,
+            "t": 268.812984345,
+            "r": 531.5742184199997,
+            "b": 210.60640063864366,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            317
+          ]
+        }
+      ],
+      "orig": "When considering any treatment, it is important to have a conversation with a health care professional to determine whether it is appropriate. A clinician who is experienced in using these types of medications should monitor people who are taking them and ensure that the recommended guidelines are strictly observed.",
+      "text": "When considering any treatment, it is important to have a conversation with a health care professional to determine whether it is appropriate. A clinician who is experienced in using these types of medications should monitor people who are taking them and ensure that the recommended guidelines are strictly observed."
+    },
+    {
+      "self_ref": "#/texts/38",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 75.0,
+            "t": 50.09619140625,
+            "r": 199.593,
+            "b": 39.8955078125,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            24
+          ]
+        }
+      ],
+      "orig": "800.272.3900 | alz.org \u00ae",
+      "text": "800.272.3900 | alz.org \u00ae"
+    },
+    {
+      "self_ref": "#/texts/39",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 74.97505117187501,
+            "t": 33.8681640625,
+            "r": 474.49686328124994,
+            "b": 21.740234375,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            307
+          ]
+        }
+      ],
+      "orig": "\u00a92025 Alzheimer's Association\u00ae. All rights reserved. This is an official publication of the Alzheimer's Association but may be distributed by unaffiliated organizations and individuals. Such distribution does not constitute an endorsement of these parties or their activities by the Alzheimer's Association.",
+      "text": "\u00a92025 Alzheimer's Association\u00ae. All rights reserved. This is an official publication of the Alzheimer's Association but may be distributed by unaffiliated organizations and individuals. Such distribution does not constitute an endorsement of these parties or their activities by the Alzheimer's Association."
+    },
+    {
+      "self_ref": "#/texts/40",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 538.3301,
+            "t": 25.375973437499965,
+            "r": 544.9901,
+            "b": 17.973629687499965,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            1
+          ]
+        }
+      ],
+      "orig": "3",
+      "text": "3"
+    },
+    {
+      "self_ref": "#/texts/41",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 72.0,
+            "t": 713.135254345,
+            "r": 533.58984558,
+            "b": 670.7973228886436,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            228
+          ]
+        }
+      ],
+      "orig": "More research is needed on the biological changes associated with normal aging, MCI, and Alzheimer's and other dementias to better understand the causes of and risk factors for MCI and the prognosis for those with the condition.",
+      "text": "More research is needed on the biological changes associated with normal aging, MCI, and Alzheimer's and other dementias to better understand the causes of and risk factors for MCI and the prognosis for those with the condition."
+    },
+    {
+      "self_ref": "#/texts/42",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 72.0,
+            "t": 649.6606443449999,
+            "r": 536.9414098199999,
+            "b": 623.1913651386435,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            125
+          ]
+        }
+      ],
+      "orig": "Individuals who have been diagnosed with MCI should be reevaluated every six months to determine if symptoms have progressed.",
+      "text": "Individuals who have been diagnosed with MCI should be reevaluated every six months to determine if symptoms have progressed."
+    },
+    {
+      "self_ref": "#/texts/43",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 72.0,
+            "t": 602.0546843449999,
+            "r": 237.83789046,
+            "b": 591.4540573886436,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            32
+          ]
+        }
+      ],
+      "orig": "Visit alz.org/mci to learn more.",
+      "text": "Visit alz.org/mci to learn more."
+    },
+    {
+      "self_ref": "#/texts/44",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 75.0,
+            "t": 135.33203125,
+            "r": 227.30400000000003,
+            "b": 124.41015625,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            28
+          ]
+        }
+      ],
+      "orig": "TS-0046 | Updated March 2025",
+      "text": "TS-0046 | Updated March 2025"
+    },
+    {
+      "self_ref": "#/texts/45",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 75.0,
+            "t": 50.09619140625,
+            "r": 199.593,
+            "b": 39.8955078125,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            24
+          ]
+        }
+      ],
+      "orig": "800.272.3900 | alz.org \u00ae",
+      "text": "800.272.3900 | alz.org \u00ae"
+    },
+    {
+      "self_ref": "#/texts/46",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 74.97505117187501,
+            "t": 33.8681640625,
+            "r": 474.49686328124994,
+            "b": 21.740234375,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            307
+          ]
+        }
+      ],
+      "orig": "\u00a92025 Alzheimer's Association\u00ae. All rights reserved. This is an official publication of the Alzheimer's Association but may be distributed by unaffiliated organizations and individuals. Such distribution does not constitute an endorsement of these parties or their activities by the Alzheimer's Association.",
+      "text": "\u00a92025 Alzheimer's Association\u00ae. All rights reserved. This is an official publication of the Alzheimer's Association but may be distributed by unaffiliated organizations and individuals. Such distribution does not constitute an endorsement of these parties or their activities by the Alzheimer's Association."
+    },
+    {
+      "self_ref": "#/texts/47",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 538.3301,
+            "t": 25.375973437499965,
+            "r": 544.9901,
+            "b": 18.095699999999965,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            1
+          ]
+        }
+      ],
+      "orig": "4",
+      "text": "4"
+    }
+  ],
+  "pictures": [],
+  "tables": [],
+  "key_value_items": [],
+  "form_items": [],
+  "pages": {
+    "1": {
+      "size": {
+        "width": 595.0,
+        "height": 842.0
+      },
+      "page_no": 1
+    },
+    "2": {
+      "size": {
+        "width": 595.0,
+        "height": 842.0
+      },
+      "page_no": 2
+    },
+    "3": {
+      "size": {
+        "width": 595.0,
+        "height": 842.0
+      },
+      "page_no": 3
+    },
+    "4": {
+      "size": {
+        "width": 595.0,
+        "height": 842.0
+      },
+      "page_no": 4
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "url": "https://www.nia.nih.gov/sites/default/files/understanding-types-dementia_0.pdf",
+  "final_url": "https://www.nia.nih.gov/sites/default/files/understanding-types-dementia_0.pdf",
+  "http_status": 200,
+  "content_type": "application/pdf",
+  "etag": "W/\"1fef81-5d6032d4fbe40\"",
+  "last_modified": "Thu, 20 Jan 2022 13:06:57 GMT",
+  "size": 2092929,
+  "sha256": "2ea1ab167d22421fd63f0c4154b7da3b71e4f2fdb019f0df4c7ab016ff58cdf4",
+  "raw_file_path": "rag_cache/raw_files/ADRD-084.pdf",
+  "kind": "pdf",
+  "fetched_at": "2026-11-28T19:08:52+00:00",
+  "checked_at": "2026-11-28T19:08:52+00:00"
+}

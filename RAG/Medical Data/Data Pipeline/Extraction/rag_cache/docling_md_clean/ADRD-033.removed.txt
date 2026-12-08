@@ -1,0 +1,18 @@
+[language_switch] English | [繁體中文](/health/alzheimers-and-dementia/alzheimers-
+[image_caption] Share this infographic and help spread the word about understanding different types of dementia.
+[image_placeholder] <!-- image -->
+[redirect_sentence] inside: - Participating in Alzheimer's disease clinical trials Every
+[image_caption] Graphic image of brain tissue slices, left side is normal brain tissue, the right side is shrunken brain tissue indicating Alzheimer's Disease
+[image_placeholder] <!-- image -->
+[redirect_sentence] For more about Alzheimer's genetics research, see NIA's *Alzheimer's Disease Gen
+[promo_or_banner] - Clinical trials on Alzheimer's disease treatments Volunteers are needed for cl
+[redirect_sentence] For more information, see *Alzheimer's Caregiving* .
+[section_dropped(7 blocks)] ### For more information about Alzheimer's disease
+[  in_section] **NIA Alzheimer's and related Dementias Education and Referral (ADEAR) Center** 
+[  in_section] **Alzheimers.gov** [www.alzheimers.gov](http://www.alzheimers.gov/) Explore the 
+[  in_section] **Eldercare Locator** 800-677-1116 [eldercarelocator@USAging.org](mailto:elderca
+[  in_section] **MedlinePlus** National Library of Medicine [www.medlineplus.gov](http://www.me
+[  in_section] **Alzheimer's Association** 800-272-3900   866-403-3073 (TTY) [info@alz.org](mai
+[  in_section] **Alzheimer's Foundation of America** 866-232-8484 [info@alzfdn.org](mailto:info
+[footer] This content is provided by the NIH National Institute on Aging (NIA). NIA scien
+[footer] Content reviewed: April 5, 2023

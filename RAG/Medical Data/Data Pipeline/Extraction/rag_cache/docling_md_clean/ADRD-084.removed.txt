@@ -1,0 +1,14 @@
+[image_placeholder] <!-- image -->
+[image_caption] Abnormal deposits of proteins form amyloid plaques and tau tangles throughout the brain.
+[image_placeholder] <!-- image -->
+[image_caption] Abnormal amounts or forms of tau and TDP-43 proteins accumulate inside neurons in the frontal and temporal lobes.
+[image_placeholder] <!-- image -->
+[image_caption] Abnormal deposits of the alpha-synuclein protein, called "Lewy bodies," affect the brain's chemical messengers.
+[image_placeholder] <!-- image -->
+[image_caption] Conditions, such as blood clots, disrupt blood flow in the brain.
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[empty_heading] ## TYPES OF DEMENTIA
+[empty_heading] ## Alzheimer's Disease
+[empty_heading] ## Vascular Dementia
+[empty_heading] ## Symptoms

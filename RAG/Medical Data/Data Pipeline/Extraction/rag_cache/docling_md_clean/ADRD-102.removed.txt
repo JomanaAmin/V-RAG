@@ -1,0 +1,15 @@
+[language_switch] [Español](/health/medicamentos-enfermedad-alzheimer)
+[image_caption] Older woman with doctor in consultation.
+[image_placeholder] <!-- image -->
+[redirect_sentence] inside: - Alzheimer's disease medications The following list provide
+[redirect_sentence] inside: Experts agree that medicines to treat these behavior problem
+[redirect_sentence] inside: **Sleep aids** are used to help people get to sleep and stay
+[section_dropped(7 blocks)] ### You may also be interested in
+[  in_section] - Ordering or downloading a free checklist of [next steps after an Alzheimer's d
+[  in_section] ### For more information about treating Alzheimer's disease
+[  in_section] **NIA Alzheimer's and related Dementias Education and Referral (ADEAR) Center** 
+[  in_section] **Alzheimers.gov** [www.alzheimers.gov](http://www.alzheimers.gov/) Explore the 
+[  in_section] **Eldercare Locator** 800-677-1116 [eldercarelocator@USAging.org](mailto:elderca
+[  in_section] **MedlinePlus** National Library of Medicine [www.medlineplus.gov](http://www.me
+[footer] This content is provided by the NIH National Institute on Aging (NIA). NIA scien
+[footer] Content reviewed: September 12, 2023

@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "source_id": "ADRD-087",
+  "rag_metadata": {
+    "source_id": "ADRD-087",
+    "title": "Vascular Dementia: Causes, Symptoms, and Treatments",
+    "url": "https://www.nia.nih.gov/health/vascular-dementia/vascular-dementia-causes-symptoms-and-treatments",
+    "organization": "NIA (NIH)",
+    "document_type": "Patient education web page",
+    "publication_date": "unverified",
+    "last_updated": "2021-11-01",
+    "categories": "1. Condition Overview & Progression; 2. Diagnosis & Care Planning; 3. Medications",
+    "audience": "Patient; Caregiver",
+    "kb_categories": "C1 Condition Overview & Progression; C2 Diagnosis & Care Planning; C3 Medications",
+    "specific_topics": "Vascular dementia causes, symptoms, treatments (title-based)",
+    "conditions_covered": "Vascular dementia",
+    "source_type": "Official educational resource (web page)"
+  },
+  "source_management": {
+    "credibility_notes": "T3. NIA (federal agency) patient education page; content last reviewed 2021-11-01.",
+    "credibility_notes_reassessed": "NIA/NIH (US federal research agency). Plain-language consumer page; no methods or reference list reviewed. Limitations: US-centric; pages are revised in place, so capture 'last reviewed' date at download. Topics inferred from title/URL until full text is read.",
+    "decision": "Include",
+    "local_file": null,
+    "extraction_status": "Pending",
+    "user_note": null,
+    "academic_decision": "EXCLUDE",
+    "academic_reason": "Educational resource, not research; RAG use only.",
+    "rag_decision": "INCLUDE",
+    "rag_reason": "Official, actionable plain-language guidance for patients/caregivers.",
+    "screening_notes": "Publication date: not shown by NIA (pages carry a 'content reviewed' date only). Decision copied from rag_decision (original 'decision' was blank).",
+    "verification_status": "NOT VERIFIED – URL supplied by user; not accessed in this session. | 2026-11-24: metadata read from page – Content reviewed: Nov 1, 2021.",
+    "categories_previous": "Condition Overview & Progression",
+    "_original_column_names": {
+      "user_note": "user_note (unnamed in original)"
+    }
+  },
+  "extraction": {
+    "final_url": "https://www.nia.nih.gov/health/vascular-dementia/vascular-dementia-causes-symptoms-and-treatments",
+    "extraction_status": "EXTRACTED",
+    "extraction_method": "bs4-main-content+docling-html",
+    "extraction_date": "2026-12-06T21:34:32+00:00",
+    "raw_file_path": "rag_cache/raw_files/ADRD-087.html",
+    "markdown_path": "rag_cache/docling_md/ADRD-087.md",
+    "structured_json_path": "rag_cache/docling_json/ADRD-087.json",
+    "content_hash": "13a046bbc0a93123d5f1742c88d005004ef5bf3d6be231dd06d6c5376dc1e2fc",
+    "extracted_characters": 10177,
+    "duplicate_of": null,
+    "quality_review_status": "OK",
+    "quality_flags": [],
+    "extraction_notes": "No quality flags.",
+    "page_count": null,
+    "docling_version": "2.145.0",
+    "pipeline_version": "1.1",
+    "reused_from_previous_run": false,
+    "fingerprint": "67e69562a37e087e234cb86c578c4bb16c16638e904e71b049c1ddd8c7aa7a9f",
+    "quality_details": {
+      "main_container": "main",
+      "link_text_ratio": 0.08,
+      "cleaned_html_chars": 8192,
+      "layout_tables_unwrapped": 0,
+      "data_tables_kept": 0
+    },
+    "raw_sha256": "fa7988901171d2223a146af4c162c3a084fc3519a9e978c4b571ac318fe0add4"
+  },
+  "access_check": {
+    "check_date": "2026-12-06T21:34:32+00:00",
+    "source_kind": "url",
+    "access_status": "OK_HTML",
+    "access_note": "HTML page. 8,192 chars of main text (container: main). From cache; last live check 2026-11-28T19:08:56+00:00.",
+    "needs_manual_retrieval": false,
+    "ready_for_extraction": true,
+    "http_status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "file_size_bytes": 69047,
+    "detected_type": "html",
+    "pdf_signature_valid": null,
+    "final_url": "https://www.nia.nih.gov/health/vascular-dementia/vascular-dementia-causes-symptoms-and-treatments",
+    "redirected": false,
+    "cache_status": "cache_fresh",
+    "raw_file_path": "rag_cache/raw_files/ADRD-087.html",
+    "content_sha256": "fa7988901171d2223a146af4c162c3a084fc3519a9e978c4b571ac318fe0add4",
+    "flags": []
+  },
+  "extracted_candidates": {
+    "extracted_title": "Vascular Dementia: Causes, Symptoms, and Treatments",
+    "extracted_last_updated": null,
+    "extracted_publication_date": null
+  },
+  "chunking_hints": {
+    "inherit_to_chunks": [
+      "source_id",
+      "title",
+      "url",
+      "organization",
+      "document_type",
+      "publication_date",
+      "last_updated",
+      "categories",
+      "audience",
+      "kb_categories",
+      "specific_topics",
+      "conditions_covered",
+      "source_type"
+    ],
+    "chunk_level_fields": [
+      "chunk_index",
+      "section_path",
+      "page_numbers"
+    ],
+    "page_numbers_available": false,
+    "section_headings_available": true,
+    "structured_json_path": "rag_cache/docling_json/ADRD-087.json",
+    "note": "Derive section/page from the Docling JSON at chunking time; leave null when not available. source_management fields are intentionally not inherited by chunks."
+  }
+}

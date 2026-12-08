@@ -1,0 +1,15 @@
+[language_switch] [Español](/espanol/cuidar-familiar-enfermedad-alzheimer/encontrar-lugar-adecuado-persona-alzheimer)
+[image_caption] Older adults sit around a table gardening in pots
+[image_placeholder] <!-- image -->
+[redirect_sentence] Learn about the different types of places to determine where the person with Alz
+[redirect_sentence] inside: - Getting help at home In some cases, getting help with care
+[section_dropped(2 blocks)] ### You may also be interested in
+[  in_section] - Learning more about [long-term care](/health/what-long-term-care) - Reading ab
+[resource_blurb] **NIA Alzheimer's and related Dementias Education and Referral (ADEAR) Center** 
+[resource_blurb] **Alzheimers.gov** [www.alzheimers.gov](http://www.alzheimers.gov/) Explore the 
+[resource_blurb] **Eldercare Locator** 800-677-1116 [eldercarelocator@USAging.org](mailto:elderca
+[resource_blurb] **LongTermCare.gov** 202-619-0724 [aclinfo@acl.hhs.gov](mailto:aclinfo@acl.hhs.g
+[resource_blurb] **Family Caregiver Alliance** 800-445-8106 [info@caregiver.org](mailto:info@care
+[footer] This content is provided by the NIH National Institute on Aging (NIA). NIA scien
+[footer] Content reviewed: August 12, 2024
+[empty_heading] ### For more information

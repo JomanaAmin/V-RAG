@@ -1,0 +1,14 @@
+{
+  "url": "https://www.nia.nih.gov/health/alzheimers-caregiving/getting-help-alzheimers-caregiving",
+  "final_url": "https://www.nia.nih.gov/health/alzheimers-caregiving/getting-help-alzheimers-caregiving",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "etag": "\"1795649077-gzip\"",
+  "last_modified": "Wed, 25 Nov 2026 23:24:37 GMT",
+  "size": 72329,
+  "sha256": "5e21d2e5b059423df0fc1f3b030a51907aa27941ef3f52d33d5ea57ee9ce9f6a",
+  "raw_file_path": "rag_cache/raw_files/ADRD-112.html",
+  "kind": "html",
+  "fetched_at": "2026-11-28T19:09:30+00:00",
+  "checked_at": "2026-11-28T19:09:30+00:00"
+}

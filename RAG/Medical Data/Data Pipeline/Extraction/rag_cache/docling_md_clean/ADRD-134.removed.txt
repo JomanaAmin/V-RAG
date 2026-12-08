@@ -1,0 +1,18 @@
+[note] 1 invisible/zero-width characters removed
+[image_caption] Older man swimming
+[image_placeholder] <!-- image -->
+[image_caption] picture with dementia risk factors
+[image_placeholder] <!-- image -->
+[image_caption] Grandparents and grandson choosing apples at a market.
+[image_placeholder] <!-- image -->
+[redirect_sentence] inside: - If you drink alcohol, do so in moderation. Learn about alc
+[section_dropped(5 blocks)] ## Resources
+[  in_section] [About Alzheimer's](/alzheimers-dementia/about/alzheimers.html)
+[  in_section] Learn about signs and symptoms of Alzheimer's disease and who is affected.
+[  in_section] August 27, 2024
+[  in_section] [Sources](#content-sources) [Print](#print) [Share](#share)
+[footer] Content Source:
+[footer] [National Center for Chronic Disease Prevention and Health Promotion](/nccdphp/i
+[footer] References
+[footer] 1. Omura, JD, McGuire LC, Patel, R., et al. Modifiable risk factors for Alzheime
+[empty_heading] #### Here are five lifestyle habits to keep your brain healthy:

@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0",
+  "source_id": "ADRD-061",
+  "rag_metadata": {
+    "source_id": "ADRD-061",
+    "title": "Memantine hydrochloride – DailyMed label - Official label (2025)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=f2b7538d-8ca1-4ac7-a172-d268e2fa9a52&type=display",
+    "organization": "FDA / NLM DailyMed",
+    "document_type": "Drug label index",
+    "publication_date": "not applicable",
+    "last_updated": "unverified",
+    "categories": "3. Medications",
+    "audience": "Clinician",
+    "kb_categories": "C3 Medications",
+    "specific_topics": "DailyMed search results page",
+    "conditions_covered": "Alzheimer's disease",
+    "source_type": "Search index page"
+  },
+  "source_management": {
+    "credibility_notes": "T1 source, index page only. Pick the reference label (Namenda, current) from the results; the single NAMENDA XR label retrieved was dated 2014 and is not current.",
+    "credibility_notes_reassessed": "DailyMed.",
+    "decision": "Include",
+    "local_file": null,
+    "extraction_status": "Pending",
+    "user_note": null,
+    "academic_decision": "EXCLUDE",
+    "academic_reason": "Index.",
+    "rag_decision": "EXCLUDE",
+    "rag_reason": "Not a document.",
+    "screening_notes": null,
+    "verification_status": "PARTIAL – not re-fetched in this pass; page title/excerpt was returned by live search on 2026-11-23. Accessibility not directly confirmed.",
+    "categories_previous": "Treatment – Pharmacological; Drug Labeling & Safety",
+    "_original_column_names": {
+      "user_note": "user_note (unnamed in original)"
+    }
+  },
+  "extraction": {
+    "final_url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=f2b7538d-8ca1-4ac7-a172-d268e2fa9a52&type=display",
+    "extraction_status": "EXTRACTED_NEEDS_REVIEW",
+    "extraction_method": "bs4-main-content+docling-html",
+    "extraction_date": "2026-12-02T23:21:00+00:00",
+    "raw_file_path": "rag_cache/raw_files/ADRD-061.html",
+    "markdown_path": "rag_cache/docling_md/ADRD-061.md",
+    "structured_json_path": "rag_cache/docling_json/ADRD-061.json",
+    "content_hash": "05753554e2e4963be21b3c4ad1273d4456f1216817bbd0ad64a2043a00d625eb",
+    "extracted_characters": 71117,
+    "duplicate_of": null,
+    "quality_review_status": "NEEDS_REVIEW",
+    "quality_flags": [
+      "HTML_BODY_FALLBACK"
+    ],
+    "extraction_notes": "No <main>/<article> found; whole body used, boilerplate may remain.",
+    "page_count": null,
+    "docling_version": "2.145.0",
+    "pipeline_version": "1.1",
+    "reused_from_previous_run": true,
+    "fingerprint": "02563145dda44a76d319d0552ac4b0b66c87beb199edb47e72f317751a33eb5c",
+    "quality_details": {
+      "main_container": "body_fallback",
+      "link_text_ratio": 0.021,
+      "cleaned_html_chars": 56071,
+      "layout_tables_unwrapped": 8,
+      "data_tables_kept": 27
+    },
+    "raw_sha256": "ca01d7ab3fb3ac3843783e599bb0d087645626761914851f8a8976e3b342b600"
+  },
+  "access_check": {
+    "check_date": "2026-12-06T21:34:28+00:00",
+    "source_kind": "url",
+    "access_status": "OK_HTML",
+    "access_note": "HTML page. 56,071 chars of main text (container: body_fallback). From cache; last live check 2026-12-02T23:20:20+00:00.",
+    "needs_manual_retrieval": false,
+    "ready_for_extraction": true,
+    "http_status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "file_size_bytes": 107317,
+    "detected_type": "html",
+    "pdf_signature_valid": null,
+    "final_url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=f2b7538d-8ca1-4ac7-a172-d268e2fa9a52&type=display",
+    "redirected": false,
+    "cache_status": "cache_fresh",
+    "raw_file_path": "rag_cache/raw_files/ADRD-061.html",
+    "content_sha256": "ca01d7ab3fb3ac3843783e599bb0d087645626761914851f8a8976e3b342b600",
+    "flags": []
+  },
+  "extracted_candidates": {
+    "extracted_title": "HIGHLIGHTS OF PRESCRIBING INFORMATION",
+    "extracted_last_updated": null,
+    "extracted_publication_date": null
+  },
+  "chunking_hints": {
+    "inherit_to_chunks": [
+      "source_id",
+      "title",
+      "url",
+      "organization",
+      "document_type",
+      "publication_date",
+      "last_updated",
+      "categories",
+      "audience",
+      "kb_categories",
+      "specific_topics",
+      "conditions_covered",
+      "source_type"
+    ],
+    "chunk_level_fields": [
+      "chunk_index",
+      "section_path",
+      "page_numbers"
+    ],
+    "page_numbers_available": false,
+    "section_headings_available": true,
+    "structured_json_path": "rag_cache/docling_json/ADRD-061.json",
+    "note": "Derive section/page from the Docling JSON at chunking time; leave null when not available. source_management fields are intentionally not inherited by chunks."
+  }
+}

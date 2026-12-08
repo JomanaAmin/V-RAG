@@ -1,0 +1,43 @@
+[note] HTML entities decoded (e.g. &amp; -> &)
+[link_dense] [E-mail address: alireza.atri@bannerhealth.com](mailto:alireza.atri@bannerhealth
+[resource_blurb] [https://doi.org/10.1016/j.mcna.2018.10.009](https://doi.org/10.1016/j.mcna.2018
+[image_caption] [CC BY-NC-ND license (http://creativecommons.org/licenses/by-nc-nd/4.0/).](http://creativecommons.org/licenses/by-nc-nd/4.0/)
+[image_placeholder] <!-- image -->
+[citation_markers] 4  in: Alzheimer's disease (AD) is the most common cause 
+[citation_markers] 4  in: Timely detection, accurate diagnosis, and appropri
+[citation_markers] 13, 4  in: The prevalence of dementia, mostly attributed to A
+[citation_markers] 20, 2  in: onset of symptoms.  The new AD biological framewor
+[citation_markers] 21, 22  in: The genetics and cause of AD are complex and incom
+[citation_markers] 25  in: Tau-mediated processes cause further synaptic and 
+[citation_markers] 32  in: There can be large heterogeneity in ADc syndromes;
+[citation_markers] 34  in: Individuals with very mild or mild AD dementia man
+[citation_markers] 41  in: The 3 major clinical criteria for the AD spectrum 
+[citation_markers] 2  in: amyloid, tau, and neurodegeneration (ATN) criteria
+[citation_markers] 32  in: Box 2 shows the 2011 NIA-AA all-cause dementia def
+[citation_markers] 2  in: The third category was intended for research purpo
+[citation_markers] 43  in: The history should be obtained from the individual
+[citation_markers] 46  in: FDG-PET or single-photon emission CT (SPECT), and 
+[citation_markers] 55  in: Nonpharmacologic interventions and behavioral stra
+[citation_markers] 66, 63  in: Cholinesterase inhibitors (ChEIs) (donepezil, gala
+[citation_markers] 64  in: Cholinesterase inhibitors safety and tolerability 
+[citation_markers] 96  in: Level II or equivocal level I evidence suggest don
+[citation_markers] 2  in: Patients should have diligent management of their 
+[citation_markers] 44, 56  in: Potentially deleterious medications, including ant
+[citation_markers] 44  in: -  Elimination of redundant and inappropriate med
+[link_dense] 1. [Livingston G, Sommerlad A, Orgeta V, et al. Dementia prevention, interventio
+[link_dense] 6. [Prince M, Prina M, Guerchet M. The world Alzheimer report 2013 'Journey of C
+[link_dense] 26. [Hyman BT. Amyloid-dependent and amyloid-independent stages of Alzheimer dis
+[link_dense] 47. [Atri A. Imaging of neurodegenerative cognitive and behavioral disorders: pr
+[link_dense] 66. [Cappell J, Herrmann N, Cornish S, et al. The pharmacoeconomics of cognitive
+[link_dense] 85. [Rockwood K. Size of the treatment effect on cognition of cholinesterase inh
+[link_dense] 103. [Grossberg GT, Pejovic V, Miller ML, et al. Memantine therapy of behavioral
+[link_dense] 119. [Vellas B, Hausner L, Frolich L, et al. Progression of Alzheimer disease in
+[empty_heading] ## The Alzheimer's Disease Cl inical Spectrum
+[empty_heading] ## SYMPTOMS
+[empty_heading] ## Box 1
+[empty_heading] ## Box 2
+[empty_heading] ## 2011 National Institute on Aging and Alzheimer's Association core clinical cr
+[empty_heading] ## MANAGEMENT OF ALZHEIMER'S DISEASE DEMENTIA
+[empty_heading] ## Pharmacologic Management
+[empty_heading] ## Box 4
+[empty_heading] ## REFERENCES

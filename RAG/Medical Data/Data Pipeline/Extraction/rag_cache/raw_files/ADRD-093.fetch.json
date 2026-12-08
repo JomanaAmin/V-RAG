@@ -1,0 +1,14 @@
+{
+  "url": "https://www.nia.nih.gov/health/alzheimers-causes-and-risk-factors/alzheimers-disease-genetics-fact-sheet",
+  "final_url": "https://www.nia.nih.gov/health/alzheimers-causes-and-risk-factors/alzheimers-disease-genetics-fact-sheet",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "etag": "\"1795648493-gzip\"",
+  "last_modified": "Wed, 25 Nov 2026 23:14:53 GMT",
+  "size": 72902,
+  "sha256": "54c40409169c9d6b0ab3ac1915dbec136b4ecd640f5104b4d8490ff1c533d54b",
+  "raw_file_path": "rag_cache/raw_files/ADRD-093.html",
+  "kind": "html",
+  "fetched_at": "2026-11-28T19:09:06+00:00",
+  "checked_at": "2026-11-28T19:09:06+00:00"
+}

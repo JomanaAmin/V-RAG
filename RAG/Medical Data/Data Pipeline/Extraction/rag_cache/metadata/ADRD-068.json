@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0",
+  "source_id": "ADRD-068",
+  "rag_metadata": {
+    "source_id": "ADRD-068",
+    "title": "Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission",
+    "url": "file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Dementia%20prevention,%20intervention,%20and%20care.pdf",
+    "organization": "The Lancet",
+    "document_type": "Commission report / evidence synthesis",
+    "publication_date": "2024-07-31",
+    "last_updated": "unverified",
+    "categories": "1. Condition Overview & Progression; 6. Physical Health & Comorbidities",
+    "audience": "Clinician; Policymaker; Patient",
+    "kb_categories": "C1 Condition Overview & Progression; C6 Physical Health & Comorbidities",
+    "specific_topics": "14 modifiable risk factors; interventions; care (care sections not verified)",
+    "conditions_covered": "Dementia",
+    "source_type": "Systematic evidence synthesis (Commission report)"
+  },
+  "source_management": {
+    "credibility_notes": "T1/T2. Landmark synthesis: 14 modifiable risk factors (adds vision loss and high LDL) that could account for ~45% of cases (49% in one calculation). Population-attributable fractions assume causality and do not guarantee individual outcomes. Lancet 2024;404:572–628. Licence unclear; open copies exist on institutional repositories.",
+    "credibility_notes_reassessed": "The Lancet; 2024-07-31; population attributable fractions assume causality.",
+    "decision": "Include",
+    "local_file": null,
+    "extraction_status": "Pending",
+    "user_note": null,
+    "academic_decision": "INCLUDE",
+    "academic_reason": "Landmark synthesis.",
+    "rag_decision": "REVIEW",
+    "rag_reason": "Dense and population-level; NIA prevention pages are better patient-level source.",
+    "screening_notes": null,
+    "verification_status": "PARTIAL – not re-fetched in this pass; page title/excerpt was returned by live search on 2026-11-23. Accessibility not directly confirmed.",
+    "categories_previous": "Prevention & Risk Reduction; Public Health & Policy; Caregiving & Support",
+    "_original_column_names": {
+      "user_note": "user_note (unnamed in original)"
+    }
+  },
+  "extraction": {
+    "final_url": null,
+    "extraction_status": "EXTRACTED",
+    "extraction_method": "docling-pdf",
+    "extraction_date": "2026-11-29T00:15:29+00:00",
+    "raw_file_path": "rag_cache/raw_files/ADRD-068.pdf",
+    "markdown_path": "rag_cache/docling_md/ADRD-068.md",
+    "structured_json_path": "rag_cache/docling_json/ADRD-068.json",
+    "content_hash": "6c2b2192f2b304058428ae1c41f3d57be13d90c29979695d4e3a3966ac4b4d53",
+    "extracted_characters": 376053,
+    "duplicate_of": null,
+    "quality_review_status": "OK",
+    "quality_flags": [],
+    "extraction_notes": "No quality flags.",
+    "page_count": 57,
+    "docling_version": "2.145.0",
+    "pipeline_version": "1.1",
+    "reused_from_previous_run": true,
+    "fingerprint": "418beb14771a02baa755c364b818b2ddb0105f9f46fc4bdc1f0cea1c46aa7ac7",
+    "quality_details": {
+      "expected_pages": 57,
+      "processed_pages": 57,
+      "low_text_pages": []
+    },
+    "raw_sha256": "63e8c37a33ced566e7b22828adc49349b758b3ea037ed456b8646763d7f49cc2"
+  },
+  "access_check": {
+    "check_date": "2026-12-06T21:34:29+00:00",
+    "source_kind": "local (file:// value in url column)",
+    "access_status": "OK_PDF",
+    "access_note": "Valid PDF signature (3,929,628 bytes). Source: Y:\\Grad\\GRAD1\\Methodology\\medical data collection\\Data Collection\\Data Inventory\\PDF\\include\\Dementia prevention, intervention, and care.pdf (file:// value in url column).",
+    "needs_manual_retrieval": false,
+    "ready_for_extraction": true,
+    "http_status": null,
+    "content_type": "",
+    "file_size_bytes": 3929628,
+    "detected_type": "pdf",
+    "pdf_signature_valid": true,
+    "final_url": "",
+    "redirected": null,
+    "cache_status": "local",
+    "raw_file_path": "rag_cache/raw_files/ADRD-068.pdf",
+    "content_sha256": "63e8c37a33ced566e7b22828adc49349b758b3ea037ed456b8646763d7f49cc2",
+    "flags": []
+  },
+  "extracted_candidates": {
+    "extracted_title": "The Lancet Commissions",
+    "extracted_last_updated": null,
+    "extracted_publication_date": null
+  },
+  "chunking_hints": {
+    "inherit_to_chunks": [
+      "source_id",
+      "title",
+      "url",
+      "organization",
+      "document_type",
+      "publication_date",
+      "last_updated",
+      "categories",
+      "audience",
+      "kb_categories",
+      "specific_topics",
+      "conditions_covered",
+      "source_type"
+    ],
+    "chunk_level_fields": [
+      "chunk_index",
+      "section_path",
+      "page_numbers"
+    ],
+    "page_numbers_available": true,
+    "section_headings_available": true,
+    "structured_json_path": "rag_cache/docling_json/ADRD-068.json",
+    "note": "Derive section/page from the Docling JSON at chunking time; leave null when not available. source_management fields are intentionally not inherited by chunks."
+  }
+}

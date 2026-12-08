@@ -1,0 +1,14 @@
+{
+  "url": "https://www.nia.nih.gov/health/alzheimers-and-dementia/what-dementia-symptoms-types-and-diagnosis",
+  "final_url": "https://www.nia.nih.gov/health/alzheimers-and-dementia/what-dementia-symptoms-types-and-diagnosis",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "etag": "\"1795648868-gzip\"",
+  "last_modified": "Wed, 25 Nov 2026 23:21:08 GMT",
+  "size": 74876,
+  "sha256": "01d7fba097e9e54cdc03fcdfae9ee88c1449869def062f0db84f33c0fe9d69c1",
+  "raw_file_path": "rag_cache/raw_files/ADRD-036.html",
+  "kind": "html",
+  "fetched_at": "2026-11-28T19:08:20+00:00",
+  "checked_at": "2026-11-28T19:08:20+00:00"
+}

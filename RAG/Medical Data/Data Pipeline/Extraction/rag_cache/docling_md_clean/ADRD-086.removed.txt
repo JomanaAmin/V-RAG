@@ -1,0 +1,20 @@
+[image_caption] Graphic of brain inside a head showing a healthy brain and a brain with FTD
+[image_placeholder] <!-- image -->
+[redirect_sentence] inside: - Help future generations by participating in research Famil
+[image_caption] Share this infographic and help spread the word about understanding different types of dementia.
+[image_placeholder] <!-- image -->
+[image_caption] MRI brain scan
+[image_placeholder] <!-- image -->
+[redirect_sentence] inside: Getting the wrong diagnosis can be frustrating. Without an a
+[redirect_sentence] Read more about how FTD is treated and managed .
+[section_dropped(2 blocks)] ### You may also be interested in
+[  in_section] - Watching a [video about FTD](https://www.youtube.com/watch?v=a8diV-UJW4U) - Le
+[resource_blurb] **NIA Alzheimer's and related Dementias Education and Referral (ADEAR) Center** 
+[resource_blurb] **Alzheimers.gov** [www.alzheimers.gov](http://www.alzheimers.gov/) Explore the 
+[resource_blurb] **National Institute of Neurological Disorders and Stroke** 800-352-9424 [www.ni
+[resource_blurb] **MedlinePlus** National Library of Medicine [www.medlineplus.gov](http://www.me
+[resource_blurb] **Eldercare Locator** 800-677-1116 [eldercarelocator@USAging.org](mailto:elderca
+[resource_blurb] **Association for Frontotemporal Degeneration** 866-507-7222 [info@theaftd.org](
+[footer] This content is provided by the NIH National Institute on Aging (NIA). NIA scien
+[footer] Content reviewed: January 22, 2025
+[empty_heading] ### For more information

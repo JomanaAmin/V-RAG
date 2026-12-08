@@ -1,0 +1,18 @@
+[image_placeholder] <!-- image -->
+[image_caption] [www.nice.org.uk/guidance/ng16](https://www.nice.org.uk/guidance/ng16)
+[image_placeholder] <!-- image -->
+[link_dense] [prevention: population and community-level interventions.](https://www.nice.org
+[link_dense] [health: long-term sickness absence and capability to work).](https://www.nice.o
+[link_dense] [Agborsangaya CB, Lau D, Lahtinen M et al. (2012) Multimorbidity prevalence and 
+[link_dense] [Matthews FE, Arthur A, Barnes LE et al. (2013) A two-decade comparison of preva
+[link_dense] [Nagel G, Peter R, Braig S (2008) The impact of education on risk factors and th
+[link_dense] [One review of effectiveness and cost effectiveness was done.](http://www.nice.o
+[empty_heading] ## Recommendations
+[empty_heading] ## Promoting healthy lifestyles
+[empty_heading] ## Service organisation and delivery
+[empty_heading] ## Who should take action?
+[empty_heading] ## Summary of the methods used to develop this guideline
+[empty_heading] ## Reviewing the evidence
+[empty_heading] ## Identifying the evidence
+[empty_heading] ## Selection criteria
+[empty_heading] ## The evidence

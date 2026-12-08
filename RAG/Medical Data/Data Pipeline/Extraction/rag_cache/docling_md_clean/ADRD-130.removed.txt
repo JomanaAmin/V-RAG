@@ -1,0 +1,24 @@
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[citation_markers] [1,2], [3,4], [5]  in: It is widely known that the number of older adults
+[citation_markers] [6-8], [9], [10], [11,12], [13-17], [18-21]  in: Most patients with Alzheimer's disease are elderly
+[citation_markers] [22-24]  in: Patients with dementia have a high incidence of po
+[image_placeholder] <!-- image -->
+[image_caption] Publisher's Note: MDPI stays neutral with regard to jurisdictional claims in published maps and institutional affiliations.
+[image_placeholder] <!-- image -->
+[citation_markers] [25,26], [27-29], [30,31], [32-34], [35,36], [22-24], [25,26], [27-29], [30,31], [32-34], [35,36], [22-24], [25,26], [27-29], [30,31], [32-34], [35,36]  in: 2 of 9 cause of adverse drug reactions in the elde
+[image_placeholder] <!-- image -->
+[citation_markers] [37,38], [39], [40]  in: The main symptoms of Alzheimer's disease, namely m
+[citation_markers] [41,42], [43], [44]  in: The behavioural and psychological symptoms of deme
+[citation_markers] [1], [45]  in: Using Medicare claims data, a study examining psyc
+[citation_markers] [12]  in: A cross-sectional analysis using the National Ambu
+[citation_markers] [46], [47,48]  in: Certain medications frequently included in polypha
+[citation_markers] [9,17], [49], [50-53]  in: Several reports have examined the association betw
+[citation_markers] [54-56], [57], [58,59]  in: The risk of drug interaction is always present in 
+[citation_markers] [60], [61], [62], [63]  in: The major routes of disappearance and typical drug
+[citation_markers] [64], [65]  in: Rivastigmine is rapidly metabolised by esterases i
+[citation_markers] [66,67], [68], [69]  in: Memantine is a weak base drug with a pKa of 10.27 
+[citation_markers] [70], [71]  in: Typical pharmacodynamic interactions of cognitive 
+[citation_markers] [44], [44], [72], [73], [74]  in: Clinically used psychotropic drugs, including many
+[citation_markers] [75], [76], [77,78], [79,80]  in: Memantine is known to act on NMDA-type glutamate r

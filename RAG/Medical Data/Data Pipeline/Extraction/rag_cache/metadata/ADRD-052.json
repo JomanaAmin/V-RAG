@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0",
+  "source_id": "ADRD-052",
+  "rag_metadata": {
+    "source_id": "ADRD-052",
+    "title": "LEQEMBI (lecanemab-irmb) Medication Guide (DailyMed)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/medguide.cfm?setid=9d1ff786-e577-410a-a273-c4d7d0e4e975",
+    "organization": "FDA / NLM DailyMed (Eisai Inc.)",
+    "document_type": "Medication guide (patient)",
+    "publication_date": "unverified",
+    "last_updated": "2026-07-21",
+    "categories": "3. Medications; 7. Safety, Risks & Emergencies",
+    "audience": "Patient; Caregiver",
+    "kb_categories": "C3 Medications; C7 Safety, Risks & Emergencies",
+    "specific_topics": null,
+    "conditions_covered": "Alzheimer's disease (MCI or mild dementia stage)",
+    "source_type": "Medication guide (FDA-approved patient labeling)"
+  },
+  "source_management": {
+    "credibility_notes": "T1. FDA-approved patient labeling (Medication Guide) for LEQEMBI, IV and subcutaneous IQLIK, hosted by NLM DailyMed in the same record (set ID 9d1ff786-e577-410a-a273-c4d7d0e4e975) as the prescribing information in ADRD-053. DailyMed shows 'Updated July 21, 2026'. Patient-language ARIA warnings. Overlaps the prescribing information; dedupe at chunk level and version-stamp.",
+    "credibility_notes_reassessed": null,
+    "decision": "Include",
+    "local_file": null,
+    "extraction_status": "Pending",
+    "user_note": null,
+    "academic_decision": null,
+    "academic_reason": null,
+    "rag_decision": null,
+    "rag_reason": null,
+    "screening_notes": "Rebuilt 2026-11-25: row previously had no ID and duplicated the prescribing-information row's title; the URL is the Medication Guide page, not the label.",
+    "verification_status": "PARTIAL – the DailyMed record for this set ID was fetched 2026-11-25 and its Medication Guide section confirmed; the separate medguide.cfm URL itself was not fetched.",
+    "categories_previous": null,
+    "_original_column_names": {
+      "user_note": "user_note (unnamed in original)"
+    }
+  },
+  "extraction": {
+    "final_url": "https://dailymed.nlm.nih.gov/dailymed/medguide.cfm?setid=9d1ff786-e577-410a-a273-c4d7d0e4e975",
+    "extraction_status": "EXTRACTED_NEEDS_REVIEW",
+    "extraction_method": "bs4-main-content+docling-html",
+    "extraction_date": "2026-12-06T21:34:26+00:00",
+    "raw_file_path": "rag_cache/raw_files/ADRD-052.html",
+    "markdown_path": "rag_cache/docling_md/ADRD-052.md",
+    "structured_json_path": "rag_cache/docling_json/ADRD-052.json",
+    "content_hash": "167754cba2e44dee5adf399e005ecc28e262f37c234cfbda4f579c9d7020056a",
+    "extracted_characters": 9682,
+    "duplicate_of": null,
+    "quality_review_status": "NEEDS_REVIEW",
+    "quality_flags": [
+      "HTML_BODY_FALLBACK"
+    ],
+    "extraction_notes": "No <main>/<article> found; whole body used, boilerplate may remain.",
+    "page_count": null,
+    "docling_version": "2.145.0",
+    "pipeline_version": "1.1",
+    "reused_from_previous_run": false,
+    "fingerprint": "65129bc7a6729280bacc9393e5368cb959a397863593ecfe1858f7a3b3b461aa",
+    "quality_details": {
+      "main_container": "body_fallback",
+      "link_text_ratio": 0.001,
+      "cleaned_html_chars": 9638,
+      "layout_tables_unwrapped": 1,
+      "data_tables_kept": 0
+    },
+    "raw_sha256": "f4df3ffd84331d2dcaa04b9bc0b710c3f6ba959104ab93c9313f69c6529f40eb"
+  },
+  "access_check": {
+    "check_date": "2026-12-06T21:34:26+00:00",
+    "source_kind": "url",
+    "access_status": "OK_HTML",
+    "access_note": "HTML page. 9,638 chars of main text (container: body_fallback). From cache; last live check 2026-11-28T19:08:40+00:00.",
+    "needs_manual_retrieval": false,
+    "ready_for_extraction": true,
+    "http_status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "file_size_bytes": 15590,
+    "detected_type": "html",
+    "pdf_signature_valid": null,
+    "final_url": "https://dailymed.nlm.nih.gov/dailymed/medguide.cfm?setid=9d1ff786-e577-410a-a273-c4d7d0e4e975",
+    "redirected": false,
+    "cache_status": "cache_fresh",
+    "raw_file_path": "rag_cache/raw_files/ADRD-052.html",
+    "content_sha256": "f4df3ffd84331d2dcaa04b9bc0b710c3f6ba959104ab93c9313f69c6529f40eb",
+    "flags": []
+  },
+  "extracted_candidates": {
+    "extracted_title": "These highlights do not include all the information needed to use LEQEMBI ® safely and effectively. See full prescribing information for LEQEMBI ® . LEQEMBI ® (lecanemab-irmb) injection, for intravenous or subcutaneous use Initial U.S. Approval: 2023",
+    "extracted_last_updated": null,
+    "extracted_publication_date": null
+  },
+  "chunking_hints": {
+    "inherit_to_chunks": [
+      "source_id",
+      "title",
+      "url",
+      "organization",
+      "document_type",
+      "publication_date",
+      "last_updated",
+      "categories",
+      "audience",
+      "kb_categories",
+      "specific_topics",
+      "conditions_covered",
+      "source_type"
+    ],
+    "chunk_level_fields": [
+      "chunk_index",
+      "section_path",
+      "page_numbers"
+    ],
+    "page_numbers_available": false,
+    "section_headings_available": false,
+    "structured_json_path": "rag_cache/docling_json/ADRD-052.json",
+    "note": "Derive section/page from the Docling JSON at chunking time; leave null when not available. source_management fields are intentionally not inherited by chunks."
+  }
+}

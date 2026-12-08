@@ -1,0 +1,27 @@
+[note] HTML entities decoded (e.g. &amp; -> &)
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[section_dropped(1 blocks)] ## ADDITIONAL RESOURCES
+[resource_blurb] Help With Alzheimer's Disease: https://www.psychiatry.org/patients-families/alzh
+[resource_blurb] Overview of Alzheimer's Disease: http://www.alz.org/alzheimers\_disease\_1973.as
+[resource_blurb] Caregiver Center: http://www.alz.org/care/overview.asp
+[resource_blurb] Anxiety and Agitation: https://www.alz.org/care/alzheimers-dementia-agitation-an
+[resource_blurb] Behavior Treatments: https://www.alz.org/alzheimers\_disease\_treatments\_for\_b
+[resource_blurb] Overview of Alzheimer's and Dementia: https://www.nia.nih.gov/alzheimers
+[resource_blurb] Treatment: https://www.nia.nih.gov/health/how-alzheimers-disease-treated
+[resource_blurb] Information for Caregivers: https://www.nia.nih.gov/health/alzheimers/caregiving
+[resource_blurb] Managing Medications: https://www.nia.nih.gov/health/managing-medicines-person-a
+[resource_blurb] Medication Tracking Sheet: https://www.nia.nih.gov/health/tracking-your-medicati
+[resource_blurb] Dementia Overview: http://www.mayoclinic.org/diseases-conditions/dementia/home/o
+[resource_blurb] https://www.caregiver.org/
+[empty_heading] ## KEY TERMS
+[empty_heading] ## Patient and Caregiver Guide
+[empty_heading] ## EVALUATION AND TREATMENT OF AGITATION AND PSYCHOSIS
+[empty_heading] ## WHAT TO DO WHEN USING AN ANTIPSYCHOTIC MEDICATION
+[empty_heading] ## Patient and Caregiver Guide
+[empty_heading] ## Patient and Caregiver Guide
+[empty_heading] ## APA would like to thank the Alzheimer's Association for their thoughtful inpu
+[empty_heading] ## American Psychiatric Association
+[empty_heading] ## Alzheimer's Association
+[empty_heading] ## National Institute on Aging: Alzheimer's Disease & Related Dementias
+[empty_heading] ## Mayo Clinic

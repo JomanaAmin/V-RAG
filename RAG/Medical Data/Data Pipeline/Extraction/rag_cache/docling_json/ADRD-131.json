@@ -1,0 +1,2308 @@
+{
+  "schema_name": "DoclingDocument",
+  "version": "1.10.0",
+  "name": "ADRD-131",
+  "origin": {
+    "mimetype": "application/pdf",
+    "binary_hash": 7824262304341135853,
+    "filename": "ADRD-131.pdf"
+  },
+  "furniture": {
+    "self_ref": "#/furniture",
+    "children": [],
+    "content_layer": "furniture",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "body": {
+    "self_ref": "#/body",
+    "children": [
+      {
+        "$ref": "#/texts/0"
+      },
+      {
+        "$ref": "#/texts/1"
+      },
+      {
+        "$ref": "#/pictures/0"
+      },
+      {
+        "$ref": "#/texts/3"
+      },
+      {
+        "$ref": "#/texts/4"
+      },
+      {
+        "$ref": "#/texts/5"
+      },
+      {
+        "$ref": "#/texts/6"
+      },
+      {
+        "$ref": "#/texts/7"
+      },
+      {
+        "$ref": "#/texts/8"
+      },
+      {
+        "$ref": "#/texts/9"
+      },
+      {
+        "$ref": "#/texts/10"
+      },
+      {
+        "$ref": "#/texts/11"
+      },
+      {
+        "$ref": "#/texts/12"
+      },
+      {
+        "$ref": "#/texts/13"
+      },
+      {
+        "$ref": "#/groups/0"
+      },
+      {
+        "$ref": "#/texts/16"
+      },
+      {
+        "$ref": "#/texts/17"
+      },
+      {
+        "$ref": "#/texts/18"
+      },
+      {
+        "$ref": "#/pictures/1"
+      },
+      {
+        "$ref": "#/pictures/2"
+      },
+      {
+        "$ref": "#/texts/19"
+      },
+      {
+        "$ref": "#/texts/20"
+      },
+      {
+        "$ref": "#/texts/21"
+      },
+      {
+        "$ref": "#/groups/1"
+      },
+      {
+        "$ref": "#/texts/24"
+      },
+      {
+        "$ref": "#/texts/25"
+      },
+      {
+        "$ref": "#/texts/26"
+      },
+      {
+        "$ref": "#/texts/27"
+      },
+      {
+        "$ref": "#/texts/28"
+      },
+      {
+        "$ref": "#/texts/29"
+      },
+      {
+        "$ref": "#/texts/30"
+      },
+      {
+        "$ref": "#/texts/31"
+      },
+      {
+        "$ref": "#/texts/32"
+      },
+      {
+        "$ref": "#/texts/33"
+      },
+      {
+        "$ref": "#/texts/34"
+      },
+      {
+        "$ref": "#/texts/35"
+      },
+      {
+        "$ref": "#/texts/36"
+      },
+      {
+        "$ref": "#/texts/37"
+      },
+      {
+        "$ref": "#/texts/38"
+      },
+      {
+        "$ref": "#/texts/39"
+      },
+      {
+        "$ref": "#/texts/40"
+      },
+      {
+        "$ref": "#/texts/41"
+      },
+      {
+        "$ref": "#/texts/42"
+      },
+      {
+        "$ref": "#/texts/43"
+      },
+      {
+        "$ref": "#/texts/44"
+      },
+      {
+        "$ref": "#/texts/45"
+      },
+      {
+        "$ref": "#/texts/46"
+      },
+      {
+        "$ref": "#/texts/47"
+      },
+      {
+        "$ref": "#/texts/48"
+      },
+      {
+        "$ref": "#/texts/49"
+      },
+      {
+        "$ref": "#/texts/50"
+      },
+      {
+        "$ref": "#/texts/51"
+      },
+      {
+        "$ref": "#/texts/52"
+      },
+      {
+        "$ref": "#/texts/53"
+      },
+      {
+        "$ref": "#/texts/54"
+      },
+      {
+        "$ref": "#/texts/55"
+      },
+      {
+        "$ref": "#/texts/56"
+      },
+      {
+        "$ref": "#/texts/57"
+      },
+      {
+        "$ref": "#/texts/58"
+      },
+      {
+        "$ref": "#/texts/59"
+      },
+      {
+        "$ref": "#/texts/60"
+      },
+      {
+        "$ref": "#/texts/61"
+      },
+      {
+        "$ref": "#/texts/62"
+      },
+      {
+        "$ref": "#/texts/63"
+      },
+      {
+        "$ref": "#/texts/64"
+      },
+      {
+        "$ref": "#/texts/65"
+      },
+      {
+        "$ref": "#/texts/66"
+      },
+      {
+        "$ref": "#/texts/67"
+      },
+      {
+        "$ref": "#/texts/68"
+      }
+    ],
+    "content_layer": "body",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/14"
+        },
+        {
+          "$ref": "#/texts/15"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/22"
+        },
+        {
+          "$ref": "#/texts/23"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    }
+  ],
+  "texts": [
+    {
+      "self_ref": "#/texts/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 45.354,
+            "t": 747.9965000000001,
+            "r": 168.71599999999998,
+            "b": 738.7470444126075,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            25
+          ]
+        }
+      ],
+      "orig": "Journal of Neurochemistry",
+      "text": "Journal of Neurochemistry"
+    },
+    {
+      "self_ref": "#/texts/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 45.35110000000001,
+            "t": 718.4173,
+            "r": 362.6884,
+            "b": 698.895758452722,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            154
+          ]
+        }
+      ],
+      "orig": "SPECIAL ISSUE 15th International Conference on Brain Energy Metabolism: Brain Bioenergetics in Aging - Neurovascular and Neurometabolic Coupling and Fuels",
+      "text": "SPECIAL ISSUE 15th International Conference on Brain Energy Metabolism: Brain Bioenergetics in Aging - Neurovascular and Neurometabolic Coupling and Fuels"
+    },
+    {
+      "self_ref": "#/texts/2",
+      "parent": {
+        "$ref": "#/pictures/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 54.854,
+            "t": 667.9322000000001,
+            "r": 149.70120000000003,
+            "b": 658.6388189111748,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            18
+          ]
+        }
+      ],
+      "orig": "REVIEW OPEN ACCESS",
+      "text": "REVIEW OPEN ACCESS"
+    },
+    {
+      "self_ref": "#/texts/3",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 45.354,
+            "t": 627.0882,
+            "r": 531.5934,
+            "b": 610.3601140401146,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            56
+          ]
+        }
+      ],
+      "orig": "Alzheimer's Disease: Treatment Challenges for the Future",
+      "text": "Alzheimer's Disease: Treatment Challenges for the Future",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/4",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 45.354,
+            "t": 601.3983,
+            "r": 98.29462999999998,
+            "b": 592.155658452722,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            14
+          ]
+        }
+      ],
+      "orig": "John Hardy 1,2",
+      "text": "John Hardy 1,2"
+    },
+    {
+      "self_ref": "#/texts/5",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 45.354,
+            "t": 579.20895,
+            "r": 520.5415999999999,
+            "b": 571.5067487106018,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            139
+          ]
+        }
+      ],
+      "orig": "1 Department of Neurodegenerative Disease, UCL Institute of Neurology, United Kingdom | 2 UK Dementia Research Institute at UCL, London, UK",
+      "text": "1 Department of Neurodegenerative Disease, UCL Institute of Neurology, United Kingdom | 2 UK Dementia Research Institute at UCL, London, UK"
+    },
+    {
+      "self_ref": "#/texts/6",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 45.356600000000014,
+            "t": 559.6872,
+            "r": 211.7591,
+            "b": 552.717164183381,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            46
+          ]
+        }
+      ],
+      "orig": "Correspondence: John Hardy (j.hardy@ucl.ac.uk)",
+      "text": "Correspondence: John Hardy (j.hardy@ucl.ac.uk)"
+    },
+    {
+      "self_ref": "#/texts/7",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 45.356599999999986,
+            "t": 543.6897,
+            "r": 297.61309999999986,
+            "b": 536.719664183381,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            71
+          ]
+        }
+      ],
+      "orig": "Received: 22 March 2025 | Revised: 4 June 2025 | Accepted: 30 June 2025",
+      "text": "Received: 22 March 2025 | Revised: 4 June 2025 | Accepted: 30 June 2025"
+    },
+    {
+      "self_ref": "#/texts/8",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 45.356600000000014,
+            "t": 527.1897,
+            "r": 380.3576000000002,
+            "b": 520.219664183381,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            101
+          ]
+        }
+      ],
+      "orig": "Keywords: Alzheimer's disease | amyloid | amyloid-\u00adrelated imaging abnormality | biomarkers | therapy",
+      "text": "Keywords: Alzheimer's disease | amyloid | amyloid-\u00adrelated imaging abnormality | biomarkers | therapy"
+    },
+    {
+      "self_ref": "#/texts/9",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 53.858,
+            "t": 499.8322,
+            "r": 109.60500000000005,
+            "b": 490.5388189111748,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            8
+          ]
+        }
+      ],
+      "orig": "ABSTRACT",
+      "text": "ABSTRACT",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/10",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 53.59500000000003,
+            "t": 486.1752,
+            "r": 541.6928999999996,
+            "b": 387.1836584527222,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            916
+          ]
+        }
+      ],
+      "orig": "The approvals of the first anti-\u00adamyloid antibodies for the treatment of Alzheimer's disease have changed both the clinical and research landscape for the disease. These antibodies, lecanemab and donanemab, mark a turning point for our understanding of the disease pathogenesis and for the treatment of this prevalent disorder. This review discusses what they imply for disease pathogenesis and what is needed to progress from the current imperfect therapies toward safe and better, disease halting therapies. The research over the next period will involve drug development, largely aimed at reducing the side effects of the anti-\u00adamyloid therapies, biomarker and genetic research to try and identify patients earlier in the disease process, and neuropathological research in individuals who have received treatment to try and understand the pathological substrates of the continuing clinical decline in the disease.",
+      "text": "The approvals of the first anti-\u00adamyloid antibodies for the treatment of Alzheimer's disease have changed both the clinical and research landscape for the disease. These antibodies, lecanemab and donanemab, mark a turning point for our understanding of the disease pathogenesis and for the treatment of this prevalent disorder. This review discusses what they imply for disease pathogenesis and what is needed to progress from the current imperfect therapies toward safe and better, disease halting therapies. The research over the next period will involve drug development, largely aimed at reducing the side effects of the anti-\u00adamyloid therapies, biomarker and genetic research to try and identify patients earlier in the disease process, and neuropathological research in individuals who have received treatment to try and understand the pathological substrates of the continuing clinical decline in the disease."
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 45.33299999999997,
+            "t": 360.70620000000014,
+            "r": 289.1384999999999,
+            "b": 237.66665845272212,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            662
+          ]
+        }
+      ],
+      "orig": "With the approval and marketing of two anti-\u00adamyloid antibodies (Lecanemab and Donanemab) as the first mechanistic therapies for Alzheimer's disease (AD) (van Dyck et al. 2022; Sims et al. 2023), we have clearly reached a turning point in our attempts to try and treat the disease. These drugs act by removing amyloid from the brain and differ from previous antibodies which prevented amyloid build up but did not lead to its effective removal from the brain. The issues differentiating successful antibodies are discussed in (Karran and De Strooper 2022) and the contrast between successful and unsuccessful treatments is summarized in (Hardy and Mummery 2023).",
+      "text": "With the approval and marketing of two anti-\u00adamyloid antibodies (Lecanemab and Donanemab) as the first mechanistic therapies for Alzheimer's disease (AD) (van Dyck et al. 2022; Sims et al. 2023), we have clearly reached a turning point in our attempts to try and treat the disease. These drugs act by removing amyloid from the brain and differ from previous antibodies which prevented amyloid build up but did not lead to its effective removal from the brain. The issues differentiating successful antibodies are discussed in (Karran and De Strooper 2022) and the contrast between successful and unsuccessful treatments is summarized in (Hardy and Mummery 2023)."
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 45.33299999999997,
+            "t": 222.68220000000008,
+            "r": 289.1420999999998,
+            "b": 134.1486584527221,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            503
+          ]
+        },
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 306.117,
+            "t": 360.67019999999997,
+            "r": 549.9252000000001,
+            "b": 283.638658452722,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            504,
+            931
+          ]
+        }
+      ],
+      "orig": "In my view, these successes are the important proof that was required to validate the amyloid hypothesis. This hypothesis has sparked a 30-\u00adyear debate about its utility (e.g., Herrup 2015; Castellani et al. 2024). Criticisms of the hypothesis centered on its undoubted oversimplicity and on the fact it was based largely on the rare early-\u00adonset forms of disease and may not apply to the more common late-\u00adonset cases of disease. The hypothesis was, however, always intended to provide a roadmap toward treatment and the fact that it has done so makes clear its utility. Even so, the fact that these antibodies do not, at least in their present use, stop disease may indicate that indeed there are other factors at play in the clinical decline beyond amyloid. Clearly, we need to understand the reasons for the residual decline and whether, for example, anti-\u00adtau therapies may further slow disease progress (Mummery et al. 2023).",
+      "text": "In my view, these successes are the important proof that was required to validate the amyloid hypothesis. This hypothesis has sparked a 30-\u00adyear debate about its utility (e.g., Herrup 2015; Castellani et al. 2024). Criticisms of the hypothesis centered on its undoubted oversimplicity and on the fact it was based largely on the rare early-\u00adonset forms of disease and may not apply to the more common late-\u00adonset cases of disease. The hypothesis was, however, always intended to provide a roadmap toward treatment and the fact that it has done so makes clear its utility. Even so, the fact that these antibodies do not, at least in their present use, stop disease may indicate that indeed there are other factors at play in the clinical decline beyond amyloid. Clearly, we need to understand the reasons for the residual decline and whether, for example, anti-\u00adtau therapies may further slow disease progress (Mummery et al. 2023)."
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 306.1170000000001,
+            "t": 265.16219999999987,
+            "r": 549.9279000000002,
+            "b": 211.13465845272196,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            297
+          ]
+        }
+      ],
+      "orig": "While these anti-\u00adamyloid antibodies clearly slow disease progression, and therefore have passed assessment by most regulatory authorities, there is much room for improvement before we can claim we can defeat the disease. The purpose of this article is to discuss the improvements we need to make.",
+      "text": "While these anti-\u00adamyloid antibodies clearly slow disease progression, and therefore have passed assessment by most regulatory authorities, there is much room for improvement before we can claim we can defeat the disease. The purpose of this article is to discuss the improvements we need to make."
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 314.11800000000005,
+            "t": 196.15019999999993,
+            "r": 549.8910000000001,
+            "b": 165.12665845272193,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            153
+          ]
+        }
+      ],
+      "orig": "1. The treatments slow but do not stop the disease. The pathogenesis of the remaining decline is not clear, and understanding this is an urgent priority.",
+      "text": "The treatments slow but do not stop the disease. The pathogenesis of the remaining decline is not clear, and understanding this is an urgent priority.",
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/15",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 314.118,
+            "t": 155.89319999999987,
+            "r": 549.8918999999999,
+            "b": 136.37165845272193,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            121
+          ]
+        }
+      ],
+      "orig": "2. In a minority of patients, there is a serious effect of medication, termed amyloid-\u00adrelated imaging abnormality (ARIA)",
+      "text": "In a minority of patients, there is a serious effect of medication, termed amyloid-\u00adrelated imaging abnormality (ARIA)",
+      "enumerated": true,
+      "marker": "2."
+    },
+    {
+      "self_ref": "#/texts/16",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 45.3543,
+            "t": 103.10519999999997,
+            "r": 537.8952999999996,
+            "b": 88.67077879656165,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            176
+          ]
+        }
+      ],
+      "orig": "Abbreviations: AD, Alzheimer's disease; ARIA, amyloid related imaging abnormality; CSF, cerebrospinal fluid; MRI, magnetic resonance imaging; PET, positron emission tomography.",
+      "text": "Abbreviations: AD, Alzheimer's disease; ARIA, amyloid related imaging abnormality; CSF, cerebrospinal fluid; MRI, magnetic resonance imaging; PET, positron emission tomography."
+    },
+    {
+      "self_ref": "#/texts/17",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 45.3543,
+            "t": 75.33820000000003,
+            "r": 523.3136000000002,
+            "b": 59.097778796561556,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            201
+          ]
+        }
+      ],
+      "orig": "This is an open access article under the terms of the Creative Commons Attribution License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.",
+      "text": "This is an open access article under the terms of the Creative Commons Attribution License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited."
+    },
+    {
+      "self_ref": "#/texts/18",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 45.3543,
+            "t": 53.33720000000005,
+            "r": 469.2504999999999,
+            "b": 47.09977879656162,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            137
+          ]
+        }
+      ],
+      "orig": "\u00a9 2025 The Author(s). Journal of Neurochemistry published by John Wiley & Sons Ltd on behalf of International Society for Neurochemistry.",
+      "text": "\u00a9 2025 The Author(s). Journal of Neurochemistry published by John Wiley & Sons Ltd on behalf of International Society for Neurochemistry."
+    },
+    {
+      "self_ref": "#/texts/19",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 45.3543,
+            "t": 32.3279,
+            "r": 175.06290000000007,
+            "b": 17.690478796561592,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            77
+          ]
+        }
+      ],
+      "orig": "Journal of Neurochemistry, 2025; 169:e70176 https://doi.org/10.1111/jnc.70176",
+      "text": "Journal of Neurochemistry, 2025; 169:e70176 https://doi.org/10.1111/jnc.70176"
+    },
+    {
+      "self_ref": "#/texts/20",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 528.9429,
+            "t": 33.61869999999999,
+            "r": 549.9219000000002,
+            "b": 25.59915845272201,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            6
+          ]
+        }
+      ],
+      "orig": "1 of 4",
+      "text": "1 of 4"
+    },
+    {
+      "self_ref": "#/texts/21",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 65.34529999999992,
+            "t": 748.3462000000001,
+            "r": 289.1491999999997,
+            "b": 613.8046584527226,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            633
+          ]
+        }
+      ],
+      "orig": "which is caused by an inflammatory reaction as the antibody hits the amyloid in the blood vessel walls (Greenberg et al. 2025). APOE4 homozygotes have higher amyloid in their vessels (Schmechel et al. 1993) and this has led some jurisdictions to restrict access to the antibodies to those who are E4 homozygotes and also to restrict their use in those taking anticoagulants (e.g., https://www.ema.europa.eu/en/news/leqembi-\u00adrecommended-\u00adtreatment-\u00adearly -\u00adalzheimers-\u00addisease). In any event, the ARIA requires regular monitoring by MRI and regular specialist center visits, and these requirements add to the expense of the treatment.",
+      "text": "which is caused by an inflammatory reaction as the antibody hits the amyloid in the blood vessel walls (Greenberg et al. 2025). APOE4 homozygotes have higher amyloid in their vessels (Schmechel et al. 1993) and this has led some jurisdictions to restrict access to the antibodies to those who are E4 homozygotes and also to restrict their use in those taking anticoagulants (e.g., https://www.ema.europa.eu/en/news/leqembi-\u00adrecommended-\u00adtreatment-\u00adearly -\u00adalzheimers-\u00addisease). In any event, the ARIA requires regular monitoring by MRI and regular specialist center visits, and these requirements add to the expense of the treatment."
+    },
+    {
+      "self_ref": "#/texts/22",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 53.348299999999924,
+            "t": 604.5712000000005,
+            "r": 291.23179999999985,
+            "b": 470.0296584527229,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            665
+          ]
+        }
+      ],
+      "orig": "3. The current approvals are only for those early in the disease process, and they require proof of diagnostic accuracy in terms of amyloid deposition as measured by either PET scan or by CSF biomarkers (https://www.fda.gov/news-\u00ad events/press-\u00adannouncements/fda-\u00adconverts-\u00adnovel-\u00adalzhe imers-\u00addisease-\u00adtreatment-\u00adtraditional-\u00adapproval; https:// www.fda.gov/drugs/news-\u00adevents-\u00adhuman-\u00addrugs/fda-\u00adappro ves-\u00adtreatment-\u00adadults-\u00adalzheimers-\u00addisease) (De Strooper et al. 2025). Additionally, the vast majority of those who received the drugs in trials were of white, northern European descent, and the utility of the drug in other populations still requires assessment.",
+      "text": "The current approvals are only for those early in the disease process, and they require proof of diagnostic accuracy in terms of amyloid deposition as measured by either PET scan or by CSF biomarkers (https://www.fda.gov/news-\u00ad events/press-\u00adannouncements/fda-\u00adconverts-\u00adnovel-\u00adalzhe imers-\u00addisease-\u00adtreatment-\u00adtraditional-\u00adapproval; https:// www.fda.gov/drugs/news-\u00adevents-\u00adhuman-\u00addrugs/fda-\u00adappro ves-\u00adtreatment-\u00adadults-\u00adalzheimers-\u00addisease) (De Strooper et al. 2025). Additionally, the vast majority of those who received the drugs in trials were of white, northern European descent, and the utility of the drug in other populations still requires assessment.",
+      "enumerated": true,
+      "marker": "3."
+    },
+    {
+      "self_ref": "#/texts/23",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 53.36629999999984,
+            "t": 460.79620000000085,
+            "r": 289.1725999999999,
+            "b": 314.7526584527228,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            709
+          ]
+        }
+      ],
+      "orig": "4. The current administration regimen for the drugs is intravenous every 2-4 weeks, which also requires doctor visits. The possibility of drug \"holidays\" once amyloid has been removed has not yet been assessed. In addition, the safety protocols require frequent MRI assessments of ARIA. These factors mean the medical costs around their use are very high. What we do not yet know is whether, when we stop treatments with these antibodies, amyloid deposition immediately begins again or whether we can safely stop treatment for a while. Clearly, if such a drug holiday were possible, it would cut down both on the cost of the drug and the cost of safety monitoring, as well as the patient and caregiver burden.",
+      "text": "The current administration regimen for the drugs is intravenous every 2-4 weeks, which also requires doctor visits. The possibility of drug \"holidays\" once amyloid has been removed has not yet been assessed. In addition, the safety protocols require frequent MRI assessments of ARIA. These factors mean the medical costs around their use are very high. What we do not yet know is whether, when we stop treatments with these antibodies, amyloid deposition immediately begins again or whether we can safely stop treatment for a while. Clearly, if such a drug holiday were possible, it would cut down both on the cost of the drug and the cost of safety monitoring, as well as the patient and caregiver burden.",
+      "enumerated": true,
+      "marker": "4."
+    },
+    {
+      "self_ref": "#/texts/24",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 45.3543,
+            "t": 289.0032,
+            "r": 203.99329999999992,
+            "b": 279.7098189111748,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            32
+          ]
+        }
+      ],
+      "orig": "1 | Slow but Do Not Stop Disease",
+      "text": "1 | Slow but Do Not Stop Disease",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/25",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 45.35429999999994,
+            "t": 265.34620000000007,
+            "r": 289.1606999999997,
+            "b": 50.29065845272203,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            1126
+          ]
+        }
+      ],
+      "orig": "Both lecanemab and donanemab slow disease by between 25% and 30% over the period of their trials (18 months). Whether this constitutes a meaningful improvement is a topic of debate given the safety issues, monitoring burden, and expense. Additionally, we do not yet know the effects of longer-\u00adterm treatments. Clearly, we await data on patients with longer drug exposure with longitudinal assessment and pathological investigations of such patients to understand their residual pathology. That data is in process both from the open label extensions of the original trials and from the \"real world\" use of the drugs at some academic medical centres, particularly in the United States (Paczynski et al. 2025). In the longer term, we do not know the extent to which the residual decline depends on other pathology (e.g., tangle pathology) or could be obviated by earlier treatment which might also have the benefit of reducing the problem of ARIA caused by vessel amyloid deposits. Autopsy follow-\u00adup of patients who have received the drugs and who have had detailed clinical follow-\u00adup will be extremely helpful in this regard.",
+      "text": "Both lecanemab and donanemab slow disease by between 25% and 30% over the period of their trials (18 months). Whether this constitutes a meaningful improvement is a topic of debate given the safety issues, monitoring burden, and expense. Additionally, we do not yet know the effects of longer-\u00adterm treatments. Clearly, we await data on patients with longer drug exposure with longitudinal assessment and pathological investigations of such patients to understand their residual pathology. That data is in process both from the open label extensions of the original trials and from the \"real world\" use of the drugs at some academic medical centres, particularly in the United States (Paczynski et al. 2025). In the longer term, we do not know the extent to which the residual decline depends on other pathology (e.g., tangle pathology) or could be obviated by earlier treatment which might also have the benefit of reducing the problem of ARIA caused by vessel amyloid deposits. Autopsy follow-\u00adup of patients who have received the drugs and who have had detailed clinical follow-\u00adup will be extremely helpful in this regard."
+    },
+    {
+      "self_ref": "#/texts/26",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 306.1417,
+            "t": 748.3462000000001,
+            "r": 354.98170000000016,
+            "b": 739.0528189111748,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            8
+          ]
+        }
+      ],
+      "orig": "2 | ARIA",
+      "text": "2 | ARIA",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/27",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 306.1326999999999,
+            "t": 724.6892,
+            "r": 549.9318999999998,
+            "b": 578.6456584527226,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            812
+          ]
+        }
+      ],
+      "orig": "It seems most likely that ARIA is caused by the amyloid antibodies initially attacking the vessel amyloid (Greenberg et al. 2025). This is outside the blood-brain barrier and so it is exposed to high concentrations of antibody, particularly after their initial infusions. ApoE4 homozygotes have generally got the highest blood vessel concentrations of amyloid and thus generally have the greatest risk of severe ARIA reactions (Schmechel et al. 1993) (strictly, these are not side effects because they are a consequence of the drug hitting its target). There are two conceptually different approaches to reducing the dangers of ARIA. The first is to give the drug before vessel amyloid buildup has begun, and the second is to tie the drug to a molecular chaperone to take the drug across the blood-brain barrier.",
+      "text": "It seems most likely that ARIA is caused by the amyloid antibodies initially attacking the vessel amyloid (Greenberg et al. 2025). This is outside the blood-brain barrier and so it is exposed to high concentrations of antibody, particularly after their initial infusions. ApoE4 homozygotes have generally got the highest blood vessel concentrations of amyloid and thus generally have the greatest risk of severe ARIA reactions (Schmechel et al. 1993) (strictly, these are not side effects because they are a consequence of the drug hitting its target). There are two conceptually different approaches to reducing the dangers of ARIA. The first is to give the drug before vessel amyloid buildup has begun, and the second is to tie the drug to a molecular chaperone to take the drug across the blood-brain barrier."
+    },
+    {
+      "self_ref": "#/texts/28",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 306.1326999999998,
+            "t": 563.6612000000006,
+            "r": 549.9363999999998,
+            "b": 417.6176584527227,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            778
+          ]
+        }
+      ],
+      "orig": "While giving the drug before amyloid deposition begins in the blood vessels sounds conceptually easy in the Mendelian families and in Down syndrome where the ages at the beginning of amyloid deposition are known with reasonable accuracy (Petit et al. 2022; Grigorova et al. 2022), the clinical trials necessary to assess both ARIA occurrence and clinical outcome would, of necessity, have to be several years long. In typical late-\u00adonset disease, the additional complexity is to make predictive but accurate diagnosis in a population of individuals who you do not know whether they will get the disease. While biomarkers and genetic analyses may help in this regard, it is still a difficult problem with no easy solution even in white populations (Stevenson-\u00adHoare et al. 2023).",
+      "text": "While giving the drug before amyloid deposition begins in the blood vessels sounds conceptually easy in the Mendelian families and in Down syndrome where the ages at the beginning of amyloid deposition are known with reasonable accuracy (Petit et al. 2022; Grigorova et al. 2022), the clinical trials necessary to assess both ARIA occurrence and clinical outcome would, of necessity, have to be several years long. In typical late-\u00adonset disease, the additional complexity is to make predictive but accurate diagnosis in a population of individuals who you do not know whether they will get the disease. While biomarkers and genetic analyses may help in this regard, it is still a difficult problem with no easy solution even in white populations (Stevenson-\u00adHoare et al. 2023)."
+    },
+    {
+      "self_ref": "#/texts/29",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 306.1236999999997,
+            "t": 402.6332000000006,
+            "r": 549.9165999999993,
+            "b": 302.5976584527226,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            541
+          ]
+        }
+      ],
+      "orig": "Brain shuttle approaches, where receptor-\u00admediated transcytosis carries the antibody across the blood-brain barrier, which means that the blood vessels can be exposed to lower antibody concentrations. The first of these drugs is trontinemab, which is a shuttle-\u00adadapted version of gantenerumab (Grimm et al. 2023). Phase 2 data from a trial of trontinemab indeed look hopeful, with very rapid clearance of amyloid from the brain; although one fatality in this trial has to temper enthusiasm until larger trials of this approach are reported.",
+      "text": "Brain shuttle approaches, where receptor-\u00admediated transcytosis carries the antibody across the blood-brain barrier, which means that the blood vessels can be exposed to lower antibody concentrations. The first of these drugs is trontinemab, which is a shuttle-\u00adadapted version of gantenerumab (Grimm et al. 2023). Phase 2 data from a trial of trontinemab indeed look hopeful, with very rapid clearance of amyloid from the brain; although one fatality in this trial has to temper enthusiasm until larger trials of this approach are reported."
+    },
+    {
+      "self_ref": "#/texts/30",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 306.1417,
+            "t": 276.8462,
+            "r": 538.3097,
+            "b": 256.05281891117477,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            71
+          ]
+        }
+      ],
+      "orig": "3 | Increasing Diagnostic Accuracy Especially in Non-\u00adWhite Populations",
+      "text": "3 | Increasing Diagnostic Accuracy Especially in Non-\u00adWhite Populations",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/31",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 306.1327,
+            "t": 241.68920000000003,
+            "r": 549.9553,
+            "b": 49.63765845272201,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            1063
+          ]
+        },
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 45.35429999999997,
+            "t": 748.3462000000001,
+            "r": 289.1535,
+            "b": 682.8166584527223,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            1064,
+            1409
+          ]
+        }
+      ],
+      "orig": "In white populations, the use of PET scans and of CSF A\u03b2 and pTau measurements have considerably improved the accuracy of diagnosis of Alzheimer's disease in mildly demented white individuals. Neither approach is entirely satisfactory. PET scanning is extremely expensive and many individuals (and their physicians) blanch at CSF draws. The massively increased sensitivity of plasma biomarker analysis promises to revolutionize plasma biomarker analysis as a diagnostic aid for the disease. Plasma pTau217, (a plaque marker) which appears to be a plasma marker of neuritic plaques, efficiently separates Alzheimer cases from controls. However, its utility in separating AD from other dementias is largely untested as yet and, although it separates cases from controls, there have been few attempts to separate Alzheimer's disease from other dementias (Zetterberg and Schott 2022). Additionally, it is not yet clear how early in the disease process the separation is reliable and clearly (see above) we want to be able to make early and accurate diagnosis. This is the situation in white populations and also probably in Chinese populations (Zhong et al. 2024). However, in other, especially black populations there have been far fewer studies and the limited data available suggests that much more work is yet required to reach satisfactory diagnosis outcomes in these populations (Molina-\u00adHenry et al. 2024).",
+      "text": "In white populations, the use of PET scans and of CSF A\u03b2 and pTau measurements have considerably improved the accuracy of diagnosis of Alzheimer's disease in mildly demented white individuals. Neither approach is entirely satisfactory. PET scanning is extremely expensive and many individuals (and their physicians) blanch at CSF draws. The massively increased sensitivity of plasma biomarker analysis promises to revolutionize plasma biomarker analysis as a diagnostic aid for the disease. Plasma pTau217, (a plaque marker) which appears to be a plasma marker of neuritic plaques, efficiently separates Alzheimer cases from controls. However, its utility in separating AD from other dementias is largely untested as yet and, although it separates cases from controls, there have been few attempts to separate Alzheimer's disease from other dementias (Zetterberg and Schott 2022). Additionally, it is not yet clear how early in the disease process the separation is reliable and clearly (see above) we want to be able to make early and accurate diagnosis. This is the situation in white populations and also probably in Chinese populations (Zhong et al. 2024). However, in other, especially black populations there have been far fewer studies and the limited data available suggests that much more work is yet required to reach satisfactory diagnosis outcomes in these populations (Molina-\u00adHenry et al. 2024)."
+    },
+    {
+      "self_ref": "#/texts/32",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 45.354,
+            "t": 33.61869999999999,
+            "r": 66.333,
+            "b": 25.59915845272201,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            6
+          ]
+        }
+      ],
+      "orig": "2 of 4",
+      "text": "2 of 4"
+    },
+    {
+      "self_ref": "#/texts/33",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 456.2559,
+            "t": 32.3279,
+            "r": 549.9214999999998,
+            "b": 26.09047879656157,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            31
+          ]
+        }
+      ],
+      "orig": "Journal of Neurochemistry, 2025",
+      "text": "Journal of Neurochemistry, 2025"
+    },
+    {
+      "self_ref": "#/texts/34",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 45.3543,
+            "t": 657.0032000000001,
+            "r": 237.46329999999995,
+            "b": 647.7098189111748,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            39
+          ]
+        }
+      ],
+      "orig": "4 | Administration and Safety Protocols",
+      "text": "4 | Administration and Safety Protocols",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/35",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 45.3543,
+            "t": 633.3462000000001,
+            "r": 289.1661,
+            "b": 395.2866584527225,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            1368
+          ]
+        }
+      ],
+      "orig": "The current drug administration require, in some jurisdictions, apoe genotyping before the drug is administered and that those who are apoe4 homozygotes as well as those who are taking anticoagulants would not be eligible. They also require that during administration there are regular assessments including MRIs to look for signs of ARIA (which, if positive, can then lead to the pausing of therapy). These processes are expensive and burdensome for both caregivers and patients as well as their clinical teams. It is possible that, as \"real world data\" is accrued that some of these requirements will be relaxed (e.g., ARIA is usually a problem after the first or second administration). Additionally, the current administrations are intravenous, but subcutaneous versions (which can be self-\u00ad or caregiver administered) are being tested. This means that, as more experience of these drugs is gathered, there may be a gradual easing of the burdens their use places on patients and health care systems. A further possibility, currently being tested, is whether drug \"holidays\" would be possible. Once amyloid is removed, if antibody administration is stopped, how long would it be before amyloid build up starts again and clinical benefit is lost. If such holidays are possible, then this would reduce both the cost and the burden. This too is currently being tested.",
+      "text": "The current drug administration require, in some jurisdictions, apoe genotyping before the drug is administered and that those who are apoe4 homozygotes as well as those who are taking anticoagulants would not be eligible. They also require that during administration there are regular assessments including MRIs to look for signs of ARIA (which, if positive, can then lead to the pausing of therapy). These processes are expensive and burdensome for both caregivers and patients as well as their clinical teams. It is possible that, as \"real world data\" is accrued that some of these requirements will be relaxed (e.g., ARIA is usually a problem after the first or second administration). Additionally, the current administrations are intravenous, but subcutaneous versions (which can be self-\u00ad or caregiver administered) are being tested. This means that, as more experience of these drugs is gathered, there may be a gradual easing of the burdens their use places on patients and health care systems. A further possibility, currently being tested, is whether drug \"holidays\" would be possible. Once amyloid is removed, if antibody administration is stopped, how long would it be before amyloid build up starts again and clinical benefit is lost. If such holidays are possible, then this would reduce both the cost and the burden. This too is currently being tested."
+    },
+    {
+      "self_ref": "#/texts/36",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 45.3543,
+            "t": 369.5032,
+            "r": 120.8243,
+            "b": 360.2098189111748,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            14
+          ]
+        }
+      ],
+      "orig": "5 | Conclusion",
+      "text": "5 | Conclusion",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/37",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 45.3543,
+            "t": 345.8462,
+            "r": 289.16249999999997,
+            "b": 211.30465845272192,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            751
+          ]
+        }
+      ],
+      "orig": "As the discussion above indicates, although a corner in Alzheimer therapy has been turned, there is still a long road ahead in terms of getting adequate therapies to all. The road ahead, however, is largely practical rather than conceptual. And I think these therapies and their successors will continue to make inroads into the treatment of the disease. One important scientific concern relates to the underlying pathogenesis. These therapies depend on reactivating the microglia. One aspect of the disease seems to be microglial exhaustion (Streit and Xue 2014) and it will only be with long-\u00adterm drug administration we will learn whether it is possible to permanently push back the encroaching failures. This is something that only time will tell.",
+      "text": "As the discussion above indicates, although a corner in Alzheimer therapy has been turned, there is still a long road ahead in terms of getting adequate therapies to all. The road ahead, however, is largely practical rather than conceptual. And I think these therapies and their successors will continue to make inroads into the treatment of the disease. One important scientific concern relates to the underlying pathogenesis. These therapies depend on reactivating the microglia. One aspect of the disease seems to be microglial exhaustion (Streit and Xue 2014) and it will only be with long-\u00adterm drug administration we will learn whether it is possible to permanently push back the encroaching failures. This is something that only time will tell."
+    },
+    {
+      "self_ref": "#/texts/38",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 45.3543,
+            "t": 177.68920000000003,
+            "r": 126.95430000000002,
+            "b": 170.25449512893977,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            20
+          ]
+        }
+      ],
+      "orig": "Author Contributions",
+      "text": "Author Contributions",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/39",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 45.3543,
+            "t": 162.68920000000003,
+            "r": 175.6207,
+            "b": 155.25449512893977,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            37
+          ]
+        }
+      ],
+      "orig": "John Hardy: writing - original draft.",
+      "text": "John Hardy: writing - original draft."
+    },
+    {
+      "self_ref": "#/texts/40",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 45.3543,
+            "t": 135.1852,
+            "r": 120.25749999999998,
+            "b": 127.75049512893986,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            21
+          ]
+        }
+      ],
+      "orig": "Conflicts of Interest",
+      "text": "Conflicts of Interest",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/41",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 45.3543,
+            "t": 120.18520000000001,
+            "r": 266.17030000000005,
+            "b": 113.0567186246418,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            69
+          ]
+        }
+      ],
+      "orig": "I have consulted for Eisai, Eli Lilly, and Roche in the last 3 years.",
+      "text": "I have consulted for Eisai, Eli Lilly, and Roche in the last 3 years."
+    },
+    {
+      "self_ref": "#/texts/42",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 45.354299999999995,
+            "t": 92.68119999999999,
+            "r": 148.4735,
+            "b": 85.24649512893984,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            27
+          ]
+        }
+      ],
+      "orig": "Data Availability Statement",
+      "text": "Data Availability Statement",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/43",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 45.354299999999995,
+            "t": 77.68119999999999,
+            "r": 289.16710000000006,
+            "b": 60.5527186246419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            101
+          ]
+        }
+      ],
+      "orig": "Data sharing is not applicable to this article as no new data were created or analyzed in this study.",
+      "text": "Data sharing is not applicable to this article as no new data were created or analyzed in this study."
+    },
+    {
+      "self_ref": "#/texts/44",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 306.13829999999996,
+            "t": 748.3371999999999,
+            "r": 352.3943,
+            "b": 740.9024951289398,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Peer Review",
+      "text": "Peer Review",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/45",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 306.1303,
+            "t": 733.3371999999999,
+            "r": 549.9110999999999,
+            "b": 716.2087186246418,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            134
+          ]
+        }
+      ],
+      "orig": "The peer review history for this article is available at https://www.webof science.com/api/gateway/wos/peer-\u00adreview/10.1111/jnc.70176.",
+      "text": "The peer review history for this article is available at https://www.webof science.com/api/gateway/wos/peer-\u00adreview/10.1111/jnc.70176.",
+      "hyperlink": "https://www.webofscience.com/api/gateway/wos/peer-review/10.1111/jnc.70176"
+    },
+    {
+      "self_ref": "#/texts/46",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 306.1303,
+            "t": 689.3371999999999,
+            "r": 347.37829999999997,
+            "b": 681.9024951289398,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            10
+          ]
+        }
+      ],
+      "orig": "References",
+      "text": "References",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/47",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 306.1302999999999,
+            "t": 673.8412,
+            "r": 549.9135,
+            "b": 636.7127186246419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            220
+          ]
+        }
+      ],
+      "orig": "Castellani, R. J., P. Jamshidi, G. Plascencia-\u00adVilla, and G. Perry. 2024. \"The Amyloid Cascade Hypothesis: A Conclusion in Search of Support.\" American Journal of Pathology. https://doi.org/10.1016/j.ajpath.2024. 10.014.",
+      "text": "Castellani, R. J., P. Jamshidi, G. Plascencia-\u00adVilla, and G. Perry. 2024. \"The Amyloid Cascade Hypothesis: A Conclusion in Search of Support.\" American Journal of Pathology. https://doi.org/10.1016/j.ajpath.2024. 10.014."
+    },
+    {
+      "self_ref": "#/texts/48",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 306.13829999999984,
+            "t": 628.2411999999999,
+            "r": 549.9102999999999,
+            "b": 601.1127186246418,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            160
+          ]
+        }
+      ],
+      "orig": "De Strooper, B., C. Haass, J. Hardy, and H. Zetterberg. 2025. \"The Regulatory Rollercoaster Continues-\u00adEMA Refuses Donanemab.\" Lancet 405, no. 10492: 1810-1812.",
+      "text": "De Strooper, B., C. Haass, J. Hardy, and H. Zetterberg. 2025. \"The Regulatory Rollercoaster Continues-\u00adEMA Refuses Donanemab.\" Lancet 405, no. 10492: 1810-1812."
+    },
+    {
+      "self_ref": "#/texts/49",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 306.1382999999999,
+            "t": 592.6411999999999,
+            "r": 549.9246999999996,
+            "b": 555.5127186246418,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            227
+          ]
+        }
+      ],
+      "orig": "Greenberg, S. M., F. Bax, and S. J. van Veluw. 2025. \"Amyloid-\u00adRelated Imaging Abnormalities: Manifestations, Metrics and Mechanisms.\" Nature Reviews Neurology 21, no. 4: 193-203. https://doi.org/10.1038/ s41582-\u00ad024-\u00ad01053-\u00ad8.",
+      "text": "Greenberg, S. M., F. Bax, and S. J. van Veluw. 2025. \"Amyloid-\u00adRelated Imaging Abnormalities: Manifestations, Metrics and Mechanisms.\" Nature Reviews Neurology 21, no. 4: 193-203. https://doi.org/10.1038/ s41582-\u00ad024-\u00ad01053-\u00ad8."
+    },
+    {
+      "self_ref": "#/texts/50",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 306.1302999999999,
+            "t": 547.0411999999999,
+            "r": 549.9094999999998,
+            "b": 519.9127186246418,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            180
+          ]
+        }
+      ],
+      "orig": "Grigorova, M., E. Mak, S. S. G. Brown, et al. 2022. \"Amyloid-\u00ad \u03b2 and Tau Deposition Influences Cognitive and Functional Decline in Down Syndrome.\" Neurobiology of Aging 119: 36-45.",
+      "text": "Grigorova, M., E. Mak, S. S. G. Brown, et al. 2022. \"Amyloid-\u00ad \u03b2 and Tau Deposition Influences Cognitive and Functional Decline in Down Syndrome.\" Neurobiology of Aging 119: 36-45."
+    },
+    {
+      "self_ref": "#/texts/51",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 306.1302999999999,
+            "t": 511.44119999999987,
+            "r": 551.7894999999997,
+            "b": 464.3127186246417,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            279
+          ]
+        }
+      ],
+      "orig": "Grimm, H. P., V. Schumacher, M. Sch\u00e4fer, et al. 2023. \"Delivery of the Brainshuttle Amyloid-\u00adBeta Antibody Fusion Trontinemab to Non-\u00ad Human Primate Brain and Projected Efficacious Dose Regimens in Humans.\" MAbs 15, no. 1: 2261509. https://doi.org/10.1080/19420862. 2023.2261509.",
+      "text": "Grimm, H. P., V. Schumacher, M. Sch\u00e4fer, et al. 2023. \"Delivery of the Brainshuttle Amyloid-\u00adBeta Antibody Fusion Trontinemab to Non-\u00ad Human Primate Brain and Projected Efficacious Dose Regimens in Humans.\" MAbs 15, no. 1: 2261509. https://doi.org/10.1080/19420862. 2023.2261509."
+    },
+    {
+      "self_ref": "#/texts/52",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 306.1303000000001,
+            "t": 455.84119999999984,
+            "r": 549.9463000000004,
+            "b": 428.7127186246417,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            162
+          ]
+        }
+      ],
+      "orig": "Hardy, J., and C. Mummery. 2023. \"An Anti-\u00adAmyloid Therapy Works for Alzheimer's Disease: Why has It Taken So Long and What Is Next?\" Brain 146, no. 4: 1240-1242.",
+      "text": "Hardy, J., and C. Mummery. 2023. \"An Anti-\u00adAmyloid Therapy Works for Alzheimer's Disease: Why has It Taken So Long and What Is Next?\" Brain 146, no. 4: 1240-1242."
+    },
+    {
+      "self_ref": "#/texts/53",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 306.13030000000015,
+            "t": 420.2411999999998,
+            "r": 549.9134999999998,
+            "b": 393.1127186246417,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            147
+          ]
+        }
+      ],
+      "orig": "Herrup, K. 2015. \"The Case for Rejecting the Amyloid Cascade Hypothesis.\" Nature Neuroscience 18, no. 6: 794-799. https://doi.org/10. 1038/nn.4017.",
+      "text": "Herrup, K. 2015. \"The Case for Rejecting the Amyloid Cascade Hypothesis.\" Nature Neuroscience 18, no. 6: 794-799. https://doi.org/10. 1038/nn.4017."
+    },
+    {
+      "self_ref": "#/texts/54",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 306.1383000000001,
+            "t": 384.6411999999998,
+            "r": 549.9518999999993,
+            "b": 357.51271862464165,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            164
+          ]
+        }
+      ],
+      "orig": "Karran, E., and B. De Strooper. 2022. \"The Amyloid Hypothesis in Alzheimer Disease: New Insights From New Therapeutics.\" Nature Reviews. Drug Discovery 21: 306-318.",
+      "text": "Karran, E., and B. De Strooper. 2022. \"The Amyloid Hypothesis in Alzheimer Disease: New Insights From New Therapeutics.\" Nature Reviews. Drug Discovery 21: 306-318."
+    },
+    {
+      "self_ref": "#/texts/55",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 306.1383000000001,
+            "t": 349.0411999999998,
+            "r": 549.9142999999995,
+            "b": 321.9127186246416,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            206
+          ]
+        }
+      ],
+      "orig": "Molina-\u00adHenry, D. P., R. Raman, A. Liu, et al. 2024. \"Racial and Ethnic Differences in Plasma Biomarker Eligibility for a Preclinical Alzheimer's Disease Trial.\" Alzheimer's & Dementia 20, no. 6: 3827-3838.",
+      "text": "Molina-\u00adHenry, D. P., R. Raman, A. Liu, et al. 2024. \"Racial and Ethnic Differences in Plasma Biomarker Eligibility for a Preclinical Alzheimer's Disease Trial.\" Alzheimer's & Dementia 20, no. 6: 3827-3838."
+    },
+    {
+      "self_ref": "#/texts/56",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 306.1383000000001,
+            "t": 313.44119999999975,
+            "r": 549.9272000000002,
+            "b": 276.3177186246418,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            236
+          ]
+        }
+      ],
+      "orig": "Mummery, C. J., A. B\u00f6rjesson-\u00adHanson, D. J. Blackburn, et al. 2023. \"Tau-\u00adTargeting Antisense Oligonucleotide MAPT Rx in Mild Alzheimer's Disease: A Phase 1b, Randomized, Placebo-\u00adControlled Trial.\" Nature Medicine 29, no. 6: 1437-1447.",
+      "text": "Mummery, C. J., A. B\u00f6rjesson-\u00adHanson, D. J. Blackburn, et al. 2023. \"Tau-\u00adTargeting Antisense Oligonucleotide MAPT Rx in Mild Alzheimer's Disease: A Phase 1b, Randomized, Placebo-\u00adControlled Trial.\" Nature Medicine 29, no. 6: 1437-1447."
+    },
+    {
+      "self_ref": "#/texts/57",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 306.1432000000001,
+            "t": 267.84619999999995,
+            "r": 549.9184000000002,
+            "b": 240.71771862464186,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            175
+          ]
+        }
+      ],
+      "orig": "Paczynski, M., A. Hofmann, Z. Posey, et al. 2025. \"Lecanemab Treatment in a Specialty Memory Clinic.\" JAMA Neurology 82: e251232. https://doi.org/10.1001/jamaneurol.2025.1232.",
+      "text": "Paczynski, M., A. Hofmann, Z. Posey, et al. 2025. \"Lecanemab Treatment in a Specialty Memory Clinic.\" JAMA Neurology 82: e251232. https://doi.org/10.1001/jamaneurol.2025.1232."
+    },
+    {
+      "self_ref": "#/texts/58",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 306.1432000000001,
+            "t": 232.84619999999995,
+            "r": 549.9143999999998,
+            "b": 195.71771862464186,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            248
+          ]
+        }
+      ],
+      "orig": "Petit, D., S. G. Fern\u00e1ndez, K. M. Zoltowska, et al. 2022. \"A\u03b2 Profiles Generated by Alzheimer's Disease Causing PSEN1 Variants Determine the Pathogenicity of the Mutation and Predict Age at Disease Onset.\" Molecular Psychiatry 27, no. 6: 2821-2832.",
+      "text": "Petit, D., S. G. Fern\u00e1ndez, K. M. Zoltowska, et al. 2022. \"A\u03b2 Profiles Generated by Alzheimer's Disease Causing PSEN1 Variants Determine the Pathogenicity of the Mutation and Predict Age at Disease Onset.\" Molecular Psychiatry 27, no. 6: 2821-2832."
+    },
+    {
+      "self_ref": "#/texts/59",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 306.1432000000001,
+            "t": 187.84619999999995,
+            "r": 549.9224000000002,
+            "b": 140.71771862464186,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            313
+          ]
+        }
+      ],
+      "orig": "Schmechel, D. E., A. M. Saunders, W. J. Strittmatter, et al. 1993. \"Increased Amyloid Beta-\u00adPeptide Deposition in Cerebral Cortex as a Consequence of Apolipoprotein E Genotype in Late-\u00adOnset Alzheimer Disease.\" Proceedings of the National Academy of Sciences of the United States of America 90, no. 20: 9649-9653.",
+      "text": "Schmechel, D. E., A. M. Saunders, W. J. Strittmatter, et al. 1993. \"Increased Amyloid Beta-\u00adPeptide Deposition in Cerebral Cortex as a Consequence of Apolipoprotein E Genotype in Late-\u00adOnset Alzheimer Disease.\" Proceedings of the National Academy of Sciences of the United States of America 90, no. 20: 9649-9653."
+    },
+    {
+      "self_ref": "#/texts/60",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 306.1432000000001,
+            "t": 132.84619999999995,
+            "r": 549.9216000000001,
+            "b": 95.71771862464186,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            219
+          ]
+        }
+      ],
+      "orig": "Sims, J. R., J. A. Zimmer, C. D. Evans, et al. 2023. \"Donanemab in Early Symptomatic Alzheimer Disease: The TRAILBLAZER-\u00adALZ 2 Randomized Clinical Trial.\" Journal of the American Medical Association 330, no. 6: 512-527.",
+      "text": "Sims, J. R., J. A. Zimmer, C. D. Evans, et al. 2023. \"Donanemab in Early Symptomatic Alzheimer Disease: The TRAILBLAZER-\u00adALZ 2 Randomized Clinical Trial.\" Journal of the American Medical Association 330, no. 6: 512-527."
+    },
+    {
+      "self_ref": "#/texts/61",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 306.1432000000001,
+            "t": 87.84619999999995,
+            "r": 549.9143999999999,
+            "b": 60.71771862464186,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            178
+          ]
+        }
+      ],
+      "orig": "Stevenson-\u00adHoare, J., A. Heslegrave, G. Leonenko, et al. 2023. \"Plasma Biomarkers and Genetics in the Diagnosis and Prediction of Alzheimer's Disease.\" Brain 146, no. 2: 690-699.",
+      "text": "Stevenson-\u00adHoare, J., A. Heslegrave, G. Leonenko, et al. 2023. \"Plasma Biomarkers and Genetics in the Diagnosis and Prediction of Alzheimer's Disease.\" Brain 146, no. 2: 690-699."
+    },
+    {
+      "self_ref": "#/texts/62",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 528.9429,
+            "t": 33.61869999999999,
+            "r": 549.9219000000002,
+            "b": 25.59915845272201,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            6
+          ]
+        }
+      ],
+      "orig": "3 of 4",
+      "text": "3 of 4"
+    },
+    {
+      "self_ref": "#/texts/63",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 45.3543,
+            "t": 748.3462,
+            "r": 289.09669999999994,
+            "b": 731.2177186246419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            129
+          ]
+        }
+      ],
+      "orig": "Streit, W. J., and Q. S. Xue. 2014. \"Human CNS Immune Senescence and Neurodegeneration.\" Current Opinion in Immunology 29: 93-96.",
+      "text": "Streit, W. J., and Q. S. Xue. 2014. \"Human CNS Immune Senescence and Neurodegeneration.\" Current Opinion in Immunology 29: 93-96."
+    },
+    {
+      "self_ref": "#/texts/64",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 45.354299999999995,
+            "t": 723.3462,
+            "r": 289.14149999999995,
+            "b": 706.2177186246419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            139
+          ]
+        }
+      ],
+      "orig": "van Dyck, C. H., C. J. Swanson, P. Aisen, et al. 2022. \"Lecanemab in Early Alzheimer's Disease.\" New England Journal of Medicine 388: 9-21.",
+      "text": "van Dyck, C. H., C. J. Swanson, P. Aisen, et al. 2022. \"Lecanemab in Early Alzheimer's Disease.\" New England Journal of Medicine 388: 9-21."
+    },
+    {
+      "self_ref": "#/texts/65",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 45.354299999999995,
+            "t": 698.3462,
+            "r": 289.15749999999997,
+            "b": 671.2177186246419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            154
+          ]
+        }
+      ],
+      "orig": "Zetterberg, H., and J. M. Schott. 2022. \"Blood Biomarkers for Alzheimer's Disease and Related Disorders.\" Acta Neurologica Scandinavica 146, no. 1: 51-55.",
+      "text": "Zetterberg, H., and J. M. Schott. 2022. \"Blood Biomarkers for Alzheimer's Disease and Related Disorders.\" Acta Neurologica Scandinavica 146, no. 1: 51-55."
+    },
+    {
+      "self_ref": "#/texts/66",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 45.354299999999995,
+            "t": 663.3462,
+            "r": 289.1662999999999,
+            "b": 636.2177186246419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            184
+          ]
+        }
+      ],
+      "orig": "Zhong, H., X. Zhou, H. Uhm, et al. 2024. \"Using Blood Transcriptome Analysis for Alzheimer's Disease Diagnosis and Patient Stratification.\" Alzheimer's & Dementia 20, no. 4: 2469-2484.",
+      "text": "Zhong, H., X. Zhou, H. Uhm, et al. 2024. \"Using Blood Transcriptome Analysis for Alzheimer's Disease Diagnosis and Patient Stratification.\" Alzheimer's & Dementia 20, no. 4: 2469-2484."
+    },
+    {
+      "self_ref": "#/texts/67",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 45.354,
+            "t": 33.61869999999999,
+            "r": 66.333,
+            "b": 25.59915845272201,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            6
+          ]
+        }
+      ],
+      "orig": "4 of 4",
+      "text": "4 of 4"
+    },
+    {
+      "self_ref": "#/texts/68",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 456.2559,
+            "t": 32.3279,
+            "r": 549.9214999999998,
+            "b": 26.09047879656157,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            31
+          ]
+        }
+      ],
+      "orig": "Journal of Neurochemistry, 2025",
+      "text": "Journal of Neurochemistry, 2025"
+    }
+  ],
+  "pictures": [
+    {
+      "self_ref": "#/pictures/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/2"
+        }
+      ],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 44.63804253477058,
+            "t": 673.1205711212158,
+            "r": 153.9055107127964,
+            "b": 657.2042064095956,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "annotations": []
+    },
+    {
+      "self_ref": "#/pictures/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 474.931127099978,
+            "t": 749.0713492214061,
+            "r": 549.9242373567107,
+            "b": 732.994371772766,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "annotations": []
+    },
+    {
+      "self_ref": "#/pictures/2",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 395.5329435725884,
+            "t": 715.6499456939697,
+            "r": 550.6919803528241,
+            "b": 695.177939324273,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "annotations": []
+    }
+  ],
+  "tables": [],
+  "key_value_items": [],
+  "form_items": [],
+  "pages": {
+    "1": {
+      "size": {
+        "width": 595.276,
+        "height": 782.362
+      },
+      "page_no": 1
+    },
+    "2": {
+      "size": {
+        "width": 595.276,
+        "height": 782.362
+      },
+      "page_no": 2
+    },
+    "3": {
+      "size": {
+        "width": 595.276,
+        "height": 782.362
+      },
+      "page_no": 3
+    },
+    "4": {
+      "size": {
+        "width": 595.276,
+        "height": 782.362
+      },
+      "page_no": 4
+    }
+  }
+}

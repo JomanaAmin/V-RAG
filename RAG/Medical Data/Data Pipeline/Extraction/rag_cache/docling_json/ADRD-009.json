@@ -1,0 +1,5069 @@
+{
+  "schema_name": "DoclingDocument",
+  "version": "1.10.0",
+  "name": "ADRD-009",
+  "origin": {
+    "mimetype": "application/pdf",
+    "binary_hash": 17304363346746237721,
+    "filename": "ADRD-009.pdf"
+  },
+  "furniture": {
+    "self_ref": "#/furniture",
+    "children": [],
+    "content_layer": "furniture",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "body": {
+    "self_ref": "#/body",
+    "children": [
+      {
+        "$ref": "#/pictures/0"
+      },
+      {
+        "$ref": "#/texts/0"
+      },
+      {
+        "$ref": "#/texts/1"
+      },
+      {
+        "$ref": "#/texts/2"
+      },
+      {
+        "$ref": "#/texts/3"
+      },
+      {
+        "$ref": "#/texts/4"
+      },
+      {
+        "$ref": "#/texts/5"
+      },
+      {
+        "$ref": "#/texts/6"
+      },
+      {
+        "$ref": "#/texts/7"
+      },
+      {
+        "$ref": "#/texts/8"
+      },
+      {
+        "$ref": "#/pictures/1"
+      },
+      {
+        "$ref": "#/texts/9"
+      },
+      {
+        "$ref": "#/texts/10"
+      },
+      {
+        "$ref": "#/texts/11"
+      },
+      {
+        "$ref": "#/texts/12"
+      },
+      {
+        "$ref": "#/texts/13"
+      },
+      {
+        "$ref": "#/texts/14"
+      },
+      {
+        "$ref": "#/texts/15"
+      },
+      {
+        "$ref": "#/texts/16"
+      },
+      {
+        "$ref": "#/texts/17"
+      },
+      {
+        "$ref": "#/texts/18"
+      },
+      {
+        "$ref": "#/texts/19"
+      },
+      {
+        "$ref": "#/texts/20"
+      },
+      {
+        "$ref": "#/groups/0"
+      },
+      {
+        "$ref": "#/texts/24"
+      },
+      {
+        "$ref": "#/texts/25"
+      },
+      {
+        "$ref": "#/texts/26"
+      },
+      {
+        "$ref": "#/texts/27"
+      },
+      {
+        "$ref": "#/texts/28"
+      },
+      {
+        "$ref": "#/texts/29"
+      },
+      {
+        "$ref": "#/texts/30"
+      },
+      {
+        "$ref": "#/texts/31"
+      },
+      {
+        "$ref": "#/texts/32"
+      },
+      {
+        "$ref": "#/texts/33"
+      },
+      {
+        "$ref": "#/texts/34"
+      },
+      {
+        "$ref": "#/groups/1"
+      },
+      {
+        "$ref": "#/pictures/2"
+      },
+      {
+        "$ref": "#/texts/37"
+      },
+      {
+        "$ref": "#/texts/38"
+      },
+      {
+        "$ref": "#/pictures/3"
+      },
+      {
+        "$ref": "#/texts/39"
+      },
+      {
+        "$ref": "#/texts/40"
+      },
+      {
+        "$ref": "#/texts/41"
+      },
+      {
+        "$ref": "#/texts/42"
+      },
+      {
+        "$ref": "#/texts/43"
+      },
+      {
+        "$ref": "#/texts/44"
+      },
+      {
+        "$ref": "#/texts/45"
+      },
+      {
+        "$ref": "#/texts/46"
+      },
+      {
+        "$ref": "#/texts/47"
+      },
+      {
+        "$ref": "#/texts/48"
+      },
+      {
+        "$ref": "#/texts/49"
+      },
+      {
+        "$ref": "#/texts/50"
+      },
+      {
+        "$ref": "#/texts/51"
+      },
+      {
+        "$ref": "#/pictures/4"
+      },
+      {
+        "$ref": "#/pictures/5"
+      },
+      {
+        "$ref": "#/texts/130"
+      },
+      {
+        "$ref": "#/texts/131"
+      },
+      {
+        "$ref": "#/texts/132"
+      },
+      {
+        "$ref": "#/texts/133"
+      },
+      {
+        "$ref": "#/texts/134"
+      },
+      {
+        "$ref": "#/texts/135"
+      },
+      {
+        "$ref": "#/texts/136"
+      },
+      {
+        "$ref": "#/texts/137"
+      },
+      {
+        "$ref": "#/groups/2"
+      },
+      {
+        "$ref": "#/texts/140"
+      },
+      {
+        "$ref": "#/texts/141"
+      },
+      {
+        "$ref": "#/texts/142"
+      },
+      {
+        "$ref": "#/pictures/6"
+      },
+      {
+        "$ref": "#/texts/143"
+      },
+      {
+        "$ref": "#/texts/144"
+      },
+      {
+        "$ref": "#/texts/145"
+      },
+      {
+        "$ref": "#/texts/146"
+      },
+      {
+        "$ref": "#/groups/3"
+      },
+      {
+        "$ref": "#/texts/153"
+      }
+    ],
+    "content_layer": "body",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/21"
+        },
+        {
+          "$ref": "#/texts/22"
+        },
+        {
+          "$ref": "#/texts/23"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/35"
+        },
+        {
+          "$ref": "#/texts/36"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/2",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/138"
+        },
+        {
+          "$ref": "#/texts/139"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/3",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/147"
+        },
+        {
+          "$ref": "#/texts/148"
+        },
+        {
+          "$ref": "#/texts/149"
+        },
+        {
+          "$ref": "#/texts/150"
+        },
+        {
+          "$ref": "#/texts/151"
+        },
+        {
+          "$ref": "#/texts/152"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    }
+  ],
+  "texts": [
+    {
+      "self_ref": "#/texts/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 71.0,
+            "t": 548.16,
+            "r": 242.53800000000004,
+            "b": 443.420736196319,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            334
+          ]
+        }
+      ],
+      "orig": "This summary distills key recommendations from the full clinical practice guideline (CPG) and supports health care professionals (HCPs) in specialized care, such as neurologists, geriatricians, psychiatrists and memory clinic specialists, in appropriately considering and integrating these novel diagnostic tools in clinical practice.",
+      "text": "This summary distills key recommendations from the full clinical practice guideline (CPG) and supports health care professionals (HCPs) in specialized care, such as neurologists, geriatricians, psychiatrists and memory clinic specialists, in appropriately considering and integrating these novel diagnostic tools in clinical practice."
+    },
+    {
+      "self_ref": "#/texts/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 71.0,
+            "t": 435.65999999999997,
+            "r": 224.069,
+            "b": 390.2014979757085,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            131
+          ]
+        }
+      ],
+      "orig": "This resource complements, but does not replace, the full BBM CPG. HCPs should consult the full CPG document for complete guidance.",
+      "text": "This resource complements, but does not replace, the full BBM CPG. HCPs should consult the full CPG document for complete guidance.",
+      "hyperlink": "https://doi.org/10.1002/alz.70535"
+    },
+    {
+      "self_ref": "#/texts/2",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 46.802,
+            "t": 296.4681,
+            "r": 161.518,
+            "b": 283.2261971659919,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            15
+          ]
+        }
+      ],
+      "orig": "Recommendations",
+      "text": "Recommendations",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/3",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 65.52,
+            "t": 255.1821,
+            "r": 103.72599999999998,
+            "b": 241.9401971659919,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            6
+          ]
+        }
+      ],
+      "orig": "Triage",
+      "text": "Triage",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/4",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 65.52,
+            "t": 230.3601,
+            "r": 263.12719999999996,
+            "b": 166.13019716599183,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            125
+          ]
+        }
+      ],
+      "orig": "Use a high-sensitivity BBM test during the diagnostic workup of AD to triage individuals with objective cognitive impairment.",
+      "text": "Use a high-sensitivity BBM test during the diagnostic workup of AD to triage individuals with objective cognitive impairment."
+    },
+    {
+      "self_ref": "#/texts/5",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 134.2241,
+            "t": 129.64,
+            "r": 191.7761,
+            "b": 118.28979757085017,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            9
+          ]
+        },
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 288.72,
+            "t": 693.2801000000001,
+            "r": 583.4416,
+            "b": 619.4904967611335,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            10,
+            138
+          ]
+        },
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 288.72,
+            "t": 611.7823,
+            "r": 521.2067999999999,
+            "b": 599.0612420142421,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            139,
+            174
+          ]
+        },
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 288.72,
+            "t": 547.7201,
+            "r": 552.93,
+            "b": 304.9235764826176,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            175,
+            1293
+          ]
+        }
+      ],
+      "orig": "Read more Alzheimer's Association\u00ae Clinical Practice Guideline: Integrating Blood-Based Biomarkers in Alzheimer's Disease Specialized Care A Summary for Health Care Providers The field of blood-based biomarkers (BBMs) for detecting Alzheimer's disease (AD) pathology is rapidly evolving. In addition to improving diagnostic accuracy for patients unable to access PET or lumbar puncture, BBMs are particularly important as new anti-amyloid-\u00df (A\u00df) therapies requiring biomarker confirmation of A\u00df pathology become increasingly available in clinical practice. These BBMs measure specific proteins and other substances in blood samples, such as forms of amyloid and tau, that can reflect core AD pathologies in the brain. They offer a less invasive and potentially more accessible means to assess these biological changes compared to traditional biomarker assessment methods like cerebrospinal fluid analysis or PET imaging, ultimately aiming to enhance the timeliness and accuracy of diagnosis and improve patient care pathways. To guide the effective clinical application of these tools, the Alzheimer's Association published its Evidence-based Clinical Practice Guideline on the Use of Blood-based Biomarkers in the Diagnostic Workup of Alzheimer's Disease within Specialized Care in July 2025.",
+      "text": "Read more Alzheimer's Association\u00ae Clinical Practice Guideline: Integrating Blood-Based Biomarkers in Alzheimer's Disease Specialized Care A Summary for Health Care Providers The field of blood-based biomarkers (BBMs) for detecting Alzheimer's disease (AD) pathology is rapidly evolving. In addition to improving diagnostic accuracy for patients unable to access PET or lumbar puncture, BBMs are particularly important as new anti-amyloid-\u00df (A\u00df) therapies requiring biomarker confirmation of A\u00df pathology become increasingly available in clinical practice. These BBMs measure specific proteins and other substances in blood samples, such as forms of amyloid and tau, that can reflect core AD pathologies in the brain. They offer a less invasive and potentially more accessible means to assess these biological changes compared to traditional biomarker assessment methods like cerebrospinal fluid analysis or PET imaging, ultimately aiming to enhance the timeliness and accuracy of diagnosis and improve patient care pathways. To guide the effective clinical application of these tools, the Alzheimer's Association published its Evidence-based Clinical Practice Guideline on the Use of Blood-based Biomarkers in the Diagnostic Workup of Alzheimer's Disease within Specialized Care in July 2025."
+    },
+    {
+      "self_ref": "#/texts/6",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 340.284,
+            "t": 255.1821,
+            "r": 425.586,
+            "b": 241.9401971659919,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "Confirmatory",
+      "text": "Confirmatory",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/7",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 340.284,
+            "t": 230.3741,
+            "r": 541.5340000000001,
+            "b": 149.14819716599186,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            149
+          ]
+        }
+      ],
+      "orig": "Use a high-sensitivity and highspecificity BBM test during the diagnostic workup of AD to confirm AD in patients with objective cognitive impairment.",
+      "text": "Use a high-sensitivity and highspecificity BBM test during the diagnostic workup of AD to confirm AD in patients with objective cognitive impairment."
+    },
+    {
+      "self_ref": "#/texts/8",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 403.8641,
+            "t": 129.64,
+            "r": 461.41610000000003,
+            "b": 118.28979757085017,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            9
+          ]
+        }
+      ],
+      "orig": "Read more",
+      "text": "Read more"
+    },
+    {
+      "self_ref": "#/texts/9",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 37.532,
+            "t": 26.67999999999995,
+            "r": 277.7508999999999,
+            "b": 21.228118006103728,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            93
+          ]
+        }
+      ],
+      "orig": "\u00a9 2025 Alzheimer's Association\u00ae. All rights reserved. | Visit alz.org for more information. '",
+      "text": "\u00a9 2025 Alzheimer's Association\u00ae. All rights reserved. | Visit alz.org for more information. '"
+    },
+    {
+      "self_ref": "#/texts/10",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 36.0,
+            "t": 746.8607,
+            "r": 151.8304,
+            "b": 733.6187971659919,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            15
+          ]
+        }
+      ],
+      "orig": "Recommendations",
+      "text": "Recommendations",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 36.0,
+            "t": 713.9,
+            "r": 71.477,
+            "b": 701.603947368421,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            6
+          ]
+        }
+      ],
+      "orig": "Triage",
+      "text": "Triage",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 36.4016,
+            "t": 682.0799999999999,
+            "r": 234.00880000000006,
+            "b": 620.832097165992,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            125
+          ]
+        }
+      ],
+      "orig": "Use a high-sensitivity BBM test during the diagnostic workup of AD to triage individuals with objective cognitive impairment.",
+      "text": "Use a high-sensitivity BBM test during the diagnostic workup of AD to triage individuals with objective cognitive impairment.",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 36.4016,
+            "t": 614.0799999999999,
+            "r": 277.97599999999983,
+            "b": 534.2326625766873,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            432
+          ]
+        }
+      ],
+      "orig": "In patients with objective cognitive impairment presenting to specialized memory-care settings, the panel suggests using a high-sensitivity BBM test as a triaging test in the diagnostic workup of Alzheimer's disease. A triaging test refers to a test in which a negative result rules out AD pathology with high probability, whereas a positive result should be confirmed using another method, such as CSF AD biomarkers or amyloid PET.",
+      "text": "In patients with objective cognitive impairment presenting to specialized memory-care settings, the panel suggests using a high-sensitivity BBM test as a triaging test in the diagnostic workup of Alzheimer's disease. A triaging test refers to a test in which a negative result rules out AD pathology with high probability, whereas a positive result should be confirmed using another method, such as CSF AD biomarkers or amyloid PET."
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 36.4016,
+            "t": 522.78,
+            "r": 159.4606,
+            "b": 513.3214979757084,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            24
+          ]
+        }
+      ],
+      "orig": "Recommendation Strength:",
+      "text": "Recommendation Strength:",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/15",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 36.4016,
+            "t": 508.9,
+            "r": 266.7916,
+            "b": 500.10347648261757,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            55
+          ]
+        }
+      ],
+      "orig": "Conditional recommendation, low certainty of evidence.*",
+      "text": "Conditional recommendation, low certainty of evidence.*"
+    },
+    {
+      "self_ref": "#/texts/16",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 36.4016,
+            "t": 484.4,
+            "r": 288.42160000000007,
+            "b": 474.9414979757085,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            54
+          ]
+        }
+      ],
+      "orig": "What should you consider before using a BBM to triage?",
+      "text": "What should you consider before using a BBM to triage?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/17",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 36.4016,
+            "t": 468.82,
+            "r": 284.45599999999996,
+            "b": 376.975662576687,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            492
+          ]
+        }
+      ],
+      "orig": "A BBM test should not be considered before an appropriate cognitive evaluation by a healthcare professional, and test results should always be interpreted within the clinical context. To better support clinical decision-making, the panel urges HCPs to consider the pre-test probability of AD pathology for each patient when deciding whether to use a BBM test. A negative triaging test result suggests a lower likelihood of AD, while a positive result warrants confirmation with other methods.",
+      "text": "A BBM test should not be considered before an appropriate cognitive evaluation by a healthcare professional, and test results should always be interpreted within the clinical context. To better support clinical decision-making, the panel urges HCPs to consider the pre-test probability of AD pathology for each patient when deciding whether to use a BBM test. A negative triaging test result suggests a lower likelihood of AD, while a positive result warrants confirmation with other methods."
+    },
+    {
+      "self_ref": "#/texts/18",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 36.4016,
+            "t": 361.02,
+            "r": 260.89960000000013,
+            "b": 351.5614979757085,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            50
+          ]
+        }
+      ],
+      "orig": "What is the appropriate BBM test to use in triage?",
+      "text": "What is the appropriate BBM test to use in triage?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/19",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 36.4016,
+            "t": 345.44,
+            "r": 264.4598,
+            "b": 289.58666257668705,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            273
+          ]
+        }
+      ],
+      "orig": "BBM tests considered for triaging should demonstrate acceptable diagnostic accuracy, generally meeting or exceeding the panel's pre-defined thresholds (at least 90% sensitivity and 75% specificity) when compared to reference standards (amyloid PET, CSF, or neuropathology).",
+      "text": "BBM tests considered for triaging should demonstrate acceptable diagnostic accuracy, generally meeting or exceeding the panel's pre-defined thresholds (at least 90% sensitivity and 75% specificity) when compared to reference standards (amyloid PET, CSF, or neuropathology)."
+    },
+    {
+      "self_ref": "#/texts/20",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 50.32,
+            "t": 182.66010000000006,
+            "r": 292.0879000000001,
+            "b": 172.25574777327938,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            49
+          ]
+        }
+      ],
+      "orig": "BBM tests may not be appropriate for individuals:",
+      "text": "BBM tests may not be appropriate for individuals:",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/21",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 50.32,
+            "t": 163.18010000000004,
+            "r": 278.71619999999996,
+            "b": 131.32076257668712,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            156
+          ]
+        }
+      ],
+      "orig": "\u00b7 Who are not candidates for, or have already made an informed decision against, anti-amyloid therapy AND who do not wish to know their brain amyloid status",
+      "text": "Who are not candidates for, or have already made an informed decision against, anti-amyloid therapy AND who do not wish to know their brain amyloid status",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/22",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 50.32,
+            "t": 124.30010000000004,
+            "r": 270.6071999999999,
+            "b": 104.43776257668708,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            101
+          ]
+        }
+      ],
+      "orig": "\u00b7 With obvious modifiable or temporary contributors that could account for their cognitive impairment",
+      "text": "With obvious modifiable or temporary contributors that could account for their cognitive impairment",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/23",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 50.32,
+            "t": 97.42010000000005,
+            "r": 280.2722999999999,
+            "b": 77.55776257668708,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            101
+          ]
+        }
+      ],
+      "orig": "\u00b7 With limited life expectancy, where the clinical significance of brain amyloid status is less clear",
+      "text": "With limited life expectancy, where the clinical significance of brain amyloid status is less clear",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/24",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 32.84,
+            "t": 60.12009999999998,
+            "r": 309.4536000000003,
+            "b": 53.12868895705526,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            75
+          ]
+        }
+      ],
+      "orig": "*Based on last comprehensive literature search (January 2019-November 2024)",
+      "text": "*Based on last comprehensive literature search (January 2019-November 2024)"
+    },
+    {
+      "self_ref": "#/texts/25",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 322.52,
+            "t": 713.9,
+            "r": 401.729,
+            "b": 701.603947368421,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "Confirmatory",
+      "text": "Confirmatory",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/26",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 323.52,
+            "t": 682.0799999999999,
+            "r": 524.7700000000002,
+            "b": 603.836097165992,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            149
+          ]
+        }
+      ],
+      "orig": "Use a high-sensitivity and highspecificity BBM test during the diagnostic workup of AD to confirm AD in patients with objective cognitive impairment.",
+      "text": "Use a high-sensitivity and highspecificity BBM test during the diagnostic workup of AD to confirm AD in patients with objective cognitive impairment.",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/27",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 323.52,
+            "t": 597.0799999999999,
+            "r": 545.1774,
+            "b": 517.2326625766873,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            394
+          ]
+        }
+      ],
+      "orig": "In patients with objective cognitive impairment presenting to specialized memory-care settings, the panel suggests using a high-sensitivity and high-specificity BBM test as a confirmatory test in the diagnostic workup of Alzheimer's disease. A confirmatory test refers to a test in which a negative test rules out AD pathology, and a positive test confirms AD pathology with a high probability.",
+      "text": "In patients with objective cognitive impairment presenting to specialized memory-care settings, the panel suggests using a high-sensitivity and high-specificity BBM test as a confirmatory test in the diagnostic workup of Alzheimer's disease. A confirmatory test refers to a test in which a negative test rules out AD pathology, and a positive test confirms AD pathology with a high probability."
+    },
+    {
+      "self_ref": "#/texts/28",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 323.52,
+            "t": 504.78,
+            "r": 446.57899999999995,
+            "b": 495.3214979757085,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            24
+          ]
+        }
+      ],
+      "orig": "Recommendation Strength:",
+      "text": "Recommendation Strength:",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/29",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 323.52,
+            "t": 489.9,
+            "r": 553.91,
+            "b": 481.10347648261757,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            55
+          ]
+        }
+      ],
+      "orig": "Conditional recommendation, low certainty of evidence.*",
+      "text": "Conditional recommendation, low certainty of evidence.*"
+    },
+    {
+      "self_ref": "#/texts/30",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 323.52,
+            "t": 464.4,
+            "r": 514.87,
+            "b": 442.9414979757085,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            54
+          ]
+        }
+      ],
+      "orig": "What is the appropriate BBM test to use to confirm AD?",
+      "text": "What is the appropriate BBM test to use to confirm AD?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/31",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 323.5201,
+            "t": 436.82,
+            "r": 560.7573999999998,
+            "b": 380.96666257668704,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            286
+          ]
+        }
+      ],
+      "orig": "BBM tests considered for confirming AD should demonstrate acceptable diagnostic accuracy, generally meeting or exceeding the panel's pre-defined thresholds such as (at least 90% sensitivity and 90% specificity) when compared to reference standards (amyloid PET, CSF, or neuropathology).",
+      "text": "BBM tests considered for confirming AD should demonstrate acceptable diagnostic accuracy, generally meeting or exceeding the panel's pre-defined thresholds such as (at least 90% sensitivity and 90% specificity) when compared to reference standards (amyloid PET, CSF, or neuropathology)."
+    },
+    {
+      "self_ref": "#/texts/32",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 323.5201,
+            "t": 364.02,
+            "r": 508.6381,
+            "b": 342.5614979757085,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            68
+          ]
+        }
+      ],
+      "orig": "What if a BBM test meeting confirmatory thresholds is not available?",
+      "text": "What if a BBM test meeting confirmatory thresholds is not available?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/33",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 323.52009999999996,
+            "t": 336.44,
+            "r": 548.2834,
+            "b": 256.59266257668696,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            377
+          ]
+        }
+      ],
+      "orig": "Currently, most single cut-off BBM tests do not meet predefined diagnostic accuracy thresholds for confirmation based on peer-reviewed evidence. Although some evaluated BBMs might qualify as confirmatory tests using a two-cut-off approach (where results between the cutoffs require gold-standard testing), the application of a two-cut-off approach was not assessed in this CPG.",
+      "text": "Currently, most single cut-off BBM tests do not meet predefined diagnostic accuracy thresholds for confirmation based on peer-reviewed evidence. Although some evaluated BBMs might qualify as confirmatory tests using a two-cut-off approach (where results between the cutoffs require gold-standard testing), the application of a two-cut-off approach was not assessed in this CPG."
+    },
+    {
+      "self_ref": "#/texts/34",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 323.52009999999996,
+            "t": 247.9609999999999,
+            "r": 554.5293999999998,
+            "b": 204.1046625766869,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            231
+          ]
+        }
+      ],
+      "orig": "The field of BBM technology is rapidly advancing. Future guideline updates will consider new evidence, including analytically validated BBM tests that meet confirmatory thresholds, possibly including different interpretive methods.",
+      "text": "The field of BBM technology is rapidly advancing. Future guideline updates will consider new evidence, including analytically validated BBM tests that meet confirmatory thresholds, possibly including different interpretive methods."
+    },
+    {
+      "self_ref": "#/texts/35",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 322.52,
+            "t": 162.62,
+            "r": 529.0912999999999,
+            "b": 130.76066257668708,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            119
+          ]
+        }
+      ],
+      "orig": "\u00b7 Who have a history of conditions that may impact amyloid or phosphorylated tau in plasma in ways not yet well-studied",
+      "text": "Who have a history of conditions that may impact amyloid or phosphorylated tau in plasma in ways not yet well-studied",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/36",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 322.52,
+            "t": 123.74000000000001,
+            "r": 554.4352999999999,
+            "b": 103.87766257668716,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            99
+          ]
+        }
+      ],
+      "orig": "\u00b7 With other medical comorbidities or medications known to interfere with the levels of a given BBM",
+      "text": "With other medical comorbidities or medications known to interfere with the levels of a given BBM",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/37",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 37.532,
+            "t": 26.67999999999995,
+            "r": 277.75199999999984,
+            "b": 21.228118006103728,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            93
+          ]
+        }
+      ],
+      "orig": "\u00a9 2025 Alzheimer's Association\u00ae. All rights reserved. | Visit alz.org for more information. '",
+      "text": "\u00a9 2025 Alzheimer's Association\u00ae. All rights reserved. | Visit alz.org for more information. '"
+    },
+    {
+      "self_ref": "#/texts/38",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 36.0,
+            "t": 746.8607,
+            "r": 129.79860000000005,
+            "b": 733.6187971659919,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            14
+          ]
+        }
+      ],
+      "orig": "Considerations",
+      "text": "Considerations",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/39",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 47.52,
+            "t": 444.5401,
+            "r": 193.7427,
+            "b": 432.24404736842104,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            23
+          ]
+        }
+      ],
+      "orig": "Good Practice Statement",
+      "text": "Good Practice Statement",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/40",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 47.52,
+            "t": 425.46000000000004,
+            "r": 286.3674,
+            "b": 357.60966257668707,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            356
+          ]
+        }
+      ],
+      "orig": "A BBM test should only be used following an appropriate clinical evaluation by a healthcare professional, and test results should always be interpreted within the clinical context. To better support clinical decision-making, the panel urges HCPs to consider the pre-test probability of AD pathology for each patient when deciding whether to use a BBM test.",
+      "text": "A BBM test should only be used following an appropriate clinical evaluation by a healthcare professional, and test results should always be interpreted within the clinical context. To better support clinical decision-making, the panel urges HCPs to consider the pre-test probability of AD pathology for each patient when deciding whether to use a BBM test."
+    },
+    {
+      "self_ref": "#/texts/41",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 47.52,
+            "t": 348.97799999999995,
+            "r": 279.42119999999994,
+            "b": 269.130662576687,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            391
+          ]
+        }
+      ],
+      "orig": "Clinicians must be particularly cautious when ordering and interpreting triage tests for patients with a very low pre-test probability of Alzheimer's disease pathology. If a test with 75% specificity is used in this population, a sizable portion of positive results are likely to be false positives, necessitating confirmation with a gold-standard method (e.g., CSF analysis or amyloid PET).",
+      "text": "Clinicians must be particularly cautious when ordering and interpreting triage tests for patients with a very low pre-test probability of Alzheimer's disease pathology. If a test with 75% specificity is used in this population, a sizable portion of positive results are likely to be false positives, necessitating confirmation with a gold-standard method (e.g., CSF analysis or amyloid PET)."
+    },
+    {
+      "self_ref": "#/texts/42",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 321.8,
+            "t": 699.0600000000001,
+            "r": 486.95069999999976,
+            "b": 686.7639473684211,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            27
+          ]
+        }
+      ],
+      "orig": "What This Means in Practice",
+      "text": "What This Means in Practice",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/43",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 321.8,
+            "t": 679.9799999999999,
+            "r": 556.8862999999996,
+            "b": 612.1296625766872,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            356
+          ]
+        }
+      ],
+      "orig": "A conditional recommendation signifies that while a potential benefit exists, the decision to use a BBM test requires careful clinical judgment. Not all patients may benefit equally. Therefore, consider individuals' circumstances and values, and engage in a shared decision-making process. This is not a directive to use the test in every eligible patient.",
+      "text": "A conditional recommendation signifies that while a potential benefit exists, the decision to use a BBM test requires careful clinical judgment. Not all patients may benefit equally. Therefore, consider individuals' circumstances and values, and engage in a shared decision-making process. This is not a directive to use the test in every eligible patient."
+    },
+    {
+      "self_ref": "#/texts/44",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 321.8,
+            "t": 604.4970000000001,
+            "r": 559.1894,
+            "b": 508.6476625766869,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            554
+          ]
+        }
+      ],
+      "orig": "A conditional recommendation signifies that while a potential benefit exists, the decision to use a BBM triaging test requires careful clinical judgment. The associated systematic review focused on tests evaluating single biomarkers and did not consider algorithms that combine BBMs with clinical variables such as age, sex, or APOE genotype. Not all patients may benefit equally. Therefore, consider individuals' circumstances and values, and engage in a shared decision-making process. This is not a directive to use the test in every eligible patient.",
+      "text": "A conditional recommendation signifies that while a potential benefit exists, the decision to use a BBM triaging test requires careful clinical judgment. The associated systematic review focused on tests evaluating single biomarkers and did not consider algorithms that combine BBMs with clinical variables such as age, sex, or APOE genotype. Not all patients may benefit equally. Therefore, consider individuals' circumstances and values, and engage in a shared decision-making process. This is not a directive to use the test in every eligible patient."
+    },
+    {
+      "self_ref": "#/texts/45",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 321.8,
+            "t": 485.2404,
+            "r": 386.12399999999997,
+            "b": 472.94434736842106,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            10
+          ]
+        }
+      ],
+      "orig": "Conclusion",
+      "text": "Conclusion",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/46",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 321.7999,
+            "t": 466.6404,
+            "r": 568.6279,
+            "b": 386.09006257668705,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            424
+          ]
+        }
+      ],
+      "orig": "The Alzheimer's Association's clinical practice guideline marks an important step in integrating blood-based biomarkers into Alzheimer's disease diagnosis. This CPG supports the use of high-sensitivity BBMs as triaging tools in specialized care, while urging caution regarding their current use as standalone confirmatory tests with a single cut-off, emphasizing the need for interpretation within the full clinical context.",
+      "text": "The Alzheimer's Association's clinical practice guideline marks an important step in integrating blood-based biomarkers into Alzheimer's disease diagnosis. This CPG supports the use of high-sensitivity BBMs as triaging tools in specialized care, while urging caution regarding their current use as standalone confirmatory tests with a single cut-off, emphasizing the need for interpretation within the full clinical context."
+    },
+    {
+      "self_ref": "#/texts/47",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 321.7999,
+            "t": 377.4583999999999,
+            "r": 569.3421999999996,
+            "b": 309.60806257668696,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            359
+          ]
+        }
+      ],
+      "orig": "As \"living guidelines,\" these recommendations will evolve with new evidence on BBM performance, diverse populations, and advanced analytical approaches. Health care professionals should consult the full CPG document for comprehensive guidance and stay informed of updates to effectively leverage these promising tools in the dynamic landscape of AD diagnosis.",
+      "text": "As \"living guidelines,\" these recommendations will evolve with new evidence on BBM performance, diverse populations, and advanced analytical approaches. Health care professionals should consult the full CPG document for comprehensive guidance and stay informed of updates to effectively leverage these promising tools in the dynamic landscape of AD diagnosis."
+    },
+    {
+      "self_ref": "#/texts/48",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 342.4076,
+            "t": 286.2506,
+            "r": 536.0056000000001,
+            "b": 264.79209797570854,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            69
+          ]
+        }
+      ],
+      "orig": "View the latest evidence and updates to the BBM CPG at alz.org/BBMCPG",
+      "text": "View the latest evidence and updates to the BBM CPG at alz.org/BBMCPG"
+    },
+    {
+      "self_ref": "#/texts/49",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 130.4257,
+            "t": 152.31780000000003,
+            "r": 486.61670000000004,
+            "b": 141.91344777327936,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            76
+          ]
+        }
+      ],
+      "orig": "For additional information and professional resources, visit alz.org/ALZPro.",
+      "text": "For additional information and professional resources, visit alz.org/ALZPro."
+    },
+    {
+      "self_ref": "#/texts/50",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 37.5319,
+            "t": 26.67999999999995,
+            "r": 284.1780999999998,
+            "b": 21.228118006103728,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            91
+          ]
+        }
+      ],
+      "orig": "\u00a9 2025 Alzheimer's Association\u00ae. All rights reserved. | Visit alz.org for more information.",
+      "text": "\u00a9 2025 Alzheimer's Association\u00ae. All rights reserved. | Visit alz.org for more information."
+    },
+    {
+      "self_ref": "#/texts/51",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 36.0,
+            "t": 746.8607,
+            "r": 471.0514000000003,
+            "b": 733.6187971659919,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            65
+          ]
+        }
+      ],
+      "orig": "Proposed Pathways for AD Biomarker Assessment in Specialized Care",
+      "text": "Proposed Pathways for AD Biomarker Assessment in Specialized Care",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/52",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "footnote",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 13.68,
+            "t": 87.16049999999996,
+            "r": 576.6219,
+            "b": 57.29916257668708,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            411
+          ]
+        }
+      ],
+      "orig": "*Pre-test probability is a subjective estimate based on available data and clinical judgment. With a pre-test probability of 30%, a test with 90% sensitivity and 75% specificity yields a positive predictive value (PPV) of approximately 61%. When the pre-test probability drops below 30%, the PPV declines toward or below 50%, meaning that a positive result becomes increasingly unreliable for detecting disease.",
+      "text": "*Pre-test probability is a subjective estimate based on available data and clinical judgment. With a pre-test probability of 30%, a test with 90% sensitivity and 75% specificity yields a positive predictive value (PPV) of approximately 61%. When the pre-test probability drops below 30%, the PPV declines toward or below 50%, meaning that a positive result becomes increasingly unreliable for detecting disease."
+    },
+    {
+      "self_ref": "#/texts/53",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 230.1575,
+            "t": 688.9882,
+            "r": 390.43669999999986,
+            "b": 680.8103770091557,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            39
+          ]
+        }
+      ],
+      "orig": "Is knowledge of AD pathology desired by",
+      "text": "Is knowledge of AD pathology desired by"
+    },
+    {
+      "self_ref": "#/texts/54",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 235.3685,
+            "t": 677.9902,
+            "r": 385.2338,
+            "b": 669.8123770091556,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            40
+          ]
+        }
+      ],
+      "orig": "patient/provider for diagnostic clarity/",
+      "text": "patient/provider for diagnostic clarity/"
+    },
+    {
+      "self_ref": "#/texts/55",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 233.63150000000002,
+            "t": 666.9921999999999,
+            "r": 386.9717000000002,
+            "b": 658.8143770091556,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            40
+          ]
+        }
+      ],
+      "orig": "prognosis, OR is the patient potentially",
+      "text": "prognosis, OR is the patient potentially"
+    },
+    {
+      "self_ref": "#/texts/56",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 242.3615,
+            "t": 655.9941999999999,
+            "r": 378.2318000000001,
+            "b": 647.8163770091555,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            35
+          ]
+        }
+      ],
+      "orig": "eligible for AD-specific treatments",
+      "text": "eligible for AD-specific treatments"
+    },
+    {
+      "self_ref": "#/texts/57",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 251.9105,
+            "t": 644.9961999999998,
+            "r": 368.67470000000003,
+            "b": 636.8183770091555,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            31
+          ]
+        }
+      ],
+      "orig": "(e.g., anti-amyloid therapies)?",
+      "text": "(e.g., anti-amyloid therapies)?"
+    },
+    {
+      "self_ref": "#/texts/58",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 185.3407,
+            "t": 564.3312,
+            "r": 303.1228,
+            "b": 555.8185481781377,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            29
+          ]
+        }
+      ],
+      "orig": "Consider pre-test probability",
+      "text": "Consider pre-test probability"
+    },
+    {
+      "self_ref": "#/texts/59",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 186.5557,
+            "t": 551.6772,
+            "r": 301.18690000000015,
+            "b": 543.4993770091556,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            31
+          ]
+        }
+      ],
+      "orig": "Is the pre-test probability for",
+      "text": "Is the pre-test probability for"
+    },
+    {
+      "self_ref": "#/texts/60",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 187.8247,
+            "t": 540.6791999999999,
+            "r": 299.9098,
+            "b": 532.5013770091556,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            27
+          ]
+        }
+      ],
+      "orig": "AD pathology at least 30%?*",
+      "text": "AD pathology at least 30%?*"
+    },
+    {
+      "self_ref": "#/texts/61",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 518.241,
+            "t": 667.84173,
+            "r": 536.6665658999999,
+            "b": 661.1669597064777,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            4
+          ]
+        }
+      ],
+      "orig": "STOP",
+      "text": "STOP"
+    },
+    {
+      "self_ref": "#/texts/62",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 542.6649,
+            "t": 554.00683,
+            "r": 561.0904658999999,
+            "b": 547.3320597064777,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            4
+          ]
+        }
+      ],
+      "orig": "STOP",
+      "text": "STOP"
+    },
+    {
+      "self_ref": "#/texts/63",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 68.956,
+            "t": 479.152,
+            "r": 122.173,
+            "b": 470.63934817813765,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "Proceed with",
+      "text": "Proceed with"
+    },
+    {
+      "self_ref": "#/texts/64",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 60.159000000000006,
+            "t": 468.154,
+            "r": 130.971,
+            "b": 459.64134817813766,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            17
+          ]
+        }
+      ],
+      "orig": "triaging BBM test",
+      "text": "triaging BBM test"
+    },
+    {
+      "self_ref": "#/texts/65",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 61.004000000000005,
+            "t": 457.1562,
+            "r": 130.1241,
+            "b": 448.64334817813767,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            15
+          ]
+        }
+      ],
+      "orig": "(90% Sn/75% Sp)",
+      "text": "(90% Sn/75% Sp)"
+    },
+    {
+      "self_ref": "#/texts/66",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 283.1032,
+            "t": 377.8895,
+            "r": 335.8072000000001,
+            "b": 369.37684817813766,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "Proceed with",
+      "text": "Proceed with"
+    },
+    {
+      "self_ref": "#/texts/67",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 263.81620000000004,
+            "t": 366.8915,
+            "r": 355.10230000000007,
+            "b": 358.3788481781377,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            20
+          ]
+        }
+      ],
+      "orig": "confrmatory BBM test",
+      "text": "confrmatory BBM test"
+    },
+    {
+      "self_ref": "#/texts/68",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 432.1617,
+            "t": 666.53803,
+            "r": 443.1069519,
+            "b": 659.8632597064777,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            2
+          ]
+        }
+      ],
+      "orig": "NO",
+      "text": "NO"
+    },
+    {
+      "self_ref": "#/texts/69",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 479.5135,
+            "t": 554.62113,
+            "r": 490.45875190000004,
+            "b": 547.9463597064777,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            2
+          ]
+        }
+      ],
+      "orig": "NO",
+      "text": "NO"
+    },
+    {
+      "self_ref": "#/texts/70",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 335.2715,
+            "t": 554.62113,
+            "r": 346.2167519,
+            "b": 547.9463597064777,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            2
+          ]
+        }
+      ],
+      "orig": "NO",
+      "text": "NO"
+    },
+    {
+      "self_ref": "#/texts/71",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 160.8078,
+            "t": 462.26333,
+            "r": 171.75305189999997,
+            "b": 455.5885597064778,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            2
+          ]
+        }
+      ],
+      "orig": "NO",
+      "text": "NO"
+    },
+    {
+      "self_ref": "#/texts/72",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 501.5822,
+            "t": 463.15873,
+            "r": 512.5274519,
+            "b": 456.4839597064778,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            2
+          ]
+        }
+      ],
+      "orig": "NO",
+      "text": "NO"
+    },
+    {
+      "self_ref": "#/texts/73",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 372.3071,
+            "t": 570.7669,
+            "r": 452.5952000000001,
+            "b": 562.5890770091556,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            25
+          ]
+        }
+      ],
+      "orig": "Is there still utility in",
+      "text": "Is there still utility in"
+    },
+    {
+      "self_ref": "#/texts/74",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 384.7181,
+            "t": 559.7688999999999,
+            "r": 440.1842000000001,
+            "b": 551.5910770091556,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            13
+          ]
+        }
+      ],
+      "orig": "knowing brain",
+      "text": "knowing brain"
+    },
+    {
+      "self_ref": "#/texts/75",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 382.0451,
+            "t": 548.7708999999999,
+            "r": 442.85720000000003,
+            "b": 540.5930770091555,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            15
+          ]
+        }
+      ],
+      "orig": "amyloid status?",
+      "text": "amyloid status?"
+    },
+    {
+      "self_ref": "#/texts/76",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 199.4261,
+            "t": 473.0539,
+            "r": 303.6911,
+            "b": 464.8760770091556,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            28
+          ]
+        }
+      ],
+      "orig": "Is a high sensitivity (>90%)",
+      "text": "Is a high sensitivity (>90%)"
+    },
+    {
+      "self_ref": "#/texts/77",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 213.8621,
+            "t": 462.0559,
+            "r": 289.2542000000001,
+            "b": 453.8780770091556,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            20
+          ]
+        }
+      ],
+      "orig": "and high specificity",
+      "text": "and high specificity"
+    },
+    {
+      "self_ref": "#/texts/78",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 208.8131,
+            "t": 451.0579,
+            "r": 294.3032000000001,
+            "b": 442.8800770091556,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            22
+          ]
+        }
+      ],
+      "orig": "(>90%) test available?",
+      "text": "(>90%) test available?"
+    },
+    {
+      "self_ref": "#/texts/79",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 356.3951,
+            "t": 473.0539,
+            "r": 460.6600999999999,
+            "b": 464.8760770091556,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            28
+          ]
+        }
+      ],
+      "orig": "Is a high sensitivity (>90%)",
+      "text": "Is a high sensitivity (>90%)"
+    },
+    {
+      "self_ref": "#/texts/80",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 370.8311,
+            "t": 462.0559,
+            "r": 446.22319999999996,
+            "b": 453.8780770091556,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            20
+          ]
+        }
+      ],
+      "orig": "and high specificity",
+      "text": "and high specificity"
+    },
+    {
+      "self_ref": "#/texts/81",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 365.7821,
+            "t": 451.0579,
+            "r": 451.2722,
+            "b": 442.8800770091556,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            22
+          ]
+        }
+      ],
+      "orig": "(>90%) test available?",
+      "text": "(>90%) test available?"
+    },
+    {
+      "self_ref": "#/texts/82",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 35.2481,
+            "t": 415.7869,
+            "r": 73.7591,
+            "b": 407.6090770091556,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            8
+          ]
+        }
+      ],
+      "orig": "What was",
+      "text": "What was"
+    },
+    {
+      "self_ref": "#/texts/83",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 31.549100000000003,
+            "t": 404.7889,
+            "r": 77.4662,
+            "b": 396.6110770091556,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "the triaging",
+      "text": "the triaging"
+    },
+    {
+      "self_ref": "#/texts/84",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 32.2151,
+            "t": 393.7909,
+            "r": 76.8002,
+            "b": 385.61307700915563,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "test result?",
+      "text": "test result?"
+    },
+    {
+      "self_ref": "#/texts/85",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 539.8307,
+            "t": 472.8963,
+            "r": 583.6697000000001,
+            "b": 464.38364817813766,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            10
+          ]
+        }
+      ],
+      "orig": "Proceed to",
+      "text": "Proceed to"
+    },
+    {
+      "self_ref": "#/texts/86",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 535.2857,
+            "t": 461.8983,
+            "r": 588.2237000000001,
+            "b": 453.38564817813767,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "confirmatory",
+      "text": "confirmatory"
+    },
+    {
+      "self_ref": "#/texts/87",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 537.7967,
+            "t": 450.9003,
+            "r": 585.7127,
+            "b": 442.3876481781377,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "testing with",
+      "text": "testing with"
+    },
+    {
+      "self_ref": "#/texts/88",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 530.7047,
+            "t": 439.9023,
+            "r": 592.7956999999999,
+            "b": 431.3896481781377,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            14
+          ]
+        }
+      ],
+      "orig": "amyloid PET or",
+      "text": "amyloid PET or"
+    },
+    {
+      "self_ref": "#/texts/89",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 536.8157,
+            "t": 428.90430000000003,
+            "r": 586.6847,
+            "b": 420.3916481781377,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "CSF analysis",
+      "text": "CSF analysis"
+    },
+    {
+      "self_ref": "#/texts/90",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 118.4093,
+            "t": 314.3734,
+            "r": 154.0893,
+            "b": 304.9148979757085,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            8
+          ]
+        }
+      ],
+      "orig": "Positive",
+      "text": "Positive"
+    },
+    {
+      "self_ref": "#/texts/91",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 114.69,
+            "t": 298.1734,
+            "r": 157.80810000000002,
+            "b": 289.9955770091556,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            10
+          ]
+        }
+      ],
+      "orig": "Proceed to",
+      "text": "Proceed to"
+    },
+    {
+      "self_ref": "#/texts/92",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 110.559,
+            "t": 287.1754,
+            "r": 161.9481,
+            "b": 278.99757700915563,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "confirmatory",
+      "text": "confirmatory"
+    },
+    {
+      "self_ref": "#/texts/93",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 113.02499999999999,
+            "t": 276.17740000000003,
+            "r": 159.492,
+            "b": 267.9995770091557,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "testing with",
+      "text": "testing with"
+    },
+    {
+      "self_ref": "#/texts/94",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 105.996,
+            "t": 265.1794,
+            "r": 166.5291,
+            "b": 257.00157700915565,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            14
+          ]
+        }
+      ],
+      "orig": "amyloid PET or",
+      "text": "amyloid PET or"
+    },
+    {
+      "self_ref": "#/texts/95",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 111.945,
+            "t": 254.18140000000005,
+            "r": 160.572,
+            "b": 246.00357700915572,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "CSF analysis",
+      "text": "CSF analysis"
+    },
+    {
+      "self_ref": "#/texts/96",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 428.0342,
+            "t": 311.3675,
+            "r": 463.71419999999995,
+            "b": 301.90899797570853,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            8
+          ]
+        }
+      ],
+      "orig": "Positive",
+      "text": "Positive"
+    },
+    {
+      "self_ref": "#/texts/97",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 439.6956,
+            "t": 295.1675,
+            "r": 452.05260000000004,
+            "b": 286.9896770091556,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            2
+          ]
+        }
+      ],
+      "orig": "AD",
+      "text": "AD"
+    },
+    {
+      "self_ref": "#/texts/98",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 426.1956,
+            "t": 284.1695,
+            "r": 465.55260000000004,
+            "b": 275.99167700915564,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            9
+          ]
+        }
+      ],
+      "orig": "pathology",
+      "text": "pathology"
+    },
+    {
+      "self_ref": "#/texts/99",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 429.7686,
+            "t": 273.17150000000004,
+            "r": 461.97959999999995,
+            "b": 264.9936770091556,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            9
+          ]
+        }
+      ],
+      "orig": "is highly",
+      "text": "is highly"
+    },
+    {
+      "self_ref": "#/texts/100",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 428.6706,
+            "t": 262.1735000000001,
+            "r": 463.0776,
+            "b": 253.99567700915566,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            8
+          ]
+        }
+      ],
+      "orig": "probable",
+      "text": "probable"
+    },
+    {
+      "self_ref": "#/texts/101",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 38.2736,
+            "t": 314.3734,
+            "r": 78.12360000000001,
+            "b": 304.9148979757085,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            8
+          ]
+        }
+      ],
+      "orig": "Negative",
+      "text": "Negative"
+    },
+    {
+      "self_ref": "#/texts/102",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 31.1899,
+            "t": 298.1734,
+            "r": 85.20790000000001,
+            "b": 289.9955770091556,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "AD pathology",
+      "text": "AD pathology"
+    },
+    {
+      "self_ref": "#/texts/103",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 43.9249,
+            "t": 287.1754,
+            "r": 72.4639,
+            "b": 278.99757700915563,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            8
+          ]
+        }
+      ],
+      "orig": "is ruled",
+      "text": "is ruled"
+    },
+    {
+      "self_ref": "#/texts/104",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 41.8459,
+            "t": 276.17740000000003,
+            "r": 74.54289999999999,
+            "b": 267.9995770091557,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            8
+          ]
+        }
+      ],
+      "orig": "out with",
+      "text": "out with"
+    },
+    {
+      "self_ref": "#/texts/105",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 46.2469,
+            "t": 265.1794,
+            "r": 70.13289999999999,
+            "b": 257.00157700915565,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            6
+          ]
+        }
+      ],
+      "orig": "a high",
+      "text": "a high"
+    },
+    {
+      "self_ref": "#/texts/106",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 37.228899999999996,
+            "t": 254.18140000000005,
+            "r": 79.1509,
+            "b": 246.00357700915572,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "probability",
+      "text": "probability"
+    },
+    {
+      "self_ref": "#/texts/107",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 505.8991,
+            "t": 311.3675,
+            "r": 545.7490999999999,
+            "b": 301.90899797570853,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            8
+          ]
+        }
+      ],
+      "orig": "Negative",
+      "text": "Negative"
+    },
+    {
+      "self_ref": "#/texts/108",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 498.8154,
+            "t": 295.1675,
+            "r": 552.8333999999999,
+            "b": 286.9896770091556,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "AD pathology",
+      "text": "AD pathology"
+    },
+    {
+      "self_ref": "#/texts/109",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 503.6574,
+            "t": 284.1695,
+            "r": 547.9824,
+            "b": 275.99167700915564,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "is ruled out",
+      "text": "is ruled out"
+    },
+    {
+      "self_ref": "#/texts/110",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 504.2694,
+            "t": 273.17150000000004,
+            "r": 547.3704,
+            "b": 264.9936770091556,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "with a high",
+      "text": "with a high"
+    },
+    {
+      "self_ref": "#/texts/111",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 504.8634,
+            "t": 262.1735000000001,
+            "r": 546.7853999999999,
+            "b": 253.99567700915566,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "probability",
+      "text": "probability"
+    },
+    {
+      "self_ref": "#/texts/112",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 233.2794,
+            "t": 295.24850000000004,
+            "r": 287.2524,
+            "b": 287.07067700915565,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "What was the",
+      "text": "What was the"
+    },
+    {
+      "self_ref": "#/texts/113",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 222.4614,
+            "t": 284.25050000000005,
+            "r": 298.07939999999996,
+            "b": 276.07267700915565,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            18
+          ]
+        }
+      ],
+      "orig": "PET or CSF result?",
+      "text": "PET or CSF result?"
+    },
+    {
+      "self_ref": "#/texts/114",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 197.3444,
+            "t": 190.49289999999996,
+            "r": 233.02440000000004,
+            "b": 181.03439797570854,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            8
+          ]
+        }
+      ],
+      "orig": "Positive",
+      "text": "Positive"
+    },
+    {
+      "self_ref": "#/texts/115",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 184.0538,
+            "t": 174.29290000000003,
+            "r": 246.31580000000002,
+            "b": 166.11507700915558,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            15
+          ]
+        }
+      ],
+      "orig": "AD pathology is",
+      "text": "AD pathology is"
+    },
+    {
+      "self_ref": "#/texts/116",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 195.2228,
+            "t": 163.29489999999998,
+            "r": 235.1468,
+            "b": 155.11707700915565,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            9
+          ]
+        }
+      ],
+      "orig": "confirmed",
+      "text": "confirmed"
+    },
+    {
+      "self_ref": "#/texts/117",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 297.2343,
+            "t": 190.49289999999996,
+            "r": 337.08430000000004,
+            "b": 181.03439797570854,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            8
+          ]
+        }
+      ],
+      "orig": "Negative",
+      "text": "Negative"
+    },
+    {
+      "self_ref": "#/texts/118",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 290.1505,
+            "t": 174.29290000000003,
+            "r": 344.16850000000005,
+            "b": 166.11507700915558,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "AD pathology",
+      "text": "AD pathology"
+    },
+    {
+      "self_ref": "#/texts/119",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 294.9925,
+            "t": 163.29489999999998,
+            "r": 339.3175,
+            "b": 155.11707700915565,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "is ruled out",
+      "text": "is ruled out"
+    },
+    {
+      "self_ref": "#/texts/120",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 469.3748,
+            "t": 379.4925,
+            "r": 523.3478,
+            "b": 371.3146770091556,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "What was the",
+      "text": "What was the"
+    },
+    {
+      "self_ref": "#/texts/121",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 447.2258,
+            "t": 368.4945,
+            "r": 545.5039999999999,
+            "b": 360.3166770091556,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            25
+          ]
+        }
+      ],
+      "orig": "confirmatory test result?",
+      "text": "confirmatory test result?"
+    },
+    {
+      "self_ref": "#/texts/122",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 327.443,
+            "t": 429.41213,
+            "r": 340.5476633,
+            "b": 422.7373597064778,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            3
+          ]
+        }
+      ],
+      "orig": "YES",
+      "text": "YES"
+    },
+    {
+      "self_ref": "#/texts/123",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 241.7863,
+            "t": 602.5193300000001,
+            "r": 254.8909633,
+            "b": 595.8445597064778,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            3
+          ]
+        }
+      ],
+      "orig": "YES",
+      "text": "YES"
+    },
+    {
+      "self_ref": "#/texts/124",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 243.8727,
+            "t": 508.07863,
+            "r": 256.9773633,
+            "b": 501.40385970647776,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            3
+          ]
+        }
+      ],
+      "orig": "YES",
+      "text": "YES"
+    },
+    {
+      "self_ref": "#/texts/125",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 431.0819,
+            "t": 508.07863,
+            "r": 444.18656330000005,
+            "b": 501.40385970647776,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            3
+          ]
+        }
+      ],
+      "orig": "YES",
+      "text": "YES"
+    },
+    {
+      "self_ref": "#/texts/126",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 89.12,
+            "t": 686.3596,
+            "r": 156.4571,
+            "b": 677.5243887323944,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "Patient presents",
+      "text": "Patient presents"
+    },
+    {
+      "self_ref": "#/texts/127",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 89.12,
+            "t": 674.3626,
+            "r": 144.28009999999998,
+            "b": 665.5273887323945,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            14
+          ]
+        }
+      ],
+      "orig": "to specialized",
+      "text": "to specialized"
+    },
+    {
+      "self_ref": "#/texts/128",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 89.12,
+            "t": 662.3656000000001,
+            "r": 145.43299999999996,
+            "b": 653.5303887323945,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            13
+          ]
+        }
+      ],
+      "orig": "care with MCI",
+      "text": "care with MCI"
+    },
+    {
+      "self_ref": "#/texts/129",
+      "parent": {
+        "$ref": "#/pictures/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 89.12,
+            "t": 650.3686000000001,
+            "r": 138.63710000000003,
+            "b": 641.5333887323945,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "or dementia",
+      "text": "or dementia"
+    },
+    {
+      "self_ref": "#/texts/130",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 37.532,
+            "t": 26.67999999999995,
+            "r": 277.75199999999984,
+            "b": 21.228118006103728,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            91
+          ]
+        }
+      ],
+      "orig": "\u00a9 2025 Alzheimer's Association\u00ae. All rights reserved. | Visit alz.org for more information.",
+      "text": "\u00a9 2025 Alzheimer's Association\u00ae. All rights reserved. | Visit alz.org for more information."
+    },
+    {
+      "self_ref": "#/texts/131",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 36.0,
+            "t": 746.8607,
+            "r": 364.31680000000006,
+            "b": 733.6187971659919,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            50
+          ]
+        }
+      ],
+      "orig": "How Was the Clinical Practice Guideline Developed?",
+      "text": "How Was the Clinical Practice Guideline Developed?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/132",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 36.56,
+            "t": 704.4200999999999,
+            "r": 269.21630000000005,
+            "b": 684.5577625766871,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            123
+          ]
+        }
+      ],
+      "orig": "The Alzheimer's Association used a rigorous, evidence-based approach to develop the clinical practice guideline, including:",
+      "text": "The Alzheimer's Association used a rigorous, evidence-based approach to develop the clinical practice guideline, including:"
+    },
+    {
+      "self_ref": "#/texts/133",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 36.56,
+            "t": 671.4261,
+            "r": 266.0114,
+            "b": 639.5667625766872,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            171
+          ]
+        }
+      ],
+      "orig": "Expert Panel: A multidisciplinary panel of clinical and subject-matter experts developed clinical questions in PICO (Population, Intervention, Comparison, Outcome) format.",
+      "text": "Expert Panel: A multidisciplinary panel of clinical and subject-matter experts developed clinical questions in PICO (Population, Intervention, Comparison, Outcome) format."
+    },
+    {
+      "self_ref": "#/texts/134",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 36.56,
+            "t": 626.4351000000001,
+            "r": 291.09439999999984,
+            "b": 510.5967625766877,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            599
+          ]
+        }
+      ],
+      "orig": "Systematic Review: The panel conducted a systematic review of peer-reviewed literature and meta-analysis of evidence from a comprehensive literature search (January 2019-November 2024), adhering to PRISMA (Preferred Reporting Items for Systematic Reviews and Meta-Analyses) guidelines and the Cochrane Handbook for Diagnostic Test Accuracy. The panel used the GRADE (Grading of Recommendations, Assessment, Development and Evaluation) approach to determine the certainty of evidence and strength of recommendations, considering factors like benefits, harms, patient values and resource implications.",
+      "text": "Systematic Review: The panel conducted a systematic review of peer-reviewed literature and meta-analysis of evidence from a comprehensive literature search (January 2019-November 2024), adhering to PRISMA (Preferred Reporting Items for Systematic Reviews and Meta-Analyses) guidelines and the Cochrane Handbook for Diagnostic Test Accuracy. The panel used the GRADE (Grading of Recommendations, Assessment, Development and Evaluation) approach to determine the certainty of evidence and strength of recommendations, considering factors like benefits, harms, patient values and resource implications."
+    },
+    {
+      "self_ref": "#/texts/135",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 36.56,
+            "t": 497.4651000000006,
+            "r": 260.64829999999995,
+            "b": 465.60576257668765,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            159
+          ]
+        }
+      ],
+      "orig": "Pre-defined Thresholds: The panel established pre-defined diagnostic test accuracy thresholds for bloodbased biomarkers for triaging and confirmatory purposes.",
+      "text": "Pre-defined Thresholds: The panel established pre-defined diagnostic test accuracy thresholds for bloodbased biomarkers for triaging and confirmatory purposes."
+    },
+    {
+      "self_ref": "#/texts/136",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 53.8,
+            "t": 393.9001,
+            "r": 146.15600000000003,
+            "b": 383.4957477732794,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            18
+          ]
+        }
+      ],
+      "orig": "Scope of Guideline",
+      "text": "Scope of Guideline",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/137",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 53.8,
+            "t": 377.00010000000003,
+            "r": 266.19820000000004,
+            "b": 357.4894481781377,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            77
+          ]
+        }
+      ],
+      "orig": "The BBM CPG applies to the use of a single biomarker cut-off for individuals:",
+      "text": "The BBM CPG applies to the use of a single biomarker cut-off for individuals:"
+    },
+    {
+      "self_ref": "#/texts/138",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 53.8,
+            "t": 350.50010000000003,
+            "r": 266.46510000000006,
+            "b": 330.6377625766871,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            98
+          ]
+        }
+      ],
+      "orig": "\u00b7 Exhibiting objective cognitive impairment, including mild cognitive impairment (MCI) or dementia",
+      "text": "Exhibiting objective cognitive impairment, including mild cognitive impairment (MCI) or dementia",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/139",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 53.8,
+            "t": 323.00010000000003,
+            "r": 295.67820000000023,
+            "b": 302.4904481781377,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            115
+          ]
+        }
+      ],
+      "orig": "\u00b7 Have confirmed cognitive impairment and are seeking evaluation in secondary or tertiary specialized care settings",
+      "text": "Have confirmed cognitive impairment and are seeking evaluation in secondary or tertiary specialized care settings",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/140",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 36.0,
+            "t": 210.86599999999999,
+            "r": 86.77600000000001,
+            "b": 200.4616477732793,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            9
+          ]
+        }
+      ],
+      "orig": "Reference",
+      "text": "Reference",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/141",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 36.0,
+            "t": 197.466,
+            "r": 558.6299999999998,
+            "b": 177.5521288343558,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            271
+          ]
+        }
+      ],
+      "orig": "Palmqvist S, Whitson HE, et al. Alzheimer's Association clinical practice guideline on the use of blood-based biomarkers in the diagnostic workup of suspected Alzheimer's disease within specialized care settings. Alzheimers Dement 2025; https://doi.org/10.1002/alz.70535.",
+      "text": "Palmqvist S, Whitson HE, et al. Alzheimer's Association clinical practice guideline on the use of blood-based biomarkers in the diagnostic workup of suspected Alzheimer's disease within specialized care settings. Alzheimers Dement 2025; https://doi.org/10.1002/alz.70535."
+    },
+    {
+      "self_ref": "#/texts/142",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 35.22503326564418,
+            "t": 104.58000000000004,
+            "r": 530.7433556999996,
+            "b": 60.72366257668716,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            421
+          ]
+        }
+      ],
+      "orig": "The Alzheimer's Association is a worldwide voluntary health organization dedicated to Alzheimer's care, support and research. Our mission is to lead the way to end Alzheimer's and all other dementia - by accelerating global research, driving risk reduction and early detection, and maximizing quality care and support. Our vision is a world without Alzheimer's and all other dementia\u00ae. Visit alz.org or call 800.272.3900.",
+      "text": "The Alzheimer's Association is a worldwide voluntary health organization dedicated to Alzheimer's care, support and research. Our mission is to lead the way to end Alzheimer's and all other dementia - by accelerating global research, driving risk reduction and early detection, and maximizing quality care and support. Our vision is a world without Alzheimer's and all other dementia\u00ae. Visit alz.org or call 800.272.3900."
+    },
+    {
+      "self_ref": "#/texts/143",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 314.12,
+            "t": 704.4741000000005,
+            "r": 573.3712999999997,
+            "b": 636.6237625766878,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            370
+          ]
+        }
+      ],
+      "orig": "Blinded Review: The panel was blinded to specific test names/ brands during the initial review of evidence and drafting of recommendations, focusing on performance characteristics. For the purpose of this guideline a BBM test is defined as the combination of a BBM (analyte) and the technology used to measure it (e.g., specific immunoassay or mass spectrometry method).",
+      "text": "Blinded Review: The panel was blinded to specific test names/ brands during the initial review of evidence and drafting of recommendations, focusing on performance characteristics. For the purpose of this guideline a BBM test is defined as the combination of a BBM (analyte) and the technology used to measure it (e.g., specific immunoassay or mass spectrometry method)."
+    },
+    {
+      "self_ref": "#/texts/144",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 314.12,
+            "t": 623.4921000000007,
+            "r": 546.0112999999999,
+            "b": 567.638762576688,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            288
+          ]
+        }
+      ],
+      "orig": "Limitations: The panel recognized limitations in the available evidence, such as study heterogeneity, lack of pre-test probability, disease prevalence and the predominance of data based on single cut-offs (interpreting results against one threshold), which influenced the recommendations.",
+      "text": "Limitations: The panel recognized limitations in the available evidence, such as study heterogeneity, lack of pre-test probability, disease prevalence and the predominance of data based on single cut-offs (interpreting results against one threshold), which influenced the recommendations."
+    },
+    {
+      "self_ref": "#/texts/145",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 314.12,
+            "t": 555.5061000000009,
+            "r": 547.2802999999999,
+            "b": 470.6547625766879,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            472
+          ]
+        }
+      ],
+      "orig": "Regulatory Considerations: The guideline is based on peerreviewed evidence available at the time of the systematic review (ending November 2024). BBM tests, including those with regulatory approval, were only included if peerreviewed studies meeting the panel's eligibility criteria were available at the time the systematic review period ended. The systematic review will be updated regularly and will continue to include studies meeting the panel's eligibility criteria.",
+      "text": "Regulatory Considerations: The guideline is based on peerreviewed evidence available at the time of the systematic review (ending November 2024). BBM tests, including those with regulatory approval, were only included if peerreviewed studies meeting the panel's eligibility criteria were available at the time the systematic review period ended. The systematic review will be updated regularly and will continue to include studies meeting the panel's eligibility criteria."
+    },
+    {
+      "self_ref": "#/texts/146",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 329.8269,
+            "t": 377.5221,
+            "r": 450.90300000000013,
+            "b": 369.0094481781377,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            27
+          ]
+        }
+      ],
+      "orig": "The BBM CPG does not cover:",
+      "text": "The BBM CPG does not cover:",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/147",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 329.83,
+            "t": 361.02000000000004,
+            "r": 465.50109999999995,
+            "b": 353.15466257668714,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            36
+          ]
+        }
+      ],
+      "orig": "\u00b7 Cognitively unimpaired individuals",
+      "text": "Cognitively unimpaired individuals",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/148",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 329.83,
+            "t": 344.52000000000004,
+            "r": 524.7012999999998,
+            "b": 336.65466257668714,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            53
+          ]
+        }
+      ],
+      "orig": "\u00b7 Individuals only evaluated in primary care settings",
+      "text": "Individuals only evaluated in primary care settings",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/149",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 329.83,
+            "t": 328.023,
+            "r": 517.3942,
+            "b": 308.1606625766871,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            93
+          ]
+        }
+      ],
+      "orig": "The use of multiple biomarker combinations (beyond ratios that include a reference peptide) \u00b7",
+      "text": "The use of multiple biomarker combinations (beyond ratios that include a reference peptide) \u00b7",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/150",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 329.83,
+            "t": 299.52000000000004,
+            "r": 562.0513000000001,
+            "b": 291.65466257668714,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            58
+          ]
+        }
+      ],
+      "orig": "The use of two-cut-off approaches for BBM interpretation \u00b7",
+      "text": "The use of two-cut-off approaches for BBM interpretation \u00b7",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/151",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 329.83,
+            "t": 283.023,
+            "r": 402.9781,
+            "b": 275.15766257668713,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            19
+          ]
+        }
+      ],
+      "orig": "Regulatory status \u00b7",
+      "text": "Regulatory status \u00b7",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/152",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 329.83,
+            "t": 266.52600000000007,
+            "r": 466.94919999999996,
+            "b": 258.6606625766872,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            33
+          ]
+        }
+      ],
+      "orig": "Step-by-step comprehensive care \u00b7",
+      "text": "Step-by-step comprehensive care \u00b7",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/153",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 37.532,
+            "t": 26.67999999999995,
+            "r": 277.75199999999984,
+            "b": 21.228118006103728,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            93
+          ]
+        }
+      ],
+      "orig": "' \u00a9 2025 Alzheimer's Association\u00ae. All rights reserved. | Visit alz.org for more information.",
+      "text": "' \u00a9 2025 Alzheimer's Association\u00ae. All rights reserved. | Visit alz.org for more information."
+    }
+  ],
+  "pictures": [
+    {
+      "self_ref": "#/pictures/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 99.29188537597656,
+            "t": 791.6827815771103,
+            "r": 284.6994934082031,
+            "b": 583.7384948730469,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "annotations": []
+    },
+    {
+      "self_ref": "#/pictures/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 509.8792419433594,
+            "t": 32.0875244140625,
+            "r": 576.5392456054688,
+            "b": 17.10223388671875,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "annotations": []
+    },
+    {
+      "self_ref": "#/pictures/2",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 509.8313903808594,
+            "t": 32.311767578125,
+            "r": 576.618408203125,
+            "b": 17.44598388671875,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "annotations": []
+    },
+    {
+      "self_ref": "#/pictures/3",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 36.0839958190918,
+            "t": 701.3744201660156,
+            "r": 301.70831298828125,
+            "b": 459.1535949707031,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "annotations": []
+    },
+    {
+      "self_ref": "#/pictures/4",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/52"
+        },
+        {
+          "$ref": "#/texts/53"
+        },
+        {
+          "$ref": "#/texts/54"
+        },
+        {
+          "$ref": "#/texts/55"
+        },
+        {
+          "$ref": "#/texts/56"
+        },
+        {
+          "$ref": "#/texts/57"
+        },
+        {
+          "$ref": "#/texts/58"
+        },
+        {
+          "$ref": "#/texts/59"
+        },
+        {
+          "$ref": "#/texts/60"
+        },
+        {
+          "$ref": "#/texts/61"
+        },
+        {
+          "$ref": "#/texts/62"
+        },
+        {
+          "$ref": "#/texts/63"
+        },
+        {
+          "$ref": "#/texts/64"
+        },
+        {
+          "$ref": "#/texts/65"
+        },
+        {
+          "$ref": "#/texts/66"
+        },
+        {
+          "$ref": "#/texts/67"
+        },
+        {
+          "$ref": "#/texts/68"
+        },
+        {
+          "$ref": "#/texts/69"
+        },
+        {
+          "$ref": "#/texts/70"
+        },
+        {
+          "$ref": "#/texts/71"
+        },
+        {
+          "$ref": "#/texts/72"
+        },
+        {
+          "$ref": "#/texts/73"
+        },
+        {
+          "$ref": "#/texts/74"
+        },
+        {
+          "$ref": "#/texts/75"
+        },
+        {
+          "$ref": "#/texts/76"
+        },
+        {
+          "$ref": "#/texts/77"
+        },
+        {
+          "$ref": "#/texts/78"
+        },
+        {
+          "$ref": "#/texts/79"
+        },
+        {
+          "$ref": "#/texts/80"
+        },
+        {
+          "$ref": "#/texts/81"
+        },
+        {
+          "$ref": "#/texts/82"
+        },
+        {
+          "$ref": "#/texts/83"
+        },
+        {
+          "$ref": "#/texts/84"
+        },
+        {
+          "$ref": "#/texts/85"
+        },
+        {
+          "$ref": "#/texts/86"
+        },
+        {
+          "$ref": "#/texts/87"
+        },
+        {
+          "$ref": "#/texts/88"
+        },
+        {
+          "$ref": "#/texts/89"
+        },
+        {
+          "$ref": "#/texts/90"
+        },
+        {
+          "$ref": "#/texts/91"
+        },
+        {
+          "$ref": "#/texts/92"
+        },
+        {
+          "$ref": "#/texts/93"
+        },
+        {
+          "$ref": "#/texts/94"
+        },
+        {
+          "$ref": "#/texts/95"
+        },
+        {
+          "$ref": "#/texts/96"
+        },
+        {
+          "$ref": "#/texts/97"
+        },
+        {
+          "$ref": "#/texts/98"
+        },
+        {
+          "$ref": "#/texts/99"
+        },
+        {
+          "$ref": "#/texts/100"
+        },
+        {
+          "$ref": "#/texts/101"
+        },
+        {
+          "$ref": "#/texts/102"
+        },
+        {
+          "$ref": "#/texts/103"
+        },
+        {
+          "$ref": "#/texts/104"
+        },
+        {
+          "$ref": "#/texts/105"
+        },
+        {
+          "$ref": "#/texts/106"
+        },
+        {
+          "$ref": "#/texts/107"
+        },
+        {
+          "$ref": "#/texts/108"
+        },
+        {
+          "$ref": "#/texts/109"
+        },
+        {
+          "$ref": "#/texts/110"
+        },
+        {
+          "$ref": "#/texts/111"
+        },
+        {
+          "$ref": "#/texts/112"
+        },
+        {
+          "$ref": "#/texts/113"
+        },
+        {
+          "$ref": "#/texts/114"
+        },
+        {
+          "$ref": "#/texts/115"
+        },
+        {
+          "$ref": "#/texts/116"
+        },
+        {
+          "$ref": "#/texts/117"
+        },
+        {
+          "$ref": "#/texts/118"
+        },
+        {
+          "$ref": "#/texts/119"
+        },
+        {
+          "$ref": "#/texts/120"
+        },
+        {
+          "$ref": "#/texts/121"
+        },
+        {
+          "$ref": "#/texts/122"
+        },
+        {
+          "$ref": "#/texts/123"
+        },
+        {
+          "$ref": "#/texts/124"
+        },
+        {
+          "$ref": "#/texts/125"
+        },
+        {
+          "$ref": "#/texts/126"
+        },
+        {
+          "$ref": "#/texts/127"
+        },
+        {
+          "$ref": "#/texts/128"
+        },
+        {
+          "$ref": "#/texts/129"
+        }
+      ],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 1.1316583156585693,
+            "t": 703.5857162475586,
+            "r": 602.417236328125,
+            "b": 139.65655517578125,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [
+        {
+          "$ref": "#/texts/52"
+        }
+      ],
+      "annotations": []
+    },
+    {
+      "self_ref": "#/pictures/5",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 509.86468505859375,
+            "t": 32.15997314453125,
+            "r": 576.643798828125,
+            "b": 18.0479736328125,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "annotations": []
+    },
+    {
+      "self_ref": "#/pictures/6",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 509.9164123535156,
+            "t": 32.08319091796875,
+            "r": 576.5431518554688,
+            "b": 17.26666259765625,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "annotations": []
+    }
+  ],
+  "tables": [],
+  "key_value_items": [],
+  "form_items": [],
+  "pages": {
+    "1": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 1
+    },
+    "2": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 2
+    },
+    "3": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 3
+    },
+    "4": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 4
+    },
+    "5": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 5
+    }
+  }
+}

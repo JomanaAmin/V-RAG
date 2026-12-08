@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0",
+  "source_id": "ADRD-073",
+  "rag_metadata": {
+    "source_id": "ADRD-073",
+    "title": "Mild cognitive impairment (StatPearls, NCBI Bookshelf)",
+    "url": "file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Mild%20Cognitive%20Impairment%20-%20StatPearls%20-%20NCBI%20Bookshelf.pdf",
+    "organization": "StatPearls Publishing (NCBI Bookshelf)",
+    "document_type": "Peer-reviewed clinical review",
+    "publication_date": "unverified",
+    "last_updated": "unverified",
+    "categories": "1. Condition Overview & Progression; 2. Diagnosis & Care Planning",
+    "audience": "Clinician",
+    "kb_categories": "C1 Condition Overview & Progression; C2 Diagnosis & Care Planning",
+    "specific_topics": "MCI clinical review",
+    "conditions_covered": "MCI",
+    "source_type": "Narrative review"
+  },
+  "source_management": {
+    "credibility_notes": "T3. Continually updated point-of-care review. Reasonable but secondary; may lag current criteria.",
+    "credibility_notes_reassessed": "StatPearls.",
+    "decision": "Include",
+    "local_file": null,
+    "extraction_status": "Pending",
+    "user_note": null,
+    "academic_decision": "REVIEW",
+    "academic_reason": "Secondary review.",
+    "rag_decision": "EXCLUDE",
+    "rag_reason": "Clinician-level secondary source.",
+    "screening_notes": null,
+    "verification_status": "PARTIAL – not re-fetched in this pass; page title/excerpt was returned by live search on 2026-11-23. Accessibility not directly confirmed.",
+    "categories_previous": "MCI; Diagnosis & Assessment",
+    "_original_column_names": {
+      "user_note": "user_note (unnamed in original)"
+    }
+  },
+  "extraction": {
+    "final_url": null,
+    "extraction_status": "EXTRACTED",
+    "extraction_method": "docling-pdf",
+    "extraction_date": "2026-11-29T00:20:44+00:00",
+    "raw_file_path": "rag_cache/raw_files/ADRD-073.pdf",
+    "markdown_path": "rag_cache/docling_md/ADRD-073.md",
+    "structured_json_path": "rag_cache/docling_json/ADRD-073.json",
+    "content_hash": "42f9aef50a3d70e918bcc2a12ad2a1568bd1ebfce54421e3de63009c90632d6e",
+    "extracted_characters": 52522,
+    "duplicate_of": null,
+    "quality_review_status": "OK",
+    "quality_flags": [],
+    "extraction_notes": "No quality flags.",
+    "page_count": 15,
+    "docling_version": "2.145.0",
+    "pipeline_version": "1.1",
+    "reused_from_previous_run": true,
+    "fingerprint": "a78179e5b7fb29148bf0181c32e594ba5104b7d7d9c55533abd0c8b33567b92d",
+    "quality_details": {
+      "expected_pages": 15,
+      "processed_pages": 15,
+      "low_text_pages": []
+    },
+    "raw_sha256": "aa1e7cd499183b127676aaef1506f04cc2bd0e6a0b88165f1fa76856e5e520cb"
+  },
+  "access_check": {
+    "check_date": "2026-12-06T21:34:30+00:00",
+    "source_kind": "local (file:// value in url column)",
+    "access_status": "OK_PDF",
+    "access_note": "Valid PDF signature (488,434 bytes). Source: Y:\\Grad\\GRAD1\\Methodology\\medical data collection\\Data Collection\\Data Inventory\\PDF\\include\\Mild Cognitive Impairment - StatPearls - NCBI Bookshelf.pdf (file:// value in url column).",
+    "needs_manual_retrieval": false,
+    "ready_for_extraction": true,
+    "http_status": null,
+    "content_type": "",
+    "file_size_bytes": 488434,
+    "detected_type": "pdf",
+    "pdf_signature_valid": true,
+    "final_url": "",
+    "redirected": null,
+    "cache_status": "local",
+    "raw_file_path": "rag_cache/raw_files/ADRD-073.pdf",
+    "content_sha256": "aa1e7cd499183b127676aaef1506f04cc2bd0e6a0b88165f1fa76856e5e520cb",
+    "flags": []
+  },
+  "extracted_candidates": {
+    "extracted_title": "Mild Cognitive Impairment",
+    "extracted_last_updated": null,
+    "extracted_publication_date": null
+  },
+  "chunking_hints": {
+    "inherit_to_chunks": [
+      "source_id",
+      "title",
+      "url",
+      "organization",
+      "document_type",
+      "publication_date",
+      "last_updated",
+      "categories",
+      "audience",
+      "kb_categories",
+      "specific_topics",
+      "conditions_covered",
+      "source_type"
+    ],
+    "chunk_level_fields": [
+      "chunk_index",
+      "section_path",
+      "page_numbers"
+    ],
+    "page_numbers_available": true,
+    "section_headings_available": true,
+    "structured_json_path": "rag_cache/docling_json/ADRD-073.json",
+    "note": "Derive section/page from the Docling JSON at chunking time; leave null when not available. source_management fields are intentionally not inherited by chunks."
+  }
+}

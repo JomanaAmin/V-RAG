@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "source_id": "ADRD-042",
+  "rag_metadata": {
+    "source_id": "ADRD-042",
+    "title": "Lecanemab-irmb Injection (MedlinePlus drug information)",
+    "url": "https://medlineplus.gov/druginfo/meds/a623004.html",
+    "organization": "NLM (MedlinePlus)",
+    "document_type": "Drug information (patient)",
+    "publication_date": "unverified",
+    "last_updated": "unverified",
+    "categories": "3. Medications",
+    "audience": "Patient; Caregiver",
+    "kb_categories": "C3 Medications",
+    "specific_topics": "Lecanemab-irmb injection: patient drug information incl. subcutaneous regimen (per search excerpt)",
+    "conditions_covered": "MCI/mild dementia due to AD",
+    "source_type": "Official educational resource (drug information)"
+  },
+  "source_management": {
+    "credibility_notes": "T3. Patient-facing drug monograph that already covers the subcutaneous every-4-weeks regimen. Derived from the label; defer to DailyMed for dosing.",
+    "credibility_notes_reassessed": "NLM MedlinePlus; derived from label content.",
+    "decision": "Include",
+    "local_file": null,
+    "extraction_status": "Pending",
+    "user_note": null,
+    "academic_decision": "EXCLUDE",
+    "academic_reason": "Patient drug monograph.",
+    "rag_decision": "INCLUDE",
+    "rag_reason": "Patient-facing medication information; cross-check dosing with DailyMed.",
+    "screening_notes": null,
+    "verification_status": "PARTIAL – not re-fetched in this pass; page title/excerpt was returned by live search on 2026-11-23. Accessibility not directly confirmed.",
+    "categories_previous": "Treatment – Anti-amyloid mAbs; Drug Labeling & Safety; Patient Education",
+    "_original_column_names": {
+      "user_note": "user_note (unnamed in original)"
+    }
+  },
+  "extraction": {
+    "final_url": "https://medlineplus.gov/druginfo/meds/a623004.html",
+    "extraction_status": "EXTRACTED",
+    "extraction_method": "bs4-main-content+docling-html",
+    "extraction_date": "2026-12-06T21:34:25+00:00",
+    "raw_file_path": "rag_cache/raw_files/ADRD-042.html",
+    "markdown_path": "rag_cache/docling_md/ADRD-042.md",
+    "structured_json_path": "rag_cache/docling_json/ADRD-042.json",
+    "content_hash": "024d0b58dff237cc57e7bbc4d6178c1dba94ef1f998c02d860845dab807f9352",
+    "extracted_characters": 10122,
+    "duplicate_of": null,
+    "quality_review_status": "OK",
+    "quality_flags": [],
+    "extraction_notes": "No quality flags.",
+    "page_count": null,
+    "docling_version": "2.145.0",
+    "pipeline_version": "1.1",
+    "reused_from_previous_run": false,
+    "fingerprint": "94977c94b596ce335ab358fa7e74969ad67569b1955faef1dd1dc922eee8690d",
+    "quality_details": {
+      "main_container": "article",
+      "link_text_ratio": 0.017,
+      "cleaned_html_chars": 9787,
+      "layout_tables_unwrapped": 0,
+      "data_tables_kept": 0
+    },
+    "raw_sha256": "386120c0ebce96dc1baa5dfa14f9458376ed98b9be52bc475bbe19444076a8dd"
+  },
+  "access_check": {
+    "check_date": "2026-12-06T21:34:25+00:00",
+    "source_kind": "url",
+    "access_status": "OK_HTML",
+    "access_note": "HTML page. 9,787 chars of main text (container: article). From cache; last live check 2026-11-28T19:08:22+00:00.",
+    "needs_manual_retrieval": false,
+    "ready_for_extraction": true,
+    "http_status": 200,
+    "content_type": "text/html",
+    "file_size_bytes": 31685,
+    "detected_type": "html",
+    "pdf_signature_valid": null,
+    "final_url": "https://medlineplus.gov/druginfo/meds/a623004.html",
+    "redirected": false,
+    "cache_status": "cache_fresh",
+    "raw_file_path": "rag_cache/raw_files/ADRD-042.html",
+    "content_sha256": "386120c0ebce96dc1baa5dfa14f9458376ed98b9be52bc475bbe19444076a8dd",
+    "flags": []
+  },
+  "extracted_candidates": {
+    "extracted_title": "Lecanemab-irmb Injection",
+    "extracted_last_updated": null,
+    "extracted_publication_date": null
+  },
+  "chunking_hints": {
+    "inherit_to_chunks": [
+      "source_id",
+      "title",
+      "url",
+      "organization",
+      "document_type",
+      "publication_date",
+      "last_updated",
+      "categories",
+      "audience",
+      "kb_categories",
+      "specific_topics",
+      "conditions_covered",
+      "source_type"
+    ],
+    "chunk_level_fields": [
+      "chunk_index",
+      "section_path",
+      "page_numbers"
+    ],
+    "page_numbers_available": false,
+    "section_headings_available": true,
+    "structured_json_path": "rag_cache/docling_json/ADRD-042.json",
+    "note": "Derive section/page from the Docling JSON at chunking time; leave null when not available. source_management fields are intentionally not inherited by chunks."
+  }
+}

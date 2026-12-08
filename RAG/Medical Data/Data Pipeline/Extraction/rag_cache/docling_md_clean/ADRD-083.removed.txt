@@ -1,0 +1,22 @@
+[language_switch] [Español](/espanol/enfermedad-alzheimer/10-preguntas-frecuentes-sobre-enfermedad-alzheimer)
+[redirect_sentence] Read more about Alzheimer's .
+[image_caption] Doctor reviewing brain scan of a person with Alzheimer's disease.
+[image_placeholder] <!-- image -->
+[redirect_sentence] Learn more about risk factors for Alzheimer's .
+[image_caption] Share this infographic and help spread the word about Alzheimer's genetics.
+[image_placeholder] <!-- image -->
+[image_caption] Read and share this infographic about the types of volunteers needed for dementia research.
+[image_placeholder] <!-- image -->
+[redirect_sentence] Learn more about the safety and side effects of specific supplements , and find 
+[redirect_sentence] Learn more about what we know about preventing Alzheimer's .
+[redirect_sentence] For more information on caregiver support, see Alzheimer's caregiving .
+[section_dropped(2 blocks)] ### You may also be interested in
+[  in_section] - Learning about [ways to participate in Alzheimer's and related dementias resea
+[resource_blurb] **NIA Alzheimer's and related Dementias Education and Referral (ADEAR) Center** 
+[resource_blurb] **Alzheimers.gov** [www.alzheimers.gov](http://www.alzheimers.gov/) Explore the 
+[resource_blurb] **Eldercare Locator** 800-677-1116 [eldercarelocator@USAging.org](mailto:elderca
+[resource_blurb] **Alzheimer's Association** 800-272-3900   866-403-3073 (TTY) [info@alz.org](mai
+[resource_blurb] **Alzheimer's Foundation of America** 866-232-8484 [info@alzfdn.org](mailto:info
+[footer] This content is provided by the NIH National Institute on Aging (NIA). NIA scien
+[footer] Content reviewed: November 25, 2024
+[empty_heading] ### For more information

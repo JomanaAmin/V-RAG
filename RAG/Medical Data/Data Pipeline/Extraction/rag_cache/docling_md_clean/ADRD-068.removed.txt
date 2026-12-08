@@ -1,0 +1,81 @@
+[note] HTML entities decoded (e.g. &amp; -> &)
+[image_placeholder] <!-- image -->
+[resource_blurb] Published Online July 31, 2024 https://doi.org/10.1016/ S0140-6736(24)01296-0
+[citation_markers] 3  in: We reconvened the Lancet Commission on dementia pr
+[citation_markers] 4  in: The number of people living with dementia worldwid
+[citation_markers] 11  in: In this third report of the Lancet Commission on d
+[citation_markers] 2, 2  in: There has been a rapid expansion in the volume of 
+[citation_markers] 15  in: Data from some HICs suggest that age-specific deme
+[citation_markers] 19  in: People with healthy lifestyles, involving regular 
+[citation_markers] 20  in: As discussed in the 2020 Lancet Commission, neurop
+[citation_markers] 21, 22, 23, 24  in: The ability to withstand neuropathology before sho
+[image_caption] Figure 1: Co-occurrence of six key neuropathologies by clinical dementia status from data pooled across five cohorts
+[image_placeholder] <!-- image -->
+[citation_markers] 20  in: The five cohorts were Adult Changes in Thought, Ca
+[citation_markers] 25  in: The duration, consistency, and timing of exposure 
+[citation_markers] 26  in: The long preclinical phase of some dementias over 
+[citation_markers] 28  in: There are many methodological difficulties in desi
+[citation_markers] 29, 30, 31  in: We previously considered prevention and risk reduc
+[citation_markers] 35, 29  in: Risk factor prevalence varies between countries 34
+[citation_markers] 46  in: Important social disadvantage factors, such as les
+[citation_markers] 32  in: The effect of socioeconomic status on prevalence o
+[citation_markers] 52, 53, 53, 54  in: Biological sex-ie, the physical differences betwee
+[citation_markers] 62, 57, 58, 59, 60, 61  in: In both HICs and LMICs, evidence suggests that ris
+[citation_markers] 63  in: Strokes (including those caused by atrial fibrilla
+[image_placeholder] <!-- image -->
+[citation_markers] 64, 65  in: Trials might require decades of intervention and f
+[citation_markers] 2  in: Dementia prevention efforts should take a nuanced 
+[citation_markers] 2, 68  in: We previously reported that people with more child
+[citation_markers] 73, 71, 72  in: In China, studies 20 years apart using the same me
+[citation_markers] 74, 75  in: A study of 107 896 people from HICs who were follo
+[citation_markers] 77, 76  in: study reported that years of schooling predicted p
+[citation_markers] 80  in: High cognitive stimulation has been associated wit
+[citation_markers] 74, 81, 82  in: In the 2020 Lancet Commission, we reported that tr
+[image_placeholder] <!-- image -->
+[citation_markers] 88, 83, 86, 85  in: Globally, an estimated 20% of people have hearing 
+[citation_markers] 92  in: None of these analyses included all of the criteri
+[image_caption] Figure 4: Relative risk of dementia for people with hearing loss at baseline compared with those without hearing loss
+[image_placeholder] <!-- image -->
+[citation_markers] 98  in: Specific speech-in-noise hearing loss, in which th
+[citation_markers] 99, 99  in: Several mechanisms have been hypothesised to expla
+[citation_markers] 2  in: We previously discussed the evidence that hearing 
+[citation_markers] 7  in: The observational evidence of the benefits of hear
+[image_placeholder] <!-- image -->
+[image_caption] Figure 6: Meta-analysis of risk of developing dementia 10-14 years after depression diagnosis compared with those who were not depressed
+[image_placeholder] <!-- image -->
+[citation_markers] 2  in: We performed a meta-analysis of the risk of all-ca
+[citation_markers] 2  in: We previously reported that smoking in late life i
+[citation_markers] 23, 63  in: We have chosen to consider risk factors individual
+[citation_markers] 2  in: At the time of the previous Lancet Commissions on 
+[citation_markers] 45  in: Since then, a meta-analysis of three cohort studie
+[citation_markers] 2  in: We previously concluded that the balance of eviden
+[citation_markers] 25  in: We previously discussed type 2 diabetes as a risk 
+[citation_markers] 25  in: Our understanding of the mechanism by which diabet
+[citation_markers] 2  in: It is unclear whether effective treatment of diabe
+[citation_markers] 2  in: We previously discussed the evidence that midlife 
+[citation_markers] 12  in: There are three meta-analyses of RCTs for antihype
+[citation_markers] 2  in: We previously discussed that obesity in midlife is
+[citation_markers] 14  in: A systematic review of 19 prospective studies, in 
+[citation_markers] 2  in: In the 2020 Commission, we reported that drinking 
+[citation_markers] 2  in: We have previously discussed social isolation or i
+[citation_markers] 2  in: Exposure to particulates in domestic and external 
+[image_placeholder] <!-- image -->
+[image_caption] Figure 9: Population attributable fraction of potentially modifiable risk factors for dementia
+[image_placeholder] <!-- image -->
+[citation_markers] 64  in: Demonstrating a link between changes in these risk
+[citation_markers] 2  in: As we previously discussed, nutrition and individu
+[citation_markers] 20  in: Multiple neuropathologies are common in older popu
+[citation_markers] 3, 2  in: People with dementia are individuals whose support
+[image_caption] Figure 10: Vision of the future use of biomarkers for dementia in clinical trials
+[image_placeholder] <!-- image -->
+[citation_markers] 2  in: We previously described the evidence that antidepr
+[citation_markers] 1  in: We previously discussed how comprehensive clinical
+[citation_markers] 1  in: We previously recommended, and still recommend, an
+[citation_markers] 2  in: Delirium is common, under-recognised, and undertre
+[citation_markers] 2  in: People with dementia should be encouraged to make 
+[empty_heading] ## The Lancet Commissions
+[empty_heading] ## Key messages
+[empty_heading] ## The challenges of research into dementia prevention and risk reduction
+[empty_heading] ## Total PAF calculation
+[empty_heading] ## Interventions and care in dementia
+[empty_heading] ## Panel: Summary of controversies surrounding amyloid-β-targeting antibodies

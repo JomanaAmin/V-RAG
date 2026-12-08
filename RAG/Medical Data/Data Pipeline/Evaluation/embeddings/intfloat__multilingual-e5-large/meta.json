@@ -1,0 +1,9 @@
+{
+  "model": "intfloat/multilingual-e5-large",
+  "dim": 1024,
+  "n": 1651,
+  "text_field": "contextualized_text",
+  "max_seq_length": 512,
+  "truncated_chunks": 801,
+  "embed_seconds": 101.0
+}

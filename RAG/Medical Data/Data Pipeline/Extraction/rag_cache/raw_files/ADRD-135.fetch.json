@@ -1,0 +1,14 @@
+{
+  "url": "https://www.cdc.gov/alzheimers-dementia/signs-symptoms/alzheimers.html",
+  "final_url": "https://www.cdc.gov/alzheimers-dementia/signs-symptoms/alzheimers.html",
+  "http_status": 200,
+  "content_type": "text/html",
+  "etag": "",
+  "last_modified": "",
+  "size": 50493,
+  "sha256": "ce1904a132945ac3931687a0a0c10ecd7d2ad5817b004192f1e8ca3ca9df1229",
+  "raw_file_path": "rag_cache/raw_files/ADRD-135.html",
+  "kind": "html",
+  "fetched_at": "2026-11-28T19:09:58+00:00",
+  "checked_at": "2026-11-28T19:09:58+00:00"
+}

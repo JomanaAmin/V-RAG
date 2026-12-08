@@ -1,0 +1,29 @@
+[note] HTML entities decoded (e.g. &amp; -> &)
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[citation_markers] 4  in: Group Information: The TRAILBLAZER-ALZ 2 Investiga
+[citation_markers] 11, 9, 9  in: Donanemab is an immunoglobulin G1 monoclonal antib
+[citation_markers] 3  in: The trial included participants aged 60 to 85 year
+[image_placeholder] <!-- image -->
+[citation_markers] 28  in: c Inclusion criteria for Mini-Mental State Examina
+[citation_markers] 28  in: The primary outcome was change in the iADRS score 
+[citation_markers] 3  in: jama.com events of special interest because they w
+[citation_markers] 1  in: The trial was originally designed as a phase 2 tri
+[citation_markers] 3, 35  in: Sensitivity and Additional Analyses | MMRM, NCS wi
+[citation_markers] 36, 37  in: - d Last nonmissing MMSE score prior to or at the 
+[citation_markers] 3  in: Analysis of the smaller (n = 552) high tau populat
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[citation_markers] 30  in: - f Definition of treatment-emergent adverse event
+[citation_markers] 11  in: These clinical outcomes were achieved in 52% of lo
+[citation_markers] 4  in: Group Information: The TRAILBLAZER-ALZ 2 Investiga
+[citation_markers] 5  in: Data Sharing Statement: See Supplement.
+[resource_blurb] [14. NEURACEQ. (florbetaben F 18 injection), for intravenous use. https://www.ac
+[resource_blurb] [https://www.accessdata.fda.gov/drugsatfda\_docs/ label/2020/212123s000lbl.pdf.]
+[resource_blurb] 28. US Food andDrugAdministration. Patient-focused drug development public works
+[empty_heading] ## JAMA | Original Investigation
+[empty_heading] ## Methods
+[empty_heading] ## Secondary Outcomes
+[empty_heading] ## Exploratory Outcomes
+[empty_heading] ## Other Analyses

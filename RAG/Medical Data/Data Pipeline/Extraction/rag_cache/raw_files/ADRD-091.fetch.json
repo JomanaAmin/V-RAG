@@ -1,0 +1,14 @@
+{
+  "url": "https://www.nia.nih.gov/health/alzheimers-and-dementia/what-do-we-know-about-diet-and-prevention-alzheimers-disease",
+  "final_url": "https://www.nia.nih.gov/health/alzheimers-and-dementia/what-do-we-know-about-diet-and-prevention-alzheimers-disease",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "etag": "\"1795648515-gzip\"",
+  "last_modified": "Wed, 25 Nov 2026 23:15:15 GMT",
+  "size": 74757,
+  "sha256": "56f11cefdaaeee691cc7d84ae84cb3bc55bc4a12918319fb1ec057da4a5479ed",
+  "raw_file_path": "rag_cache/raw_files/ADRD-091.html",
+  "kind": "html",
+  "fetched_at": "2026-11-28T19:09:03+00:00",
+  "checked_at": "2026-11-28T19:09:03+00:00"
+}

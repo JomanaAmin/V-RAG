@@ -1,0 +1,14 @@
+{
+  "url": "https://www.nia.nih.gov/health/alzheimers-symptoms-and-diagnosis/how-biomarkers-help-diagnose-dementia",
+  "final_url": "https://www.nia.nih.gov/health/alzheimers-symptoms-and-diagnosis/how-biomarkers-help-diagnose-dementia",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "etag": "\"1795648709-gzip\"",
+  "last_modified": "Wed, 25 Nov 2026 23:18:29 GMT",
+  "size": 72900,
+  "sha256": "0d1028e59b3f74ee98227a071bfe5393d3aa1e9e88b9c5c3ab2205ef6b775e7b",
+  "raw_file_path": "rag_cache/raw_files/ADRD-099.html",
+  "kind": "html",
+  "fetched_at": "2026-11-28T19:09:11+00:00",
+  "checked_at": "2026-11-28T19:09:11+00:00"
+}

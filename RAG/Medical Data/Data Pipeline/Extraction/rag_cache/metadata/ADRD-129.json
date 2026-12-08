@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0",
+  "source_id": "ADRD-129",
+  "rag_metadata": {
+    "source_id": "ADRD-129",
+    "title": "The Alzheimer's Disease Clinical Spectrum: Diagnosis and Management",
+    "url": "file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/The%20Alzheimer%E2%80%99s%20Disease%20Clinical%20Spectrum.pdf",
+    "organization": "Medical Clinics of North America (Elsevier)",
+    "document_type": "Narrative review",
+    "publication_date": "2019-01-29",
+    "last_updated": "2019-03",
+    "categories": "1. Condition Overview & Progression; 2. Diagnosis & Care Planning; 3. Medications; 4. Behavioral & Psychological Symptoms (BPSD)",
+    "audience": "Clinician",
+    "kb_categories": "C1 Condition Overview & Progression; C2 Diagnosis & Care Planning; C3 Medications; C4 BPSD",
+    "specific_topics": "Structured evaluation (history, exam, labs, imaging, biomarkers); AD vs MCI vs dementia syndrome; psychoeducation and shared decision-making; ChEI/memantine; non-drug first-line approaches to behavioural symptoms",
+    "conditions_covered": "Alzheimer's disease; MCI",
+    "source_type": "Narrative review (peer-reviewed)"
+  },
+  "source_management": {
+    "credibility_notes": "T2. Peer-reviewed clinical review (open access, CC BY-NC-ND), single author (A. Atri, Harvard Medical School). Med Clin North Am 2019;103(2):263–293. doi:10.1016/j.mcna.2018.10.009. PMID 30704681. Predates anti-amyloid antibody approvals and blood biomarkers.",
+    "credibility_notes_reassessed": "Peer-reviewed clinical review; dated (pre-2021 therapies and biomarkers).",
+    "decision": "Include",
+    "local_file": null,
+    "extraction_status": "Pending",
+    "user_note": null,
+    "academic_decision": "INCLUDE",
+    "academic_reason": "Comprehensive clinical overview of AD diagnosis and management.",
+    "rag_decision": "REVIEW",
+    "rag_reason": "Clinician-facing and pre-anti-amyloid; use only for background, not current-treatment answers.",
+    "screening_notes": "Added 2026-11-24 at user request. URL shown with ?via%3Dihub removed. PubMed: https://pubmed.ncbi.nlm.nih.gov/30704681/.",
+    "verification_status": "VERIFIED – ScienceDirect page fetched 2026-11-24 (title, author, volume/pages, dates, DOI, licence); PMID 30704681 confirmed via QxMD record. PubMed page blocked.",
+    "categories_previous": "Diagnosis & Assessment; Treatment – Pharmacological; Treatment – Non-pharmacological; Behavioral & Psychological Symptoms",
+    "_original_column_names": {
+      "user_note": "user_note (unnamed in original)"
+    }
+  },
+  "extraction": {
+    "final_url": null,
+    "extraction_status": "EXTRACTED",
+    "extraction_method": "docling-pdf",
+    "extraction_date": "2026-11-29T00:25:35+00:00",
+    "raw_file_path": "rag_cache/raw_files/ADRD-129.pdf",
+    "markdown_path": "rag_cache/docling_md/ADRD-129.md",
+    "structured_json_path": "rag_cache/docling_json/ADRD-129.json",
+    "content_hash": "e8dd5605ca117b5c1b54631ed37bb5deda33b07c3e9d69ae5b789cfcdad8821b",
+    "extracted_characters": 150682,
+    "duplicate_of": null,
+    "quality_review_status": "OK",
+    "quality_flags": [],
+    "extraction_notes": "No quality flags.",
+    "page_count": 31,
+    "docling_version": "2.145.0",
+    "pipeline_version": "1.1",
+    "reused_from_previous_run": true,
+    "fingerprint": "f8880558aeb1536facdf7403a62cb8dc92c172716ef98f1cb63b710de18a26ca",
+    "quality_details": {
+      "expected_pages": 31,
+      "processed_pages": 31,
+      "low_text_pages": []
+    },
+    "raw_sha256": "4b9687e1450e97f1e94861c8c383cde2aaf41871f5effdb4f429d277470aff94"
+  },
+  "access_check": {
+    "check_date": "2026-12-06T21:34:45+00:00",
+    "source_kind": "local (file:// value in url column)",
+    "access_status": "OK_PDF",
+    "access_note": "Valid PDF signature (480,562 bytes). Source: Y:\\Grad\\GRAD1\\Methodology\\medical data collection\\Data Collection\\Data Inventory\\PDF\\include\\The Alzheimer’s Disease Clinical Spectrum.pdf (file:// value in url column).",
+    "needs_manual_retrieval": false,
+    "ready_for_extraction": true,
+    "http_status": null,
+    "content_type": "",
+    "file_size_bytes": 480562,
+    "detected_type": "pdf",
+    "pdf_signature_valid": true,
+    "final_url": "",
+    "redirected": null,
+    "cache_status": "local",
+    "raw_file_path": "rag_cache/raw_files/ADRD-129.pdf",
+    "content_sha256": "4b9687e1450e97f1e94861c8c383cde2aaf41871f5effdb4f429d277470aff94",
+    "flags": []
+  },
+  "extracted_candidates": {
+    "extracted_title": "The Alzheimer's Disease Cl inical Spectrum",
+    "extracted_last_updated": null,
+    "extracted_publication_date": null
+  },
+  "chunking_hints": {
+    "inherit_to_chunks": [
+      "source_id",
+      "title",
+      "url",
+      "organization",
+      "document_type",
+      "publication_date",
+      "last_updated",
+      "categories",
+      "audience",
+      "kb_categories",
+      "specific_topics",
+      "conditions_covered",
+      "source_type"
+    ],
+    "chunk_level_fields": [
+      "chunk_index",
+      "section_path",
+      "page_numbers"
+    ],
+    "page_numbers_available": true,
+    "section_headings_available": true,
+    "structured_json_path": "rag_cache/docling_json/ADRD-129.json",
+    "note": "Derive section/page from the Docling JSON at chunking time; leave null when not available. source_management fields are intentionally not inherited by chunks."
+  }
+}

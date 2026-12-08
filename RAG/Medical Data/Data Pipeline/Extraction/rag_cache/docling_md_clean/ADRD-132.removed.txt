@@ -1,0 +1,18 @@
+[image_caption] Older man looks out of a window
+[image_placeholder] <!-- image -->
+[citation_markers] [1]  in: An estimated 6.7 million older adults have Alzheim
+[section_dropped(11 blocks)] ## Resources
+[  in_section] [Signs and Symptoms of Dementia](/alzheimers-dementia/signs-symptoms/index.html)
+[  in_section] Learn what early signs and symptoms of dementia to look out for.
+[  in_section] [About Alzheimer's](/alzheimers-dementia/about/alzheimers.html)
+[  in_section] Learn about signs and symptoms of Alzheimer's disease and who is affected.
+[  in_section] [Caregiving](/caregiving/index.html)
+[  in_section] Find information about caregiving, self-care, and Care Plan creation.
+[  in_section] [Steps for Creating and Maintaining a Care Plan](/caregiving/guidelines/index.ht
+[  in_section] A care plan can help caregivers keep important information in one place.
+[  in_section] August 17, 2024
+[  in_section] [Sources](#content-sources) [Print](#print) [Share](#share)
+[footer] Content Source:
+[footer] [National Center for Chronic Disease Prevention and Health Promotion](/nccdphp/i
+[footer] References
+[footer] 1. Alzheimer's Association. 2024 Alzheimer's disease facts and figures. Alzheime

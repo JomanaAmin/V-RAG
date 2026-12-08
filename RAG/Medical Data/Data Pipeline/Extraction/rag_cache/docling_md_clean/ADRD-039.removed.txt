@@ -1,0 +1,25 @@
+[note] HTML entities decoded (e.g. &amp; -> &)
+[promo_or_banner] #### Notice
+[promo_or_banner] Per [*Executive Order 14434*](https://www.whitehouse.gov/presidential-actions/20
+[image_caption] Person with a mild cognitive impairment
+[image_placeholder] <!-- image -->
+[image_caption] Middle-aged woman doing physical activity to reduce risk for dementia.
+[image_placeholder] <!-- image -->
+[redirect_sentence] Learn about steps that may reduce your risk.
+[image_placeholder] <!-- image -->
+[promo_or_banner] ## Find a clinical trial for mild cognitive impairment
+[promo_or_banner] Need help? Contact NIA by phone at [800-438-4380](tel:800-438-4380) or by [email
+[section_dropped(10 blocks)] ## Find More Resources on Mild Cognitive Impairment
+[  in_section] Explore the resources on this website and linked below to find more information 
+[  in_section] National Institute on Aging (NIA), National Institutes of Health [Memory Loss an
+[  in_section] Learn more about MCI and what can affect memory. Also available in Spanish.
+[  in_section] MedlinePlus [Mild Cognitive Impairment Health Topic on MedlinePlus](https://medl
+[  in_section] Find information on the basics of MCI and links to more resources. Also availabl
+[  in_section] ## Other Articles in This Section
+[  in_section] - [Alzheimer's & Related Dementias](/alzheimers-dementias) - [Alzheimer's Diseas
+[  in_section] ### Questions? Contact the ADEAR Center
+[  in_section] The Alzheimer's & related Dementias Education & Referral (ADEAR) Center is a ser
+[footer] **Last updated:** June 17, 2026
+[footer] *This content is provided by the National Institute on Aging (NIA), part of the 
+[footer] [alzheimers.gov](https://www.alzheimers.gov/)
+[footer] *An official website of the U.S. government, managed by the* [National Institute

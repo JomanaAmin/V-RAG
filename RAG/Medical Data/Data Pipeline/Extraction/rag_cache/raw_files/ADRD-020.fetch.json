@@ -1,0 +1,14 @@
+{
+  "url": "https://www.alz.org/getmedia/13f00d42-aa29-4cd0-a57a-e8119e9a850e/alzheimers-dementia-mild-cognitive-impairment-ts.pdf",
+  "final_url": "https://www.alz.org/getmedia/13f00d42-aa29-4cd0-a57a-e8119e9a850e/alzheimers-dementia-mild-cognitive-impairment-ts.pdf",
+  "http_status": 200,
+  "content_type": "application/pdf",
+  "etag": "\"638778961860368722\"",
+  "last_modified": "Tue, 18 Mar 2025 17:03:06 GMT",
+  "size": 153161,
+  "sha256": "2c0908b63cbb8468da6e74d4578985e17d311792ee06075049a6ada28076cf65",
+  "raw_file_path": "rag_cache/raw_files/ADRD-020.pdf",
+  "kind": "pdf",
+  "fetched_at": "2026-11-28T19:08:15+00:00",
+  "checked_at": "2026-11-28T19:08:15+00:00"
+}

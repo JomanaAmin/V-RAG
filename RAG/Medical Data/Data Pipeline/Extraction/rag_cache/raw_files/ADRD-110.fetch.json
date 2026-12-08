@@ -1,0 +1,14 @@
+{
+  "url": "https://www.nia.nih.gov/health/alzheimers-caregiving/care-last-stages-alzheimers-disease",
+  "final_url": "https://www.nia.nih.gov/health/alzheimers-caregiving/care-last-stages-alzheimers-disease",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "etag": "\"1795648781-gzip\"",
+  "last_modified": "Wed, 25 Nov 2026 23:19:41 GMT",
+  "size": 73734,
+  "sha256": "3e00c990dcc2e3aa17641a519d311702b515128fa6939d1637fdd8568106961a",
+  "raw_file_path": "rag_cache/raw_files/ADRD-110.html",
+  "kind": "html",
+  "fetched_at": "2026-11-28T19:09:28+00:00",
+  "checked_at": "2026-11-28T19:09:28+00:00"
+}

@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "source_id": "ADRD-018",
+  "rag_metadata": {
+    "source_id": "ADRD-018",
+    "title": "2026 Alzheimer's Disease Facts and Figures",
+    "url": "https://www.alz.org/FACTS/",
+    "organization": "Alzheimer's Association",
+    "document_type": "Statistical report",
+    "publication_date": "2026-04-21",
+    "last_updated": "unverified",
+    "categories": "1. Condition Overview & Progression; 8. Caregiver Health & Support",
+    "audience": "Clinician; Caregiver; Patient; Policymaker",
+    "kb_categories": "C1 Condition Overview & Progression; C8 Caregiver Health & Support",
+    "specific_topics": "Prevalence, mortality, costs, unpaid caregiving statistics",
+    "conditions_covered": "Alzheimer's disease and other dementias",
+    "source_type": "Statistical report"
+  },
+  "source_management": {
+    "credibility_notes": "T2. Annual statistical compilation (published in Alzheimer's & Dementia, 2026;22, doi 10.1002/alz.71345). Time-sensitive numbers (e.g., 7.4M Americans ≥65 per press coverage); re-ingest annually and tag with year. Advocacy-organisation publication.",
+    "credibility_notes_reassessed": "Alzheimer's Association annual report (advocacy organisation); 2026 edition released 2026-04-21 per press coverage; peer-reviewed in Alzheimer's & Dementia.",
+    "decision": "Include",
+    "local_file": null,
+    "extraction_status": "Pending",
+    "user_note": null,
+    "academic_decision": "INCLUDE",
+    "academic_reason": "Key epidemiology/burden reference.",
+    "rag_decision": "REVIEW",
+    "rag_reason": "US statistics; useful for 'how common'/'caregiver burden' but time-sensitive, large.",
+    "screening_notes": "Re-ingest annually.",
+    "verification_status": "PARTIAL – not re-fetched in this pass; page title/excerpt was returned by live search on 2026-11-23. Accessibility not directly confirmed.",
+    "categories_previous": "Epidemiology & Statistics; Caregiving & Support; Prevention & Risk Reduction",
+    "_original_column_names": {
+      "user_note": "user_note (unnamed in original)"
+    }
+  },
+  "extraction": {
+    "final_url": "https://www.alz.org/alzheimers-dementia/facts-figures",
+    "extraction_status": "EXTRACTED",
+    "extraction_method": "bs4-main-content+docling-html",
+    "extraction_date": "2026-12-06T21:34:11+00:00",
+    "raw_file_path": "rag_cache/raw_files/ADRD-018.html",
+    "markdown_path": "rag_cache/docling_md/ADRD-018.md",
+    "structured_json_path": "rag_cache/docling_json/ADRD-018.json",
+    "content_hash": "1b7d4552bc5c158475d4bcdec01e08b32a428a5150a1056e2699a1d38cda52e2",
+    "extracted_characters": 18384,
+    "duplicate_of": null,
+    "quality_review_status": "OK",
+    "quality_flags": [],
+    "extraction_notes": "No quality flags.",
+    "page_count": null,
+    "docling_version": "2.145.0",
+    "pipeline_version": "1.1",
+    "reused_from_previous_run": false,
+    "fingerprint": "c8c3f57e792e0cc72f20789693026fd94f8055e3bf5579508d6da8c3e36f71e2",
+    "quality_details": {
+      "main_container": "main",
+      "link_text_ratio": 0.066,
+      "cleaned_html_chars": 14950,
+      "layout_tables_unwrapped": 0,
+      "data_tables_kept": 0
+    },
+    "raw_sha256": "0821be7ea2f07b36a4d92fd838f66524ad240901a6f59e4b71e0395a05288d93"
+  },
+  "access_check": {
+    "check_date": "2026-12-06T21:34:11+00:00",
+    "source_kind": "url",
+    "access_status": "OK_HTML",
+    "access_note": "HTML page. 14,950 chars of main text (container: main). From cache; last live check 2026-11-28T19:08:14+00:00.",
+    "needs_manual_retrieval": false,
+    "ready_for_extraction": true,
+    "http_status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "file_size_bytes": 260810,
+    "detected_type": "html",
+    "pdf_signature_valid": null,
+    "final_url": "https://www.alz.org/alzheimers-dementia/facts-figures",
+    "redirected": true,
+    "cache_status": "cache_fresh",
+    "raw_file_path": "rag_cache/raw_files/ADRD-018.html",
+    "content_sha256": "0821be7ea2f07b36a4d92fd838f66524ad240901a6f59e4b71e0395a05288d93",
+    "flags": []
+  },
+  "extracted_candidates": {
+    "extracted_title": "Alzheimer's Disease Facts and Figures",
+    "extracted_last_updated": null,
+    "extracted_publication_date": null
+  },
+  "chunking_hints": {
+    "inherit_to_chunks": [
+      "source_id",
+      "title",
+      "url",
+      "organization",
+      "document_type",
+      "publication_date",
+      "last_updated",
+      "categories",
+      "audience",
+      "kb_categories",
+      "specific_topics",
+      "conditions_covered",
+      "source_type"
+    ],
+    "chunk_level_fields": [
+      "chunk_index",
+      "section_path",
+      "page_numbers"
+    ],
+    "page_numbers_available": false,
+    "section_headings_available": true,
+    "structured_json_path": "rag_cache/docling_json/ADRD-018.json",
+    "note": "Derive section/page from the Docling JSON at chunking time; leave null when not available. source_management fields are intentionally not inherited by chunks."
+  }
+}

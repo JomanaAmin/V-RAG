@@ -1,0 +1,42 @@
+[note] HTML entities decoded (e.g. &amp; -> &)
+[image_placeholder] <!-- image -->
+[image_caption] [journal homepage: www.elsevier.com/locate/tjpad](https://www.elsevier.com/locate/tjpad)
+[image_placeholder] <!-- image -->
+[image_caption] Eli Lilly and Company, Indianapolis, IN, USA
+[image_placeholder] <!-- image -->
+[citation_markers] 2  in: Background: Donanemab significantly slowed clinica
+[citation_markers] [1], [2,3]  in: Alzheimer's disease (AD) is an age-related neurode
+[resource_blurb] † Data used in preparation of this article were obtained from the Alzheimer's Di
+[citation_markers] [2]  in: The study design for the placebo-controlled period
+[citation_markers] 2  in: At the end of the 76-week placebo-controlled perio
+[image_placeholder] <!-- image -->
+[citation_markers] [2]  in: Participants from the placebo-controlled period of
+[citation_markers] [4]  in: The LTE of TRAILBLAZER-ALZ 2 does not include an i
+[resource_blurb] The ADNI was launched in 2003 as a public-private partnership, led by principal 
+[citation_markers] [2]  in: The primary outcomes for TRAILBLAZER-ALZ 2 at 76 w
+[citation_markers] [5]  in: Reported biomarkers included amyloid plaque reduct
+[citation_markers] [6,7]  in: Efficacy in the LTE period was evaluated independe
+[citation_markers] [8]  in: Propensity weights were checked to ensure covariat
+[citation_markers] [9,10], [11,12], [5]  in: The LS mean, standard error, 95 % CI, and p value 
+[citation_markers] [2]  in: Demographics and disease characteristics at the st
+[citation_markers] [2]  in: Baseline disease characteristics are also provided
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[citation_markers] [13]  in: Safety data from the LTE period are shown in Table
+[image_placeholder] <!-- image -->
+[citation_markers] [13]  in: c Includes two previously reported deaths due to A
+[citation_markers] [2]  in: hemorrhage. The death due to intracranial hemorrha
+[citation_markers] [2]  in: The incidences of death, serious AEs, and TEAEs in
+[citation_markers] [14,15]  in: The results of this study provide further evidence
+[citation_markers] [2]  in: The unique design of the TRAILBLAZER-ALZ 2 trial r
+[citation_markers] [16], [17,18], [19], [20]  in: The efficacy results from the LTE provide further 
+[citation_markers] [14,15]  in: The clinical efficacy of donanemab observed during
+[citation_markers] [2], [21], [2], [22]  in: Details and characterizations of ARIA for the dona
+[citation_markers] [23]  in: The LTE period of TRAILBLAZER-ALZ 2 is limited by 
+[citation_markers] [1], [2], [3], [4], [5], [6], [7], [8], [9], [10], [11], [12], [13], [14], [15], [16], [17], [18], [19], [20], [21], [22], [23]  in: - Hardy JA, Higgins GA. Alzheimer's disease: the a
+[empty_heading] ## Contents lists available at ScienceDirect
+[empty_heading] ## The Journal of Prevention of Alzheimer's Disease
+[empty_heading] ## 2. Methods
+[empty_heading] ## 3. Results

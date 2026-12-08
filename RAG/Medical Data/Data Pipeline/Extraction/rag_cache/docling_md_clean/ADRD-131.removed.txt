@@ -1,0 +1,12 @@
+[note] HTML entities decoded (e.g. &amp; -> &)
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[resource_blurb] which is caused by an inflammatory reaction as the antibody hits the amyloid in 
+[resource_blurb] [The peer review history for this article is available at https://www.webof scie
+[resource_blurb] Castellani, R. J., P. Jamshidi, G. Plascencia-­Villa, and G. Perry. 2024. "The A
+[resource_blurb] Greenberg, S. M., F. Bax, and S. J. van Veluw. 2025. "Amyloid-­Related Imaging A
+[resource_blurb] Grimm, H. P., V. Schumacher, M. Schäfer, et al. 2023. "Delivery of the Brainshut
+[resource_blurb] Herrup, K. 2015. "The Case for Rejecting the Amyloid Cascade Hypothesis." Nature
+[resource_blurb] Paczynski, M., A. Hofmann, Z. Posey, et al. 2025. "Lecanemab Treatment in a Spec
+[empty_heading] ## Peer Review

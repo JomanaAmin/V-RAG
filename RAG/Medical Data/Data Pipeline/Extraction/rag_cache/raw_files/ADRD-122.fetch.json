@@ -1,0 +1,14 @@
+{
+  "url": "https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-alzheimers-behaviors-wandering-and",
+  "final_url": "https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-alzheimers-behaviors-wandering-and",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "etag": "\"1795649091-gzip\"",
+  "last_modified": "Wed, 25 Nov 2026 23:24:51 GMT",
+  "size": 61011,
+  "sha256": "e40f88fc84c4db3cfe0913ed11e19f562cc65da555977186cc02f280ece36d4e",
+  "raw_file_path": "rag_cache/raw_files/ADRD-122.html",
+  "kind": "html",
+  "fetched_at": "2026-11-28T19:09:45+00:00",
+  "checked_at": "2026-11-28T19:09:45+00:00"
+}

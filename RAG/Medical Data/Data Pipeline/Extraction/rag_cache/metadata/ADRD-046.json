@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0",
+  "source_id": "ADRD-046",
+  "rag_metadata": {
+    "source_id": "ADRD-046",
+    "title": "Risk reduction of cognitive decline and dementia: WHO guidelines, second edition",
+    "url": "https://iris.who.int/server/api/core/bitstreams/ea44b7f6-b09f-4e6f-b8c7-2e5b0fcc9a99/content",
+    "organization": "WHO",
+    "document_type": "Guideline",
+    "publication_date": "2026-07-15",
+    "last_updated": "2026-07-15",
+    "categories": "1. Condition Overview & Progression",
+    "audience": "Clinician; Policymaker",
+    "kb_categories": "C1 Condition Overview & Progression",
+    "specific_topics": "Risk-reduction recommendations: behaviours, health conditions, environmental exposures, multidomain interventions",
+    "conditions_covered": "Dementia (risk reduction)",
+    "source_type": "Clinical/public-health guideline"
+  },
+  "source_management": {
+    "credibility_notes": "T1. NEW since 2019 edition (published 15 Jul 2026 per WHO page; launched 16 Jul). Adds environmental risk factors and multidomain interventions; headline claim 'up to 45% of risk' is a population-level estimate. Highest-priority global prevention source. Check WHO licence (IGO licences are often non-commercial).",
+    "credibility_notes_reassessed": "WHO; 2nd edition, 15 July 2026 confirmed; ISBN 978-92-4-012355-7; CC BY-NC-SA 3.0 IGO (non-commercial). Executive summary at item B09867.",
+    "decision": "Include",
+    "local_file": null,
+    "extraction_status": "Pending",
+    "user_note": null,
+    "academic_decision": "INCLUDE",
+    "academic_reason": "New global guideline; high priority.",
+    "rag_decision": "REVIEW",
+    "rag_reason": "Population-level, clinician/policy audience; use for 'can I reduce my risk' only with plain-language wrapper. Licence is non-commercial.",
+    "screening_notes": "Metadata matches original row.",
+    "verification_status": "VERIFIED – fetched directly 2026-11-23; URL accessible and title matches. Publication page fetched.",
+    "categories_previous": "Prevention & Risk Reduction; Public Health & Policy; MCI",
+    "_original_column_names": {
+      "user_note": "user_note (unnamed in original)"
+    }
+  },
+  "extraction": {
+    "final_url": "https://iris.who.int/server/api/core/bitstreams/ea44b7f6-b09f-4e6f-b8c7-2e5b0fcc9a99/content",
+    "extraction_status": "EXTRACTED",
+    "extraction_method": "docling-pdf",
+    "extraction_date": "2026-11-28T23:37:35+00:00",
+    "raw_file_path": "rag_cache/raw_files/ADRD-046.pdf",
+    "markdown_path": "rag_cache/docling_md/ADRD-046.md",
+    "structured_json_path": "rag_cache/docling_json/ADRD-046.json",
+    "content_hash": "01f5b5b5fa27d1364f41aefdf36d85515a2b8b445d9df91b7c39b77822eb5d06",
+    "extracted_characters": 512236,
+    "duplicate_of": null,
+    "quality_review_status": "OK",
+    "quality_flags": [],
+    "extraction_notes": "Low-text pages: [2, 27, 43, 167]",
+    "page_count": 168,
+    "docling_version": "2.145.0",
+    "pipeline_version": "1.1",
+    "reused_from_previous_run": true,
+    "fingerprint": "8e791d8608d8ad9427dc7bbddba366559465b7f6b7108b2d2aafc7d63ce3ee8d",
+    "quality_details": {
+      "expected_pages": 168,
+      "processed_pages": 168,
+      "low_text_pages": [
+        2,
+        27,
+        43,
+        167
+      ]
+    },
+    "raw_sha256": "5ba6f314797e205869eebd09c0f13631b65582d6d8549634b7d2fde94bc11454"
+  },
+  "access_check": {
+    "check_date": "2026-12-06T21:34:26+00:00",
+    "source_kind": "url",
+    "access_status": "OK_PDF",
+    "access_note": "Valid PDF signature (5,042,572 bytes). From cache; last live check 2026-11-28T19:08:30+00:00.",
+    "needs_manual_retrieval": false,
+    "ready_for_extraction": true,
+    "http_status": 200,
+    "content_type": "application/pdf;charset=UTF-8",
+    "file_size_bytes": 5042572,
+    "detected_type": "pdf",
+    "pdf_signature_valid": true,
+    "final_url": "https://iris.who.int/server/api/core/bitstreams/ea44b7f6-b09f-4e6f-b8c7-2e5b0fcc9a99/content",
+    "redirected": false,
+    "cache_status": "cache_fresh",
+    "raw_file_path": "rag_cache/raw_files/ADRD-046.pdf",
+    "content_sha256": "5ba6f314797e205869eebd09c0f13631b65582d6d8549634b7d2fde94bc11454",
+    "flags": []
+  },
+  "extracted_candidates": {
+    "extracted_title": "Risk reduction of cognitive decline and dementia",
+    "extracted_last_updated": null,
+    "extracted_publication_date": null
+  },
+  "chunking_hints": {
+    "inherit_to_chunks": [
+      "source_id",
+      "title",
+      "url",
+      "organization",
+      "document_type",
+      "publication_date",
+      "last_updated",
+      "categories",
+      "audience",
+      "kb_categories",
+      "specific_topics",
+      "conditions_covered",
+      "source_type"
+    ],
+    "chunk_level_fields": [
+      "chunk_index",
+      "section_path",
+      "page_numbers"
+    ],
+    "page_numbers_available": true,
+    "section_headings_available": true,
+    "structured_json_path": "rag_cache/docling_json/ADRD-046.json",
+    "note": "Derive section/page from the Docling JSON at chunking time; leave null when not available. source_management fields are intentionally not inherited by chunks."
+  }
+}

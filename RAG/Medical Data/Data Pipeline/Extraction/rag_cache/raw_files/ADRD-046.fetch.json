@@ -1,0 +1,14 @@
+{
+  "url": "https://iris.who.int/server/api/core/bitstreams/ea44b7f6-b09f-4e6f-b8c7-2e5b0fcc9a99/content",
+  "final_url": "https://iris.who.int/server/api/core/bitstreams/ea44b7f6-b09f-4e6f-b8c7-2e5b0fcc9a99/content",
+  "http_status": 200,
+  "content_type": "application/pdf;charset=UTF-8",
+  "etag": "\"4576c8fbc911d9ffa9d340d7a1e370d6\"",
+  "last_modified": "Fri, 10 Jul 2026 07:00:30 GMT",
+  "size": 5042572,
+  "sha256": "5ba6f314797e205869eebd09c0f13631b65582d6d8549634b7d2fde94bc11454",
+  "raw_file_path": "rag_cache/raw_files/ADRD-046.pdf",
+  "kind": "pdf",
+  "fetched_at": "2026-11-28T19:08:30+00:00",
+  "checked_at": "2026-11-28T19:08:30+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "url": "https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/alzheimers-caregiving-coping-hallucinations",
+  "final_url": "https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/alzheimers-caregiving-coping-hallucinations",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "etag": "\"1795648487-gzip\"",
+  "last_modified": "Wed, 25 Nov 2026 23:14:47 GMT",
+  "size": 63656,
+  "sha256": "2ec5daf18fc4b018d13eb468ffed07a9a9a80504ce151e64adf1ee2bbf8c11c0",
+  "raw_file_path": "rag_cache/raw_files/ADRD-124.html",
+  "kind": "html",
+  "fetched_at": "2026-11-28T19:09:48+00:00",
+  "checked_at": "2026-11-28T19:09:48+00:00"
+}

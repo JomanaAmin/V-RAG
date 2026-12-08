@@ -1,0 +1,14 @@
+{
+  "url": "https://www.nia.nih.gov/health/alzheimers-and-dementia/tips-living-alone-early-stage-dementia",
+  "final_url": "https://www.nia.nih.gov/health/alzheimers-and-dementia/tips-living-alone-early-stage-dementia",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "etag": "\"1795648590-gzip\"",
+  "last_modified": "Wed, 25 Nov 2026 23:16:30 GMT",
+  "size": 79124,
+  "sha256": "da55f1762c7a3217d9d4718875a4a4282e618012bfa555175f30bf7b06f6032b",
+  "raw_file_path": "rag_cache/raw_files/ADRD-090.html",
+  "kind": "html",
+  "fetched_at": "2026-11-28T19:09:02+00:00",
+  "checked_at": "2026-11-28T19:09:02+00:00"
+}

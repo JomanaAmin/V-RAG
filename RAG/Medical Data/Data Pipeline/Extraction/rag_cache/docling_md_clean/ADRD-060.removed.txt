@@ -1,0 +1,89 @@
+[note] HTML entities decoded (e.g. &amp; -> &)
+[toc_entry] # [1 INDICATIONS AND USAGE](#section-1)
+[toc_entry] # [2 DOSAGE AND ADMINISTRATION](#section-2)
+[toc_entry] ## [2.1 Dosing in Mild to Moderate Alzheimer's Disease](#section-2.1)
+[toc_entry] ## [2.2 Dosing in Moderate to Severe Alzheimer's Disease](#section-2.2)
+[toc_entry] ## [2.3 Administration Information](#section-2.3)
+[toc_entry] # [3 DOSAGE FORMS AND STRENGTHS](#section-3)
+[toc_entry] # [4 CONTRAINDICATIONS](#section-4)
+[toc_entry] # [5 WARNINGS AND PRECAUTIONS](#section-5)
+[toc_entry] ## [5.1 Anesthesia](#section-5.1)
+[toc_entry] ## [5.2 Cardiovascular Conditions](#section-5.2)
+[toc_entry] ## [5.3 Nausea and Vomiting](#section-5.3)
+[toc_entry] ## [5.4 Peptic Ulcer Disease and GI Bleeding](#section-5.4)
+[toc_entry] ## [5.5 Weight Loss](#section-5.5)
+[toc_entry] ## [5.6 Genitourinary Conditions](#section-5.6)
+[toc_entry] ## [5.7 Neurological Conditions: Seizures](#section-5.7)
+[toc_entry] ## [5.8 Pulmonary Conditions](#section-5.8)
+[toc_entry] # [6 ADVERSE REACTIONS](#section-6)
+[toc_entry] ## [6.1 Clinical Trials Experience](#section-6.1)
+[toc_entry] ## [6.2 Postmarketing Experience](#section-6.2)
+[toc_entry] # [7 DRUG INTERACTIONS](#section-7)
+[toc_entry] ## [7.1 Use with Anticholinergics](#section-7.1)
+[toc_entry] ## [7.2 Use with Cholinomimetics and Other Cholinesterase Inhibitors](#section-7
+[toc_entry] # [8 USE IN SPECIFIC POPULATIONS](#section-8)
+[toc_entry] ## [8.1 Pregnancy](#section-8.1)
+[toc_entry] ## [8.2 Lactation](#section-8.2)
+[toc_entry] ## [8.4 Pediatric Use](#section-8.3)
+[toc_entry] ## [8.5 Geriatric](#section-8.4)
+[toc_entry] ## [8.6 Lower Weight Individuals](#section-8.5)
+[toc_entry] # [10 OVERDOSAGE](#section-9)
+[toc_entry] # [11 DESCRIPTION](#section-10)
+[toc_entry] # [12 CLINICAL PHARMACOLOGY](#section-11)
+[toc_entry] ## [12.1 Mechanism of Action](#section-11.1)
+[toc_entry] ## [12.3 Pharmacokinetics](#section-11.2)
+[toc_entry] # [13 NONCLINICAL TOXICOLOGY](#section-12)
+[toc_entry] ## [13.1 Carcinogenesis, Mutagenesis, Impairment of Fertility](#section-12.1)
+[toc_entry] ## [13.2 Animal Toxicology and/or Pharmacology](#section-12.2)
+[toc_entry] # [14 CLINICAL STUDIES](#section-13)
+[toc_entry] ## [14.1 Mild to Moderate Alzheimer's Disease](#section-13.1)
+[toc_entry] ## [14.2 Moderate to Severe Alzheimer's Disease](#section-13.2)
+[toc_entry] # [16 HOW SUPPLIED/STORAGE AND HANDLING](#section-14)
+[toc_entry] ## [16.1 Donepezil Hydrochloride Tablets USP](#section-14.1)
+[toc_entry] # [17 PATIENT COUNSELING INFORMATION](#section-15)
+[promo_or_banner] - [*****](#footnote-reference-content)     - Sections or subsections omitted fro
+[image_caption] 01
+[image_placeholder] <!-- image -->
+[image_caption] figure2
+[image_placeholder] <!-- image -->
+[image_caption] figure-03
+[image_placeholder] <!-- image -->
+[image_caption] figure-04
+[image_placeholder] <!-- image -->
+[image_caption] figure-05
+[image_placeholder] <!-- image -->
+[image_caption] figure-06
+[image_placeholder] <!-- image -->
+[image_caption] figure-07
+[image_placeholder] <!-- image -->
+[image_caption] 08
+[image_placeholder] <!-- image -->
+[image_caption] 09
+[image_placeholder] <!-- image -->
+[image_caption] 10
+[image_placeholder] <!-- image -->
+[image_caption] 11
+[image_placeholder] <!-- image -->
+[image_caption] 12
+[image_placeholder] <!-- image -->
+[image_caption] 13
+[image_placeholder] <!-- image -->
+[image_caption] 14
+[image_placeholder] <!-- image -->
+[resource_blurb] This leaflet summarizes the most important information about donepezil hydrochlo
+[image_caption] image description
+[image_placeholder] <!-- image -->
+[image_caption] image description
+[image_placeholder] <!-- image -->
+[image_caption] 16
+[image_placeholder] <!-- image -->
+[image_caption] 17
+[image_placeholder] <!-- image -->
+[footer] Revised: 5/2026
+[footer] Document Id: 625542d6-e84b-4a79-9c93-ab89bd9f5264
+[footer] Set id: 12a755c5-1ad9-43d1-832a-eb2ff17bd693
+[footer] Version: 23
+[footer] Effective Time: 20260508
+[footer] Upsher-Smith Laboratories, LLC
+[empty_heading] # FULL PRESCRIBING INFORMATION: CONTENTS *
+[empty_heading] # FULL PRESCRIBING INFORMATION

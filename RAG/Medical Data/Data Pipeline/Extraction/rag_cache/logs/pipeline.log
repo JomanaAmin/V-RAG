@@ -1,0 +1,2299 @@
+21:08:04 INFO Mode: check_only | input: ADRD_source_inventory_reassessedV3.xlsx
+21:08:04 INFO Read sheet 'Inventory': 135 rows, 26 columns
+21:08:04 WARNING Column 'user_note (unnamed in original)' is used as 'user_note' (original header kept in outputs).
+21:08:04 INFO Included rows (decision == 'Include'): 85 of 135
+21:08:05 INFO [1/85] ADRD-002  https://nice.org.uk/guidance/ng97/resources/AD-assessment-management-and-support-for-people-living-with-AD-and-their-carers-pdf-1837760199109
+21:08:06 INFO   access: OK_PDF  (downloaded)
+21:08:06 INFO [2/85] ADRD-004  https://www.nice.org.uk/guidance/ng16/resources/dementia-disability-and-frailty-in-later-life-midlife-approaches-to-delay-or-prevent-onset-pdf-1837274790085
+21:08:07 INFO   access: OK_PDF  (downloaded)
+21:08:07 INFO [3/85] ADRD-008  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/ALZ-21-e70535.pdf
+21:08:07 INFO   access: OK_PDF  (local)
+21:08:07 INFO [4/85] ADRD-009  https://www.alz.org/getmedia/30685514-99c8-4f4a-9474-e2779b1d3b5c/e224a154-a199-4de6-92da-0b2f87727b70.pdf
+21:08:11 INFO   access: OK_PDF  (downloaded)
+21:08:11 INFO [5/85] ADRD-011  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/ALZ-21-e14337.pdf
+21:08:11 INFO   access: OK_PDF  (local)
+21:08:11 INFO [6/85] ADRD-012  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Alzheimer%20s%20%20%20Dementia%20-%202024%20-%20Atri%20-%20Alzheimer%20s%20Association%20clinical%20practice%20guideline%20for%20the%20Diagnostic%20Evaluation.pdf
+21:08:11 INFO   access: OK_PDF  (local)
+21:08:11 INFO [7/85] ADRD-013  https://www.alz.org/getmedia/b8fc333d-889f-4852-9e60-fa6a4e03864d/8F541F11-3086-4866-B828-0E42312AE868.pdf
+21:08:13 INFO   access: OK_PDF  (downloaded)
+21:08:13 INFO [8/85] ADRD-018  https://www.alz.org/FACTS/
+21:08:14 INFO   access: OK_HTML  (downloaded)
+21:08:14 INFO [9/85] ADRD-020  https://www.alz.org/getmedia/13f00d42-aa29-4cd0-a57a-e8119e9a850e/alzheimers-dementia-mild-cognitive-impairment-ts.pdf
+21:08:15 INFO   access: OK_PDF  (downloaded)
+21:08:15 INFO [10/85] ADRD-033  https://www.nia.nih.gov/health/alzheimers-and-dementia/alzheimers-disease-fact-sheet
+21:08:16 INFO   access: OK_HTML  (downloaded)
+21:08:16 INFO [11/85] ADRD-034  https://www.nia.nih.gov/health/alzheimers-causes-and-risk-factors/what-causes-alzheimers-disease
+21:08:17 INFO   access: OK_HTML  (downloaded)
+21:08:17 INFO [12/85] ADRD-035  https://www.nia.nih.gov/health/alzheimers-causes-and-risk-factors/what-happens-brain-alzheimers-disease
+21:08:18 INFO   access: OK_HTML  (downloaded)
+21:08:18 INFO [13/85] ADRD-036  https://www.nia.nih.gov/health/alzheimers-and-dementia/what-dementia-symptoms-types-and-diagnosis
+21:08:20 INFO   access: OK_HTML  (downloaded)
+21:08:20 INFO [14/85] ADRD-038  https://www.alzheimers.gov/alzheimers-dementias/alzheimers-disease
+21:08:20 INFO   access: OK_HTML  (downloaded)
+21:08:20 INFO [15/85] ADRD-039  https://www.alzheimers.gov/alzheimers-dementias/mild-cognitive-impairment
+21:08:22 INFO   access: OK_HTML  (downloaded)
+21:08:22 INFO [16/85] ADRD-042  https://medlineplus.gov/druginfo/meds/a623004.html
+21:08:22 INFO   access: OK_HTML  (downloaded)
+21:08:22 INFO [17/85] ADRD-044  https://www.ninds.nih.gov/sites/default/files/2025-05/21-NS-2252.pdf
+21:08:24 INFO   access: OK_PDF  (downloaded)
+21:08:24 INFO [18/85] ADRD-045  https://www.who.int/news-room/fact-sheets/detail/dementia
+21:08:25 INFO   access: OK_HTML  (downloaded)
+21:08:25 INFO [19/85] ADRD-046  https://iris.who.int/server/api/core/bitstreams/ea44b7f6-b09f-4e6f-b8c7-2e5b0fcc9a99/content
+21:08:30 INFO   access: OK_PDF  (downloaded)
+21:08:30 INFO [20/85] ADRD-048  https://iris.who.int/server/api/core/bitstreams/9e8aab50-ca34-45e0-9fb0-26e675746f65/content
+21:08:38 INFO   access: OK_PDF  (downloaded)
+21:08:38 INFO [21/85] ADRD-052  https://dailymed.nlm.nih.gov/dailymed/medguide.cfm?setid=9d1ff786-e577-410a-a273-c4d7d0e4e975
+21:08:40 INFO   access: OK_HTML  (downloaded)
+21:08:40 INFO [22/85] ADRD-055  https://pi.lilly.com/us/kisunla-us-mg.pdf?s=mg
+21:08:42 INFO   access: OK_PDF  (downloaded)
+21:08:42 INFO [23/85] ADRD-060  https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=12a755c5-1ad9-43d1-832a-eb2ff17bd693&type=display
+21:08:43 INFO   access: OK_HTML  (downloaded)
+21:08:43 INFO [24/85] ADRD-061  https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=f2b7538d-8ca1-4ac7-a172-d268e2fa9a52&type=display
+21:08:45 INFO   access: OK_HTML  (downloaded)
+21:08:45 INFO [25/85] ADRD-063  https://www.ema.europa.eu/en/documents/product-information/leqembi-epar-product-information_en.pdf
+21:08:46 INFO   access: OK_PDF  (downloaded)
+21:08:46 INFO [26/85] ADRD-064  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Memantine.pdf
+21:08:46 INFO   access: OK_PDF  (local)
+21:08:46 INFO [27/85] ADRD-065  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Lecanemab%20in%20Early%20Alzheimer%E2%80%99s%20Disease.pdf
+21:08:46 INFO   access: OK_PDF  (local)
+21:08:46 INFO [28/85] ADRD-066  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/jama_sims_2023_oi_230087_1691423413.03317.pdf
+21:08:46 INFO   access: OK_PDF  (local)
+21:08:46 INFO [29/85] ADRD-067  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Donanemab%20in%20early%20symptomatic%20Alzheimer%E2%80%99s%20disease.pdf
+21:08:47 INFO   access: OK_PDF  (local)
+21:08:47 INFO [30/85] ADRD-068  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Dementia%20prevention,%20intervention,%20and%20care.pdf
+21:08:47 INFO   access: OK_PDF  (local)
+21:08:47 INFO [31/85] ADRD-069  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/jama_baker_2025_oi_250054_1755189973.26265.pdf
+21:08:47 INFO   access: OK_PDF  (local)
+21:08:47 INFO [32/85] ADRD-070  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Practice%20guideline%20update%20summary%20MCI.pdf
+21:08:47 INFO   access: OK_PDF  (local)
+21:08:47 INFO [33/85] ADRD-071  https://www.psychiatry.org/getcontentasset/077f82a6-8086-4b0a-a5d6-46cbf1270e17/dfc3d011-8f63-43f6-9ed8-4b444333a1d0/apa-dementia-patient-and-caregiver-guide?language=en
+21:08:49 INFO   access: OK_PDF  (downloaded)
+21:08:49 INFO [34/85] ADRD-072  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/cognitive-impairment-screening-final-rec-statement.pdf
+21:08:49 INFO   access: OK_PDF  (local)
+21:08:49 INFO [35/85] ADRD-073  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Mild%20Cognitive%20Impairment%20-%20StatPearls%20-%20NCBI%20Bookshelf.pdf
+21:08:49 INFO   access: OK_PDF  (local)
+21:08:49 INFO [36/85] ADRD-083  https://www.nia.nih.gov/health/alzheimers-and-dementia/frequently-asked-questions-about-alzheimers-disease
+21:08:50 INFO   access: OK_HTML  (downloaded)
+21:08:50 INFO [37/85] ADRD-084  https://www.nia.nih.gov/sites/default/files/understanding-types-dementia_0.pdf
+21:08:52 INFO   access: OK_PDF  (downloaded)
+21:08:52 INFO [38/85] ADRD-085  https://www.nia.nih.gov/health/lewy-body-dementia/lewy-body-dementia-causes-symptoms-and-diagnosis
+21:08:52 INFO   access: OK_HTML  (downloaded)
+21:08:52 INFO [39/85] ADRD-086  https://www.nia.nih.gov/health/frontotemporal-disorders/what-are-frontotemporal-disorders-causes-symptoms-and-treatment
+21:08:55 INFO   access: OK_HTML  (downloaded)
+21:08:55 INFO [40/85] ADRD-087  https://www.nia.nih.gov/health/vascular-dementia/vascular-dementia-causes-symptoms-and-treatments
+21:08:56 INFO   access: OK_HTML  (downloaded)
+21:08:56 INFO [41/85] ADRD-088  https://www.nia.nih.gov/sites/default/files/2024-09/support-after-dementia-diagnosis.pdf
+21:09:00 INFO   access: OK_PDF  (downloaded)
+21:09:00 INFO [42/85] ADRD-089  https://www.nia.nih.gov/health/alzheimers-and-dementia/preventing-alzheimers-disease-what-do-we-know
+21:09:00 INFO   access: OK_HTML  (downloaded)
+21:09:00 INFO [43/85] ADRD-090  https://www.nia.nih.gov/health/alzheimers-and-dementia/tips-living-alone-early-stage-dementia
+21:09:02 INFO   access: OK_HTML  (downloaded)
+21:09:02 INFO [44/85] ADRD-091  https://www.nia.nih.gov/health/alzheimers-and-dementia/what-do-we-know-about-diet-and-prevention-alzheimers-disease
+21:09:03 INFO   access: OK_HTML  (downloaded)
+21:09:03 INFO [45/85] ADRD-092  https://www.nia.nih.gov/health/alzheimers-and-dementia/what-limbic-predominant-age-related-tdp-43-encephalopathy-late
+21:09:04 INFO   access: OK_HTML  (downloaded)
+21:09:04 INFO [46/85] ADRD-093  https://www.nia.nih.gov/health/alzheimers-causes-and-risk-factors/alzheimers-disease-genetics-fact-sheet
+21:09:06 INFO   access: OK_HTML  (downloaded)
+21:09:06 INFO [47/85] ADRD-095  https://order.nia.nih.gov/sites/default/files/2021-02/alzheimers-down-syndrome.pdf
+21:09:08 INFO   access: OK_PDF  (downloaded)
+21:09:08 INFO [48/85] ADRD-096  https://www.alz.org/alzheimers-dementia/what-is-dementia/types-of-dementia/down-syndrome
+21:09:10 INFO   access: OK_HTML  (downloaded)
+21:09:10 INFO [49/85] ADRD-099  https://www.nia.nih.gov/health/alzheimers-symptoms-and-diagnosis/how-biomarkers-help-diagnose-dementia
+21:09:11 INFO   access: OK_HTML  (downloaded)
+21:09:11 INFO [50/85] ADRD-100  https://www.nia.nih.gov/health/alzheimers-symptoms-and-diagnosis/how-alzheimers-disease-diagnosed
+21:09:12 INFO   access: OK_HTML  (downloaded)
+21:09:12 INFO [51/85] ADRD-101  https://www.nia.nih.gov/health/alzheimers-symptoms-and-diagnosis/what-are-signs-alzheimers-disease
+21:09:14 INFO   access: OK_HTML  (downloaded)
+21:09:14 INFO [52/85] ADRD-102  https://www.nia.nih.gov/health/alzheimers-treatment/how-alzheimers-disease-treated
+21:09:15 INFO   access: OK_HTML  (downloaded)
+21:09:15 INFO [53/85] ADRD-103  https://www.nia.nih.gov/health/alzheimers-treatment/next-steps-after-alzheimers-diagnosis
+21:09:17 INFO   access: OK_HTML  (downloaded)
+21:09:17 INFO [54/85] ADRD-104  https://www.nia.nih.gov/health/alzheimers-caregiving/adapting-activities-people-alzheimers-disease
+21:09:18 INFO   access: OK_HTML  (downloaded)
+21:09:18 INFO [55/85] ADRD-105  https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/communicating-someone-who-has-alzheimers
+21:09:20 INFO   access: OK_HTML  (downloaded)
+21:09:20 INFO [56/85] ADRD-106  https://www.nia.nih.gov/health/alzheimers-and-relationships/helping-family-and-friends-understand-alzheimers-disease
+21:09:21 INFO   access: OK_HTML  (downloaded)
+21:09:21 INFO [57/85] ADRD-107  https://www.nia.nih.gov/health/alzheimers-caregiving/alzheimers-caregiving-bathing-dressing-and-grooming
+21:09:22 INFO   access: OK_HTML  (downloaded)
+21:09:22 INFO [58/85] ADRD-108  https://www.nia.nih.gov/health/alzheimers-caregiving/alzheimers-caregiving-caring-yourself
+21:09:25 INFO   access: OK_HTML  (downloaded)
+21:09:25 INFO [59/85] ADRD-109  https://www.nia.nih.gov/health/alzheimers-caregiving/alzheimers-caregiving-finding-long-term-care
+21:09:26 INFO   access: OK_HTML  (downloaded)
+21:09:26 INFO [60/85] ADRD-110  https://www.nia.nih.gov/health/alzheimers-caregiving/care-last-stages-alzheimers-disease
+21:09:28 INFO   access: OK_HTML  (downloaded)
+21:09:28 INFO [61/85] ADRD-111  https://www.nia.nih.gov/health/alzheimers-caregiving/common-medical-problems-alzheimers-disease-information-caregivers
+21:09:29 INFO   access: OK_HTML  (downloaded)
+21:09:29 INFO [62/85] ADRD-112  https://www.nia.nih.gov/health/alzheimers-caregiving/getting-help-alzheimers-caregiving
+21:09:30 INFO   access: OK_HTML  (downloaded)
+21:09:30 INFO [63/85] ADRD-113  https://www.nia.nih.gov/health/alzheimers-caregiving/taking-person-alzheimers-disease-hospital
+21:09:32 INFO   access: OK_HTML  (downloaded)
+21:09:32 INFO [64/85] ADRD-114  https://www.nia.nih.gov/health/sleep/managing-sleep-problems-alzheimers-disease
+21:09:33 INFO   access: OK_HTML  (downloaded)
+21:09:33 INFO [65/85] ADRD-115  https://www.nia.nih.gov/health/alzheimers-caregiving/tips-caregivers-helping-people-alzheimers-disease-eat-well
+21:09:35 INFO   access: OK_HTML  (downloaded)
+21:09:35 INFO [66/85] ADRD-116  https://www.nia.nih.gov/health/safety/driving-safety-and-alzheimers-disease
+21:09:36 INFO   access: OK_HTML  (downloaded)
+21:09:36 INFO [67/85] ADRD-117  https://www.nia.nih.gov/health/safety/alzheimers-caregiving-home-safety-tips
+21:09:38 INFO   access: OK_HTML  (downloaded)
+21:09:38 INFO [68/85] ADRD-118  https://www.nia.nih.gov/health/falls-and-falls-prevention/preventing-falls-home-room-room
+21:09:40 INFO   access: OK_HTML  (downloaded)
+21:09:40 INFO [69/85] ADRD-119  https://www.alzheimers.gov/life-with-dementia/planning-after-diagnosis
+21:09:41 INFO   access: OK_HTML  (downloaded)
+21:09:41 INFO [70/85] ADRD-120  https://www.nia.nih.gov/health/legal-and-financial-planning/managing-money-problems-people-dementia
+21:09:42 INFO   access: OK_HTML  (downloaded)
+21:09:42 INFO [71/85] ADRD-121  https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-alzheimers-behaviors-rummaging-and
+21:09:43 INFO   access: OK_HTML  (downloaded)
+21:09:43 INFO [72/85] ADRD-122  https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-alzheimers-behaviors-wandering-and
+21:09:45 INFO   access: OK_HTML  (downloaded)
+21:09:45 INFO [73/85] ADRD-123  https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-agitation-aggression-and-sundowning
+21:09:46 INFO   access: OK_HTML  (downloaded)
+21:09:46 INFO [74/85] ADRD-124  https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/alzheimers-caregiving-coping-hallucinations
+21:09:48 INFO   access: OK_HTML  (downloaded)
+21:09:48 INFO [75/85] ADRD-125  https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/alzheimers-caregiving-managing-personality-and
+21:09:50 INFO   access: OK_HTML  (downloaded)
+21:09:50 INFO [76/85] ADRD-126  https://www.nia.nih.gov/health/caregiving/taking-care-yourself-tips-caregivers
+21:09:51 INFO   access: OK_HTML  (downloaded)
+21:09:51 INFO [77/85] ADRD-127  https://www.nia.nih.gov/health/caregiving/sharing-caregiving-responsibilities
+21:09:53 INFO   access: OK_HTML  (downloaded)
+21:09:53 INFO [78/85] ADRD-128  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Overlooked%20Cases%20of%20Mild%20Cognitive%20Impairment%20Implications%20to.pdf
+21:09:53 INFO   access: OK_PDF  (local)
+21:09:53 INFO [79/85] ADRD-129  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/The%20Alzheimer%E2%80%99s%20Disease%20Clinical%20Spectrum.pdf
+21:09:53 INFO   access: OK_PDF  (local)
+21:09:53 INFO [80/85] ADRD-130  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Polypharmacy%20in%20Older%20Adults%20with%20Alzheimer%E2%80%99s%20Disease.pdf
+21:09:53 INFO   access: OK_PDF  (local)
+21:09:53 INFO [81/85] ADRD-131  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Treatment%20Challenges%20for%20the%20Future.pdf
+21:09:53 INFO   access: OK_PDF  (local)
+21:09:53 INFO [82/85] ADRD-132  https://www.cdc.gov/alzheimers-dementia/about/index.html
+21:09:55 INFO   access: OK_HTML  (downloaded)
+21:09:55 INFO [83/85] ADRD-133  https://www.cdc.gov/alzheimers-dementia/signs-symptoms/index.html
+21:09:55 INFO   access: OK_HTML  (downloaded)
+21:09:55 INFO [84/85] ADRD-134  https://www.cdc.gov/alzheimers-dementia/prevention/index.html
+21:09:57 INFO   access: OK_HTML  (downloaded)
+21:09:57 INFO [85/85] ADRD-135  https://www.cdc.gov/alzheimers-dementia/signs-symptoms/alzheimers.html
+21:09:58 INFO   access: OK_HTML  (downloaded)
+21:09:58 INFO Wrote url_check_report.xlsx
+21:15:18 INFO Mode: extract | input: ADRD_source_inventory_reassessedV3.xlsx
+21:15:19 INFO Read sheet 'Inventory': 135 rows, 26 columns
+21:15:19 WARNING Column 'user_note (unnamed in original)' is used as 'user_note' (original header kept in outputs).
+21:15:19 INFO Included rows (decision == 'Include'): 85 of 135
+21:15:20 INFO [1/85] ADRD-002  https://nice.org.uk/guidance/ng97/resources/AD-assessment-management-and-support-for-people-living-with-AD-and-their-carers-pdf-1837760199109
+21:15:20 INFO   access: OK_PDF  (cache_fresh)
+21:17:56 INFO   extract: EXTRACTED  flags=[]
+21:17:56 INFO [2/85] ADRD-004  https://www.nice.org.uk/guidance/ng16/resources/dementia-disability-and-frailty-in-later-life-midlife-approaches-to-delay-or-prevent-onset-pdf-1837274790085
+21:17:56 INFO   access: OK_PDF  (cache_fresh)
+21:20:15 INFO   extract: EXTRACTED  flags=[]
+21:20:15 INFO [3/85] ADRD-008  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/ALZ-21-e70535.pdf
+21:20:15 INFO   access: OK_PDF  (local)
+21:21:02 INFO   extract: EXTRACTED  flags=[]
+21:21:02 INFO [4/85] ADRD-009  https://www.alz.org/getmedia/30685514-99c8-4f4a-9474-e2779b1d3b5c/e224a154-a199-4de6-92da-0b2f87727b70.pdf
+21:21:02 INFO   access: OK_PDF  (cache_fresh)
+21:21:41 INFO   extract: EXTRACTED  flags=[]
+21:21:41 INFO [5/85] ADRD-011  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/ALZ-21-e14337.pdf
+21:21:41 INFO   access: OK_PDF  (local)
+21:23:12 INFO   extract: EXTRACTED  flags=[]
+21:23:12 INFO [6/85] ADRD-012  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Alzheimer%20s%20%20%20Dementia%20-%202024%20-%20Atri%20-%20Alzheimer%20s%20Association%20clinical%20practice%20guideline%20for%20the%20Diagnostic%20Evaluation.pdf
+21:23:12 INFO   access: OK_PDF  (local)
+21:24:52 INFO   extract: EXTRACTED  flags=[]
+21:24:52 INFO [7/85] ADRD-013  https://www.alz.org/getmedia/b8fc333d-889f-4852-9e60-fa6a4e03864d/8F541F11-3086-4866-B828-0E42312AE868.pdf
+21:24:52 INFO   access: OK_PDF  (cache_fresh)
+21:25:45 INFO   extract: EXTRACTED  flags=[]
+21:25:45 INFO [8/85] ADRD-018  https://www.alz.org/FACTS/
+21:25:46 INFO   access: OK_HTML  (cache_fresh)
+21:25:46 INFO   extract: EXTRACTED  flags=[]
+21:25:46 INFO [9/85] ADRD-020  https://www.alz.org/getmedia/13f00d42-aa29-4cd0-a57a-e8119e9a850e/alzheimers-dementia-mild-cognitive-impairment-ts.pdf
+21:25:46 INFO   access: OK_PDF  (cache_fresh)
+21:26:04 INFO   extract: EXTRACTED  flags=[]
+21:26:04 INFO [10/85] ADRD-033  https://www.nia.nih.gov/health/alzheimers-and-dementia/alzheimers-disease-fact-sheet
+21:26:04 INFO   access: OK_HTML  (cache_fresh)
+21:26:04 INFO   extract: EXTRACTED  flags=[]
+21:26:04 INFO [11/85] ADRD-034  https://www.nia.nih.gov/health/alzheimers-causes-and-risk-factors/what-causes-alzheimers-disease
+21:26:05 INFO   access: OK_HTML  (cache_fresh)
+21:26:05 INFO   extract: EXTRACTED  flags=[]
+21:26:05 INFO [12/85] ADRD-035  https://www.nia.nih.gov/health/alzheimers-causes-and-risk-factors/what-happens-brain-alzheimers-disease
+21:26:05 INFO   access: OK_HTML  (cache_fresh)
+21:26:06 INFO   extract: EXTRACTED  flags=[]
+21:26:06 INFO [13/85] ADRD-036  https://www.nia.nih.gov/health/alzheimers-and-dementia/what-dementia-symptoms-types-and-diagnosis
+21:26:06 INFO   access: OK_HTML  (cache_fresh)
+21:26:11 INFO   extract: EXTRACTED  flags=[]
+21:26:11 INFO [14/85] ADRD-038  https://www.alzheimers.gov/alzheimers-dementias/alzheimers-disease
+21:26:11 INFO   access: OK_HTML  (cache_fresh)
+21:26:12 INFO   extract: EXTRACTED_NEEDS_REVIEW  flags=['HTML_BODY_FALLBACK']
+21:26:12 INFO [15/85] ADRD-039  https://www.alzheimers.gov/alzheimers-dementias/mild-cognitive-impairment
+21:26:12 INFO   access: OK_HTML  (cache_fresh)
+21:26:13 INFO   extract: EXTRACTED_NEEDS_REVIEW  flags=['HTML_BODY_FALLBACK']
+21:26:13 INFO [16/85] ADRD-042  https://medlineplus.gov/druginfo/meds/a623004.html
+21:26:14 INFO   access: OK_HTML  (cache_fresh)
+21:26:14 INFO   extract: EXTRACTED  flags=[]
+21:26:14 INFO [17/85] ADRD-044  https://www.ninds.nih.gov/sites/default/files/2025-05/21-NS-2252.pdf
+21:26:14 INFO   access: OK_PDF  (cache_fresh)
+21:28:16 INFO   extract: EXTRACTED  flags=[]
+21:28:16 INFO [18/85] ADRD-045  https://www.who.int/news-room/fact-sheets/detail/dementia
+21:28:16 INFO   access: OK_HTML  (cache_fresh)
+21:28:16 INFO   extract: EXTRACTED  flags=[]
+21:28:16 INFO [19/85] ADRD-046  https://iris.who.int/server/api/core/bitstreams/ea44b7f6-b09f-4e6f-b8c7-2e5b0fcc9a99/content
+21:28:16 INFO   access: OK_PDF  (cache_fresh)
+21:36:24 INFO   extract: EXTRACTED  flags=[]
+21:36:24 INFO [20/85] ADRD-048  https://iris.who.int/server/api/core/bitstreams/9e8aab50-ca34-45e0-9fb0-26e675746f65/content
+21:36:24 INFO   access: OK_PDF  (cache_fresh)
+21:43:24 INFO   extract: EXTRACTED  flags=[]
+21:43:24 INFO [21/85] ADRD-052  https://dailymed.nlm.nih.gov/dailymed/medguide.cfm?setid=9d1ff786-e577-410a-a273-c4d7d0e4e975
+21:43:24 INFO   access: OK_HTML  (cache_fresh)
+21:43:25 INFO   extract: EXTRACTED_NEEDS_REVIEW  flags=['HTML_BODY_FALLBACK']
+21:43:25 INFO [22/85] ADRD-055  https://pi.lilly.com/us/kisunla-us-mg.pdf?s=mg
+21:43:25 INFO   access: OK_PDF  (cache_fresh)
+21:43:33 INFO   extract: EXTRACTED  flags=[]
+21:43:33 INFO [23/85] ADRD-060  https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=12a755c5-1ad9-43d1-832a-eb2ff17bd693&type=display
+21:43:34 INFO   access: OK_HTML  (cache_fresh)
+21:43:37 INFO   extract: EXTRACTED_NEEDS_REVIEW  flags=['HTML_BODY_FALLBACK']
+21:43:37 INFO [24/85] ADRD-061  https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=f2b7538d-8ca1-4ac7-a172-d268e2fa9a52&type=display
+21:43:42 INFO   access: OK_HTML  (cache_fresh)
+21:43:45 INFO   extract: EXTRACTED_NEEDS_REVIEW  flags=['HTML_BODY_FALLBACK']
+21:43:45 INFO [25/85] ADRD-063  https://www.ema.europa.eu/en/documents/product-information/leqembi-epar-product-information_en.pdf
+21:43:45 INFO   access: OK_PDF  (cache_fresh)
+21:45:17 INFO   extract: EXTRACTED  flags=[]
+21:45:17 INFO [26/85] ADRD-064  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Memantine.pdf
+21:45:17 INFO   access: OK_PDF  (local)
+21:45:32 INFO   extract: EXTRACTED  flags=[]
+21:45:32 INFO [27/85] ADRD-065  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Lecanemab%20in%20Early%20Alzheimer%E2%80%99s%20Disease.pdf
+21:45:32 INFO   access: OK_PDF  (local)
+21:46:11 INFO   extract: EXTRACTED  flags=[]
+21:46:11 INFO [28/85] ADRD-066  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/jama_sims_2023_oi_230087_1691423413.03317.pdf
+21:46:11 INFO   access: OK_PDF  (local)
+21:47:46 INFO   extract: EXTRACTED  flags=[]
+21:47:46 INFO [29/85] ADRD-067  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Donanemab%20in%20early%20symptomatic%20Alzheimer%E2%80%99s%20disease.pdf
+21:47:46 INFO   access: OK_PDF  (local)
+21:48:19 INFO   extract: EXTRACTED  flags=[]
+21:48:19 INFO [30/85] ADRD-068  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Dementia%20prevention,%20intervention,%20and%20care.pdf
+21:48:19 INFO   access: OK_PDF  (local)
+21:51:06 INFO   extract: EXTRACTED  flags=[]
+21:51:06 INFO [31/85] ADRD-069  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/jama_baker_2025_oi_250054_1755189973.26265.pdf
+21:51:06 INFO   access: OK_PDF  (local)
+21:52:02 INFO   extract: EXTRACTED  flags=[]
+21:52:02 INFO [32/85] ADRD-070  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Practice%20guideline%20update%20summary%20MCI.pdf
+21:52:02 INFO   access: OK_PDF  (local)
+21:52:38 INFO   extract: EXTRACTED  flags=[]
+21:52:38 INFO [33/85] ADRD-071  https://www.psychiatry.org/getcontentasset/077f82a6-8086-4b0a-a5d6-46cbf1270e17/dfc3d011-8f63-43f6-9ed8-4b444333a1d0/apa-dementia-patient-and-caregiver-guide?language=en
+21:52:38 INFO   access: OK_PDF  (cache_fresh)
+21:52:50 INFO   extract: EXTRACTED  flags=[]
+21:52:50 INFO [34/85] ADRD-072  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/cognitive-impairment-screening-final-rec-statement.pdf
+21:52:50 INFO   access: OK_PDF  (local)
+21:53:20 INFO   extract: EXTRACTED  flags=[]
+21:53:20 INFO [35/85] ADRD-073  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Mild%20Cognitive%20Impairment%20-%20StatPearls%20-%20NCBI%20Bookshelf.pdf
+21:53:20 INFO   access: OK_PDF  (local)
+21:54:10 INFO   extract: EXTRACTED  flags=[]
+21:54:10 INFO [36/85] ADRD-083  https://www.nia.nih.gov/health/alzheimers-and-dementia/frequently-asked-questions-about-alzheimers-disease
+21:54:11 INFO   access: OK_HTML  (cache_fresh)
+21:54:11 INFO   extract: EXTRACTED  flags=[]
+21:54:11 INFO [37/85] ADRD-084  https://www.nia.nih.gov/sites/default/files/understanding-types-dementia_0.pdf
+21:54:11 INFO   access: OK_PDF  (cache_fresh)
+21:54:26 INFO   extract: EXTRACTED  flags=[]
+21:54:26 INFO [38/85] ADRD-085  https://www.nia.nih.gov/health/lewy-body-dementia/lewy-body-dementia-causes-symptoms-and-diagnosis
+21:54:27 INFO   access: OK_HTML  (cache_fresh)
+21:54:28 INFO   extract: EXTRACTED  flags=[]
+21:54:28 INFO [39/85] ADRD-086  https://www.nia.nih.gov/health/frontotemporal-disorders/what-are-frontotemporal-disorders-causes-symptoms-and-treatment
+21:54:28 INFO   access: OK_HTML  (cache_fresh)
+21:54:29 INFO   extract: EXTRACTED  flags=[]
+21:54:29 INFO [40/85] ADRD-087  https://www.nia.nih.gov/health/vascular-dementia/vascular-dementia-causes-symptoms-and-treatments
+21:54:30 INFO   access: OK_HTML  (cache_fresh)
+21:54:30 INFO   extract: EXTRACTED  flags=[]
+21:54:30 INFO [41/85] ADRD-088  https://www.nia.nih.gov/sites/default/files/2024-09/support-after-dementia-diagnosis.pdf
+21:54:30 INFO   access: OK_PDF  (cache_fresh)
+23:38:41 INFO Mode: extract | input: ADRD_source_inventory_reassessedV3.xlsx
+23:38:41 INFO Read sheet 'Inventory': 135 rows, 26 columns
+23:38:41 WARNING Column 'user_note (unnamed in original)' is used as 'user_note' (original header kept in outputs).
+23:38:41 INFO Included rows (decision == 'Include'): 85 of 135
+23:38:42 INFO [1/85] ADRD-002  https://nice.org.uk/guidance/ng97/resources/AD-assessment-management-and-support-for-people-living-with-AD-and-their-carers-pdf-1837760199109
+23:38:42 INFO   access: OK_PDF  (cache_fresh)
+23:41:20 INFO   extract: EXTRACTED  flags=[]
+23:41:20 INFO [2/85] ADRD-004  https://www.nice.org.uk/guidance/ng16/resources/dementia-disability-and-frailty-in-later-life-midlife-approaches-to-delay-or-prevent-onset-pdf-1837274790085
+23:41:20 INFO   access: OK_PDF  (cache_fresh)
+23:43:49 INFO   extract: EXTRACTED  flags=[]
+23:43:49 INFO [3/85] ADRD-008  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/ALZ-21-e70535.pdf
+23:43:49 INFO   access: OK_PDF  (local)
+23:44:38 INFO   extract: EXTRACTED  flags=[]
+23:44:38 INFO [4/85] ADRD-009  https://www.alz.org/getmedia/30685514-99c8-4f4a-9474-e2779b1d3b5c/e224a154-a199-4de6-92da-0b2f87727b70.pdf
+23:44:38 INFO   access: OK_PDF  (cache_fresh)
+23:45:14 INFO   extract: EXTRACTED  flags=[]
+23:45:14 INFO [5/85] ADRD-011  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/ALZ-21-e14337.pdf
+23:45:14 INFO   access: OK_PDF  (local)
+23:46:34 INFO   extract: EXTRACTED  flags=[]
+23:46:34 INFO [6/85] ADRD-012  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Alzheimer%20s%20%20%20Dementia%20-%202024%20-%20Atri%20-%20Alzheimer%20s%20Association%20clinical%20practice%20guideline%20for%20the%20Diagnostic%20Evaluation.pdf
+23:46:34 INFO   access: OK_PDF  (local)
+23:48:04 INFO   extract: EXTRACTED  flags=[]
+23:48:04 INFO [7/85] ADRD-013  https://www.alz.org/getmedia/b8fc333d-889f-4852-9e60-fa6a4e03864d/8F541F11-3086-4866-B828-0E42312AE868.pdf
+23:48:04 INFO   access: OK_PDF  (cache_fresh)
+23:48:47 INFO   extract: EXTRACTED  flags=[]
+23:48:47 INFO [8/85] ADRD-018  https://www.alz.org/FACTS/
+23:48:47 INFO   access: OK_HTML  (cache_fresh)
+23:48:47 INFO   extract: EXTRACTED  flags=[]
+23:48:47 INFO [9/85] ADRD-020  https://www.alz.org/getmedia/13f00d42-aa29-4cd0-a57a-e8119e9a850e/alzheimers-dementia-mild-cognitive-impairment-ts.pdf
+23:48:47 INFO   access: OK_PDF  (cache_fresh)
+23:49:00 INFO   extract: EXTRACTED  flags=[]
+23:49:00 INFO [10/85] ADRD-033  https://www.nia.nih.gov/health/alzheimers-and-dementia/alzheimers-disease-fact-sheet
+23:49:00 INFO   access: OK_HTML  (cache_fresh)
+23:49:00 INFO   extract: EXTRACTED  flags=[]
+23:49:00 INFO [11/85] ADRD-034  https://www.nia.nih.gov/health/alzheimers-causes-and-risk-factors/what-causes-alzheimers-disease
+23:49:00 INFO   access: OK_HTML  (cache_fresh)
+23:49:01 INFO   extract: EXTRACTED  flags=[]
+23:49:01 INFO [12/85] ADRD-035  https://www.nia.nih.gov/health/alzheimers-causes-and-risk-factors/what-happens-brain-alzheimers-disease
+23:49:01 INFO   access: OK_HTML  (cache_fresh)
+23:49:01 INFO   extract: EXTRACTED  flags=[]
+23:49:01 INFO [13/85] ADRD-036  https://www.nia.nih.gov/health/alzheimers-and-dementia/what-dementia-symptoms-types-and-diagnosis
+23:49:01 INFO   access: OK_HTML  (cache_fresh)
+23:49:02 INFO   extract: EXTRACTED  flags=[]
+23:49:02 INFO [14/85] ADRD-038  https://www.alzheimers.gov/alzheimers-dementias/alzheimers-disease
+23:49:02 INFO   access: OK_HTML  (cache_fresh)
+23:49:02 INFO   extract: EXTRACTED_NEEDS_REVIEW  flags=['HTML_BODY_FALLBACK']
+23:49:02 INFO [15/85] ADRD-039  https://www.alzheimers.gov/alzheimers-dementias/mild-cognitive-impairment
+23:49:02 INFO   access: OK_HTML  (cache_fresh)
+23:49:03 INFO   extract: EXTRACTED_NEEDS_REVIEW  flags=['HTML_BODY_FALLBACK']
+23:49:03 INFO [16/85] ADRD-042  https://medlineplus.gov/druginfo/meds/a623004.html
+23:49:03 INFO   access: OK_HTML  (cache_fresh)
+23:49:03 INFO   extract: EXTRACTED  flags=[]
+23:49:03 INFO [17/85] ADRD-044  https://www.ninds.nih.gov/sites/default/files/2025-05/21-NS-2252.pdf
+23:49:03 INFO   access: OK_PDF  (cache_fresh)
+23:50:50 INFO   extract: EXTRACTED  flags=[]
+23:50:50 INFO [18/85] ADRD-045  https://www.who.int/news-room/fact-sheets/detail/dementia
+23:50:50 INFO   access: OK_HTML  (cache_fresh)
+23:50:51 INFO   extract: EXTRACTED  flags=[]
+23:50:51 INFO [19/85] ADRD-046  https://iris.who.int/server/api/core/bitstreams/ea44b7f6-b09f-4e6f-b8c7-2e5b0fcc9a99/content
+23:50:51 INFO   access: OK_PDF  (cache_fresh)
+23:59:04 INFO   extract: EXTRACTED  flags=[]
+23:59:04 INFO [20/85] ADRD-048  https://iris.who.int/server/api/core/bitstreams/9e8aab50-ca34-45e0-9fb0-26e675746f65/content
+23:59:04 INFO   access: OK_PDF  (cache_fresh)
+00:05:11 INFO   extract: EXTRACTED  flags=[]
+00:05:11 INFO [21/85] ADRD-052  https://dailymed.nlm.nih.gov/dailymed/medguide.cfm?setid=9d1ff786-e577-410a-a273-c4d7d0e4e975
+00:05:12 INFO   access: OK_HTML  (cache_fresh)
+00:05:12 INFO   extract: EXTRACTED_NEEDS_REVIEW  flags=['HTML_BODY_FALLBACK']
+00:05:12 INFO [22/85] ADRD-055  https://pi.lilly.com/us/kisunla-us-mg.pdf?s=mg
+00:05:12 INFO   access: OK_PDF  (cache_fresh)
+00:05:19 INFO   extract: EXTRACTED  flags=[]
+00:05:19 INFO [23/85] ADRD-060  https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=12a755c5-1ad9-43d1-832a-eb2ff17bd693&type=display
+00:05:20 INFO   access: OK_HTML  (cache_fresh)
+00:05:22 INFO   extract: EXTRACTED_NEEDS_REVIEW  flags=['HTML_BODY_FALLBACK']
+00:05:22 INFO [24/85] ADRD-061  https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=f2b7538d-8ca1-4ac7-a172-d268e2fa9a52&type=display
+00:05:22 INFO   access: OK_HTML  (cache_fresh)
+00:05:26 INFO   extract: EXTRACTED_NEEDS_REVIEW  flags=['HTML_BODY_FALLBACK']
+00:05:26 INFO [25/85] ADRD-063  https://www.ema.europa.eu/en/documents/product-information/leqembi-epar-product-information_en.pdf
+00:05:26 INFO   access: OK_PDF  (cache_fresh)
+00:06:56 INFO   extract: EXTRACTED  flags=[]
+00:06:56 INFO [26/85] ADRD-064  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Memantine.pdf
+00:06:56 INFO   access: OK_PDF  (local)
+00:07:16 INFO   extract: EXTRACTED  flags=[]
+00:07:16 INFO [27/85] ADRD-065  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Lecanemab%20in%20Early%20Alzheimer%E2%80%99s%20Disease.pdf
+00:07:16 INFO   access: OK_PDF  (local)
+00:07:57 INFO   extract: EXTRACTED  flags=[]
+00:07:57 INFO [28/85] ADRD-066  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/jama_sims_2023_oi_230087_1691423413.03317.pdf
+00:07:57 INFO   access: OK_PDF  (local)
+00:09:38 INFO   extract: EXTRACTED  flags=[]
+00:09:38 INFO [29/85] ADRD-067  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Donanemab%20in%20early%20symptomatic%20Alzheimer%E2%80%99s%20disease.pdf
+00:09:39 INFO   access: OK_PDF  (local)
+00:10:05 INFO   extract: EXTRACTED  flags=[]
+00:10:05 INFO [30/85] ADRD-068  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Dementia%20prevention,%20intervention,%20and%20care.pdf
+00:10:05 INFO   access: OK_PDF  (local)
+00:12:44 INFO   extract: EXTRACTED  flags=[]
+00:12:44 INFO [31/85] ADRD-069  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/jama_baker_2025_oi_250054_1755189973.26265.pdf
+00:12:44 INFO   access: OK_PDF  (local)
+00:13:23 INFO   extract: EXTRACTED  flags=[]
+00:13:23 INFO [32/85] ADRD-070  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Practice%20guideline%20update%20summary%20MCI.pdf
+00:13:23 INFO   access: OK_PDF  (local)
+00:13:53 INFO   extract: EXTRACTED  flags=[]
+00:13:53 INFO [33/85] ADRD-071  https://www.psychiatry.org/getcontentasset/077f82a6-8086-4b0a-a5d6-46cbf1270e17/dfc3d011-8f63-43f6-9ed8-4b444333a1d0/apa-dementia-patient-and-caregiver-guide?language=en
+00:13:53 INFO   access: OK_PDF  (cache_fresh)
+00:14:05 INFO   extract: EXTRACTED  flags=[]
+00:14:05 INFO [34/85] ADRD-072  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/cognitive-impairment-screening-final-rec-statement.pdf
+00:14:05 INFO   access: OK_PDF  (local)
+00:14:28 INFO   extract: EXTRACTED  flags=[]
+00:14:28 INFO [35/85] ADRD-073  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Mild%20Cognitive%20Impairment%20-%20StatPearls%20-%20NCBI%20Bookshelf.pdf
+00:14:28 INFO   access: OK_PDF  (local)
+00:15:11 INFO   extract: EXTRACTED  flags=[]
+00:15:11 INFO [36/85] ADRD-083  https://www.nia.nih.gov/health/alzheimers-and-dementia/frequently-asked-questions-about-alzheimers-disease
+00:15:12 INFO   access: OK_HTML  (cache_fresh)
+00:15:12 INFO   extract: EXTRACTED  flags=[]
+00:15:12 INFO [37/85] ADRD-084  https://www.nia.nih.gov/sites/default/files/understanding-types-dementia_0.pdf
+00:15:12 INFO   access: OK_PDF  (cache_fresh)
+00:15:19 INFO   extract: EXTRACTED  flags=[]
+00:15:19 INFO [38/85] ADRD-085  https://www.nia.nih.gov/health/lewy-body-dementia/lewy-body-dementia-causes-symptoms-and-diagnosis
+00:15:20 INFO   access: OK_HTML  (cache_fresh)
+00:15:20 INFO   extract: EXTRACTED  flags=[]
+00:15:20 INFO [39/85] ADRD-086  https://www.nia.nih.gov/health/frontotemporal-disorders/what-are-frontotemporal-disorders-causes-symptoms-and-treatment
+00:15:20 INFO   access: OK_HTML  (cache_fresh)
+00:15:21 INFO   extract: EXTRACTED  flags=[]
+00:15:21 INFO [40/85] ADRD-087  https://www.nia.nih.gov/health/vascular-dementia/vascular-dementia-causes-symptoms-and-treatments
+00:15:21 INFO   access: OK_HTML  (cache_fresh)
+00:15:21 INFO   extract: EXTRACTED  flags=[]
+00:15:21 INFO [41/85] ADRD-088  https://www.nia.nih.gov/sites/default/files/2024-09/support-after-dementia-diagnosis.pdf
+00:15:21 INFO   access: OK_PDF  (cache_fresh)
+00:15:31 INFO   extract: EXTRACTED_NEEDS_REVIEW  flags=['SHORT_OUTPUT']
+00:15:31 INFO [42/85] ADRD-089  https://www.nia.nih.gov/health/alzheimers-and-dementia/preventing-alzheimers-disease-what-do-we-know
+00:15:31 INFO   access: OK_HTML  (cache_fresh)
+00:15:31 INFO   extract: EXTRACTED  flags=[]
+00:15:31 INFO [43/85] ADRD-090  https://www.nia.nih.gov/health/alzheimers-and-dementia/tips-living-alone-early-stage-dementia
+00:15:31 INFO   access: OK_HTML  (cache_fresh)
+00:15:32 INFO   extract: EXTRACTED  flags=[]
+00:15:32 INFO [44/85] ADRD-091  https://www.nia.nih.gov/health/alzheimers-and-dementia/what-do-we-know-about-diet-and-prevention-alzheimers-disease
+00:15:32 INFO   access: OK_HTML  (cache_fresh)
+00:15:32 INFO   extract: EXTRACTED  flags=[]
+00:15:32 INFO [45/85] ADRD-092  https://www.nia.nih.gov/health/alzheimers-and-dementia/what-limbic-predominant-age-related-tdp-43-encephalopathy-late
+00:15:32 INFO   access: OK_HTML  (cache_fresh)
+00:15:33 INFO   extract: EXTRACTED  flags=[]
+00:15:33 INFO [46/85] ADRD-093  https://www.nia.nih.gov/health/alzheimers-causes-and-risk-factors/alzheimers-disease-genetics-fact-sheet
+00:15:33 INFO   access: OK_HTML  (cache_fresh)
+00:15:33 INFO   extract: EXTRACTED  flags=[]
+00:15:33 INFO [47/85] ADRD-095  https://order.nia.nih.gov/sites/default/files/2021-02/alzheimers-down-syndrome.pdf
+00:15:33 INFO   access: OK_PDF  (cache_fresh)
+00:15:47 INFO   extract: EXTRACTED  flags=[]
+00:15:47 INFO [48/85] ADRD-096  https://www.alz.org/alzheimers-dementia/what-is-dementia/types-of-dementia/down-syndrome
+00:15:47 INFO   access: OK_HTML  (cache_fresh)
+00:15:47 INFO   extract: EXTRACTED  flags=[]
+00:15:47 INFO [49/85] ADRD-099  https://www.nia.nih.gov/health/alzheimers-symptoms-and-diagnosis/how-biomarkers-help-diagnose-dementia
+00:15:47 INFO   access: OK_HTML  (cache_fresh)
+00:15:48 INFO   extract: EXTRACTED  flags=[]
+00:15:48 INFO [50/85] ADRD-100  https://www.nia.nih.gov/health/alzheimers-symptoms-and-diagnosis/how-alzheimers-disease-diagnosed
+00:15:48 INFO   access: OK_HTML  (cache_fresh)
+00:15:48 INFO   extract: EXTRACTED  flags=[]
+00:15:48 INFO [51/85] ADRD-101  https://www.nia.nih.gov/health/alzheimers-symptoms-and-diagnosis/what-are-signs-alzheimers-disease
+00:15:48 INFO   access: OK_HTML  (cache_fresh)
+00:15:49 INFO   extract: EXTRACTED  flags=[]
+00:15:49 INFO [52/85] ADRD-102  https://www.nia.nih.gov/health/alzheimers-treatment/how-alzheimers-disease-treated
+00:15:49 INFO   access: OK_HTML  (cache_fresh)
+00:15:49 INFO   extract: EXTRACTED  flags=[]
+00:15:49 INFO [53/85] ADRD-103  https://www.nia.nih.gov/health/alzheimers-treatment/next-steps-after-alzheimers-diagnosis
+00:15:49 INFO   access: OK_HTML  (cache_fresh)
+00:15:50 INFO   extract: EXTRACTED  flags=[]
+00:15:50 INFO [54/85] ADRD-104  https://www.nia.nih.gov/health/alzheimers-caregiving/adapting-activities-people-alzheimers-disease
+00:15:50 INFO   access: OK_HTML  (cache_fresh)
+00:15:50 INFO   extract: EXTRACTED  flags=[]
+00:15:50 INFO [55/85] ADRD-105  https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/communicating-someone-who-has-alzheimers
+00:15:50 INFO   access: OK_HTML  (cache_fresh)
+00:15:51 INFO   extract: EXTRACTED  flags=[]
+00:15:51 INFO [56/85] ADRD-106  https://www.nia.nih.gov/health/alzheimers-and-relationships/helping-family-and-friends-understand-alzheimers-disease
+00:15:51 INFO   access: OK_HTML  (cache_fresh)
+00:15:51 INFO   extract: EXTRACTED  flags=[]
+00:15:51 INFO [57/85] ADRD-107  https://www.nia.nih.gov/health/alzheimers-caregiving/alzheimers-caregiving-bathing-dressing-and-grooming
+00:15:51 INFO   access: OK_HTML  (cache_fresh)
+00:15:51 INFO   extract: EXTRACTED  flags=[]
+00:15:51 INFO [58/85] ADRD-108  https://www.nia.nih.gov/health/alzheimers-caregiving/alzheimers-caregiving-caring-yourself
+00:15:52 INFO   access: OK_HTML  (cache_fresh)
+00:15:52 INFO   extract: EXTRACTED  flags=[]
+00:15:52 INFO [59/85] ADRD-109  https://www.nia.nih.gov/health/alzheimers-caregiving/alzheimers-caregiving-finding-long-term-care
+00:15:52 INFO   access: OK_HTML  (cache_fresh)
+00:15:53 INFO   extract: EXTRACTED  flags=[]
+00:15:53 INFO [60/85] ADRD-110  https://www.nia.nih.gov/health/alzheimers-caregiving/care-last-stages-alzheimers-disease
+00:15:53 INFO   access: OK_HTML  (cache_fresh)
+00:15:53 INFO   extract: EXTRACTED  flags=[]
+00:15:53 INFO [61/85] ADRD-111  https://www.nia.nih.gov/health/alzheimers-caregiving/common-medical-problems-alzheimers-disease-information-caregivers
+00:15:53 INFO   access: OK_HTML  (cache_fresh)
+00:15:54 INFO   extract: EXTRACTED  flags=[]
+00:15:54 INFO [62/85] ADRD-112  https://www.nia.nih.gov/health/alzheimers-caregiving/getting-help-alzheimers-caregiving
+00:15:55 INFO   access: OK_HTML  (cache_fresh)
+00:15:56 INFO   extract: EXTRACTED  flags=[]
+00:15:56 INFO [63/85] ADRD-113  https://www.nia.nih.gov/health/alzheimers-caregiving/taking-person-alzheimers-disease-hospital
+00:15:57 INFO   access: OK_HTML  (cache_fresh)
+00:15:57 INFO   extract: EXTRACTED  flags=[]
+00:15:57 INFO [64/85] ADRD-114  https://www.nia.nih.gov/health/sleep/managing-sleep-problems-alzheimers-disease
+00:15:57 INFO   access: OK_HTML  (cache_fresh)
+00:15:58 INFO   extract: EXTRACTED  flags=[]
+00:15:58 INFO [65/85] ADRD-115  https://www.nia.nih.gov/health/alzheimers-caregiving/tips-caregivers-helping-people-alzheimers-disease-eat-well
+00:15:58 INFO   access: OK_HTML  (cache_fresh)
+00:15:58 INFO   extract: EXTRACTED  flags=[]
+00:15:58 INFO [66/85] ADRD-116  https://www.nia.nih.gov/health/safety/driving-safety-and-alzheimers-disease
+00:15:58 INFO   access: OK_HTML  (cache_fresh)
+00:15:59 INFO   extract: EXTRACTED  flags=[]
+00:15:59 INFO [67/85] ADRD-117  https://www.nia.nih.gov/health/safety/alzheimers-caregiving-home-safety-tips
+00:15:59 INFO   access: OK_HTML  (cache_fresh)
+00:15:59 INFO   extract: EXTRACTED  flags=[]
+00:15:59 INFO [68/85] ADRD-118  https://www.nia.nih.gov/health/falls-and-falls-prevention/preventing-falls-home-room-room
+00:15:59 INFO   access: OK_HTML  (cache_fresh)
+00:15:59 INFO   extract: EXTRACTED  flags=[]
+00:15:59 INFO [69/85] ADRD-119  https://www.alzheimers.gov/life-with-dementia/planning-after-diagnosis
+00:16:00 INFO   access: OK_HTML  (cache_fresh)
+00:16:00 INFO   extract: EXTRACTED_NEEDS_REVIEW  flags=['HTML_BODY_FALLBACK']
+00:16:00 INFO [70/85] ADRD-120  https://www.nia.nih.gov/health/legal-and-financial-planning/managing-money-problems-people-dementia
+00:16:00 INFO   access: OK_HTML  (cache_fresh)
+00:16:01 INFO   extract: EXTRACTED  flags=[]
+00:16:01 INFO [71/85] ADRD-121  https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-alzheimers-behaviors-rummaging-and
+00:16:01 INFO   access: OK_HTML  (cache_fresh)
+00:16:01 INFO   extract: EXTRACTED  flags=[]
+00:16:01 INFO [72/85] ADRD-122  https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-alzheimers-behaviors-wandering-and
+00:16:01 INFO   access: OK_HTML  (cache_fresh)
+00:16:01 INFO   extract: EXTRACTED  flags=[]
+00:16:01 INFO [73/85] ADRD-123  https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-agitation-aggression-and-sundowning
+00:16:02 INFO   access: OK_HTML  (cache_fresh)
+00:16:02 INFO   extract: EXTRACTED  flags=[]
+00:16:02 INFO [74/85] ADRD-124  https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/alzheimers-caregiving-coping-hallucinations
+00:16:02 INFO   access: OK_HTML  (cache_fresh)
+00:16:02 INFO   extract: EXTRACTED  flags=[]
+00:16:02 INFO [75/85] ADRD-125  https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/alzheimers-caregiving-managing-personality-and
+00:16:03 INFO   access: OK_HTML  (cache_fresh)
+00:16:03 INFO   extract: EXTRACTED  flags=[]
+00:16:03 INFO [76/85] ADRD-126  https://www.nia.nih.gov/health/caregiving/taking-care-yourself-tips-caregivers
+00:16:03 INFO   access: OK_HTML  (cache_fresh)
+00:16:04 INFO   extract: EXTRACTED  flags=[]
+00:16:04 INFO [77/85] ADRD-127  https://www.nia.nih.gov/health/caregiving/sharing-caregiving-responsibilities
+00:16:04 INFO   access: OK_HTML  (cache_fresh)
+00:16:04 INFO   extract: EXTRACTED  flags=[]
+00:16:04 INFO [78/85] ADRD-128  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Overlooked%20Cases%20of%20Mild%20Cognitive%20Impairment%20Implications%20to.pdf
+00:16:04 INFO   access: OK_PDF  (local)
+00:18:07 INFO   extract: EXTRACTED  flags=[]
+00:18:07 INFO [79/85] ADRD-129  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/The%20Alzheimer%E2%80%99s%20Disease%20Clinical%20Spectrum.pdf
+00:18:07 INFO   access: OK_PDF  (local)
+00:19:48 INFO   extract: EXTRACTED  flags=[]
+00:19:48 INFO [80/85] ADRD-130  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Polypharmacy%20in%20Older%20Adults%20with%20Alzheimer%E2%80%99s%20Disease.pdf
+00:19:48 INFO   access: OK_PDF  (local)
+00:20:19 INFO   extract: EXTRACTED  flags=[]
+00:20:19 INFO [81/85] ADRD-131  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Treatment%20Challenges%20for%20the%20Future.pdf
+00:20:19 INFO   access: OK_PDF  (local)
+00:20:32 INFO   extract: EXTRACTED  flags=[]
+00:20:32 INFO [82/85] ADRD-132  https://www.cdc.gov/alzheimers-dementia/about/index.html
+00:20:32 INFO   access: OK_HTML  (cache_fresh)
+00:20:33 INFO   extract: EXTRACTED  flags=[]
+00:20:33 INFO [83/85] ADRD-133  https://www.cdc.gov/alzheimers-dementia/signs-symptoms/index.html
+00:20:33 INFO   access: OK_HTML  (cache_fresh)
+00:20:33 INFO   extract: EXTRACTED  flags=[]
+00:20:33 INFO [84/85] ADRD-134  https://www.cdc.gov/alzheimers-dementia/prevention/index.html
+00:20:33 INFO   access: OK_HTML  (cache_fresh)
+00:20:33 INFO   extract: EXTRACTED  flags=[]
+00:20:33 INFO [85/85] ADRD-135  https://www.cdc.gov/alzheimers-dementia/signs-symptoms/alzheimers.html
+00:20:34 INFO   access: OK_HTML  (cache_fresh)
+00:20:34 INFO   extract: EXTRACTED  flags=[]
+00:20:34 INFO Wrote source_inventory_docling.xlsx
+01:30:07 INFO Mode: extract | input: ADRD_source_inventory_reassessedV3.xlsx
+01:30:07 INFO Read sheet 'Inventory': 135 rows, 26 columns
+01:30:07 WARNING Column 'user_note (unnamed in original)' is used as 'user_note' (original header kept in outputs).
+01:30:07 INFO Included rows (decision == 'Include'): 85 of 135
+01:30:08 INFO [1/85] ADRD-002  https://nice.org.uk/guidance/ng97/resources/AD-assessment-management-and-support-for-people-living-with-AD-and-their-carers-pdf-1837760199109
+01:30:08 INFO   access: OK_PDF  (cache_fresh)
+01:31:56 INFO   extract: EXTRACTED  flags=[]
+01:31:56 INFO [2/85] ADRD-004  https://www.nice.org.uk/guidance/ng16/resources/dementia-disability-and-frailty-in-later-life-midlife-approaches-to-delay-or-prevent-onset-pdf-1837274790085
+01:31:56 INFO   access: OK_PDF  (cache_fresh)
+01:33:29 INFO   extract: EXTRACTED  flags=[]
+01:33:29 INFO [3/85] ADRD-008  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/ALZ-21-e70535.pdf
+01:33:29 INFO   access: OK_PDF  (local)
+01:33:55 INFO   extract: EXTRACTED  flags=[]
+01:33:55 INFO [4/85] ADRD-009  https://www.alz.org/getmedia/30685514-99c8-4f4a-9474-e2779b1d3b5c/e224a154-a199-4de6-92da-0b2f87727b70.pdf
+01:33:55 INFO   access: OK_PDF  (cache_fresh)
+01:34:13 INFO   extract: EXTRACTED  flags=[]
+01:34:13 INFO [5/85] ADRD-011  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/ALZ-21-e14337.pdf
+01:34:13 INFO   access: OK_PDF  (local)
+01:35:08 INFO   extract: EXTRACTED  flags=[]
+01:35:08 INFO [6/85] ADRD-012  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Alzheimer%20s%20%20%20Dementia%20-%202024%20-%20Atri%20-%20Alzheimer%20s%20Association%20clinical%20practice%20guideline%20for%20the%20Diagnostic%20Evaluation.pdf
+01:35:08 INFO   access: OK_PDF  (local)
+01:36:01 INFO   extract: EXTRACTED  flags=[]
+01:36:01 INFO [7/85] ADRD-013  https://www.alz.org/getmedia/b8fc333d-889f-4852-9e60-fa6a4e03864d/8F541F11-3086-4866-B828-0E42312AE868.pdf
+01:36:01 INFO   access: OK_PDF  (cache_fresh)
+01:36:19 INFO   extract: EXTRACTED  flags=[]
+01:36:19 INFO [8/85] ADRD-018  https://www.alz.org/FACTS/
+01:36:19 INFO   access: OK_HTML  (cache_fresh)
+01:36:19 INFO   extract: EXTRACTED  flags=[]
+01:36:19 INFO [9/85] ADRD-020  https://www.alz.org/getmedia/13f00d42-aa29-4cd0-a57a-e8119e9a850e/alzheimers-dementia-mild-cognitive-impairment-ts.pdf
+01:36:19 INFO   access: OK_PDF  (cache_fresh)
+01:36:25 INFO   extract: EXTRACTED  flags=[]
+01:36:25 INFO [10/85] ADRD-033  https://www.nia.nih.gov/health/alzheimers-and-dementia/alzheimers-disease-fact-sheet
+01:36:25 INFO   access: OK_HTML  (cache_fresh)
+01:36:25 INFO   extract: EXTRACTED  flags=[]
+01:36:25 INFO [11/85] ADRD-034  https://www.nia.nih.gov/health/alzheimers-causes-and-risk-factors/what-causes-alzheimers-disease
+01:36:25 INFO   access: OK_HTML  (cache_fresh)
+01:36:26 INFO   extract: EXTRACTED  flags=[]
+01:36:26 INFO [12/85] ADRD-035  https://www.nia.nih.gov/health/alzheimers-causes-and-risk-factors/what-happens-brain-alzheimers-disease
+01:36:26 INFO   access: OK_HTML  (cache_fresh)
+01:36:26 INFO   extract: EXTRACTED  flags=[]
+01:36:26 INFO [13/85] ADRD-036  https://www.nia.nih.gov/health/alzheimers-and-dementia/what-dementia-symptoms-types-and-diagnosis
+01:36:26 INFO   access: OK_HTML  (cache_fresh)
+01:36:26 INFO   extract: EXTRACTED  flags=[]
+01:36:26 INFO [14/85] ADRD-038  https://www.alzheimers.gov/alzheimers-dementias/alzheimers-disease
+01:36:26 INFO   access: OK_HTML  (cache_fresh)
+01:36:26 INFO   extract: EXTRACTED_NEEDS_REVIEW  flags=['HTML_BODY_FALLBACK']
+01:36:26 INFO [15/85] ADRD-039  https://www.alzheimers.gov/alzheimers-dementias/mild-cognitive-impairment
+01:36:27 INFO   access: OK_HTML  (cache_fresh)
+01:36:27 INFO   extract: EXTRACTED_NEEDS_REVIEW  flags=['HTML_BODY_FALLBACK']
+01:36:27 INFO [16/85] ADRD-042  https://medlineplus.gov/druginfo/meds/a623004.html
+01:36:27 INFO   access: OK_HTML  (cache_fresh)
+01:36:27 INFO   extract: EXTRACTED  flags=[]
+01:36:27 INFO [17/85] ADRD-044  https://www.ninds.nih.gov/sites/default/files/2025-05/21-NS-2252.pdf
+01:36:27 INFO   access: OK_PDF  (cache_fresh)
+01:37:34 INFO   extract: EXTRACTED  flags=[]
+01:37:34 INFO [18/85] ADRD-045  https://www.who.int/news-room/fact-sheets/detail/dementia
+01:37:34 INFO   access: OK_HTML  (cache_fresh)
+01:37:35 INFO   extract: EXTRACTED  flags=[]
+01:37:35 INFO [19/85] ADRD-046  https://iris.who.int/server/api/core/bitstreams/ea44b7f6-b09f-4e6f-b8c7-2e5b0fcc9a99/content
+01:37:35 INFO   access: OK_PDF  (cache_fresh)
+01:42:12 INFO   extract: EXTRACTED  flags=[]
+01:42:12 INFO [20/85] ADRD-048  https://iris.who.int/server/api/core/bitstreams/9e8aab50-ca34-45e0-9fb0-26e675746f65/content
+01:42:12 INFO   access: OK_PDF  (cache_fresh)
+01:42:40 INFO   extract: EXTRACTED_NEEDS_REVIEW  flags=['DOCLING_PARTIAL_SUCCESS', 'DOCLING_ERRORS', 'LOW_TEXT_PAGES']
+01:42:40 INFO [21/85] ADRD-052  https://dailymed.nlm.nih.gov/dailymed/medguide.cfm?setid=9d1ff786-e577-410a-a273-c4d7d0e4e975
+01:42:40 INFO   access: OK_HTML  (cache_fresh)
+01:42:40 INFO   extract: EXTRACTED_NEEDS_REVIEW  flags=['HTML_BODY_FALLBACK']
+01:42:40 INFO [22/85] ADRD-055  https://pi.lilly.com/us/kisunla-us-mg.pdf?s=mg
+01:42:40 INFO   access: OK_PDF  (cache_fresh)
+01:42:41 INFO   extract: EXTRACTED_NEEDS_REVIEW  flags=['EMPTY_OR_NEAR_EMPTY', 'DOCLING_FAILURE', 'DOCLING_ERRORS', 'LOW_TEXT_PAGES']
+01:42:41 INFO [23/85] ADRD-060  https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=12a755c5-1ad9-43d1-832a-eb2ff17bd693&type=display
+01:42:42 INFO   access: OK_HTML  (cache_fresh)
+01:42:42 INFO   extract: EXTRACTED_NEEDS_REVIEW  flags=['HTML_BODY_FALLBACK']
+01:42:42 INFO [24/85] ADRD-061  https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=f2b7538d-8ca1-4ac7-a172-d268e2fa9a52&type=display
+01:42:43 ERROR   UNEXPECTED ERROR: 
+Traceback (most recent call last):
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 1190, in run
+    rec["access"] = acquire(src, cfg, client, throttle, live=(cfg.mode == "check_only"))
+                    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 682, in acquire
+    return result_from_cache(res, cached, "cache_fresh", cfg)
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 611, in result_from_cache
+    cls = classify_file(p, sc.get("content_type", ""), sc.get("final_url") or sc["url"], cfg)
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 460, in classify_file
+    verdict = inspect_html(path.read_bytes(), url_or_name, cfg)
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 416, in inspect_html
+    raw = data[:300000].decode("utf-8", "ignore").lower()
+MemoryError
+
+01:42:43 INFO [25/85] ADRD-063  https://www.ema.europa.eu/en/documents/product-information/leqembi-epar-product-information_en.pdf
+01:42:43 ERROR   UNEXPECTED ERROR: 
+Traceback (most recent call last):
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 1190, in run
+    rec["access"] = acquire(src, cfg, client, throttle, live=(cfg.mode == "check_only"))
+                    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 680, in acquire
+    cached = None if cfg.refresh else find_cached(cfg, src)
+                                      ~~~~~~~~~~~^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 604, in find_cached
+    if not p.is_file() or p.stat().st_size != sc.get("size") or sha256_file(p) != sc.get("sha256"):
+                                                                ~~~~~~~~~~~^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in sha256_file
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in <lambda>
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                              ~~~~~~^^^^^^^^^
+MemoryError
+
+01:42:43 INFO [26/85] ADRD-064  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Memantine.pdf
+01:42:43 ERROR   UNEXPECTED ERROR: 
+Traceback (most recent call last):
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 1190, in run
+    rec["access"] = acquire(src, cfg, client, throttle, live=(cfg.mode == "check_only"))
+                    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 673, in acquire
+    return acquire_local(src, local, cfg, res)
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 656, in acquire_local
+    flags=cls["flags"], cache_status="local", content_sha256=sha256_file(p))
+                                                             ~~~~~~~~~~~^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in sha256_file
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in <lambda>
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                              ~~~~~~^^^^^^^^^
+MemoryError
+
+01:42:43 INFO [27/85] ADRD-065  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Lecanemab%20in%20Early%20Alzheimer%E2%80%99s%20Disease.pdf
+01:42:43 ERROR   UNEXPECTED ERROR: 
+Traceback (most recent call last):
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 1190, in run
+    rec["access"] = acquire(src, cfg, client, throttle, live=(cfg.mode == "check_only"))
+                    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 673, in acquire
+    return acquire_local(src, local, cfg, res)
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 656, in acquire_local
+    flags=cls["flags"], cache_status="local", content_sha256=sha256_file(p))
+                                                             ~~~~~~~~~~~^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in sha256_file
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in <lambda>
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                              ~~~~~~^^^^^^^^^
+MemoryError
+
+01:42:43 INFO [28/85] ADRD-066  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/jama_sims_2023_oi_230087_1691423413.03317.pdf
+01:42:43 ERROR   UNEXPECTED ERROR: 
+Traceback (most recent call last):
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 1190, in run
+    rec["access"] = acquire(src, cfg, client, throttle, live=(cfg.mode == "check_only"))
+                    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 673, in acquire
+    return acquire_local(src, local, cfg, res)
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 656, in acquire_local
+    flags=cls["flags"], cache_status="local", content_sha256=sha256_file(p))
+                                                             ~~~~~~~~~~~^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in sha256_file
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in <lambda>
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                              ~~~~~~^^^^^^^^^
+MemoryError
+
+01:42:43 INFO [29/85] ADRD-067  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Donanemab%20in%20early%20symptomatic%20Alzheimer%E2%80%99s%20disease.pdf
+01:42:43 ERROR   UNEXPECTED ERROR: 
+Traceback (most recent call last):
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 1190, in run
+    rec["access"] = acquire(src, cfg, client, throttle, live=(cfg.mode == "check_only"))
+                    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 673, in acquire
+    return acquire_local(src, local, cfg, res)
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 656, in acquire_local
+    flags=cls["flags"], cache_status="local", content_sha256=sha256_file(p))
+                                                             ~~~~~~~~~~~^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in sha256_file
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in <lambda>
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                              ~~~~~~^^^^^^^^^
+MemoryError
+
+01:42:43 INFO [30/85] ADRD-068  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Dementia%20prevention,%20intervention,%20and%20care.pdf
+01:42:43 ERROR   UNEXPECTED ERROR: 
+Traceback (most recent call last):
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 1190, in run
+    rec["access"] = acquire(src, cfg, client, throttle, live=(cfg.mode == "check_only"))
+                    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 673, in acquire
+    return acquire_local(src, local, cfg, res)
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 656, in acquire_local
+    flags=cls["flags"], cache_status="local", content_sha256=sha256_file(p))
+                                                             ~~~~~~~~~~~^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in sha256_file
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in <lambda>
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                              ~~~~~~^^^^^^^^^
+MemoryError
+
+01:42:43 INFO [31/85] ADRD-069  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/jama_baker_2025_oi_250054_1755189973.26265.pdf
+01:42:43 ERROR   UNEXPECTED ERROR: 
+Traceback (most recent call last):
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 1190, in run
+    rec["access"] = acquire(src, cfg, client, throttle, live=(cfg.mode == "check_only"))
+                    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 673, in acquire
+    return acquire_local(src, local, cfg, res)
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 656, in acquire_local
+    flags=cls["flags"], cache_status="local", content_sha256=sha256_file(p))
+                                                             ~~~~~~~~~~~^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in sha256_file
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in <lambda>
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                              ~~~~~~^^^^^^^^^
+MemoryError
+
+01:42:43 INFO [32/85] ADRD-070  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Practice%20guideline%20update%20summary%20MCI.pdf
+01:42:43 ERROR   UNEXPECTED ERROR: 
+Traceback (most recent call last):
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 1190, in run
+    rec["access"] = acquire(src, cfg, client, throttle, live=(cfg.mode == "check_only"))
+                    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 673, in acquire
+    return acquire_local(src, local, cfg, res)
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 656, in acquire_local
+    flags=cls["flags"], cache_status="local", content_sha256=sha256_file(p))
+                                                             ~~~~~~~~~~~^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in sha256_file
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in <lambda>
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                              ~~~~~~^^^^^^^^^
+MemoryError
+
+01:42:43 INFO [33/85] ADRD-071  https://www.psychiatry.org/getcontentasset/077f82a6-8086-4b0a-a5d6-46cbf1270e17/dfc3d011-8f63-43f6-9ed8-4b444333a1d0/apa-dementia-patient-and-caregiver-guide?language=en
+01:42:43 ERROR   UNEXPECTED ERROR: 
+Traceback (most recent call last):
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 1190, in run
+    rec["access"] = acquire(src, cfg, client, throttle, live=(cfg.mode == "check_only"))
+                    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 680, in acquire
+    cached = None if cfg.refresh else find_cached(cfg, src)
+                                      ~~~~~~~~~~~^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 604, in find_cached
+    if not p.is_file() or p.stat().st_size != sc.get("size") or sha256_file(p) != sc.get("sha256"):
+                                                                ~~~~~~~~~~~^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in sha256_file
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in <lambda>
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                              ~~~~~~^^^^^^^^^
+MemoryError
+
+01:42:43 INFO [34/85] ADRD-072  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/cognitive-impairment-screening-final-rec-statement.pdf
+01:42:43 ERROR   UNEXPECTED ERROR: 
+Traceback (most recent call last):
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 1190, in run
+    rec["access"] = acquire(src, cfg, client, throttle, live=(cfg.mode == "check_only"))
+                    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 673, in acquire
+    return acquire_local(src, local, cfg, res)
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 656, in acquire_local
+    flags=cls["flags"], cache_status="local", content_sha256=sha256_file(p))
+                                                             ~~~~~~~~~~~^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in sha256_file
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in <lambda>
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                              ~~~~~~^^^^^^^^^
+MemoryError
+
+01:42:43 INFO [35/85] ADRD-073  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Mild%20Cognitive%20Impairment%20-%20StatPearls%20-%20NCBI%20Bookshelf.pdf
+01:42:43 ERROR   UNEXPECTED ERROR: 
+Traceback (most recent call last):
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 1190, in run
+    rec["access"] = acquire(src, cfg, client, throttle, live=(cfg.mode == "check_only"))
+                    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 673, in acquire
+    return acquire_local(src, local, cfg, res)
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 656, in acquire_local
+    flags=cls["flags"], cache_status="local", content_sha256=sha256_file(p))
+                                                             ~~~~~~~~~~~^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in sha256_file
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in <lambda>
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                              ~~~~~~^^^^^^^^^
+MemoryError
+
+01:42:43 INFO [36/85] ADRD-083  https://www.nia.nih.gov/health/alzheimers-and-dementia/frequently-asked-questions-about-alzheimers-disease
+01:42:43 ERROR   UNEXPECTED ERROR: 
+Traceback (most recent call last):
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 1190, in run
+    rec["access"] = acquire(src, cfg, client, throttle, live=(cfg.mode == "check_only"))
+                    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 680, in acquire
+    cached = None if cfg.refresh else find_cached(cfg, src)
+                                      ~~~~~~~~~~~^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 604, in find_cached
+    if not p.is_file() or p.stat().st_size != sc.get("size") or sha256_file(p) != sc.get("sha256"):
+                                                                ~~~~~~~~~~~^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in sha256_file
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in <lambda>
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                              ~~~~~~^^^^^^^^^
+MemoryError
+
+01:42:43 INFO [37/85] ADRD-084  https://www.nia.nih.gov/sites/default/files/understanding-types-dementia_0.pdf
+01:42:43 ERROR   UNEXPECTED ERROR: 
+Traceback (most recent call last):
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 1190, in run
+    rec["access"] = acquire(src, cfg, client, throttle, live=(cfg.mode == "check_only"))
+                    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 680, in acquire
+    cached = None if cfg.refresh else find_cached(cfg, src)
+                                      ~~~~~~~~~~~^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 604, in find_cached
+    if not p.is_file() or p.stat().st_size != sc.get("size") or sha256_file(p) != sc.get("sha256"):
+                                                                ~~~~~~~~~~~^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in sha256_file
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in <lambda>
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                              ~~~~~~^^^^^^^^^
+MemoryError
+
+01:42:43 INFO [38/85] ADRD-085  https://www.nia.nih.gov/health/lewy-body-dementia/lewy-body-dementia-causes-symptoms-and-diagnosis
+01:42:43 ERROR   UNEXPECTED ERROR: 
+Traceback (most recent call last):
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 1190, in run
+    rec["access"] = acquire(src, cfg, client, throttle, live=(cfg.mode == "check_only"))
+                    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 680, in acquire
+    cached = None if cfg.refresh else find_cached(cfg, src)
+                                      ~~~~~~~~~~~^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 604, in find_cached
+    if not p.is_file() or p.stat().st_size != sc.get("size") or sha256_file(p) != sc.get("sha256"):
+                                                                ~~~~~~~~~~~^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in sha256_file
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in <lambda>
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                              ~~~~~~^^^^^^^^^
+MemoryError
+
+01:42:43 INFO [39/85] ADRD-086  https://www.nia.nih.gov/health/frontotemporal-disorders/what-are-frontotemporal-disorders-causes-symptoms-and-treatment
+01:42:43 ERROR   UNEXPECTED ERROR: 
+Traceback (most recent call last):
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 1190, in run
+    rec["access"] = acquire(src, cfg, client, throttle, live=(cfg.mode == "check_only"))
+                    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 680, in acquire
+    cached = None if cfg.refresh else find_cached(cfg, src)
+                                      ~~~~~~~~~~~^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 604, in find_cached
+    if not p.is_file() or p.stat().st_size != sc.get("size") or sha256_file(p) != sc.get("sha256"):
+                                                                ~~~~~~~~~~~^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in sha256_file
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in <lambda>
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                              ~~~~~~^^^^^^^^^
+MemoryError
+
+01:42:43 INFO [40/85] ADRD-087  https://www.nia.nih.gov/health/vascular-dementia/vascular-dementia-causes-symptoms-and-treatments
+01:42:43 ERROR   UNEXPECTED ERROR: 
+Traceback (most recent call last):
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 1190, in run
+    rec["access"] = acquire(src, cfg, client, throttle, live=(cfg.mode == "check_only"))
+                    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 680, in acquire
+    cached = None if cfg.refresh else find_cached(cfg, src)
+                                      ~~~~~~~~~~~^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 604, in find_cached
+    if not p.is_file() or p.stat().st_size != sc.get("size") or sha256_file(p) != sc.get("sha256"):
+                                                                ~~~~~~~~~~~^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in sha256_file
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in <lambda>
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                              ~~~~~~^^^^^^^^^
+MemoryError
+
+01:42:43 INFO [41/85] ADRD-088  https://www.nia.nih.gov/sites/default/files/2024-09/support-after-dementia-diagnosis.pdf
+01:42:43 ERROR   UNEXPECTED ERROR: 
+Traceback (most recent call last):
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 1190, in run
+    rec["access"] = acquire(src, cfg, client, throttle, live=(cfg.mode == "check_only"))
+                    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 680, in acquire
+    cached = None if cfg.refresh else find_cached(cfg, src)
+                                      ~~~~~~~~~~~^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 604, in find_cached
+    if not p.is_file() or p.stat().st_size != sc.get("size") or sha256_file(p) != sc.get("sha256"):
+                                                                ~~~~~~~~~~~^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in sha256_file
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in <lambda>
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                              ~~~~~~^^^^^^^^^
+MemoryError
+
+01:42:43 INFO [42/85] ADRD-089  https://www.nia.nih.gov/health/alzheimers-and-dementia/preventing-alzheimers-disease-what-do-we-know
+01:42:43 ERROR   UNEXPECTED ERROR: 
+Traceback (most recent call last):
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 1190, in run
+    rec["access"] = acquire(src, cfg, client, throttle, live=(cfg.mode == "check_only"))
+                    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 680, in acquire
+    cached = None if cfg.refresh else find_cached(cfg, src)
+                                      ~~~~~~~~~~~^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 604, in find_cached
+    if not p.is_file() or p.stat().st_size != sc.get("size") or sha256_file(p) != sc.get("sha256"):
+                                                                ~~~~~~~~~~~^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in sha256_file
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in <lambda>
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                              ~~~~~~^^^^^^^^^
+MemoryError
+
+01:42:43 INFO [43/85] ADRD-090  https://www.nia.nih.gov/health/alzheimers-and-dementia/tips-living-alone-early-stage-dementia
+01:42:43 ERROR   UNEXPECTED ERROR: 
+Traceback (most recent call last):
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 1190, in run
+    rec["access"] = acquire(src, cfg, client, throttle, live=(cfg.mode == "check_only"))
+                    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 680, in acquire
+    cached = None if cfg.refresh else find_cached(cfg, src)
+                                      ~~~~~~~~~~~^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 604, in find_cached
+    if not p.is_file() or p.stat().st_size != sc.get("size") or sha256_file(p) != sc.get("sha256"):
+                                                                ~~~~~~~~~~~^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in sha256_file
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in <lambda>
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                              ~~~~~~^^^^^^^^^
+MemoryError
+
+01:42:43 INFO [44/85] ADRD-091  https://www.nia.nih.gov/health/alzheimers-and-dementia/what-do-we-know-about-diet-and-prevention-alzheimers-disease
+01:42:43 ERROR   UNEXPECTED ERROR: 
+Traceback (most recent call last):
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 1190, in run
+    rec["access"] = acquire(src, cfg, client, throttle, live=(cfg.mode == "check_only"))
+                    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 680, in acquire
+    cached = None if cfg.refresh else find_cached(cfg, src)
+                                      ~~~~~~~~~~~^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 604, in find_cached
+    if not p.is_file() or p.stat().st_size != sc.get("size") or sha256_file(p) != sc.get("sha256"):
+                                                                ~~~~~~~~~~~^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in sha256_file
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in <lambda>
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                              ~~~~~~^^^^^^^^^
+MemoryError
+
+01:42:43 INFO [45/85] ADRD-092  https://www.nia.nih.gov/health/alzheimers-and-dementia/what-limbic-predominant-age-related-tdp-43-encephalopathy-late
+01:42:43 ERROR   UNEXPECTED ERROR: 
+Traceback (most recent call last):
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 1190, in run
+    rec["access"] = acquire(src, cfg, client, throttle, live=(cfg.mode == "check_only"))
+                    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 680, in acquire
+    cached = None if cfg.refresh else find_cached(cfg, src)
+                                      ~~~~~~~~~~~^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 604, in find_cached
+    if not p.is_file() or p.stat().st_size != sc.get("size") or sha256_file(p) != sc.get("sha256"):
+                                                                ~~~~~~~~~~~^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in sha256_file
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in <lambda>
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                              ~~~~~~^^^^^^^^^
+MemoryError
+
+01:42:43 INFO [46/85] ADRD-093  https://www.nia.nih.gov/health/alzheimers-causes-and-risk-factors/alzheimers-disease-genetics-fact-sheet
+01:42:43 ERROR   UNEXPECTED ERROR: 
+Traceback (most recent call last):
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 1190, in run
+    rec["access"] = acquire(src, cfg, client, throttle, live=(cfg.mode == "check_only"))
+                    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 680, in acquire
+    cached = None if cfg.refresh else find_cached(cfg, src)
+                                      ~~~~~~~~~~~^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 604, in find_cached
+    if not p.is_file() or p.stat().st_size != sc.get("size") or sha256_file(p) != sc.get("sha256"):
+                                                                ~~~~~~~~~~~^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in sha256_file
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in <lambda>
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                              ~~~~~~^^^^^^^^^
+MemoryError
+
+01:42:43 INFO [47/85] ADRD-095  https://order.nia.nih.gov/sites/default/files/2021-02/alzheimers-down-syndrome.pdf
+01:42:43 ERROR   UNEXPECTED ERROR: 
+Traceback (most recent call last):
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 1190, in run
+    rec["access"] = acquire(src, cfg, client, throttle, live=(cfg.mode == "check_only"))
+                    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 680, in acquire
+    cached = None if cfg.refresh else find_cached(cfg, src)
+                                      ~~~~~~~~~~~^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 604, in find_cached
+    if not p.is_file() or p.stat().st_size != sc.get("size") or sha256_file(p) != sc.get("sha256"):
+                                                                ~~~~~~~~~~~^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in sha256_file
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in <lambda>
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                              ~~~~~~^^^^^^^^^
+MemoryError
+
+01:42:43 INFO [48/85] ADRD-096  https://www.alz.org/alzheimers-dementia/what-is-dementia/types-of-dementia/down-syndrome
+01:42:43 ERROR   UNEXPECTED ERROR: 
+Traceback (most recent call last):
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 1190, in run
+    rec["access"] = acquire(src, cfg, client, throttle, live=(cfg.mode == "check_only"))
+                    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 680, in acquire
+    cached = None if cfg.refresh else find_cached(cfg, src)
+                                      ~~~~~~~~~~~^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 604, in find_cached
+    if not p.is_file() or p.stat().st_size != sc.get("size") or sha256_file(p) != sc.get("sha256"):
+                                                                ~~~~~~~~~~~^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in sha256_file
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in <lambda>
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                              ~~~~~~^^^^^^^^^
+MemoryError
+
+01:42:43 INFO [49/85] ADRD-099  https://www.nia.nih.gov/health/alzheimers-symptoms-and-diagnosis/how-biomarkers-help-diagnose-dementia
+01:42:43 ERROR   UNEXPECTED ERROR: 
+Traceback (most recent call last):
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 1190, in run
+    rec["access"] = acquire(src, cfg, client, throttle, live=(cfg.mode == "check_only"))
+                    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 680, in acquire
+    cached = None if cfg.refresh else find_cached(cfg, src)
+                                      ~~~~~~~~~~~^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 604, in find_cached
+    if not p.is_file() or p.stat().st_size != sc.get("size") or sha256_file(p) != sc.get("sha256"):
+                                                                ~~~~~~~~~~~^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in sha256_file
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in <lambda>
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                              ~~~~~~^^^^^^^^^
+MemoryError
+
+01:42:43 INFO [50/85] ADRD-100  https://www.nia.nih.gov/health/alzheimers-symptoms-and-diagnosis/how-alzheimers-disease-diagnosed
+01:42:43 ERROR   UNEXPECTED ERROR: 
+Traceback (most recent call last):
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 1190, in run
+    rec["access"] = acquire(src, cfg, client, throttle, live=(cfg.mode == "check_only"))
+                    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 680, in acquire
+    cached = None if cfg.refresh else find_cached(cfg, src)
+                                      ~~~~~~~~~~~^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 604, in find_cached
+    if not p.is_file() or p.stat().st_size != sc.get("size") or sha256_file(p) != sc.get("sha256"):
+                                                                ~~~~~~~~~~~^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in sha256_file
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in <lambda>
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                              ~~~~~~^^^^^^^^^
+MemoryError
+
+01:42:43 INFO [51/85] ADRD-101  https://www.nia.nih.gov/health/alzheimers-symptoms-and-diagnosis/what-are-signs-alzheimers-disease
+01:42:43 ERROR   UNEXPECTED ERROR: 
+Traceback (most recent call last):
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 1190, in run
+    rec["access"] = acquire(src, cfg, client, throttle, live=(cfg.mode == "check_only"))
+                    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 680, in acquire
+    cached = None if cfg.refresh else find_cached(cfg, src)
+                                      ~~~~~~~~~~~^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 604, in find_cached
+    if not p.is_file() or p.stat().st_size != sc.get("size") or sha256_file(p) != sc.get("sha256"):
+                                                                ~~~~~~~~~~~^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in sha256_file
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in <lambda>
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                              ~~~~~~^^^^^^^^^
+MemoryError
+
+01:42:43 INFO [52/85] ADRD-102  https://www.nia.nih.gov/health/alzheimers-treatment/how-alzheimers-disease-treated
+01:42:43 ERROR   UNEXPECTED ERROR: 
+Traceback (most recent call last):
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 1190, in run
+    rec["access"] = acquire(src, cfg, client, throttle, live=(cfg.mode == "check_only"))
+                    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 680, in acquire
+    cached = None if cfg.refresh else find_cached(cfg, src)
+                                      ~~~~~~~~~~~^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 604, in find_cached
+    if not p.is_file() or p.stat().st_size != sc.get("size") or sha256_file(p) != sc.get("sha256"):
+                                                                ~~~~~~~~~~~^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in sha256_file
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in <lambda>
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                              ~~~~~~^^^^^^^^^
+MemoryError
+
+01:42:43 INFO [53/85] ADRD-103  https://www.nia.nih.gov/health/alzheimers-treatment/next-steps-after-alzheimers-diagnosis
+01:42:43 ERROR   UNEXPECTED ERROR: 
+Traceback (most recent call last):
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 1190, in run
+    rec["access"] = acquire(src, cfg, client, throttle, live=(cfg.mode == "check_only"))
+                    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 680, in acquire
+    cached = None if cfg.refresh else find_cached(cfg, src)
+                                      ~~~~~~~~~~~^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 604, in find_cached
+    if not p.is_file() or p.stat().st_size != sc.get("size") or sha256_file(p) != sc.get("sha256"):
+                                                                ~~~~~~~~~~~^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in sha256_file
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in <lambda>
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                              ~~~~~~^^^^^^^^^
+MemoryError
+
+01:42:43 INFO [54/85] ADRD-104  https://www.nia.nih.gov/health/alzheimers-caregiving/adapting-activities-people-alzheimers-disease
+01:42:43 ERROR   UNEXPECTED ERROR: 
+Traceback (most recent call last):
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 1190, in run
+    rec["access"] = acquire(src, cfg, client, throttle, live=(cfg.mode == "check_only"))
+                    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 680, in acquire
+    cached = None if cfg.refresh else find_cached(cfg, src)
+                                      ~~~~~~~~~~~^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 604, in find_cached
+    if not p.is_file() or p.stat().st_size != sc.get("size") or sha256_file(p) != sc.get("sha256"):
+                                                                ~~~~~~~~~~~^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in sha256_file
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in <lambda>
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                              ~~~~~~^^^^^^^^^
+MemoryError
+
+01:42:43 INFO [55/85] ADRD-105  https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/communicating-someone-who-has-alzheimers
+01:42:43 ERROR   UNEXPECTED ERROR: 
+Traceback (most recent call last):
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 1190, in run
+    rec["access"] = acquire(src, cfg, client, throttle, live=(cfg.mode == "check_only"))
+                    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 680, in acquire
+    cached = None if cfg.refresh else find_cached(cfg, src)
+                                      ~~~~~~~~~~~^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 604, in find_cached
+    if not p.is_file() or p.stat().st_size != sc.get("size") or sha256_file(p) != sc.get("sha256"):
+                                                                ~~~~~~~~~~~^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in sha256_file
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in <lambda>
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                              ~~~~~~^^^^^^^^^
+MemoryError
+
+01:42:43 INFO [56/85] ADRD-106  https://www.nia.nih.gov/health/alzheimers-and-relationships/helping-family-and-friends-understand-alzheimers-disease
+01:42:43 ERROR   UNEXPECTED ERROR: 
+Traceback (most recent call last):
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 1190, in run
+    rec["access"] = acquire(src, cfg, client, throttle, live=(cfg.mode == "check_only"))
+                    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 680, in acquire
+    cached = None if cfg.refresh else find_cached(cfg, src)
+                                      ~~~~~~~~~~~^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 604, in find_cached
+    if not p.is_file() or p.stat().st_size != sc.get("size") or sha256_file(p) != sc.get("sha256"):
+                                                                ~~~~~~~~~~~^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in sha256_file
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in <lambda>
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                              ~~~~~~^^^^^^^^^
+MemoryError
+
+01:42:43 INFO [57/85] ADRD-107  https://www.nia.nih.gov/health/alzheimers-caregiving/alzheimers-caregiving-bathing-dressing-and-grooming
+01:42:43 ERROR   UNEXPECTED ERROR: 
+Traceback (most recent call last):
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 1190, in run
+    rec["access"] = acquire(src, cfg, client, throttle, live=(cfg.mode == "check_only"))
+                    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 680, in acquire
+    cached = None if cfg.refresh else find_cached(cfg, src)
+                                      ~~~~~~~~~~~^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 604, in find_cached
+    if not p.is_file() or p.stat().st_size != sc.get("size") or sha256_file(p) != sc.get("sha256"):
+                                                                ~~~~~~~~~~~^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in sha256_file
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in <lambda>
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                              ~~~~~~^^^^^^^^^
+MemoryError
+
+01:42:43 INFO [58/85] ADRD-108  https://www.nia.nih.gov/health/alzheimers-caregiving/alzheimers-caregiving-caring-yourself
+01:42:43 ERROR   UNEXPECTED ERROR: 
+Traceback (most recent call last):
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 1190, in run
+    rec["access"] = acquire(src, cfg, client, throttle, live=(cfg.mode == "check_only"))
+                    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 680, in acquire
+    cached = None if cfg.refresh else find_cached(cfg, src)
+                                      ~~~~~~~~~~~^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 604, in find_cached
+    if not p.is_file() or p.stat().st_size != sc.get("size") or sha256_file(p) != sc.get("sha256"):
+                                                                ~~~~~~~~~~~^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in sha256_file
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in <lambda>
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                              ~~~~~~^^^^^^^^^
+MemoryError
+
+01:42:43 INFO [59/85] ADRD-109  https://www.nia.nih.gov/health/alzheimers-caregiving/alzheimers-caregiving-finding-long-term-care
+01:42:43 INFO   access: OK_HTML  (cache_fresh)
+01:42:43 INFO   extract: EXTRACTED  flags=[]
+01:42:43 INFO [60/85] ADRD-110  https://www.nia.nih.gov/health/alzheimers-caregiving/care-last-stages-alzheimers-disease
+01:42:43 INFO   access: OK_HTML  (cache_fresh)
+01:42:43 INFO   extract: EXTRACTED  flags=[]
+01:42:43 INFO [61/85] ADRD-111  https://www.nia.nih.gov/health/alzheimers-caregiving/common-medical-problems-alzheimers-disease-information-caregivers
+01:42:43 INFO   access: OK_HTML  (cache_fresh)
+01:42:44 INFO   extract: EXTRACTED  flags=[]
+01:42:44 INFO [62/85] ADRD-112  https://www.nia.nih.gov/health/alzheimers-caregiving/getting-help-alzheimers-caregiving
+01:42:44 INFO   access: OK_HTML  (cache_fresh)
+01:42:44 INFO   extract: EXTRACTED  flags=[]
+01:42:44 INFO [63/85] ADRD-113  https://www.nia.nih.gov/health/alzheimers-caregiving/taking-person-alzheimers-disease-hospital
+01:42:44 INFO   access: OK_HTML  (cache_fresh)
+01:42:44 INFO   extract: EXTRACTED  flags=[]
+01:42:44 INFO [64/85] ADRD-114  https://www.nia.nih.gov/health/sleep/managing-sleep-problems-alzheimers-disease
+01:42:44 INFO   access: OK_HTML  (cache_fresh)
+01:42:45 INFO   extract: EXTRACTED  flags=[]
+01:42:45 INFO [65/85] ADRD-115  https://www.nia.nih.gov/health/alzheimers-caregiving/tips-caregivers-helping-people-alzheimers-disease-eat-well
+01:42:45 INFO   access: OK_HTML  (cache_fresh)
+01:42:45 INFO   extract: EXTRACTED  flags=[]
+01:42:45 INFO [66/85] ADRD-116  https://www.nia.nih.gov/health/safety/driving-safety-and-alzheimers-disease
+01:42:45 INFO   access: OK_HTML  (cache_fresh)
+01:42:45 INFO   extract: EXTRACTED  flags=[]
+01:42:45 INFO [67/85] ADRD-117  https://www.nia.nih.gov/health/safety/alzheimers-caregiving-home-safety-tips
+01:42:45 INFO   access: OK_HTML  (cache_fresh)
+01:42:45 INFO   extract: EXTRACTED  flags=[]
+01:42:45 INFO [68/85] ADRD-118  https://www.nia.nih.gov/health/falls-and-falls-prevention/preventing-falls-home-room-room
+01:42:45 INFO   access: OK_HTML  (cache_fresh)
+01:42:46 INFO   extract: EXTRACTED  flags=[]
+01:42:46 INFO [69/85] ADRD-119  https://www.alzheimers.gov/life-with-dementia/planning-after-diagnosis
+01:42:46 INFO   access: OK_HTML  (cache_fresh)
+01:42:46 INFO   extract: EXTRACTED_NEEDS_REVIEW  flags=['HTML_BODY_FALLBACK']
+01:42:46 INFO [70/85] ADRD-120  https://www.nia.nih.gov/health/legal-and-financial-planning/managing-money-problems-people-dementia
+01:42:46 ERROR   UNEXPECTED ERROR: 
+Traceback (most recent call last):
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 1190, in run
+    rec["access"] = acquire(src, cfg, client, throttle, live=(cfg.mode == "check_only"))
+                    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 680, in acquire
+    cached = None if cfg.refresh else find_cached(cfg, src)
+                                      ~~~~~~~~~~~^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 604, in find_cached
+    if not p.is_file() or p.stat().st_size != sc.get("size") or sha256_file(p) != sc.get("sha256"):
+                                                                ~~~~~~~~~~~^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in sha256_file
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in <lambda>
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                              ~~~~~~^^^^^^^^^
+MemoryError
+
+01:42:46 INFO [71/85] ADRD-121  https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-alzheimers-behaviors-rummaging-and
+01:42:46 ERROR   UNEXPECTED ERROR: 
+Traceback (most recent call last):
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 1190, in run
+    rec["access"] = acquire(src, cfg, client, throttle, live=(cfg.mode == "check_only"))
+                    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 680, in acquire
+    cached = None if cfg.refresh else find_cached(cfg, src)
+                                      ~~~~~~~~~~~^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 604, in find_cached
+    if not p.is_file() or p.stat().st_size != sc.get("size") or sha256_file(p) != sc.get("sha256"):
+                                                                ~~~~~~~~~~~^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in sha256_file
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in <lambda>
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                              ~~~~~~^^^^^^^^^
+MemoryError
+
+01:42:46 INFO [72/85] ADRD-122  https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-alzheimers-behaviors-wandering-and
+01:42:46 ERROR   UNEXPECTED ERROR: 
+Traceback (most recent call last):
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 1190, in run
+    rec["access"] = acquire(src, cfg, client, throttle, live=(cfg.mode == "check_only"))
+                    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 680, in acquire
+    cached = None if cfg.refresh else find_cached(cfg, src)
+                                      ~~~~~~~~~~~^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 604, in find_cached
+    if not p.is_file() or p.stat().st_size != sc.get("size") or sha256_file(p) != sc.get("sha256"):
+                                                                ~~~~~~~~~~~^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in sha256_file
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in <lambda>
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                              ~~~~~~^^^^^^^^^
+MemoryError
+
+01:42:46 INFO [73/85] ADRD-123  https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-agitation-aggression-and-sundowning
+01:42:46 ERROR   UNEXPECTED ERROR: 
+Traceback (most recent call last):
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 1190, in run
+    rec["access"] = acquire(src, cfg, client, throttle, live=(cfg.mode == "check_only"))
+                    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 680, in acquire
+    cached = None if cfg.refresh else find_cached(cfg, src)
+                                      ~~~~~~~~~~~^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 604, in find_cached
+    if not p.is_file() or p.stat().st_size != sc.get("size") or sha256_file(p) != sc.get("sha256"):
+                                                                ~~~~~~~~~~~^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in sha256_file
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in <lambda>
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                              ~~~~~~^^^^^^^^^
+MemoryError
+
+01:42:46 INFO [74/85] ADRD-124  https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/alzheimers-caregiving-coping-hallucinations
+01:42:46 ERROR   UNEXPECTED ERROR: 
+Traceback (most recent call last):
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 1190, in run
+    rec["access"] = acquire(src, cfg, client, throttle, live=(cfg.mode == "check_only"))
+                    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 680, in acquire
+    cached = None if cfg.refresh else find_cached(cfg, src)
+                                      ~~~~~~~~~~~^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 604, in find_cached
+    if not p.is_file() or p.stat().st_size != sc.get("size") or sha256_file(p) != sc.get("sha256"):
+                                                                ~~~~~~~~~~~^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in sha256_file
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in <lambda>
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                              ~~~~~~^^^^^^^^^
+MemoryError
+
+01:42:46 INFO [75/85] ADRD-125  https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/alzheimers-caregiving-managing-personality-and
+01:42:46 ERROR   UNEXPECTED ERROR: 
+Traceback (most recent call last):
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 1190, in run
+    rec["access"] = acquire(src, cfg, client, throttle, live=(cfg.mode == "check_only"))
+                    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 680, in acquire
+    cached = None if cfg.refresh else find_cached(cfg, src)
+                                      ~~~~~~~~~~~^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 604, in find_cached
+    if not p.is_file() or p.stat().st_size != sc.get("size") or sha256_file(p) != sc.get("sha256"):
+                                                                ~~~~~~~~~~~^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in sha256_file
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in <lambda>
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                              ~~~~~~^^^^^^^^^
+MemoryError
+
+01:42:46 INFO [76/85] ADRD-126  https://www.nia.nih.gov/health/caregiving/taking-care-yourself-tips-caregivers
+01:42:46 ERROR   UNEXPECTED ERROR: 
+Traceback (most recent call last):
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 1190, in run
+    rec["access"] = acquire(src, cfg, client, throttle, live=(cfg.mode == "check_only"))
+                    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 680, in acquire
+    cached = None if cfg.refresh else find_cached(cfg, src)
+                                      ~~~~~~~~~~~^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 604, in find_cached
+    if not p.is_file() or p.stat().st_size != sc.get("size") or sha256_file(p) != sc.get("sha256"):
+                                                                ~~~~~~~~~~~^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in sha256_file
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in <lambda>
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                              ~~~~~~^^^^^^^^^
+MemoryError
+
+01:42:46 INFO [77/85] ADRD-127  https://www.nia.nih.gov/health/caregiving/sharing-caregiving-responsibilities
+01:42:46 ERROR   UNEXPECTED ERROR: 
+Traceback (most recent call last):
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 1190, in run
+    rec["access"] = acquire(src, cfg, client, throttle, live=(cfg.mode == "check_only"))
+                    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 680, in acquire
+    cached = None if cfg.refresh else find_cached(cfg, src)
+                                      ~~~~~~~~~~~^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 604, in find_cached
+    if not p.is_file() or p.stat().st_size != sc.get("size") or sha256_file(p) != sc.get("sha256"):
+                                                                ~~~~~~~~~~~^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in sha256_file
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in <lambda>
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                              ~~~~~~^^^^^^^^^
+MemoryError
+
+01:42:46 INFO [78/85] ADRD-128  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Overlooked%20Cases%20of%20Mild%20Cognitive%20Impairment%20Implications%20to.pdf
+01:42:46 ERROR   UNEXPECTED ERROR: 
+Traceback (most recent call last):
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 1190, in run
+    rec["access"] = acquire(src, cfg, client, throttle, live=(cfg.mode == "check_only"))
+                    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 673, in acquire
+    return acquire_local(src, local, cfg, res)
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 656, in acquire_local
+    flags=cls["flags"], cache_status="local", content_sha256=sha256_file(p))
+                                                             ~~~~~~~~~~~^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in sha256_file
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in <lambda>
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                              ~~~~~~^^^^^^^^^
+MemoryError
+
+01:42:46 INFO [79/85] ADRD-129  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/The%20Alzheimer%E2%80%99s%20Disease%20Clinical%20Spectrum.pdf
+01:42:46 ERROR   UNEXPECTED ERROR: 
+Traceback (most recent call last):
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 1190, in run
+    rec["access"] = acquire(src, cfg, client, throttle, live=(cfg.mode == "check_only"))
+                    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 673, in acquire
+    return acquire_local(src, local, cfg, res)
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 656, in acquire_local
+    flags=cls["flags"], cache_status="local", content_sha256=sha256_file(p))
+                                                             ~~~~~~~~~~~^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in sha256_file
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in <lambda>
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                              ~~~~~~^^^^^^^^^
+MemoryError
+
+01:42:46 INFO [80/85] ADRD-130  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Polypharmacy%20in%20Older%20Adults%20with%20Alzheimer%E2%80%99s%20Disease.pdf
+01:42:46 ERROR   UNEXPECTED ERROR: 
+Traceback (most recent call last):
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 1190, in run
+    rec["access"] = acquire(src, cfg, client, throttle, live=(cfg.mode == "check_only"))
+                    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 673, in acquire
+    return acquire_local(src, local, cfg, res)
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 656, in acquire_local
+    flags=cls["flags"], cache_status="local", content_sha256=sha256_file(p))
+                                                             ~~~~~~~~~~~^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in sha256_file
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in <lambda>
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                              ~~~~~~^^^^^^^^^
+MemoryError
+
+01:42:46 INFO [81/85] ADRD-131  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Treatment%20Challenges%20for%20the%20Future.pdf
+01:42:46 ERROR   UNEXPECTED ERROR: 
+Traceback (most recent call last):
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 1190, in run
+    rec["access"] = acquire(src, cfg, client, throttle, live=(cfg.mode == "check_only"))
+                    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 673, in acquire
+    return acquire_local(src, local, cfg, res)
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 656, in acquire_local
+    flags=cls["flags"], cache_status="local", content_sha256=sha256_file(p))
+                                                             ~~~~~~~~~~~^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in sha256_file
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in <lambda>
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                              ~~~~~~^^^^^^^^^
+MemoryError
+
+01:42:46 INFO [82/85] ADRD-132  https://www.cdc.gov/alzheimers-dementia/about/index.html
+01:42:46 ERROR   UNEXPECTED ERROR: 
+Traceback (most recent call last):
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 1190, in run
+    rec["access"] = acquire(src, cfg, client, throttle, live=(cfg.mode == "check_only"))
+                    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 680, in acquire
+    cached = None if cfg.refresh else find_cached(cfg, src)
+                                      ~~~~~~~~~~~^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 604, in find_cached
+    if not p.is_file() or p.stat().st_size != sc.get("size") or sha256_file(p) != sc.get("sha256"):
+                                                                ~~~~~~~~~~~^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in sha256_file
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in <lambda>
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                              ~~~~~~^^^^^^^^^
+MemoryError
+
+01:42:46 INFO [83/85] ADRD-133  https://www.cdc.gov/alzheimers-dementia/signs-symptoms/index.html
+01:42:46 ERROR   UNEXPECTED ERROR: 
+Traceback (most recent call last):
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 1190, in run
+    rec["access"] = acquire(src, cfg, client, throttle, live=(cfg.mode == "check_only"))
+                    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 680, in acquire
+    cached = None if cfg.refresh else find_cached(cfg, src)
+                                      ~~~~~~~~~~~^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 604, in find_cached
+    if not p.is_file() or p.stat().st_size != sc.get("size") or sha256_file(p) != sc.get("sha256"):
+                                                                ~~~~~~~~~~~^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in sha256_file
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in <lambda>
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                              ~~~~~~^^^^^^^^^
+MemoryError
+
+01:42:46 INFO [84/85] ADRD-134  https://www.cdc.gov/alzheimers-dementia/prevention/index.html
+01:42:46 ERROR   UNEXPECTED ERROR: 
+Traceback (most recent call last):
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 1190, in run
+    rec["access"] = acquire(src, cfg, client, throttle, live=(cfg.mode == "check_only"))
+                    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 680, in acquire
+    cached = None if cfg.refresh else find_cached(cfg, src)
+                                      ~~~~~~~~~~~^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 604, in find_cached
+    if not p.is_file() or p.stat().st_size != sc.get("size") or sha256_file(p) != sc.get("sha256"):
+                                                                ~~~~~~~~~~~^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in sha256_file
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in <lambda>
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                              ~~~~~~^^^^^^^^^
+MemoryError
+
+01:42:46 INFO [85/85] ADRD-135  https://www.cdc.gov/alzheimers-dementia/signs-symptoms/alzheimers.html
+01:42:46 ERROR   UNEXPECTED ERROR: 
+Traceback (most recent call last):
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 1190, in run
+    rec["access"] = acquire(src, cfg, client, throttle, live=(cfg.mode == "check_only"))
+                    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 680, in acquire
+    cached = None if cfg.refresh else find_cached(cfg, src)
+                                      ~~~~~~~~~~~^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 604, in find_cached
+    if not p.is_file() or p.stat().st_size != sc.get("size") or sha256_file(p) != sc.get("sha256"):
+                                                                ~~~~~~~~~~~^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in sha256_file
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Y:\Grad\GRAD1\Methodology\medical data collection\Data Collection\Data Inventory\rag_pipeline.py", line 200, in <lambda>
+    for chunk in iter(lambda: f.read(1 << 20), b""):
+                              ~~~~~~^^^^^^^^^
+MemoryError
+
+01:42:46 INFO Wrote source_inventory_docling.xlsx
+02:03:34 INFO Mode: extract | input: ADRD_source_inventory_reassessedV3.xlsx
+02:03:34 INFO Read sheet 'Inventory': 135 rows, 26 columns
+02:03:34 WARNING Column 'user_note (unnamed in original)' is used as 'user_note' (original header kept in outputs).
+02:03:34 INFO Included rows (decision == 'Include'): 85 of 135
+02:03:35 INFO [1/85] ADRD-002  https://nice.org.uk/guidance/ng97/resources/AD-assessment-management-and-support-for-people-living-with-AD-and-their-carers-pdf-1837760199109
+02:03:35 INFO   access: OK_PDF  (cache_fresh)
+02:03:35 INFO   unchanged since last run - reused previous extraction
+02:03:35 INFO   extract: EXTRACTED  flags=[]
+02:03:35 INFO [2/85] ADRD-004  https://www.nice.org.uk/guidance/ng16/resources/dementia-disability-and-frailty-in-later-life-midlife-approaches-to-delay-or-prevent-onset-pdf-1837274790085
+02:03:35 INFO   access: OK_PDF  (cache_fresh)
+02:03:35 INFO   unchanged since last run - reused previous extraction
+02:03:35 INFO   extract: EXTRACTED  flags=[]
+02:03:35 INFO [3/85] ADRD-008  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/ALZ-21-e70535.pdf
+02:03:35 INFO   access: OK_PDF  (local)
+02:03:35 INFO   unchanged since last run - reused previous extraction
+02:03:35 INFO   extract: EXTRACTED  flags=[]
+02:03:35 INFO [4/85] ADRD-009  https://www.alz.org/getmedia/30685514-99c8-4f4a-9474-e2779b1d3b5c/e224a154-a199-4de6-92da-0b2f87727b70.pdf
+02:03:35 INFO   access: OK_PDF  (cache_fresh)
+02:03:35 INFO   unchanged since last run - reused previous extraction
+02:03:35 INFO   extract: EXTRACTED  flags=[]
+02:03:35 INFO [5/85] ADRD-011  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/ALZ-21-e14337.pdf
+02:03:35 INFO   access: OK_PDF  (local)
+02:03:35 INFO   unchanged since last run - reused previous extraction
+02:03:35 INFO   extract: EXTRACTED  flags=[]
+02:03:35 INFO [6/85] ADRD-012  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Alzheimer%20s%20%20%20Dementia%20-%202024%20-%20Atri%20-%20Alzheimer%20s%20Association%20clinical%20practice%20guideline%20for%20the%20Diagnostic%20Evaluation.pdf
+02:03:35 INFO   access: OK_PDF  (local)
+02:03:35 INFO   unchanged since last run - reused previous extraction
+02:03:35 INFO   extract: EXTRACTED  flags=[]
+02:03:35 INFO [7/85] ADRD-013  https://www.alz.org/getmedia/b8fc333d-889f-4852-9e60-fa6a4e03864d/8F541F11-3086-4866-B828-0E42312AE868.pdf
+02:03:35 INFO   access: OK_PDF  (cache_fresh)
+02:03:35 INFO   unchanged since last run - reused previous extraction
+02:03:35 INFO   extract: EXTRACTED  flags=[]
+02:03:35 INFO [8/85] ADRD-018  https://www.alz.org/FACTS/
+02:03:35 INFO   access: OK_HTML  (cache_fresh)
+02:03:35 INFO   unchanged since last run - reused previous extraction
+02:03:35 INFO   extract: EXTRACTED  flags=[]
+02:03:35 INFO [9/85] ADRD-020  https://www.alz.org/getmedia/13f00d42-aa29-4cd0-a57a-e8119e9a850e/alzheimers-dementia-mild-cognitive-impairment-ts.pdf
+02:03:35 INFO   access: OK_PDF  (cache_fresh)
+02:03:35 INFO   unchanged since last run - reused previous extraction
+02:03:35 INFO   extract: EXTRACTED  flags=[]
+02:03:35 INFO [10/85] ADRD-033  https://www.nia.nih.gov/health/alzheimers-and-dementia/alzheimers-disease-fact-sheet
+02:03:35 INFO   access: OK_HTML  (cache_fresh)
+02:03:35 INFO   unchanged since last run - reused previous extraction
+02:03:35 INFO   extract: EXTRACTED  flags=[]
+02:03:35 INFO [11/85] ADRD-034  https://www.nia.nih.gov/health/alzheimers-causes-and-risk-factors/what-causes-alzheimers-disease
+02:03:35 INFO   access: OK_HTML  (cache_fresh)
+02:03:35 INFO   unchanged since last run - reused previous extraction
+02:03:35 INFO   extract: EXTRACTED  flags=[]
+02:03:35 INFO [12/85] ADRD-035  https://www.nia.nih.gov/health/alzheimers-causes-and-risk-factors/what-happens-brain-alzheimers-disease
+02:03:35 INFO   access: OK_HTML  (cache_fresh)
+02:03:35 INFO   unchanged since last run - reused previous extraction
+02:03:35 INFO   extract: EXTRACTED  flags=[]
+02:03:35 INFO [13/85] ADRD-036  https://www.nia.nih.gov/health/alzheimers-and-dementia/what-dementia-symptoms-types-and-diagnosis
+02:03:35 INFO   access: OK_HTML  (cache_fresh)
+02:03:35 INFO   unchanged since last run - reused previous extraction
+02:03:35 INFO   extract: EXTRACTED  flags=[]
+02:03:35 INFO [14/85] ADRD-038  https://www.alzheimers.gov/alzheimers-dementias/alzheimers-disease
+02:03:36 INFO   access: OK_HTML  (cache_fresh)
+02:03:36 INFO   unchanged since last run - reused previous extraction
+02:03:36 INFO   extract: EXTRACTED_NEEDS_REVIEW  flags=['HTML_BODY_FALLBACK']
+02:03:36 INFO [15/85] ADRD-039  https://www.alzheimers.gov/alzheimers-dementias/mild-cognitive-impairment
+02:03:36 INFO   access: OK_HTML  (cache_fresh)
+02:03:36 INFO   unchanged since last run - reused previous extraction
+02:03:36 INFO   extract: EXTRACTED_NEEDS_REVIEW  flags=['HTML_BODY_FALLBACK']
+02:03:36 INFO [16/85] ADRD-042  https://medlineplus.gov/druginfo/meds/a623004.html
+02:03:36 INFO   access: OK_HTML  (cache_fresh)
+02:03:36 INFO   unchanged since last run - reused previous extraction
+02:03:36 INFO   extract: EXTRACTED  flags=[]
+02:03:36 INFO [17/85] ADRD-044  https://www.ninds.nih.gov/sites/default/files/2025-05/21-NS-2252.pdf
+02:03:36 INFO   access: OK_PDF  (cache_fresh)
+02:03:36 INFO   unchanged since last run - reused previous extraction
+02:03:36 INFO   extract: EXTRACTED  flags=[]
+02:03:36 INFO [18/85] ADRD-045  https://www.who.int/news-room/fact-sheets/detail/dementia
+02:03:36 INFO   access: OK_HTML  (cache_fresh)
+02:03:36 INFO   unchanged since last run - reused previous extraction
+02:03:36 INFO   extract: EXTRACTED  flags=[]
+02:03:36 INFO [19/85] ADRD-046  https://iris.who.int/server/api/core/bitstreams/ea44b7f6-b09f-4e6f-b8c7-2e5b0fcc9a99/content
+02:03:36 INFO   access: OK_PDF  (cache_fresh)
+02:03:36 INFO   unchanged since last run - reused previous extraction
+02:03:36 INFO   extract: EXTRACTED  flags=[]
+02:03:36 INFO [20/85] ADRD-048  https://iris.who.int/server/api/core/bitstreams/9e8aab50-ca34-45e0-9fb0-26e675746f65/content
+02:03:36 INFO   access: OK_PDF  (cache_fresh)
+02:09:25 INFO   extract: EXTRACTED  flags=[]
+02:09:26 INFO [21/85] ADRD-052  https://dailymed.nlm.nih.gov/dailymed/medguide.cfm?setid=9d1ff786-e577-410a-a273-c4d7d0e4e975
+02:09:26 INFO   access: OK_HTML  (cache_fresh)
+02:09:26 INFO   unchanged since last run - reused previous extraction
+02:09:26 INFO   extract: EXTRACTED_NEEDS_REVIEW  flags=['HTML_BODY_FALLBACK']
+02:09:27 INFO [22/85] ADRD-055  https://pi.lilly.com/us/kisunla-us-mg.pdf?s=mg
+02:09:27 INFO   access: OK_PDF  (cache_fresh)
+02:09:34 INFO   extract: EXTRACTED  flags=[]
+02:09:34 INFO [23/85] ADRD-060  https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=12a755c5-1ad9-43d1-832a-eb2ff17bd693&type=display
+02:09:35 INFO   access: OK_HTML  (cache_fresh)
+02:09:35 INFO   unchanged since last run - reused previous extraction
+02:09:35 INFO   extract: EXTRACTED_NEEDS_REVIEW  flags=['HTML_BODY_FALLBACK']
+02:09:36 INFO [24/85] ADRD-061  https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=f2b7538d-8ca1-4ac7-a172-d268e2fa9a52&type=display
+02:09:37 INFO   access: OK_HTML  (cache_fresh)
+02:09:44 INFO   extract: EXTRACTED_NEEDS_REVIEW  flags=['HTML_BODY_FALLBACK']
+02:09:44 INFO [25/85] ADRD-063  https://www.ema.europa.eu/en/documents/product-information/leqembi-epar-product-information_en.pdf
+02:09:44 INFO   access: OK_PDF  (cache_fresh)
+02:11:26 INFO   extract: EXTRACTED  flags=[]
+02:11:26 INFO [26/85] ADRD-064  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Memantine.pdf
+02:11:26 INFO   access: OK_PDF  (local)
+02:11:51 INFO   extract: EXTRACTED  flags=[]
+02:11:51 INFO [27/85] ADRD-065  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Lecanemab%20in%20Early%20Alzheimer%E2%80%99s%20Disease.pdf
+02:11:51 INFO   access: OK_PDF  (local)
+02:12:42 INFO   extract: EXTRACTED  flags=[]
+02:12:42 INFO [28/85] ADRD-066  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/jama_sims_2023_oi_230087_1691423413.03317.pdf
+02:12:42 INFO   access: OK_PDF  (local)
+02:14:50 INFO   extract: EXTRACTED  flags=[]
+02:14:51 INFO [29/85] ADRD-067  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Donanemab%20in%20early%20symptomatic%20Alzheimer%E2%80%99s%20disease.pdf
+02:14:51 INFO   access: OK_PDF  (local)
+02:15:29 INFO   extract: EXTRACTED  flags=[]
+02:15:29 INFO [30/85] ADRD-068  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Dementia%20prevention,%20intervention,%20and%20care.pdf
+02:15:29 INFO   access: OK_PDF  (local)
+02:18:26 INFO   extract: EXTRACTED  flags=[]
+02:18:26 INFO [31/85] ADRD-069  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/jama_baker_2025_oi_250054_1755189973.26265.pdf
+02:18:26 INFO   access: OK_PDF  (local)
+02:19:22 INFO   extract: EXTRACTED  flags=[]
+02:19:23 INFO [32/85] ADRD-070  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Practice%20guideline%20update%20summary%20MCI.pdf
+02:19:23 INFO   access: OK_PDF  (local)
+02:20:01 INFO   extract: EXTRACTED  flags=[]
+02:20:02 INFO [33/85] ADRD-071  https://www.psychiatry.org/getcontentasset/077f82a6-8086-4b0a-a5d6-46cbf1270e17/dfc3d011-8f63-43f6-9ed8-4b444333a1d0/apa-dementia-patient-and-caregiver-guide?language=en
+02:20:02 INFO   access: OK_PDF  (cache_fresh)
+02:20:18 INFO   extract: EXTRACTED  flags=[]
+02:20:19 INFO [34/85] ADRD-072  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/cognitive-impairment-screening-final-rec-statement.pdf
+02:20:19 INFO   access: OK_PDF  (local)
+02:20:43 INFO   extract: EXTRACTED  flags=[]
+02:20:44 INFO [35/85] ADRD-073  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Mild%20Cognitive%20Impairment%20-%20StatPearls%20-%20NCBI%20Bookshelf.pdf
+02:20:44 INFO   access: OK_PDF  (local)
+02:21:26 INFO   extract: EXTRACTED  flags=[]
+02:21:26 INFO [36/85] ADRD-083  https://www.nia.nih.gov/health/alzheimers-and-dementia/frequently-asked-questions-about-alzheimers-disease
+02:21:26 INFO   access: OK_HTML  (cache_fresh)
+02:21:26 INFO   extract: EXTRACTED  flags=[]
+02:21:27 INFO [37/85] ADRD-084  https://www.nia.nih.gov/sites/default/files/understanding-types-dementia_0.pdf
+02:21:27 INFO   access: OK_PDF  (cache_fresh)
+02:21:36 INFO   extract: EXTRACTED  flags=[]
+02:21:37 INFO [38/85] ADRD-085  https://www.nia.nih.gov/health/lewy-body-dementia/lewy-body-dementia-causes-symptoms-and-diagnosis
+02:21:37 INFO   access: OK_HTML  (cache_fresh)
+02:21:38 INFO   extract: EXTRACTED  flags=[]
+02:21:38 INFO [39/85] ADRD-086  https://www.nia.nih.gov/health/frontotemporal-disorders/what-are-frontotemporal-disorders-causes-symptoms-and-treatment
+02:21:38 INFO   access: OK_HTML  (cache_fresh)
+02:21:39 INFO   extract: EXTRACTED  flags=[]
+02:21:39 INFO [40/85] ADRD-087  https://www.nia.nih.gov/health/vascular-dementia/vascular-dementia-causes-symptoms-and-treatments
+02:21:40 INFO   access: OK_HTML  (cache_fresh)
+02:21:40 INFO   extract: EXTRACTED  flags=[]
+02:21:41 INFO [41/85] ADRD-088  https://www.nia.nih.gov/sites/default/files/2024-09/support-after-dementia-diagnosis.pdf
+02:21:41 INFO   access: OK_PDF  (cache_fresh)
+02:21:55 INFO   extract: EXTRACTED_NEEDS_REVIEW  flags=['SHORT_OUTPUT']
+02:21:56 INFO [42/85] ADRD-089  https://www.nia.nih.gov/health/alzheimers-and-dementia/preventing-alzheimers-disease-what-do-we-know
+02:21:56 INFO   access: OK_HTML  (cache_fresh)
+02:21:57 INFO   extract: EXTRACTED  flags=[]
+02:21:57 INFO [43/85] ADRD-090  https://www.nia.nih.gov/health/alzheimers-and-dementia/tips-living-alone-early-stage-dementia
+02:21:58 INFO   access: OK_HTML  (cache_fresh)
+02:21:58 INFO   extract: EXTRACTED  flags=[]
+02:21:59 INFO [44/85] ADRD-091  https://www.nia.nih.gov/health/alzheimers-and-dementia/what-do-we-know-about-diet-and-prevention-alzheimers-disease
+02:21:59 INFO   access: OK_HTML  (cache_fresh)
+02:22:00 INFO   extract: EXTRACTED  flags=[]
+02:22:04 INFO [45/85] ADRD-092  https://www.nia.nih.gov/health/alzheimers-and-dementia/what-limbic-predominant-age-related-tdp-43-encephalopathy-late
+02:22:04 INFO   access: OK_HTML  (cache_fresh)
+02:22:04 INFO   extract: EXTRACTED  flags=[]
+02:22:06 INFO [46/85] ADRD-093  https://www.nia.nih.gov/health/alzheimers-causes-and-risk-factors/alzheimers-disease-genetics-fact-sheet
+02:22:06 INFO   access: OK_HTML  (cache_fresh)
+02:22:07 INFO   extract: EXTRACTED  flags=[]
+02:22:08 INFO [47/85] ADRD-095  https://order.nia.nih.gov/sites/default/files/2021-02/alzheimers-down-syndrome.pdf
+02:22:08 INFO   access: OK_PDF  (cache_fresh)
+02:22:28 INFO   extract: EXTRACTED  flags=[]
+02:22:29 INFO [48/85] ADRD-096  https://www.alz.org/alzheimers-dementia/what-is-dementia/types-of-dementia/down-syndrome
+02:22:33 INFO   access: OK_HTML  (cache_fresh)
+02:22:33 INFO   extract: EXTRACTED  flags=[]
+02:22:35 INFO [49/85] ADRD-099  https://www.nia.nih.gov/health/alzheimers-symptoms-and-diagnosis/how-biomarkers-help-diagnose-dementia
+02:22:35 INFO   access: OK_HTML  (cache_fresh)
+02:22:36 INFO   extract: EXTRACTED  flags=[]
+02:22:38 INFO [50/85] ADRD-100  https://www.nia.nih.gov/health/alzheimers-symptoms-and-diagnosis/how-alzheimers-disease-diagnosed
+02:22:38 INFO   access: OK_HTML  (cache_fresh)
+02:22:38 INFO   extract: EXTRACTED  flags=[]
+02:22:39 INFO [51/85] ADRD-101  https://www.nia.nih.gov/health/alzheimers-symptoms-and-diagnosis/what-are-signs-alzheimers-disease
+02:22:39 INFO   access: OK_HTML  (cache_fresh)
+02:22:40 INFO   extract: EXTRACTED  flags=[]
+02:22:41 INFO [52/85] ADRD-102  https://www.nia.nih.gov/health/alzheimers-treatment/how-alzheimers-disease-treated
+02:22:41 INFO   access: OK_HTML  (cache_fresh)
+02:22:42 INFO   extract: EXTRACTED  flags=[]
+02:22:43 INFO [53/85] ADRD-103  https://www.nia.nih.gov/health/alzheimers-treatment/next-steps-after-alzheimers-diagnosis
+02:22:43 INFO   access: OK_HTML  (cache_fresh)
+02:22:43 INFO   extract: EXTRACTED  flags=[]
+02:22:44 INFO [54/85] ADRD-104  https://www.nia.nih.gov/health/alzheimers-caregiving/adapting-activities-people-alzheimers-disease
+02:22:44 INFO   access: OK_HTML  (cache_fresh)
+02:22:45 INFO   extract: EXTRACTED  flags=[]
+02:22:49 INFO [55/85] ADRD-105  https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/communicating-someone-who-has-alzheimers
+02:22:49 INFO   access: OK_HTML  (cache_fresh)
+02:22:50 INFO   extract: EXTRACTED  flags=[]
+02:22:51 INFO [56/85] ADRD-106  https://www.nia.nih.gov/health/alzheimers-and-relationships/helping-family-and-friends-understand-alzheimers-disease
+02:22:51 INFO   access: OK_HTML  (cache_fresh)
+02:22:51 INFO   extract: EXTRACTED  flags=[]
+02:22:53 INFO [57/85] ADRD-107  https://www.nia.nih.gov/health/alzheimers-caregiving/alzheimers-caregiving-bathing-dressing-and-grooming
+02:22:53 INFO   access: OK_HTML  (cache_fresh)
+02:22:53 INFO   extract: EXTRACTED  flags=[]
+02:22:55 INFO [58/85] ADRD-108  https://www.nia.nih.gov/health/alzheimers-caregiving/alzheimers-caregiving-caring-yourself
+02:22:55 INFO   access: OK_HTML  (cache_fresh)
+02:22:56 INFO   extract: EXTRACTED  flags=[]
+02:22:57 INFO [59/85] ADRD-109  https://www.nia.nih.gov/health/alzheimers-caregiving/alzheimers-caregiving-finding-long-term-care
+02:22:58 INFO   access: OK_HTML  (cache_fresh)
+02:22:58 INFO   unchanged since last run - reused previous extraction
+02:22:58 INFO   extract: EXTRACTED  flags=[]
+02:22:59 INFO [60/85] ADRD-110  https://www.nia.nih.gov/health/alzheimers-caregiving/care-last-stages-alzheimers-disease
+02:22:59 INFO   access: OK_HTML  (cache_fresh)
+02:22:59 INFO   unchanged since last run - reused previous extraction
+02:22:59 INFO   extract: EXTRACTED  flags=[]
+02:23:03 INFO [61/85] ADRD-111  https://www.nia.nih.gov/health/alzheimers-caregiving/common-medical-problems-alzheimers-disease-information-caregivers
+02:23:04 INFO   access: OK_HTML  (cache_fresh)
+02:23:04 INFO   unchanged since last run - reused previous extraction
+02:23:04 INFO   extract: EXTRACTED  flags=[]
+02:23:05 INFO [62/85] ADRD-112  https://www.nia.nih.gov/health/alzheimers-caregiving/getting-help-alzheimers-caregiving
+02:23:05 INFO   access: OK_HTML  (cache_fresh)
+02:23:05 INFO   unchanged since last run - reused previous extraction
+02:23:05 INFO   extract: EXTRACTED  flags=[]
+02:23:06 INFO [63/85] ADRD-113  https://www.nia.nih.gov/health/alzheimers-caregiving/taking-person-alzheimers-disease-hospital
+02:23:07 INFO   access: OK_HTML  (cache_fresh)
+02:23:07 INFO   unchanged since last run - reused previous extraction
+02:23:07 INFO   extract: EXTRACTED  flags=[]
+02:23:08 INFO [64/85] ADRD-114  https://www.nia.nih.gov/health/sleep/managing-sleep-problems-alzheimers-disease
+02:23:08 INFO   access: OK_HTML  (cache_fresh)
+02:23:08 INFO   unchanged since last run - reused previous extraction
+02:23:08 INFO   extract: EXTRACTED  flags=[]
+02:23:09 INFO [65/85] ADRD-115  https://www.nia.nih.gov/health/alzheimers-caregiving/tips-caregivers-helping-people-alzheimers-disease-eat-well
+02:23:09 INFO   access: OK_HTML  (cache_fresh)
+02:23:09 INFO   unchanged since last run - reused previous extraction
+02:23:09 INFO   extract: EXTRACTED  flags=[]
+02:23:10 INFO [66/85] ADRD-116  https://www.nia.nih.gov/health/safety/driving-safety-and-alzheimers-disease
+02:23:10 INFO   access: OK_HTML  (cache_fresh)
+02:23:10 INFO   unchanged since last run - reused previous extraction
+02:23:10 INFO   extract: EXTRACTED  flags=[]
+02:23:12 INFO [67/85] ADRD-117  https://www.nia.nih.gov/health/safety/alzheimers-caregiving-home-safety-tips
+02:23:12 INFO   access: OK_HTML  (cache_fresh)
+02:23:12 INFO   unchanged since last run - reused previous extraction
+02:23:12 INFO   extract: EXTRACTED  flags=[]
+02:23:13 INFO [68/85] ADRD-118  https://www.nia.nih.gov/health/falls-and-falls-prevention/preventing-falls-home-room-room
+02:23:13 INFO   access: OK_HTML  (cache_fresh)
+02:23:13 INFO   unchanged since last run - reused previous extraction
+02:23:13 INFO   extract: EXTRACTED  flags=[]
+02:23:14 INFO [69/85] ADRD-119  https://www.alzheimers.gov/life-with-dementia/planning-after-diagnosis
+02:23:15 INFO   access: OK_HTML  (cache_fresh)
+02:23:15 INFO   unchanged since last run - reused previous extraction
+02:23:15 INFO   extract: EXTRACTED_NEEDS_REVIEW  flags=['HTML_BODY_FALLBACK']
+02:23:16 INFO [70/85] ADRD-120  https://www.nia.nih.gov/health/legal-and-financial-planning/managing-money-problems-people-dementia
+02:23:16 INFO   access: OK_HTML  (cache_fresh)
+02:23:17 INFO   extract: EXTRACTED  flags=[]
+02:23:18 INFO [71/85] ADRD-121  https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-alzheimers-behaviors-rummaging-and
+02:23:18 INFO   access: OK_HTML  (cache_fresh)
+02:23:19 INFO   extract: EXTRACTED  flags=[]
+02:23:20 INFO [72/85] ADRD-122  https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-alzheimers-behaviors-wandering-and
+02:23:21 INFO   access: OK_HTML  (cache_fresh)
+02:23:21 INFO   extract: EXTRACTED  flags=[]
+02:23:23 INFO [73/85] ADRD-123  https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-agitation-aggression-and-sundowning
+02:23:23 INFO   access: OK_HTML  (cache_fresh)
+02:23:23 INFO   extract: EXTRACTED  flags=[]
+02:23:24 INFO [74/85] ADRD-124  https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/alzheimers-caregiving-coping-hallucinations
+02:23:24 INFO   access: OK_HTML  (cache_fresh)
+02:23:25 INFO   extract: EXTRACTED  flags=[]
+02:23:26 INFO [75/85] ADRD-125  https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/alzheimers-caregiving-managing-personality-and
+02:23:26 INFO   access: OK_HTML  (cache_fresh)
+02:23:26 INFO   extract: EXTRACTED  flags=[]
+02:23:27 INFO [76/85] ADRD-126  https://www.nia.nih.gov/health/caregiving/taking-care-yourself-tips-caregivers
+02:23:27 INFO   access: OK_HTML  (cache_fresh)
+02:23:28 INFO   extract: EXTRACTED  flags=[]
+02:23:29 INFO [77/85] ADRD-127  https://www.nia.nih.gov/health/caregiving/sharing-caregiving-responsibilities
+02:23:29 INFO   access: OK_HTML  (cache_fresh)
+02:23:29 INFO   extract: EXTRACTED  flags=[]
+02:23:30 INFO [78/85] ADRD-128  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Overlooked%20Cases%20of%20Mild%20Cognitive%20Impairment%20Implications%20to.pdf
+02:23:30 INFO   access: OK_PDF  (local)
+02:25:34 INFO   extract: EXTRACTED  flags=[]
+02:25:35 INFO [79/85] ADRD-129  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/The%20Alzheimer%E2%80%99s%20Disease%20Clinical%20Spectrum.pdf
+02:25:35 INFO   access: OK_PDF  (local)
+02:27:08 INFO   extract: EXTRACTED  flags=[]
+02:27:09 INFO [80/85] ADRD-130  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Polypharmacy%20in%20Older%20Adults%20with%20Alzheimer%E2%80%99s%20Disease.pdf
+02:27:09 INFO   access: OK_PDF  (local)
+02:27:40 INFO   extract: EXTRACTED  flags=[]
+02:27:41 INFO [81/85] ADRD-131  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Treatment%20Challenges%20for%20the%20Future.pdf
+02:27:41 INFO   access: OK_PDF  (local)
+02:28:09 INFO   extract: EXTRACTED  flags=[]
+02:28:09 INFO [82/85] ADRD-132  https://www.cdc.gov/alzheimers-dementia/about/index.html
+02:28:10 INFO   access: OK_HTML  (cache_fresh)
+02:28:10 INFO   extract: EXTRACTED  flags=[]
+02:28:12 INFO [83/85] ADRD-133  https://www.cdc.gov/alzheimers-dementia/signs-symptoms/index.html
+02:28:12 INFO   access: OK_HTML  (cache_fresh)
+02:28:12 INFO   extract: EXTRACTED  flags=[]
+02:28:13 INFO [84/85] ADRD-134  https://www.cdc.gov/alzheimers-dementia/prevention/index.html
+02:28:14 INFO   access: OK_HTML  (cache_fresh)
+02:28:14 INFO   extract: EXTRACTED  flags=[]
+02:28:15 INFO [85/85] ADRD-135  https://www.cdc.gov/alzheimers-dementia/signs-symptoms/alzheimers.html
+02:28:15 INFO   access: OK_HTML  (cache_fresh)
+02:28:16 INFO   extract: EXTRACTED  flags=[]
+02:28:20 INFO Wrote source_inventory_docling.xlsx
+01:20:17 INFO Mode: check_only | input: ADRD_source_inventory_reassessedV3.xlsx
+01:20:18 INFO Read sheet 'Inventory': 135 rows, 26 columns
+01:20:18 WARNING Column 'user_note (unnamed in original)' is used as 'user_note' (original header kept in outputs).
+01:20:18 INFO Included rows (decision == 'Include'): 85 of 135
+01:20:18 INFO PARTIAL RUN: only 1 source(s): ADRD-061
+01:20:18 INFO [1/1] ADRD-061  https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=f2b7538d-8ca1-4ac7-a172-d268e2fa9a52&type=display
+01:20:20 INFO   access: OK_HTML  (downloaded)
+01:20:20 INFO Wrote url_check_report_partial.xlsx
+01:20:59 INFO Mode: extract | input: ADRD_source_inventory_reassessedV3.xlsx
+01:20:59 INFO Read sheet 'Inventory': 135 rows, 26 columns
+01:20:59 WARNING Column 'user_note (unnamed in original)' is used as 'user_note' (original header kept in outputs).
+01:20:59 INFO Included rows (decision == 'Include'): 85 of 135
+01:20:59 INFO PARTIAL RUN: only 1 source(s): ADRD-061
+01:21:00 INFO [1/1] ADRD-061  https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=f2b7538d-8ca1-4ac7-a172-d268e2fa9a52&type=display
+01:21:00 INFO   access: OK_HTML  (cache_fresh)
+01:21:13 INFO   extract: EXTRACTED_NEEDS_REVIEW  flags=['HTML_BODY_FALLBACK']
+01:21:13 INFO Wrote source_inventory_docling_partial.xlsx
+01:23:23 INFO Mode: extract | input: ADRD_source_inventory_reassessedV3.xlsx
+01:23:23 INFO Read sheet 'Inventory': 135 rows, 26 columns
+01:23:23 WARNING Column 'user_note (unnamed in original)' is used as 'user_note' (original header kept in outputs).
+01:23:23 INFO Included rows (decision == 'Include'): 85 of 135
+01:23:23 INFO PARTIAL RUN: only 1 source(s): ADRD-063
+01:23:23 INFO [1/1] ADRD-063  https://www.ema.europa.eu/en/documents/product-information/leqembi-epar-product-information_en.pdf
+01:23:24 INFO   access: OK_PDF  (cache_fresh)
+01:23:24 INFO   unchanged since last run - reused previous extraction
+01:23:24 INFO   extract: EXTRACTED  flags=[]
+01:23:24 INFO Wrote source_inventory_docling_partial.xlsx
+01:23:54 INFO Mode: check_only | input: ADRD_source_inventory_reassessedV3.xlsx
+01:23:54 INFO Read sheet 'Inventory': 135 rows, 26 columns
+01:23:54 WARNING Column 'user_note (unnamed in original)' is used as 'user_note' (original header kept in outputs).
+01:23:54 INFO Included rows (decision == 'Include'): 85 of 135
+01:23:54 INFO PARTIAL RUN: only 1 source(s): ADRD-063
+01:23:54 INFO [1/1] ADRD-063  https://www.ema.europa.eu/en/documents/product-information/leqembi-epar-product-information_en.pdf
+01:23:55 INFO   access: OK_PDF  (cache_revalidated_304)
+01:23:55 INFO Wrote url_check_report_partial.xlsx
+01:24:03 INFO Mode: extract | input: ADRD_source_inventory_reassessedV3.xlsx
+01:24:03 INFO Read sheet 'Inventory': 135 rows, 26 columns
+01:24:03 WARNING Column 'user_note (unnamed in original)' is used as 'user_note' (original header kept in outputs).
+01:24:03 INFO Included rows (decision == 'Include'): 85 of 135
+01:24:03 INFO PARTIAL RUN: only 1 source(s): ADRD-063
+01:24:04 INFO [1/1] ADRD-063  https://www.ema.europa.eu/en/documents/product-information/leqembi-epar-product-information_en.pdf
+01:24:04 INFO   access: OK_PDF  (cache_fresh)
+01:24:04 INFO   unchanged since last run - reused previous extraction
+01:24:04 INFO   extract: EXTRACTED  flags=[]
+01:24:04 INFO Wrote source_inventory_docling_partial.xlsx
+23:34:09 INFO Mode: extract | input: ADRD_source_inventory_reassessedV3.xlsx
+23:34:10 INFO Read sheet 'Inventory': 135 rows, 26 columns
+23:34:10 WARNING Column 'user_note (unnamed in original)' is used as 'user_note' (original header kept in outputs).
+23:34:10 INFO Included rows (decision == 'Include'): 85 of 135
+23:34:10 INFO [1/85] ADRD-002  https://nice.org.uk/guidance/ng97/resources/AD-assessment-management-and-support-for-people-living-with-AD-and-their-carers-pdf-1837760199109
+23:34:10 INFO   access: OK_PDF  (cache_fresh)
+23:34:10 INFO   unchanged since last run - reused previous extraction
+23:34:10 INFO   extract: EXTRACTED  flags=[]
+23:34:10 INFO [2/85] ADRD-004  https://www.nice.org.uk/guidance/ng16/resources/dementia-disability-and-frailty-in-later-life-midlife-approaches-to-delay-or-prevent-onset-pdf-1837274790085
+23:34:10 INFO   access: OK_PDF  (cache_fresh)
+23:34:10 INFO   unchanged since last run - reused previous extraction
+23:34:10 INFO   extract: EXTRACTED  flags=[]
+23:34:10 INFO [3/85] ADRD-008  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/ALZ-21-e70535.pdf
+23:34:10 INFO   access: OK_PDF  (local)
+23:34:10 INFO   unchanged since last run - reused previous extraction
+23:34:10 INFO   extract: EXTRACTED  flags=[]
+23:34:10 INFO [4/85] ADRD-009  https://www.alz.org/getmedia/30685514-99c8-4f4a-9474-e2779b1d3b5c/e224a154-a199-4de6-92da-0b2f87727b70.pdf
+23:34:10 INFO   access: OK_PDF  (cache_fresh)
+23:34:10 INFO   unchanged since last run - reused previous extraction
+23:34:10 INFO   extract: EXTRACTED  flags=[]
+23:34:10 INFO [5/85] ADRD-011  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/ALZ-21-e14337.pdf
+23:34:10 INFO   access: OK_PDF  (local)
+23:34:10 INFO   unchanged since last run - reused previous extraction
+23:34:10 INFO   extract: EXTRACTED  flags=[]
+23:34:10 INFO [6/85] ADRD-012  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Alzheimer%20s%20%20%20Dementia%20-%202024%20-%20Atri%20-%20Alzheimer%20s%20Association%20clinical%20practice%20guideline%20for%20the%20Diagnostic%20Evaluation.pdf
+23:34:10 INFO   access: OK_PDF  (local)
+23:34:10 INFO   unchanged since last run - reused previous extraction
+23:34:10 INFO   extract: EXTRACTED  flags=[]
+23:34:11 INFO [7/85] ADRD-013  https://www.alz.org/getmedia/b8fc333d-889f-4852-9e60-fa6a4e03864d/8F541F11-3086-4866-B828-0E42312AE868.pdf
+23:34:11 INFO   access: OK_PDF  (cache_fresh)
+23:34:11 INFO   unchanged since last run - reused previous extraction
+23:34:11 INFO   extract: EXTRACTED  flags=[]
+23:34:11 INFO [8/85] ADRD-018  https://www.alz.org/FACTS/
+23:34:11 INFO   access: OK_HTML  (cache_fresh)
+23:34:23 INFO   extract: EXTRACTED  flags=[]
+23:34:23 INFO [9/85] ADRD-020  https://www.alz.org/getmedia/13f00d42-aa29-4cd0-a57a-e8119e9a850e/alzheimers-dementia-mild-cognitive-impairment-ts.pdf
+23:34:23 INFO   access: OK_PDF  (cache_fresh)
+23:34:23 INFO   unchanged since last run - reused previous extraction
+23:34:23 INFO   extract: EXTRACTED  flags=[]
+23:34:23 INFO [10/85] ADRD-033  https://www.nia.nih.gov/health/alzheimers-and-dementia/alzheimers-disease-fact-sheet
+23:34:23 INFO   access: OK_HTML  (cache_fresh)
+23:34:23 INFO   extract: EXTRACTED  flags=[]
+23:34:23 INFO [11/85] ADRD-034  https://www.nia.nih.gov/health/alzheimers-causes-and-risk-factors/what-causes-alzheimers-disease
+23:34:23 INFO   access: OK_HTML  (cache_fresh)
+23:34:23 INFO   extract: EXTRACTED  flags=[]
+23:34:23 INFO [12/85] ADRD-035  https://www.nia.nih.gov/health/alzheimers-causes-and-risk-factors/what-happens-brain-alzheimers-disease
+23:34:24 INFO   access: OK_HTML  (cache_fresh)
+23:34:24 INFO   extract: EXTRACTED  flags=[]
+23:34:24 INFO [13/85] ADRD-036  https://www.nia.nih.gov/health/alzheimers-and-dementia/what-dementia-symptoms-types-and-diagnosis
+23:34:24 INFO   access: OK_HTML  (cache_fresh)
+23:34:24 INFO   extract: EXTRACTED  flags=[]
+23:34:24 INFO [14/85] ADRD-038  https://www.alzheimers.gov/alzheimers-dementias/alzheimers-disease
+23:34:24 INFO   access: OK_HTML  (cache_fresh)
+23:34:24 INFO   extract: EXTRACTED_NEEDS_REVIEW  flags=['HTML_BODY_FALLBACK']
+23:34:24 INFO [15/85] ADRD-039  https://www.alzheimers.gov/alzheimers-dementias/mild-cognitive-impairment
+23:34:24 INFO   access: OK_HTML  (cache_fresh)
+23:34:25 INFO   extract: EXTRACTED_NEEDS_REVIEW  flags=['HTML_BODY_FALLBACK']
+23:34:25 INFO [16/85] ADRD-042  https://medlineplus.gov/druginfo/meds/a623004.html
+23:34:25 INFO   access: OK_HTML  (cache_fresh)
+23:34:25 INFO   extract: EXTRACTED  flags=[]
+23:34:25 INFO [17/85] ADRD-044  https://www.ninds.nih.gov/sites/default/files/2025-05/21-NS-2252.pdf
+23:34:25 INFO   access: OK_PDF  (cache_fresh)
+23:34:25 INFO   unchanged since last run - reused previous extraction
+23:34:25 INFO   extract: EXTRACTED  flags=[]
+23:34:25 INFO [18/85] ADRD-045  https://www.who.int/news-room/fact-sheets/detail/dementia
+23:34:25 INFO   access: OK_HTML  (cache_fresh)
+23:34:25 INFO   extract: EXTRACTED  flags=[]
+23:34:26 INFO [19/85] ADRD-046  https://iris.who.int/server/api/core/bitstreams/ea44b7f6-b09f-4e6f-b8c7-2e5b0fcc9a99/content
+23:34:26 INFO   access: OK_PDF  (cache_fresh)
+23:34:26 INFO   unchanged since last run - reused previous extraction
+23:34:26 INFO   extract: EXTRACTED  flags=[]
+23:34:26 INFO [20/85] ADRD-048  https://iris.who.int/server/api/core/bitstreams/9e8aab50-ca34-45e0-9fb0-26e675746f65/content
+23:34:26 INFO   access: OK_PDF  (cache_fresh)
+23:34:26 INFO   unchanged since last run - reused previous extraction
+23:34:26 INFO   extract: EXTRACTED  flags=[]
+23:34:26 INFO [21/85] ADRD-052  https://dailymed.nlm.nih.gov/dailymed/medguide.cfm?setid=9d1ff786-e577-410a-a273-c4d7d0e4e975
+23:34:26 INFO   access: OK_HTML  (cache_fresh)
+23:34:26 INFO   extract: EXTRACTED_NEEDS_REVIEW  flags=['HTML_BODY_FALLBACK']
+23:34:26 INFO [22/85] ADRD-055  https://pi.lilly.com/us/kisunla-us-mg.pdf?s=mg
+23:34:26 INFO   access: OK_PDF  (cache_fresh)
+23:34:26 INFO   unchanged since last run - reused previous extraction
+23:34:26 INFO   extract: EXTRACTED  flags=[]
+23:34:27 INFO [23/85] ADRD-060  https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=12a755c5-1ad9-43d1-832a-eb2ff17bd693&type=display
+23:34:27 INFO   access: OK_HTML  (cache_fresh)
+23:34:28 INFO   extract: EXTRACTED_NEEDS_REVIEW  flags=['HTML_BODY_FALLBACK']
+23:34:28 INFO [24/85] ADRD-061  https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=f2b7538d-8ca1-4ac7-a172-d268e2fa9a52&type=display
+23:34:28 INFO   access: OK_HTML  (cache_fresh)
+23:34:28 INFO   unchanged since last run - reused previous extraction
+23:34:28 INFO   extract: EXTRACTED_NEEDS_REVIEW  flags=['HTML_BODY_FALLBACK']
+23:34:28 INFO [25/85] ADRD-063  https://www.ema.europa.eu/en/documents/product-information/leqembi-epar-product-information_en.pdf
+23:34:28 INFO   access: OK_PDF  (cache_fresh)
+23:34:28 INFO   unchanged since last run - reused previous extraction
+23:34:28 INFO   extract: EXTRACTED  flags=[]
+23:34:28 INFO [26/85] ADRD-064  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Memantine.pdf
+23:34:28 INFO   access: OK_PDF  (local)
+23:34:28 INFO   unchanged since last run - reused previous extraction
+23:34:28 INFO   extract: EXTRACTED  flags=[]
+23:34:29 INFO [27/85] ADRD-065  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Lecanemab%20in%20Early%20Alzheimer%E2%80%99s%20Disease.pdf
+23:34:29 INFO   access: OK_PDF  (local)
+23:34:29 INFO   unchanged since last run - reused previous extraction
+23:34:29 INFO   extract: EXTRACTED  flags=[]
+23:34:29 INFO [28/85] ADRD-066  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/jama_sims_2023_oi_230087_1691423413.03317.pdf
+23:34:29 INFO   access: OK_PDF  (local)
+23:34:29 INFO   unchanged since last run - reused previous extraction
+23:34:29 INFO   extract: EXTRACTED  flags=[]
+23:34:29 INFO [29/85] ADRD-067  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Donanemab%20in%20early%20symptomatic%20Alzheimer%E2%80%99s%20disease.pdf
+23:34:29 INFO   access: OK_PDF  (local)
+23:34:29 INFO   unchanged since last run - reused previous extraction
+23:34:29 INFO   extract: EXTRACTED  flags=[]
+23:34:29 INFO [30/85] ADRD-068  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Dementia%20prevention,%20intervention,%20and%20care.pdf
+23:34:29 INFO   access: OK_PDF  (local)
+23:34:29 INFO   unchanged since last run - reused previous extraction
+23:34:29 INFO   extract: EXTRACTED  flags=[]
+23:34:29 INFO [31/85] ADRD-069  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/jama_baker_2025_oi_250054_1755189973.26265.pdf
+23:34:29 INFO   access: OK_PDF  (local)
+23:34:29 INFO   unchanged since last run - reused previous extraction
+23:34:29 INFO   extract: EXTRACTED  flags=[]
+23:34:30 INFO [32/85] ADRD-070  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Practice%20guideline%20update%20summary%20MCI.pdf
+23:34:30 INFO   access: OK_PDF  (local)
+23:34:30 INFO   unchanged since last run - reused previous extraction
+23:34:30 INFO   extract: EXTRACTED  flags=[]
+23:34:30 INFO [33/85] ADRD-071  https://www.psychiatry.org/getcontentasset/077f82a6-8086-4b0a-a5d6-46cbf1270e17/dfc3d011-8f63-43f6-9ed8-4b444333a1d0/apa-dementia-patient-and-caregiver-guide?language=en
+23:34:30 INFO   access: OK_PDF  (cache_fresh)
+23:34:30 INFO   unchanged since last run - reused previous extraction
+23:34:30 INFO   extract: EXTRACTED  flags=[]
+23:34:30 INFO [34/85] ADRD-072  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/cognitive-impairment-screening-final-rec-statement.pdf
+23:34:30 INFO   access: OK_PDF  (local)
+23:34:30 INFO   unchanged since last run - reused previous extraction
+23:34:30 INFO   extract: EXTRACTED  flags=[]
+23:34:30 INFO [35/85] ADRD-073  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Mild%20Cognitive%20Impairment%20-%20StatPearls%20-%20NCBI%20Bookshelf.pdf
+23:34:30 INFO   access: OK_PDF  (local)
+23:34:30 INFO   unchanged since last run - reused previous extraction
+23:34:30 INFO   extract: EXTRACTED  flags=[]
+23:34:30 INFO [36/85] ADRD-083  https://www.nia.nih.gov/health/alzheimers-and-dementia/frequently-asked-questions-about-alzheimers-disease
+23:34:30 INFO   access: OK_HTML  (cache_fresh)
+23:34:31 INFO   extract: EXTRACTED  flags=[]
+23:34:31 INFO [37/85] ADRD-084  https://www.nia.nih.gov/sites/default/files/understanding-types-dementia_0.pdf
+23:34:31 INFO   access: OK_PDF  (cache_fresh)
+23:34:31 INFO   unchanged since last run - reused previous extraction
+23:34:31 INFO   extract: EXTRACTED  flags=[]
+23:34:31 INFO [38/85] ADRD-085  https://www.nia.nih.gov/health/lewy-body-dementia/lewy-body-dementia-causes-symptoms-and-diagnosis
+23:34:31 INFO   access: OK_HTML  (cache_fresh)
+23:34:31 INFO   extract: EXTRACTED  flags=[]
+23:34:31 INFO [39/85] ADRD-086  https://www.nia.nih.gov/health/frontotemporal-disorders/what-are-frontotemporal-disorders-causes-symptoms-and-treatment
+23:34:32 INFO   access: OK_HTML  (cache_fresh)
+23:34:32 INFO   extract: EXTRACTED  flags=[]
+23:34:32 INFO [40/85] ADRD-087  https://www.nia.nih.gov/health/vascular-dementia/vascular-dementia-causes-symptoms-and-treatments
+23:34:32 INFO   access: OK_HTML  (cache_fresh)
+23:34:32 INFO   extract: EXTRACTED  flags=[]
+23:34:32 INFO [41/85] ADRD-088  https://www.nia.nih.gov/sites/default/files/2024-09/support-after-dementia-diagnosis.pdf
+23:34:32 INFO   access: OK_PDF  (cache_fresh)
+23:34:32 INFO   unchanged since last run - reused previous extraction
+23:34:32 INFO   extract: EXTRACTED_NEEDS_REVIEW  flags=['SHORT_OUTPUT']
+23:34:32 INFO [42/85] ADRD-089  https://www.nia.nih.gov/health/alzheimers-and-dementia/preventing-alzheimers-disease-what-do-we-know
+23:34:32 INFO   access: OK_HTML  (cache_fresh)
+23:34:33 INFO   extract: EXTRACTED  flags=[]
+23:34:33 INFO [43/85] ADRD-090  https://www.nia.nih.gov/health/alzheimers-and-dementia/tips-living-alone-early-stage-dementia
+23:34:33 INFO   access: OK_HTML  (cache_fresh)
+23:34:33 INFO   extract: EXTRACTED  flags=[]
+23:34:33 INFO [44/85] ADRD-091  https://www.nia.nih.gov/health/alzheimers-and-dementia/what-do-we-know-about-diet-and-prevention-alzheimers-disease
+23:34:33 INFO   access: OK_HTML  (cache_fresh)
+23:34:33 INFO   extract: EXTRACTED  flags=[]
+23:34:33 INFO [45/85] ADRD-092  https://www.nia.nih.gov/health/alzheimers-and-dementia/what-limbic-predominant-age-related-tdp-43-encephalopathy-late
+23:34:34 INFO   access: OK_HTML  (cache_fresh)
+23:34:34 INFO   extract: EXTRACTED  flags=[]
+23:34:34 INFO [46/85] ADRD-093  https://www.nia.nih.gov/health/alzheimers-causes-and-risk-factors/alzheimers-disease-genetics-fact-sheet
+23:34:34 INFO   access: OK_HTML  (cache_fresh)
+23:34:34 INFO   extract: EXTRACTED  flags=[]
+23:34:34 INFO [47/85] ADRD-095  https://order.nia.nih.gov/sites/default/files/2021-02/alzheimers-down-syndrome.pdf
+23:34:34 INFO   access: OK_PDF  (cache_fresh)
+23:34:34 INFO   unchanged since last run - reused previous extraction
+23:34:34 INFO   extract: EXTRACTED  flags=[]
+23:34:34 INFO [48/85] ADRD-096  https://www.alz.org/alzheimers-dementia/what-is-dementia/types-of-dementia/down-syndrome
+23:34:35 INFO   access: OK_HTML  (cache_fresh)
+23:34:35 INFO   extract: EXTRACTED  flags=[]
+23:34:35 INFO [49/85] ADRD-099  https://www.nia.nih.gov/health/alzheimers-symptoms-and-diagnosis/how-biomarkers-help-diagnose-dementia
+23:34:35 INFO   access: OK_HTML  (cache_fresh)
+23:34:35 INFO   extract: EXTRACTED  flags=[]
+23:34:35 INFO [50/85] ADRD-100  https://www.nia.nih.gov/health/alzheimers-symptoms-and-diagnosis/how-alzheimers-disease-diagnosed
+23:34:35 INFO   access: OK_HTML  (cache_fresh)
+23:34:35 INFO   extract: EXTRACTED  flags=[]
+23:34:35 INFO [51/85] ADRD-101  https://www.nia.nih.gov/health/alzheimers-symptoms-and-diagnosis/what-are-signs-alzheimers-disease
+23:34:36 INFO   access: OK_HTML  (cache_fresh)
+23:34:36 INFO   extract: EXTRACTED  flags=[]
+23:34:36 INFO [52/85] ADRD-102  https://www.nia.nih.gov/health/alzheimers-treatment/how-alzheimers-disease-treated
+23:34:36 INFO   access: OK_HTML  (cache_fresh)
+23:34:36 INFO   extract: EXTRACTED  flags=[]
+23:34:36 INFO [53/85] ADRD-103  https://www.nia.nih.gov/health/alzheimers-treatment/next-steps-after-alzheimers-diagnosis
+23:34:36 INFO   access: OK_HTML  (cache_fresh)
+23:34:36 INFO   extract: EXTRACTED  flags=[]
+23:34:36 INFO [54/85] ADRD-104  https://www.nia.nih.gov/health/alzheimers-caregiving/adapting-activities-people-alzheimers-disease
+23:34:37 INFO   access: OK_HTML  (cache_fresh)
+23:34:37 INFO   extract: EXTRACTED  flags=[]
+23:34:37 INFO [55/85] ADRD-105  https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/communicating-someone-who-has-alzheimers
+23:34:37 INFO   access: OK_HTML  (cache_fresh)
+23:34:37 INFO   extract: EXTRACTED  flags=[]
+23:34:37 INFO [56/85] ADRD-106  https://www.nia.nih.gov/health/alzheimers-and-relationships/helping-family-and-friends-understand-alzheimers-disease
+23:34:37 INFO   access: OK_HTML  (cache_fresh)
+23:34:37 INFO   extract: EXTRACTED  flags=[]
+23:34:37 INFO [57/85] ADRD-107  https://www.nia.nih.gov/health/alzheimers-caregiving/alzheimers-caregiving-bathing-dressing-and-grooming
+23:34:37 INFO   access: OK_HTML  (cache_fresh)
+23:34:37 INFO   extract: EXTRACTED  flags=[]
+23:34:38 INFO [58/85] ADRD-108  https://www.nia.nih.gov/health/alzheimers-caregiving/alzheimers-caregiving-caring-yourself
+23:34:38 INFO   access: OK_HTML  (cache_fresh)
+23:34:38 INFO   extract: EXTRACTED  flags=[]
+23:34:38 INFO [59/85] ADRD-109  https://www.nia.nih.gov/health/alzheimers-caregiving/alzheimers-caregiving-finding-long-term-care
+23:34:38 INFO   access: OK_HTML  (cache_fresh)
+23:34:38 INFO   extract: EXTRACTED  flags=[]
+23:34:39 INFO [60/85] ADRD-110  https://www.nia.nih.gov/health/alzheimers-caregiving/care-last-stages-alzheimers-disease
+23:34:39 INFO   access: OK_HTML  (cache_fresh)
+23:34:39 INFO   extract: EXTRACTED  flags=[]
+23:34:39 INFO [61/85] ADRD-111  https://www.nia.nih.gov/health/alzheimers-caregiving/common-medical-problems-alzheimers-disease-information-caregivers
+23:34:39 INFO   access: OK_HTML  (cache_fresh)
+23:34:39 INFO   extract: EXTRACTED  flags=[]
+23:34:39 INFO [62/85] ADRD-112  https://www.nia.nih.gov/health/alzheimers-caregiving/getting-help-alzheimers-caregiving
+23:34:39 INFO   access: OK_HTML  (cache_fresh)
+23:34:39 INFO   extract: EXTRACTED  flags=[]
+23:34:40 INFO [63/85] ADRD-113  https://www.nia.nih.gov/health/alzheimers-caregiving/taking-person-alzheimers-disease-hospital
+23:34:40 INFO   access: OK_HTML  (cache_fresh)
+23:34:40 INFO   extract: EXTRACTED  flags=[]
+23:34:40 INFO [64/85] ADRD-114  https://www.nia.nih.gov/health/sleep/managing-sleep-problems-alzheimers-disease
+23:34:40 INFO   access: OK_HTML  (cache_fresh)
+23:34:40 INFO   extract: EXTRACTED  flags=[]
+23:34:40 INFO [65/85] ADRD-115  https://www.nia.nih.gov/health/alzheimers-caregiving/tips-caregivers-helping-people-alzheimers-disease-eat-well
+23:34:40 INFO   access: OK_HTML  (cache_fresh)
+23:34:41 INFO   extract: EXTRACTED  flags=[]
+23:34:41 INFO [66/85] ADRD-116  https://www.nia.nih.gov/health/safety/driving-safety-and-alzheimers-disease
+23:34:41 INFO   access: OK_HTML  (cache_fresh)
+23:34:41 INFO   extract: EXTRACTED  flags=[]
+23:34:41 INFO [67/85] ADRD-117  https://www.nia.nih.gov/health/safety/alzheimers-caregiving-home-safety-tips
+23:34:41 INFO   access: OK_HTML  (cache_fresh)
+23:34:41 INFO   extract: EXTRACTED  flags=[]
+23:34:42 INFO [68/85] ADRD-118  https://www.nia.nih.gov/health/falls-and-falls-prevention/preventing-falls-home-room-room
+23:34:42 INFO   access: OK_HTML  (cache_fresh)
+23:34:42 INFO   extract: EXTRACTED  flags=[]
+23:34:42 INFO [69/85] ADRD-119  https://www.alzheimers.gov/life-with-dementia/planning-after-diagnosis
+23:34:42 INFO   access: OK_HTML  (cache_fresh)
+23:34:42 INFO   extract: EXTRACTED_NEEDS_REVIEW  flags=['HTML_BODY_FALLBACK']
+23:34:42 INFO [70/85] ADRD-120  https://www.nia.nih.gov/health/legal-and-financial-planning/managing-money-problems-people-dementia
+23:34:42 INFO   access: OK_HTML  (cache_fresh)
+23:34:42 INFO   extract: EXTRACTED  flags=[]
+23:34:43 INFO [71/85] ADRD-121  https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-alzheimers-behaviors-rummaging-and
+23:34:43 INFO   access: OK_HTML  (cache_fresh)
+23:34:43 INFO   extract: EXTRACTED  flags=[]
+23:34:43 INFO [72/85] ADRD-122  https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-alzheimers-behaviors-wandering-and
+23:34:43 INFO   access: OK_HTML  (cache_fresh)
+23:34:43 INFO   extract: EXTRACTED  flags=[]
+23:34:43 INFO [73/85] ADRD-123  https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/coping-agitation-aggression-and-sundowning
+23:34:43 INFO   access: OK_HTML  (cache_fresh)
+23:34:43 INFO   extract: EXTRACTED  flags=[]
+23:34:44 INFO [74/85] ADRD-124  https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/alzheimers-caregiving-coping-hallucinations
+23:34:44 INFO   access: OK_HTML  (cache_fresh)
+23:34:44 INFO   extract: EXTRACTED  flags=[]
+23:34:44 INFO [75/85] ADRD-125  https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/alzheimers-caregiving-managing-personality-and
+23:34:44 INFO   access: OK_HTML  (cache_fresh)
+23:34:44 INFO   extract: EXTRACTED  flags=[]
+23:34:44 INFO [76/85] ADRD-126  https://www.nia.nih.gov/health/caregiving/taking-care-yourself-tips-caregivers
+23:34:44 INFO   access: OK_HTML  (cache_fresh)
+23:34:44 INFO   extract: EXTRACTED  flags=[]
+23:34:45 INFO [77/85] ADRD-127  https://www.nia.nih.gov/health/caregiving/sharing-caregiving-responsibilities
+23:34:45 INFO   access: OK_HTML  (cache_fresh)
+23:34:45 INFO   extract: EXTRACTED  flags=[]
+23:34:45 INFO [78/85] ADRD-128  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Overlooked%20Cases%20of%20Mild%20Cognitive%20Impairment%20Implications%20to.pdf
+23:34:45 INFO   access: OK_PDF  (local)
+23:34:45 INFO   unchanged since last run - reused previous extraction
+23:34:45 INFO   extract: EXTRACTED  flags=[]
+23:34:45 INFO [79/85] ADRD-129  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/The%20Alzheimer%E2%80%99s%20Disease%20Clinical%20Spectrum.pdf
+23:34:45 INFO   access: OK_PDF  (local)
+23:34:45 INFO   unchanged since last run - reused previous extraction
+23:34:45 INFO   extract: EXTRACTED  flags=[]
+23:34:45 INFO [80/85] ADRD-130  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Polypharmacy%20in%20Older%20Adults%20with%20Alzheimer%E2%80%99s%20Disease.pdf
+23:34:45 INFO   access: OK_PDF  (local)
+23:34:45 INFO   unchanged since last run - reused previous extraction
+23:34:45 INFO   extract: EXTRACTED  flags=[]
+23:34:46 INFO [81/85] ADRD-131  file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Treatment%20Challenges%20for%20the%20Future.pdf
+23:34:46 INFO   access: OK_PDF  (local)
+23:34:46 INFO   unchanged since last run - reused previous extraction
+23:34:46 INFO   extract: EXTRACTED  flags=[]
+23:34:46 INFO [82/85] ADRD-132  https://www.cdc.gov/alzheimers-dementia/about/index.html
+23:34:46 INFO   access: OK_HTML  (cache_fresh)
+23:34:46 INFO   extract: EXTRACTED  flags=[]
+23:34:46 INFO [83/85] ADRD-133  https://www.cdc.gov/alzheimers-dementia/signs-symptoms/index.html
+23:34:46 INFO   access: OK_HTML  (cache_fresh)
+23:34:46 INFO   extract: EXTRACTED  flags=[]
+23:34:46 INFO [84/85] ADRD-134  https://www.cdc.gov/alzheimers-dementia/prevention/index.html
+23:34:46 INFO   access: OK_HTML  (cache_fresh)
+23:34:47 INFO   extract: EXTRACTED  flags=[]
+23:34:47 INFO [85/85] ADRD-135  https://www.cdc.gov/alzheimers-dementia/signs-symptoms/alzheimers.html
+23:34:47 INFO   access: OK_HTML  (cache_fresh)
+23:34:47 INFO   extract: EXTRACTED  flags=[]
+23:34:47 INFO Wrote source_inventory_docling.xlsx

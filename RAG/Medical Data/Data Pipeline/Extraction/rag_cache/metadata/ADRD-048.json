@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0",
+  "source_id": "ADRD-048",
+  "rag_metadata": {
+    "source_id": "ADRD-048",
+    "title": "Global status report on the public health response to dementia",
+    "url": "https://iris.who.int/server/api/core/bitstreams/9e8aab50-ca34-45e0-9fb0-26e675746f65/content",
+    "organization": "WHO",
+    "document_type": "Report",
+    "publication_date": "2021-09-02",
+    "last_updated": "unverified",
+    "categories": "8. Caregiver Health & Support; 1. Condition Overview & Progression",
+    "audience": "Policymaker; Clinician",
+    "kb_categories": "C8 Caregiver Health & Support; C1 Condition Overview & Progression",
+    "specific_topics": "Global policy status, caregiver support, services",
+    "conditions_covered": "Dementia",
+    "source_type": "Report"
+  },
+  "source_management": {
+    "credibility_notes": "T1. Mid-term review of the global action plan (62 countries reporting to the Global Dementia Observatory). Burden estimates are from 2019 data and are dated; the executive summary is CC BY-NC-SA 3.0 IGO (non-commercial).",
+    "credibility_notes_reassessed": "WHO 2021; data from 2019.",
+    "decision": "Include",
+    "local_file": null,
+    "extraction_status": "Pending",
+    "user_note": null,
+    "academic_decision": "INCLUDE",
+    "academic_reason": "Policy survey.",
+    "rag_decision": "EXCLUDE",
+    "rag_reason": "Policy document.",
+    "screening_notes": null,
+    "verification_status": "PARTIAL – not re-fetched in this pass; page title/excerpt was returned by live search on 2026-11-23. Accessibility not directly confirmed.",
+    "categories_previous": "Public Health & Policy; Epidemiology & Statistics; Caregiving & Support",
+    "_original_column_names": {
+      "user_note": "user_note (unnamed in original)"
+    }
+  },
+  "extraction": {
+    "final_url": "https://iris.who.int/server/api/core/bitstreams/9e8aab50-ca34-45e0-9fb0-26e675746f65/content",
+    "extraction_status": "EXTRACTED",
+    "extraction_method": "docling-pdf",
+    "extraction_date": "2026-11-29T00:03:36+00:00",
+    "raw_file_path": "rag_cache/raw_files/ADRD-048.pdf",
+    "markdown_path": "rag_cache/docling_md/ADRD-048.md",
+    "structured_json_path": "rag_cache/docling_json/ADRD-048.json",
+    "content_hash": "30e3c84fd15a547dda9c6ba044d297dde24512be4ba45f2811215d288b94ee8f",
+    "extracted_characters": 499525,
+    "duplicate_of": null,
+    "quality_review_status": "OK",
+    "quality_flags": [],
+    "extraction_notes": "Low-text pages: [2, 137]",
+    "page_count": 137,
+    "docling_version": "2.145.0",
+    "pipeline_version": "1.1",
+    "reused_from_previous_run": true,
+    "fingerprint": "408103981207147e992fb2eadae915775a096f0c31281275e8bbe5e7c53786e5",
+    "quality_details": {
+      "expected_pages": 137,
+      "processed_pages": 137,
+      "low_text_pages": [
+        2,
+        137
+      ]
+    },
+    "raw_sha256": "02ecdada664e3ea81be38d88286b1da2b34e0670da0b6a74517f50d8c9cb46ed"
+  },
+  "access_check": {
+    "check_date": "2026-12-06T21:34:26+00:00",
+    "source_kind": "url",
+    "access_status": "OK_PDF",
+    "access_note": "Valid PDF signature (7,355,941 bytes). From cache; last live check 2026-11-28T19:08:38+00:00.",
+    "needs_manual_retrieval": false,
+    "ready_for_extraction": true,
+    "http_status": 200,
+    "content_type": "application/pdf;charset=UTF-8",
+    "file_size_bytes": 7355941,
+    "detected_type": "pdf",
+    "pdf_signature_valid": true,
+    "final_url": "https://iris.who.int/server/api/core/bitstreams/9e8aab50-ca34-45e0-9fb0-26e675746f65/content",
+    "redirected": false,
+    "cache_status": "cache_fresh",
+    "raw_file_path": "rag_cache/raw_files/ADRD-048.pdf",
+    "content_sha256": "02ecdada664e3ea81be38d88286b1da2b34e0670da0b6a74517f50d8c9cb46ed",
+    "flags": []
+  },
+  "extracted_candidates": {
+    "extracted_title": "© World Health Organization 2021",
+    "extracted_last_updated": null,
+    "extracted_publication_date": null
+  },
+  "chunking_hints": {
+    "inherit_to_chunks": [
+      "source_id",
+      "title",
+      "url",
+      "organization",
+      "document_type",
+      "publication_date",
+      "last_updated",
+      "categories",
+      "audience",
+      "kb_categories",
+      "specific_topics",
+      "conditions_covered",
+      "source_type"
+    ],
+    "chunk_level_fields": [
+      "chunk_index",
+      "section_path",
+      "page_numbers"
+    ],
+    "page_numbers_available": true,
+    "section_headings_available": true,
+    "structured_json_path": "rag_cache/docling_json/ADRD-048.json",
+    "note": "Derive section/page from the Docling JSON at chunking time; leave null when not available. source_management fields are intentionally not inherited by chunks."
+  }
+}

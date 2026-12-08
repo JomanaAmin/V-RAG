@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "source_id": "ADRD-126",
+  "rag_metadata": {
+    "source_id": "ADRD-126",
+    "title": "Taking Care of Yourself: Tips for Caregivers",
+    "url": "https://www.nia.nih.gov/health/caregiving/taking-care-yourself-tips-caregivers",
+    "organization": "NIA (NIH)",
+    "document_type": "Patient education web page",
+    "publication_date": "unverified",
+    "last_updated": "2023-10-12",
+    "categories": "8. Caregiver Health & Support",
+    "audience": "Caregiver",
+    "kb_categories": "C8 Caregiver Health & Support",
+    "specific_topics": "Caregiver self-care (title-based)",
+    "conditions_covered": "Caregivers (general; not dementia-specific)",
+    "source_type": "Official educational resource (web page)"
+  },
+  "source_management": {
+    "credibility_notes": "T3. NIA (federal agency) patient education page; content last reviewed 2023-10-12.",
+    "credibility_notes_reassessed": "NIA/NIH (US federal research agency). Plain-language consumer page; no methods or reference list reviewed. Limitations: US-centric; pages are revised in place, so capture 'last reviewed' date at download. Topics inferred from title/URL until full text is read.",
+    "decision": "Include",
+    "local_file": null,
+    "extraction_status": "Pending",
+    "user_note": null,
+    "academic_decision": "EXCLUDE",
+    "academic_reason": "Educational resource, not research; RAG use only.",
+    "rag_decision": "INCLUDE",
+    "rag_reason": "Official, actionable plain-language guidance for patients/caregivers.",
+    "screening_notes": "Publication date: not shown by NIA (pages carry a 'content reviewed' date only). Decision copied from rag_decision (original 'decision' was blank).",
+    "verification_status": "NOT VERIFIED – URL supplied by user; not accessed in this session. | 2026-11-24: metadata read from page – Content reviewed: Oct 12, 2023.",
+    "categories_previous": null,
+    "_original_column_names": {
+      "user_note": "user_note (unnamed in original)"
+    }
+  },
+  "extraction": {
+    "final_url": "https://www.nia.nih.gov/health/caregiving/taking-care-yourself-tips-caregivers",
+    "extraction_status": "EXTRACTED",
+    "extraction_method": "bs4-main-content+docling-html",
+    "extraction_date": "2026-12-06T21:34:44+00:00",
+    "raw_file_path": "rag_cache/raw_files/ADRD-126.html",
+    "markdown_path": "rag_cache/docling_md/ADRD-126.md",
+    "structured_json_path": "rag_cache/docling_json/ADRD-126.json",
+    "content_hash": "0c377562a2c33afe1e39062bea7e90998945ac1cf115fa628508e53425f1e947",
+    "extracted_characters": 11855,
+    "duplicate_of": null,
+    "quality_review_status": "OK",
+    "quality_flags": [],
+    "extraction_notes": "No quality flags.",
+    "page_count": null,
+    "docling_version": "2.145.0",
+    "pipeline_version": "1.1",
+    "reused_from_previous_run": false,
+    "fingerprint": "423668012982d389fe8ee90294c9ddb2756fc0f08448f12c90a49f0c762e8f7f",
+    "quality_details": {
+      "main_container": "main",
+      "link_text_ratio": 0.041,
+      "cleaned_html_chars": 10661,
+      "layout_tables_unwrapped": 0,
+      "data_tables_kept": 0
+    },
+    "raw_sha256": "afaf3978a7062b65912a46699319c05c276fc61dcb2cd8527e7e36e9705ff36e"
+  },
+  "access_check": {
+    "check_date": "2026-12-06T21:34:44+00:00",
+    "source_kind": "url",
+    "access_status": "OK_HTML",
+    "access_note": "HTML page. 10,661 chars of main text (container: main). From cache; last live check 2026-11-28T19:09:51+00:00.",
+    "needs_manual_retrieval": false,
+    "ready_for_extraction": true,
+    "http_status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "file_size_bytes": 70809,
+    "detected_type": "html",
+    "pdf_signature_valid": null,
+    "final_url": "https://www.nia.nih.gov/health/caregiving/taking-care-yourself-tips-caregivers",
+    "redirected": false,
+    "cache_status": "cache_fresh",
+    "raw_file_path": "rag_cache/raw_files/ADRD-126.html",
+    "content_sha256": "afaf3978a7062b65912a46699319c05c276fc61dcb2cd8527e7e36e9705ff36e",
+    "flags": []
+  },
+  "extracted_candidates": {
+    "extracted_title": "Taking Care of Yourself: Tips for Caregivers",
+    "extracted_last_updated": null,
+    "extracted_publication_date": null
+  },
+  "chunking_hints": {
+    "inherit_to_chunks": [
+      "source_id",
+      "title",
+      "url",
+      "organization",
+      "document_type",
+      "publication_date",
+      "last_updated",
+      "categories",
+      "audience",
+      "kb_categories",
+      "specific_topics",
+      "conditions_covered",
+      "source_type"
+    ],
+    "chunk_level_fields": [
+      "chunk_index",
+      "section_path",
+      "page_numbers"
+    ],
+    "page_numbers_available": false,
+    "section_headings_available": true,
+    "structured_json_path": "rag_cache/docling_json/ADRD-126.json",
+    "note": "Derive section/page from the Docling JSON at chunking time; leave null when not available. source_management fields are intentionally not inherited by chunks."
+  }
+}

@@ -1,0 +1,12 @@
+[image_caption] Older woman looking out a window
+[image_placeholder] <!-- image -->
+[redirect_sentence] For more detailed information on these warning signs, please download the 10 War
+[promo_or_banner] [Low Resolution Video](https://www.cdc.gov/aging/videos/AD-HAP-not-normal.mp4)
+[promo_or_banner] [Low Resolution Video](https://www.youtube.com/shorts/YhT58SSQQrA)
+[redirect_sentence] inside: Although Alzheimer's disease is the most common type of deme
+[redirect_sentence] Learn about common types of dementia, signs and symptoms, and risk factors.
+[footer_title] About Dementia
+[footer] August 15, 2024
+[footer] [Sources](#content-sources) [Print](#print) [Share](#share)
+[footer] Content Source:
+[footer] [National Center for Chronic Disease Prevention and Health Promotion](/nccdphp/i

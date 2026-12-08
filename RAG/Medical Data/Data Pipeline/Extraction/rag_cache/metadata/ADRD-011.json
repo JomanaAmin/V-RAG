@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0",
+  "source_id": "ADRD-011",
+  "rag_metadata": {
+    "source_id": "ADRD-011",
+    "title": "The Alzheimer's Association clinical practice guideline for the Diagnostic Evaluation, Testing, Counseling, and Disclosure of Suspected Alzheimer's Disease and Related Disorders (DETeCD-ADRD): Executive summary of recommendations for specialty care",
+    "url": "file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/ALZ-21-e14337.pdf",
+    "organization": "Alzheimer's Association (Alzheimer's & Dementia)",
+    "document_type": "Guideline (executive summary)",
+    "publication_date": "2024-12-23",
+    "last_updated": "unverified",
+    "categories": "2. Diagnosis & Care Planning; 7. Safety, Risks & Emergencies; 8. Caregiver Health & Support",
+    "audience": "Clinician",
+    "kb_categories": "C2 Diagnosis & Care Planning; C7 Safety, Risks & Emergencies; C8 Caregiver Health & Support",
+    "specific_topics": "Diagnostic evaluation tiers; cognitive-behavioral syndromes; informant history; labs/MRI; neuropsychology; FDG-PET/CSF/amyloid PET; genetic counselling; disclosure; safety concerns; care-partner involvement",
+    "conditions_covered": "Alzheimer's disease, FTD, Lewy body disease, vascular (VCID), mixed, MCI",
+    "source_type": "Clinical practice guideline (executive summary)"
+  },
+  "source_management": {
+    "credibility_notes": "T1. Peer-reviewed workgroup guideline (AAN-manual-style process) with 19 recommendations spanning primary and specialty care. Does not propose staging criteria. Alzheimers Dement 2025;21(1):e14337. Open access on PMC.",
+    "credibility_notes_reassessed": "Alzheimer's Association workgroup; modified-Delphi; 7,374 publications screened, 133 included; recommendations graded A/B. PMC copy is CC BY-NC-ND 4.0 (non-commercial, no adaptation) – matters for chunk rewriting. PMID 39713957 / DOI 10.1002/alz.14337 / 2024-12-23 confirmed.",
+    "decision": "Include",
+    "local_file": null,
+    "extraction_status": "Pending",
+    "user_note": null,
+    "academic_decision": "INCLUDE",
+    "academic_reason": "Current US diagnostic guideline.",
+    "rag_decision": "REVIEW",
+    "rag_reason": "Clinician-facing; good grounding for 'what happens in a diagnostic evaluation' but NC-ND licence complicates transformation.",
+    "screening_notes": "Metadata matches original row.",
+    "verification_status": "VERIFIED – fetched directly 2026-11-23; URL accessible and title matches. PMC article fetched and read (large page).",
+    "categories_previous": "Diagnosis & Assessment; Biomarkers; MCI; Dementia Types (general)",
+    "_original_column_names": {
+      "user_note": "user_note (unnamed in original)"
+    }
+  },
+  "extraction": {
+    "final_url": null,
+    "extraction_status": "EXTRACTED",
+    "extraction_method": "docling-pdf",
+    "extraction_date": "2026-11-28T23:34:13+00:00",
+    "raw_file_path": "rag_cache/raw_files/ADRD-011.pdf",
+    "markdown_path": "rag_cache/docling_md/ADRD-011.md",
+    "structured_json_path": "rag_cache/docling_json/ADRD-011.json",
+    "content_hash": "575ae47b3b6804d74e3c95aacc9d484e596396c588d41222bf05d3ea993b8fd2",
+    "extracted_characters": 162737,
+    "duplicate_of": null,
+    "quality_review_status": "OK",
+    "quality_flags": [],
+    "extraction_notes": "No quality flags.",
+    "page_count": 29,
+    "docling_version": "2.145.0",
+    "pipeline_version": "1.1",
+    "reused_from_previous_run": true,
+    "fingerprint": "f97fe2dd74ad9ebcf31cdebdb100e6bd812615e8ba6a00afd515606fe6ea56e0",
+    "quality_details": {
+      "expected_pages": 29,
+      "processed_pages": 29,
+      "low_text_pages": []
+    },
+    "raw_sha256": "d73e0d2b38c634ae6d7ef26aba776b9e8a7131342865e52e2fa089f1bb2a96d6"
+  },
+  "access_check": {
+    "check_date": "2026-12-06T21:34:10+00:00",
+    "source_kind": "local (file:// value in url column)",
+    "access_status": "OK_PDF",
+    "access_note": "Valid PDF signature (3,187,532 bytes). Source: Y:\\Grad\\GRAD1\\Methodology\\medical data collection\\Data Collection\\Data Inventory\\PDF\\include\\ALZ-21-e14337.pdf (file:// value in url column).",
+    "needs_manual_retrieval": false,
+    "ready_for_extraction": true,
+    "http_status": null,
+    "content_type": "",
+    "file_size_bytes": 3187532,
+    "detected_type": "pdf",
+    "pdf_signature_valid": true,
+    "final_url": "",
+    "redirected": null,
+    "cache_status": "local",
+    "raw_file_path": "rag_cache/raw_files/ADRD-011.pdf",
+    "content_sha256": "d73e0d2b38c634ae6d7ef26aba776b9e8a7131342865e52e2fa089f1bb2a96d6",
+    "flags": []
+  },
+  "extracted_candidates": {
+    "extracted_title": "PERSPECT I VE",
+    "extracted_last_updated": null,
+    "extracted_publication_date": null
+  },
+  "chunking_hints": {
+    "inherit_to_chunks": [
+      "source_id",
+      "title",
+      "url",
+      "organization",
+      "document_type",
+      "publication_date",
+      "last_updated",
+      "categories",
+      "audience",
+      "kb_categories",
+      "specific_topics",
+      "conditions_covered",
+      "source_type"
+    ],
+    "chunk_level_fields": [
+      "chunk_index",
+      "section_path",
+      "page_numbers"
+    ],
+    "page_numbers_available": true,
+    "section_headings_available": true,
+    "structured_json_path": "rag_cache/docling_json/ADRD-011.json",
+    "note": "Derive section/page from the Docling JSON at chunking time; leave null when not available. source_management fields are intentionally not inherited by chunks."
+  }
+}

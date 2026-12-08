@@ -1,0 +1,14 @@
+{
+  "url": "https://pi.lilly.com/us/kisunla-us-mg.pdf?s=mg",
+  "final_url": "https://pi.lilly.com/us/kisunla-us-mg.pdf?s=mg",
+  "http_status": 200,
+  "content_type": "application/pdf",
+  "etag": "\"1328cdea765d0cf1e6100d266f1aa3ad\"",
+  "last_modified": "Thu, 19 Nov 2026 21:02:03 GMT",
+  "size": 184543,
+  "sha256": "34db10045a508147d340e1153262f0d810e15f6a249f88b8f20743f34c8dc9bb",
+  "raw_file_path": "rag_cache/raw_files/ADRD-055.pdf",
+  "kind": "pdf",
+  "fetched_at": "2026-11-28T19:08:42+00:00",
+  "checked_at": "2026-11-28T19:08:42+00:00"
+}

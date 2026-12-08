@@ -1,0 +1,1390 @@
+{
+  "schema_name": "DoclingDocument",
+  "version": "1.10.0",
+  "name": "ADRD-042.clean",
+  "origin": {
+    "mimetype": "text/html",
+    "binary_hash": 11350555754227726654,
+    "filename": "ADRD-042.clean.html"
+  },
+  "furniture": {
+    "self_ref": "#/furniture",
+    "children": [],
+    "content_layer": "furniture",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "body": {
+    "self_ref": "#/body",
+    "children": [
+      {
+        "$ref": "#/texts/0"
+      },
+      {
+        "$ref": "#/texts/1"
+      }
+    ],
+    "content_layer": "body",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "$ref": "#/texts/26"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/27"
+        },
+        {
+          "$ref": "#/texts/28"
+        },
+        {
+          "$ref": "#/texts/29"
+        },
+        {
+          "$ref": "#/texts/30"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/1",
+      "parent": {
+        "$ref": "#/texts/37"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/38"
+        },
+        {
+          "$ref": "#/texts/39"
+        },
+        {
+          "$ref": "#/texts/40"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/2",
+      "parent": {
+        "$ref": "#/texts/41"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/42"
+        },
+        {
+          "$ref": "#/texts/43"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/3",
+      "parent": {
+        "$ref": "#/texts/41"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/45"
+        },
+        {
+          "$ref": "#/texts/46"
+        },
+        {
+          "$ref": "#/texts/47"
+        },
+        {
+          "$ref": "#/texts/48"
+        },
+        {
+          "$ref": "#/texts/49"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/4",
+      "parent": {
+        "$ref": "#/texts/50"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/52"
+        },
+        {
+          "$ref": "#/texts/53"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/5",
+      "parent": {
+        "$ref": "#/texts/50"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/54"
+        },
+        {
+          "$ref": "#/texts/55"
+        },
+        {
+          "$ref": "#/texts/56"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/6",
+      "parent": {
+        "$ref": "#/texts/57"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/58"
+        },
+        {
+          "$ref": "#/texts/59"
+        },
+        {
+          "$ref": "#/texts/60"
+        },
+        {
+          "$ref": "#/texts/61"
+        },
+        {
+          "$ref": "#/texts/62"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/7",
+      "parent": {
+        "$ref": "#/texts/67"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/68"
+        },
+        {
+          "$ref": "#/texts/71"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/8",
+      "parent": {
+        "$ref": "#/texts/68"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/69"
+        },
+        {
+          "$ref": "#/texts/70"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/9",
+      "parent": {
+        "$ref": "#/texts/71"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/72"
+        },
+        {
+          "$ref": "#/texts/73"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    }
+  ],
+  "texts": [
+    {
+      "self_ref": "#/texts/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "title",
+      "prov": [],
+      "orig": "Lecanemab-irmb Injection: MedlinePlus Drug Information",
+      "text": "Lecanemab-irmb Injection: MedlinePlus Drug Information"
+    },
+    {
+      "self_ref": "#/texts/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/2"
+        },
+        {
+          "$ref": "#/texts/3"
+        },
+        {
+          "$ref": "#/texts/9"
+        },
+        {
+          "$ref": "#/texts/11"
+        },
+        {
+          "$ref": "#/texts/23"
+        },
+        {
+          "$ref": "#/texts/25"
+        },
+        {
+          "$ref": "#/texts/31"
+        },
+        {
+          "$ref": "#/texts/33"
+        },
+        {
+          "$ref": "#/texts/36"
+        },
+        {
+          "$ref": "#/texts/50"
+        },
+        {
+          "$ref": "#/texts/57"
+        },
+        {
+          "$ref": "#/texts/63"
+        },
+        {
+          "$ref": "#/texts/67"
+        }
+      ],
+      "content_layer": "body",
+      "label": "title",
+      "prov": [],
+      "orig": "Lecanemab-irmb Injection",
+      "text": "Lecanemab-irmb Injection"
+    },
+    {
+      "self_ref": "#/texts/2",
+      "parent": {
+        "$ref": "#/texts/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "pronounced as (lek an' e mab)",
+      "text": "pronounced as (lek an' e mab)"
+    },
+    {
+      "self_ref": "#/texts/3",
+      "parent": {
+        "$ref": "#/texts/1"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/4"
+        },
+        {
+          "$ref": "#/texts/5"
+        },
+        {
+          "$ref": "#/texts/6"
+        },
+        {
+          "$ref": "#/texts/7"
+        },
+        {
+          "$ref": "#/texts/8"
+        }
+      ],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [],
+      "orig": "IMPORTANT WARNING:",
+      "text": "IMPORTANT WARNING:",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/4",
+      "parent": {
+        "$ref": "#/texts/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Lecanemab-irmb injection may cause a serious or life-threatening reaction called amyloid related imaging abnormalities (ARIA; a condition that may cause swelling and bleeding in the brain). If you experience any of the following symptoms, tell your doctor immediately or get emergency medical treatment: headache, confusion, dizziness, vision changes, nausea, difficulty walking or loss of balance, muscle weakness, difficulty speaking, or seizures.",
+      "text": "Lecanemab-irmb injection may cause a serious or life-threatening reaction called amyloid related imaging abnormalities (ARIA; a condition that may cause swelling and bleeding in the brain). If you experience any of the following symptoms, tell your doctor immediately or get emergency medical treatment: headache, confusion, dizziness, vision changes, nausea, difficulty walking or loss of balance, muscle weakness, difficulty speaking, or seizures."
+    },
+    {
+      "self_ref": "#/texts/5",
+      "parent": {
+        "$ref": "#/texts/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Always carry identification stating that you are receiving lecanemab-irmb injection. If you need an identification card, ask your pharmacist or doctor how to get one.",
+      "text": "Always carry identification stating that you are receiving lecanemab-irmb injection. If you need an identification card, ask your pharmacist or doctor how to get one."
+    },
+    {
+      "self_ref": "#/texts/6",
+      "parent": {
+        "$ref": "#/texts/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "The chance that you will develop ARIA during your treatment with lecanemab-irmb may be higher if you have a genetic (inherited) risk factor. Your doctor may order a blood test to help decide if this medication is right for you. Tell your doctor if you are taking medications that may cause bleeding.",
+      "text": "The chance that you will develop ARIA during your treatment with lecanemab-irmb may be higher if you have a genetic (inherited) risk factor. Your doctor may order a blood test to help decide if this medication is right for you. Tell your doctor if you are taking medications that may cause bleeding."
+    },
+    {
+      "self_ref": "#/texts/7",
+      "parent": {
+        "$ref": "#/texts/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Keep all appointments with your doctor and the laboratory. Your doctor will order certain tests such as magnetic resonance imaging (MRI; a medical test that uses powerful magnets to take pictures of the inside of the body) scans before and during treatment to check your body's response to lecanemab-irmb.",
+      "text": "Keep all appointments with your doctor and the laboratory. Your doctor will order certain tests such as magnetic resonance imaging (MRI; a medical test that uses powerful magnets to take pictures of the inside of the body) scans before and during treatment to check your body's response to lecanemab-irmb."
+    },
+    {
+      "self_ref": "#/texts/8",
+      "parent": {
+        "$ref": "#/texts/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "You will be given the Medication Guide. Read the information carefully and ask your doctor or pharmacist if you have any questions.",
+      "text": "You will be given the Medication Guide. Read the information carefully and ask your doctor or pharmacist if you have any questions."
+    },
+    {
+      "self_ref": "#/texts/9",
+      "parent": {
+        "$ref": "#/texts/1"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/10"
+        }
+      ],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [],
+      "orig": "Why is this medication prescribed?",
+      "text": "Why is this medication prescribed?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/10",
+      "parent": {
+        "$ref": "#/texts/9"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Lecanemab-irmb injection is used to treat Alzheimer's disease (a brain disorder that affects memory, thinking, and behavior) in patients with mild disease. Lecanemab-irmb is in a class of medications called monoclonal antibodies. It works by reducing amyloid beta plaques, abnormal proteins that develop in the brain and contribute to the progression of Alzheimer's disease.",
+      "text": "Lecanemab-irmb injection is used to treat Alzheimer's disease (a brain disorder that affects memory, thinking, and behavior) in patients with mild disease. Lecanemab-irmb is in a class of medications called monoclonal antibodies. It works by reducing amyloid beta plaques, abnormal proteins that develop in the brain and contribute to the progression of Alzheimer's disease."
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "$ref": "#/texts/1"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/12"
+        },
+        {
+          "$ref": "#/texts/13"
+        },
+        {
+          "$ref": "#/texts/14"
+        },
+        {
+          "$ref": "#/texts/15"
+        },
+        {
+          "$ref": "#/texts/16"
+        },
+        {
+          "$ref": "#/texts/17"
+        },
+        {
+          "$ref": "#/texts/18"
+        },
+        {
+          "$ref": "#/texts/19"
+        },
+        {
+          "$ref": "#/texts/20"
+        },
+        {
+          "$ref": "#/texts/21"
+        },
+        {
+          "$ref": "#/texts/22"
+        }
+      ],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [],
+      "orig": "How should this medicine be used?",
+      "text": "How should this medicine be used?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "$ref": "#/texts/11"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Lecanemab-irmb injection comes as a solution (liquid) to infuse intravenously (into a vein) over about an hour by a doctor or nurse in a healthcare setting. lt is given every 2 or 4 weeks. Lecanemab-irmb injection also comes as a solution in a prefilled autoinjector to inject subcutaneously (under the skin). It is given subcutaneously every week.",
+      "text": "Lecanemab-irmb injection comes as a solution (liquid) to infuse intravenously (into a vein) over about an hour by a doctor or nurse in a healthcare setting. lt is given every 2 or 4 weeks. Lecanemab-irmb injection also comes as a solution in a prefilled autoinjector to inject subcutaneously (under the skin). It is given subcutaneously every week."
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "$ref": "#/texts/11"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Use lecanemab-irmb injection exactly as directed. Do not use more or less of it or use it more often than prescribed by your doctor.",
+      "text": "Use lecanemab-irmb injection exactly as directed. Do not use more or less of it or use it more often than prescribed by your doctor."
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "$ref": "#/texts/11"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "You will receive your two subcutaneous doses of lecanemab-irmb injection in your doctor's office. After that, you may be allowed to give the injections at home. You or a caregiver will be shown how to inject the medicine. You will also be given the instructions for use. Read these carefully.Talk to your doctor or pharmacist if you have any questions on how to use the medicine.",
+      "text": "You will receive your two subcutaneous doses of lecanemab-irmb injection in your doctor's office. After that, you may be allowed to give the injections at home. You or a caregiver will be shown how to inject the medicine. You will also be given the instructions for use. Read these carefully.Talk to your doctor or pharmacist if you have any questions on how to use the medicine."
+    },
+    {
+      "self_ref": "#/texts/15",
+      "parent": {
+        "$ref": "#/texts/11"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Use each autoinjector only once. Dispose of used needles in a puncture-resistant container. Talk to your doctor or pharmacist about how to dispose of the puncture-resistant container.",
+      "text": "Use each autoinjector only once. Dispose of used needles in a puncture-resistant container. Talk to your doctor or pharmacist about how to dispose of the puncture-resistant container."
+    },
+    {
+      "self_ref": "#/texts/16",
+      "parent": {
+        "$ref": "#/texts/11"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Remove the autoinjector from the refrigerator. Place it on a flat surface. Allow it warm to room temperature for 20 minutes before you inject the medication. Do not try to warm the medication by heating it in a microwave, placing it in hot water, or through any other method.",
+      "text": "Remove the autoinjector from the refrigerator. Place it on a flat surface. Allow it warm to room temperature for 20 minutes before you inject the medication. Do not try to warm the medication by heating it in a microwave, placing it in hot water, or through any other method."
+    },
+    {
+      "self_ref": "#/texts/17",
+      "parent": {
+        "$ref": "#/texts/11"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Do not remove the cap from the autoinjector until you are ready to inject lecanemab-irmb. Do not replace the cap after you remove it. Do not use the autoinjector if you drop it on the floor or if it is cracked or broken.",
+      "text": "Do not remove the cap from the autoinjector until you are ready to inject lecanemab-irmb. Do not replace the cap after you remove it. Do not use the autoinjector if you drop it on the floor or if it is cracked or broken."
+    },
+    {
+      "self_ref": "#/texts/18",
+      "parent": {
+        "$ref": "#/texts/11"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Always look at lecanemab-irmb solution before you inject it. Check that the expiration date has not passed and the liquid is clear to colorless or pale yellow. Do not use lecanemab-irmb injection if it is cloudy, discolored, or has solid particles. Do not shake it.",
+      "text": "Always look at lecanemab-irmb solution before you inject it. Check that the expiration date has not passed and the liquid is clear to colorless or pale yellow. Do not use lecanemab-irmb injection if it is cloudy, discolored, or has solid particles. Do not shake it."
+    },
+    {
+      "self_ref": "#/texts/19",
+      "parent": {
+        "$ref": "#/texts/11"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "You can inject lecanemab-irmb injection anywhere on the front of your thighs (upper leg) or stomach except your navel (belly button) and the area 2 inches (5 centimeters) around it. If a caregiver injects the medication, the back of the upper arm may also be used. Do not inject into an area where the skin is tender, bruised, red, or hard or where you have scars, tattoos, or stretch marks.",
+      "text": "You can inject lecanemab-irmb injection anywhere on the front of your thighs (upper leg) or stomach except your navel (belly button) and the area 2 inches (5 centimeters) around it. If a caregiver injects the medication, the back of the upper arm may also be used. Do not inject into an area where the skin is tender, bruised, red, or hard or where you have scars, tattoos, or stretch marks."
+    },
+    {
+      "self_ref": "#/texts/20",
+      "parent": {
+        "$ref": "#/texts/11"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "If lecanemab-irmb injection is given intravenously, it may cause serious reactions during or shortly after the infusion. A doctor or nurse will watch you carefully while you receive the medication. You may be given other medications to help prevent and treat reactions. If you experience any of the following symptoms, tell your doctor immediately: fever, chills, body aches, joint pain, nausea, vomiting, dizziness or lightheadedness, fast or pounding heartbeat, or difficulty breathing or shortness of breath.",
+      "text": "If lecanemab-irmb injection is given intravenously, it may cause serious reactions during or shortly after the infusion. A doctor or nurse will watch you carefully while you receive the medication. You may be given other medications to help prevent and treat reactions. If you experience any of the following symptoms, tell your doctor immediately: fever, chills, body aches, joint pain, nausea, vomiting, dizziness or lightheadedness, fast or pounding heartbeat, or difficulty breathing or shortness of breath."
+    },
+    {
+      "self_ref": "#/texts/21",
+      "parent": {
+        "$ref": "#/texts/11"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Your doctor may need to interrupt your treatment or stop your treatment depending on your response to the medication and any side effects that you experience. Be sure to tell your doctor how you are feeling during your treatment.",
+      "text": "Your doctor may need to interrupt your treatment or stop your treatment depending on your response to the medication and any side effects that you experience. Be sure to tell your doctor how you are feeling during your treatment."
+    },
+    {
+      "self_ref": "#/texts/22",
+      "parent": {
+        "$ref": "#/texts/11"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Lecanemab-irmb controls Alzheimer's disease but does not cure it. Continue to take lecanemab-irmb even if you feel well. Do not stop using lecanemab-irmb without talking to your doctor.",
+      "text": "Lecanemab-irmb controls Alzheimer's disease but does not cure it. Continue to take lecanemab-irmb even if you feel well. Do not stop using lecanemab-irmb without talking to your doctor."
+    },
+    {
+      "self_ref": "#/texts/23",
+      "parent": {
+        "$ref": "#/texts/1"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/24"
+        }
+      ],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [],
+      "orig": "Other uses for this medicine",
+      "text": "Other uses for this medicine",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/24",
+      "parent": {
+        "$ref": "#/texts/23"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "This medication may be prescribed for other uses; ask your doctor or pharmacist for more information.",
+      "text": "This medication may be prescribed for other uses; ask your doctor or pharmacist for more information."
+    },
+    {
+      "self_ref": "#/texts/25",
+      "parent": {
+        "$ref": "#/texts/1"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/26"
+        }
+      ],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [],
+      "orig": "What special precautions should I follow?",
+      "text": "What special precautions should I follow?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/26",
+      "parent": {
+        "$ref": "#/texts/25"
+      },
+      "children": [
+        {
+          "$ref": "#/groups/0"
+        }
+      ],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [],
+      "orig": "Before receiving lecanemab-irmb injection,",
+      "text": "Before receiving lecanemab-irmb injection,",
+      "level": 2
+    },
+    {
+      "self_ref": "#/texts/27",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "tell your doctor and pharmacist if you are allergic to this medication, any part of this medication, or any other medications, foods, or substances. Tell your doctor or pharmacist about the allergy and what symptoms you had.",
+      "text": "tell your doctor and pharmacist if you are allergic to this medication, any part of this medication, or any other medications, foods, or substances. Tell your doctor or pharmacist about the allergy and what symptoms you had.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/28",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "tell your doctor and pharmacist what prescription and nonprescription medications, vitamins, nutritional supplements, and herbal products you are taking or plan to take while receiving lecanemab-irmb injection. Your doctor may need to change the doses of your medications or monitor you carefully for side effects.",
+      "text": "tell your doctor and pharmacist what prescription and nonprescription medications, vitamins, nutritional supplements, and herbal products you are taking or plan to take while receiving lecanemab-irmb injection. Your doctor may need to change the doses of your medications or monitor you carefully for side effects.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/29",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "the following nonprescription product may interact with lecanemab-irmb injection: aspirin. Be sure to let your doctor and pharmacist know that you are taking this medication before you start receiving lecanemab-irmb injection. Do not start this medication while receiving lecanemab-irmb injection without discussing with your healthcare provider.",
+      "text": "the following nonprescription product may interact with lecanemab-irmb injection: aspirin. Be sure to let your doctor and pharmacist know that you are taking this medication before you start receiving lecanemab-irmb injection. Do not start this medication while receiving lecanemab-irmb injection without discussing with your healthcare provider.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/30",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "tell your doctor if you are pregnant, plan to become pregnant, or are breast-feeding. If you become pregnant while taking lecanemab-irmb, call your doctor.",
+      "text": "tell your doctor if you are pregnant, plan to become pregnant, or are breast-feeding. If you become pregnant while taking lecanemab-irmb, call your doctor.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/31",
+      "parent": {
+        "$ref": "#/texts/1"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/32"
+        }
+      ],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [],
+      "orig": "What special dietary instructions should I follow?",
+      "text": "What special dietary instructions should I follow?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/32",
+      "parent": {
+        "$ref": "#/texts/31"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Unless your doctor tells you otherwise, continue your normal diet.",
+      "text": "Unless your doctor tells you otherwise, continue your normal diet."
+    },
+    {
+      "self_ref": "#/texts/33",
+      "parent": {
+        "$ref": "#/texts/1"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/34"
+        },
+        {
+          "$ref": "#/texts/35"
+        }
+      ],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [],
+      "orig": "What should I do if I forget a dose?",
+      "text": "What should I do if I forget a dose?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/34",
+      "parent": {
+        "$ref": "#/texts/33"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "If you miss an appointment to receive lecanemab-irmb, call your healthcare provider's office as soon as possible.",
+      "text": "If you miss an appointment to receive lecanemab-irmb, call your healthcare provider's office as soon as possible."
+    },
+    {
+      "self_ref": "#/texts/35",
+      "parent": {
+        "$ref": "#/texts/33"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "If you miss a home subcutaneous dose, inject your missed dose as soon as you remember it and resume your original schedule. However, if it is more than 6 days after your missed dose, skip the missed dose and continue your regular dosing schedule. Do not use a double dose to make up for a missed one.",
+      "text": "If you miss a home subcutaneous dose, inject your missed dose as soon as you remember it and resume your original schedule. However, if it is more than 6 days after your missed dose, skip the missed dose and continue your regular dosing schedule. Do not use a double dose to make up for a missed one."
+    },
+    {
+      "self_ref": "#/texts/36",
+      "parent": {
+        "$ref": "#/texts/1"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/37"
+        },
+        {
+          "$ref": "#/texts/41"
+        }
+      ],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [],
+      "orig": "What side effects can this medication cause?",
+      "text": "What side effects can this medication cause?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/37",
+      "parent": {
+        "$ref": "#/texts/36"
+      },
+      "children": [
+        {
+          "$ref": "#/groups/1"
+        }
+      ],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [],
+      "orig": "Lecanemab-irmb injection may cause side effects. Tell your doctor if any of these symptoms are severe or do not go away:",
+      "text": "Lecanemab-irmb injection may cause side effects. Tell your doctor if any of these symptoms are severe or do not go away:",
+      "level": 2
+    },
+    {
+      "self_ref": "#/texts/38",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "cough",
+      "text": "cough",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/39",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "diarrhea",
+      "text": "diarrhea",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/40",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "redness, swelling, pain, itching, rash, bruising, or bleeding at the injection site",
+      "text": "redness, swelling, pain, itching, rash, bruising, or bleeding at the injection site",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/41",
+      "parent": {
+        "$ref": "#/texts/36"
+      },
+      "children": [
+        {
+          "$ref": "#/groups/2"
+        },
+        {
+          "$ref": "#/texts/44"
+        },
+        {
+          "$ref": "#/groups/3"
+        }
+      ],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [],
+      "orig": "Some side effects can be serious. If you experience any of these symptoms, or those listed in the IMPORTANT WARNING section, call your doctor immediately or get emergency medical treatment:",
+      "text": "Some side effects can be serious. If you experience any of these symptoms, or those listed in the IMPORTANT WARNING section, call your doctor immediately or get emergency medical treatment:",
+      "level": 2
+    },
+    {
+      "self_ref": "#/texts/42",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "hives; rash; itching; swelling of the lips, tongue, or throat; shortness of breath or difficulty breathing",
+      "text": "hives; rash; itching; swelling of the lips, tongue, or throat; shortness of breath or difficulty breathing",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/43",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "headache, fatigue, or fever (during or after a subcutaneous injection)",
+      "text": "headache, fatigue, or fever (during or after a subcutaneous injection)",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/44",
+      "parent": {
+        "$ref": "#/texts/41"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Lecanemab-irmb may cause other side effects. Call your doctor if you have any unusual problems while taking this medication.",
+      "text": "Lecanemab-irmb may cause other side effects. Call your doctor if you have any unusual problems while taking this medication."
+    },
+    {
+      "self_ref": "#/texts/45",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "If you experience a serious side effect, you or your doctor may send a report to the Food and Drug Administration's (FDA) MedWatch Adverse Event Reporting program online (",
+      "text": "If you experience a serious side effect, you or your doctor may send a report to the Food and Drug Administration's (FDA) MedWatch Adverse Event Reporting program online ("
+    },
+    {
+      "self_ref": "#/texts/46",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "https://www.fda.gov/Safety/MedWatch",
+      "text": "https://www.fda.gov/Safety/MedWatch",
+      "hyperlink": "https://www.fda.gov/Safety/MedWatch"
+    },
+    {
+      "self_ref": "#/texts/47",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": ") or by phone (",
+      "text": ") or by phone ("
+    },
+    {
+      "self_ref": "#/texts/48",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "1-800-332-1088",
+      "text": "1-800-332-1088",
+      "hyperlink": "tel:1-800-332-1088"
+    },
+    {
+      "self_ref": "#/texts/49",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": ").",
+      "text": ")."
+    },
+    {
+      "self_ref": "#/texts/50",
+      "parent": {
+        "$ref": "#/texts/1"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/51"
+        },
+        {
+          "$ref": "#/groups/4"
+        },
+        {
+          "$ref": "#/groups/5"
+        }
+      ],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [],
+      "orig": "What should I know about storage and disposal of this medication?",
+      "text": "What should I know about storage and disposal of this medication?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/51",
+      "parent": {
+        "$ref": "#/texts/50"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Store lecanemab-irmb autoinjectors in the original container in the refrigerator and protect from light. Do not freeze. If needed, lecanemab-irmb injection may be stored at room temperature in the original carton and away from excess heat and moisture (not in the bathroom) for up to 14 days. Once stored at room temperature, do not return the medication to the refrigerator.",
+      "text": "Store lecanemab-irmb autoinjectors in the original container in the refrigerator and protect from light. Do not freeze. If needed, lecanemab-irmb injection may be stored at room temperature in the original carton and away from excess heat and moisture (not in the bathroom) for up to 14 days. Once stored at room temperature, do not return the medication to the refrigerator."
+    },
+    {
+      "self_ref": "#/texts/52",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Keep all medication out of sight and reach of children as many containers are not child-resistant. Always lock safety caps. Place the medication in a safe location \u2013 one that is up and away and out of their sight and reach.",
+      "text": "Keep all medication out of sight and reach of children as many containers are not child-resistant. Always lock safety caps. Place the medication in a safe location - one that is up and away and out of their sight and reach."
+    },
+    {
+      "self_ref": "#/texts/53",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "https://www.upandaway.org",
+      "text": "https://www.upandaway.org",
+      "hyperlink": "https://www.upandaway.org/"
+    },
+    {
+      "self_ref": "#/texts/54",
+      "parent": {
+        "$ref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Dispose of unneeded medications in a way so that pets, children, and other people cannot take them. Do not flush this medication down the toilet. Use a medicine take-back program. Talk to your pharmacist about take-back programs in your community. Visit the FDA's Safe Disposal of Medicines website",
+      "text": "Dispose of unneeded medications in a way so that pets, children, and other people cannot take them. Do not flush this medication down the toilet. Use a medicine take-back program. Talk to your pharmacist about take-back programs in your community. Visit the FDA's Safe Disposal of Medicines website"
+    },
+    {
+      "self_ref": "#/texts/55",
+      "parent": {
+        "$ref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "https://goo.gl/c4Rm4p",
+      "text": "https://goo.gl/c4Rm4p",
+      "hyperlink": "https://goo.gl/c4Rm4p"
+    },
+    {
+      "self_ref": "#/texts/56",
+      "parent": {
+        "$ref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "for more information.",
+      "text": "for more information."
+    },
+    {
+      "self_ref": "#/texts/57",
+      "parent": {
+        "$ref": "#/texts/1"
+      },
+      "children": [
+        {
+          "$ref": "#/groups/6"
+        }
+      ],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [],
+      "orig": "In case of emergency/overdose",
+      "text": "In case of emergency/overdose",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/58",
+      "parent": {
+        "$ref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "In case of overdose, call the poison control helpline at",
+      "text": "In case of overdose, call the poison control helpline at"
+    },
+    {
+      "self_ref": "#/texts/59",
+      "parent": {
+        "$ref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "1-800-222-1222",
+      "text": "1-800-222-1222",
+      "hyperlink": "tel:1-800-222-1222"
+    },
+    {
+      "self_ref": "#/texts/60",
+      "parent": {
+        "$ref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": ". Information is also available online at",
+      "text": ". Information is also available online at"
+    },
+    {
+      "self_ref": "#/texts/61",
+      "parent": {
+        "$ref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "https://www.poisonhelp.org/help",
+      "text": "https://www.poisonhelp.org/help",
+      "hyperlink": "https://www.poisonhelp.org/help"
+    },
+    {
+      "self_ref": "#/texts/62",
+      "parent": {
+        "$ref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": ". If the victim has collapsed, had a seizure, has trouble breathing, or can't be awakened, immediately call emergency services at 911.",
+      "text": ". If the victim has collapsed, had a seizure, has trouble breathing, or can't be awakened, immediately call emergency services at 911."
+    },
+    {
+      "self_ref": "#/texts/63",
+      "parent": {
+        "$ref": "#/texts/1"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/64"
+        },
+        {
+          "$ref": "#/texts/65"
+        },
+        {
+          "$ref": "#/texts/66"
+        }
+      ],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [],
+      "orig": "What other information should I know?",
+      "text": "What other information should I know?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/64",
+      "parent": {
+        "$ref": "#/texts/63"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Keep all appointments with your doctor.",
+      "text": "Keep all appointments with your doctor."
+    },
+    {
+      "self_ref": "#/texts/65",
+      "parent": {
+        "$ref": "#/texts/63"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Do not let anyone else take your medication. Ask your pharmacist any questions you have about refilling your prescription.",
+      "text": "Do not let anyone else take your medication. Ask your pharmacist any questions you have about refilling your prescription."
+    },
+    {
+      "self_ref": "#/texts/66",
+      "parent": {
+        "$ref": "#/texts/63"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Keep a written list of all of the prescription and nonprescription (over-the-counter) medicines vitamins, minerals, and dietary supplements you are taking. Bring this list with you each time you visit a doctor or if you are admitted to the hospital. You should carry the list with you in case of emergencies.",
+      "text": "Keep a written list of all of the prescription and nonprescription (over-the-counter) medicines vitamins, minerals, and dietary supplements you are taking. Bring this list with you each time you visit a doctor or if you are admitted to the hospital. You should carry the list with you in case of emergencies."
+    },
+    {
+      "self_ref": "#/texts/67",
+      "parent": {
+        "$ref": "#/texts/1"
+      },
+      "children": [
+        {
+          "$ref": "#/groups/7"
+        },
+        {
+          "$ref": "#/texts/74"
+        },
+        {
+          "$ref": "#/texts/75"
+        }
+      ],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [],
+      "orig": "Brand names",
+      "text": "Brand names",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/68",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [
+        {
+          "$ref": "#/groups/8"
+        }
+      ],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "",
+      "text": "",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/69",
+      "parent": {
+        "$ref": "#/groups/8"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Leqembi",
+      "text": "Leqembi"
+    },
+    {
+      "self_ref": "#/texts/70",
+      "parent": {
+        "$ref": "#/groups/8"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "\u00ae",
+      "text": "\u00ae",
+      "formatting": {
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "super"
+      }
+    },
+    {
+      "self_ref": "#/texts/71",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [
+        {
+          "$ref": "#/groups/9"
+        }
+      ],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "",
+      "text": "",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/72",
+      "parent": {
+        "$ref": "#/groups/9"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Leqembi IQLIK",
+      "text": "Leqembi IQLIK"
+    },
+    {
+      "self_ref": "#/texts/73",
+      "parent": {
+        "$ref": "#/groups/9"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "\u00ae",
+      "text": "\u00ae",
+      "formatting": {
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "super"
+      }
+    },
+    {
+      "self_ref": "#/texts/74",
+      "parent": {
+        "$ref": "#/texts/67"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Last Revised - 09/15/2026",
+      "text": "Last Revised - 09/15/2026"
+    },
+    {
+      "self_ref": "#/texts/75",
+      "parent": {
+        "$ref": "#/texts/67"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Browse Drugs and Medicines",
+      "text": "Browse Drugs and Medicines",
+      "hyperlink": "https://medlineplus.gov/druginformation.html"
+    }
+  ],
+  "pictures": [],
+  "tables": [],
+  "key_value_items": [],
+  "form_items": [],
+  "pages": {}
+}

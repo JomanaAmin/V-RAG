@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "source_id": "ADRD-135",
+  "rag_metadata": {
+    "source_id": "ADRD-135",
+    "title": "Signs and Symptoms of Alzheimer's",
+    "url": "https://www.cdc.gov/alzheimers-dementia/signs-symptoms/alzheimers.html",
+    "organization": "CDC",
+    "document_type": "Patient education web page",
+    "publication_date": "2024-09-16",
+    "last_updated": "2024-08-15",
+    "categories": "1. Condition Overview & Progression; 2. Diagnosis & Care Planning; 4. Behavioral & Psychological Symptoms (BPSD); 8. Caregiver Health & Support",
+    "audience": "Patient; Caregiver",
+    "kb_categories": "C1 Condition Overview & Progression",
+    "specific_topics": null,
+    "conditions_covered": null,
+    "source_type": null
+  },
+  "source_management": {
+    "credibility_notes": "T3. US federal agency (CDC) plain-language page listing the 10 warning signs of Alzheimer's disease. CDC page metadata: first published 16 Sep 2024, last reviewed 15 Aug 2024. Overlaps ADRD-133 and the Alzheimer's Association 10-signs content; dedupe at chunk level.",
+    "credibility_notes_reassessed": null,
+    "decision": "Include",
+    "local_file": null,
+    "extraction_status": "Pending",
+    "user_note": null,
+    "academic_decision": null,
+    "academic_reason": null,
+    "rag_decision": null,
+    "rag_reason": null,
+    "screening_notes": null,
+    "verification_status": "VERIFIED – fetched directly 2026-11-25; URL accessible and title matches. Dates read from CDC page metadata (first_published / last_reviewed).",
+    "categories_previous": null,
+    "_original_column_names": {
+      "user_note": "user_note (unnamed in original)"
+    }
+  },
+  "extraction": {
+    "final_url": "https://www.cdc.gov/alzheimers-dementia/signs-symptoms/alzheimers.html",
+    "extraction_status": "EXTRACTED",
+    "extraction_method": "bs4-main-content+docling-html",
+    "extraction_date": "2026-12-06T21:34:47+00:00",
+    "raw_file_path": "rag_cache/raw_files/ADRD-135.html",
+    "markdown_path": "rag_cache/docling_md/ADRD-135.md",
+    "structured_json_path": "rag_cache/docling_json/ADRD-135.json",
+    "content_hash": "296ef36e77699824b179a4f29859c553217dc051c753cbd0a3161b62d4195347",
+    "extracted_characters": 2497,
+    "duplicate_of": null,
+    "quality_review_status": "OK",
+    "quality_flags": [],
+    "extraction_notes": "No quality flags.",
+    "page_count": null,
+    "docling_version": "2.145.0",
+    "pipeline_version": "1.1",
+    "reused_from_previous_run": false,
+    "fingerprint": "504301c2f81001c1ae4beb44380f113c24fa05ffe6a8c33f64ac017edeb6fb92",
+    "quality_details": {
+      "main_container": "main",
+      "link_text_ratio": 0.081,
+      "cleaned_html_chars": 2099,
+      "layout_tables_unwrapped": 0,
+      "data_tables_kept": 0
+    },
+    "raw_sha256": "ce1904a132945ac3931687a0a0c10ecd7d2ad5817b004192f1e8ca3ca9df1229"
+  },
+  "access_check": {
+    "check_date": "2026-12-06T21:34:47+00:00",
+    "source_kind": "url",
+    "access_status": "OK_HTML",
+    "access_note": "HTML page. 2,099 chars of main text (container: main). From cache; last live check 2026-11-28T19:09:58+00:00.",
+    "needs_manual_retrieval": false,
+    "ready_for_extraction": true,
+    "http_status": 200,
+    "content_type": "text/html",
+    "file_size_bytes": 50493,
+    "detected_type": "html",
+    "pdf_signature_valid": null,
+    "final_url": "https://www.cdc.gov/alzheimers-dementia/signs-symptoms/alzheimers.html",
+    "redirected": false,
+    "cache_status": "cache_fresh",
+    "raw_file_path": "rag_cache/raw_files/ADRD-135.html",
+    "content_sha256": "ce1904a132945ac3931687a0a0c10ecd7d2ad5817b004192f1e8ca3ca9df1229",
+    "flags": []
+  },
+  "extracted_candidates": {
+    "extracted_title": "Signs and Symptoms of Alzheimer's",
+    "extracted_last_updated": "2024-09-30T10:35:28-04:00",
+    "extracted_publication_date": null
+  },
+  "chunking_hints": {
+    "inherit_to_chunks": [
+      "source_id",
+      "title",
+      "url",
+      "organization",
+      "document_type",
+      "publication_date",
+      "last_updated",
+      "categories",
+      "audience",
+      "kb_categories",
+      "specific_topics",
+      "conditions_covered",
+      "source_type"
+    ],
+    "chunk_level_fields": [
+      "chunk_index",
+      "section_path",
+      "page_numbers"
+    ],
+    "page_numbers_available": false,
+    "section_headings_available": true,
+    "structured_json_path": "rag_cache/docling_json/ADRD-135.json",
+    "note": "Derive section/page from the Docling JSON at chunking time; leave null when not available. source_management fields are intentionally not inherited by chunks."
+  }
+}

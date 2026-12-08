@@ -1,0 +1,21 @@
+[language_switch] [Español](/espanol/cuidar-familiar-enfermedad-alzheimer/sugerencias-cuidadores-como-ayudar-personas-enfermedad)
+[image_caption] Older woman with dementia eats soup at kitchen table.
+[image_placeholder] <!-- image -->
+[redirect_sentence] inside: - Offer healthy foods such as vegetables, fruits, and whole-
+[image_caption] Read and share this infographic on making mealtimes easier for people with Alzheimer's.
+[image_placeholder] <!-- image -->
+[redirect_sentence] Read more about caring for a person in the last stages of Alzheimer's .
+[section_dropped(2 blocks)] ### You may also be interested in
+[  in_section] - Watching a video on [managing personality and behavior changes in Alzheimer's]
+[resource_blurb] **NIA Alzheimer's and related Dementias Education and Referral (ADEAR) Center** 
+[resource_blurb] **Alzheimers.gov** [www.alzheimers.gov](http://www.alzheimers.gov/) Explore the 
+[resource_blurb] **Eldercare Locator** 800-677-1116 [eldercarelocator@USAging.org](mailto:elderca
+[resource_blurb] **USDA Food and Nutrition Service   Supplemental Nutrition Assistance Program (S
+[resource_blurb] **USDA MyPlate** 703-305-2060 [www.myplate.gov](http://www.myplate.gov/)
+[resource_blurb] **Alzheimer's Association** 800-272-3900   866-403-3073 (TTY) [info@alz.org](mai
+[resource_blurb] **Alzheimer's Foundation of America** 866-232-8484 [info@alzfdn.org](mailto:info
+[resource_blurb] **Family Caregiver Alliance** 800-445-8106 [info@caregiver.org](mailto:info@care
+[resource_blurb] **Meals on Wheels America** 888-998-6325 [info@mealsonwheelsamerica.org](mailto:
+[footer] This content is provided by the NIH National Institute on Aging (NIA). NIA scien
+[footer] Content reviewed: June 28, 2024
+[empty_heading] ### For more information

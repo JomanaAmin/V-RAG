@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0",
+  "source_id": "ADRD-130",
+  "rag_metadata": {
+    "source_id": "ADRD-130",
+    "title": "Polypharmacy in Older Adults with Alzheimer's Disease",
+    "url": "file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Polypharmacy%20in%20Older%20Adults%20with%20Alzheimer%E2%80%99s%20Disease.pdf",
+    "organization": "Medicina (MDPI)",
+    "document_type": "Narrative review",
+    "publication_date": "2022-10-13",
+    "last_updated": "2022-10",
+    "categories": "3. Medications; 6. Physical Health & Comorbidities",
+    "audience": "Clinician",
+    "kb_categories": "C3 Medications; C6 Physical Health & Comorbidities",
+    "specific_topics": "Polypharmacy and drug–drug interactions between Alzheimer drugs and treatments for comorbid conditions, especially psychotropics",
+    "conditions_covered": "Alzheimer's disease in older adults with comorbidities",
+    "source_type": "Narrative review (peer-reviewed)"
+  },
+  "source_management": {
+    "credibility_notes": "T2. Peer-reviewed review (CC BY 3.0) by Esumi, Ushio, Zamami (Okayama University Hospital). Medicina 2022;58(10):1445. doi:10.3390/medicina58101445. PMID 36295605 (matched to this PMC id from the pair of links supplied; not independently confirmed).",
+    "credibility_notes_reassessed": "Peer-reviewed review in an MDPI journal; modest-tier venue; clinician/pharmacist focus.",
+    "decision": "Include",
+    "local_file": null,
+    "extraction_status": "Pending",
+    "user_note": null,
+    "academic_decision": "INCLUDE",
+    "academic_reason": "Focused review of polypharmacy and interactions in AD.",
+    "rag_decision": "REVIEW",
+    "rag_reason": "Relevant to caregiver medication questions but clinician-facing; check interaction claims against labels (ADRD drug-label rows) before use.",
+    "screening_notes": "Added 2026-11-24 at user request.",
+    "verification_status": "VERIFIED – MDPI article page fetched 2026-11-24 (title, authors, dates, DOI, type, licence). PMC and PubMed pages blocked by reCAPTCHA; PMID↔PMC pairing taken from the links supplied.",
+    "categories_previous": "Treatment – Pharmacological; Physical Health & Comorbidities",
+    "_original_column_names": {
+      "user_note": "user_note (unnamed in original)"
+    }
+  },
+  "extraction": {
+    "final_url": null,
+    "extraction_status": "EXTRACTED",
+    "extraction_method": "docling-pdf",
+    "extraction_date": "2026-11-29T00:27:09+00:00",
+    "raw_file_path": "rag_cache/raw_files/ADRD-130.pdf",
+    "markdown_path": "rag_cache/docling_md/ADRD-130.md",
+    "structured_json_path": "rag_cache/docling_json/ADRD-130.json",
+    "content_hash": "cf3c05466f79049e31e5ada1c7257cc7477dfabdda4fcd24b592d6ef20e282b7",
+    "extracted_characters": 45393,
+    "duplicate_of": null,
+    "quality_review_status": "OK",
+    "quality_flags": [],
+    "extraction_notes": "No quality flags.",
+    "page_count": 9,
+    "docling_version": "2.145.0",
+    "pipeline_version": "1.1",
+    "reused_from_previous_run": true,
+    "fingerprint": "923f864ccd338f750ff2d13a38a594c199408efed3520f4bfc903aae1a19f16f",
+    "quality_details": {
+      "expected_pages": 9,
+      "processed_pages": 9,
+      "low_text_pages": []
+    },
+    "raw_sha256": "cfbd161b7646f07a5d4fed62dfd23a86916be15d20a5520fe9276b6ee11c609c"
+  },
+  "access_check": {
+    "check_date": "2026-12-06T21:34:45+00:00",
+    "source_kind": "local (file:// value in url column)",
+    "access_status": "OK_PDF",
+    "access_note": "Valid PDF signature (1,738,358 bytes). Source: Y:\\Grad\\GRAD1\\Methodology\\medical data collection\\Data Collection\\Data Inventory\\PDF\\include\\Polypharmacy in Older Adults with Alzheimer’s Disease.pdf (file:// value in url column).",
+    "needs_manual_retrieval": false,
+    "ready_for_extraction": true,
+    "http_status": null,
+    "content_type": "",
+    "file_size_bytes": 1738358,
+    "detected_type": "pdf",
+    "pdf_signature_valid": true,
+    "final_url": "",
+    "redirected": null,
+    "cache_status": "local",
+    "raw_file_path": "rag_cache/raw_files/ADRD-130.pdf",
+    "content_sha256": "cfbd161b7646f07a5d4fed62dfd23a86916be15d20a5520fe9276b6ee11c609c",
+    "flags": []
+  },
+  "extracted_candidates": {
+    "extracted_title": "Polypharmacy in Older Adults with Alzheimer's Disease",
+    "extracted_last_updated": null,
+    "extracted_publication_date": null
+  },
+  "chunking_hints": {
+    "inherit_to_chunks": [
+      "source_id",
+      "title",
+      "url",
+      "organization",
+      "document_type",
+      "publication_date",
+      "last_updated",
+      "categories",
+      "audience",
+      "kb_categories",
+      "specific_topics",
+      "conditions_covered",
+      "source_type"
+    ],
+    "chunk_level_fields": [
+      "chunk_index",
+      "section_path",
+      "page_numbers"
+    ],
+    "page_numbers_available": true,
+    "section_headings_available": true,
+    "structured_json_path": "rag_cache/docling_json/ADRD-130.json",
+    "note": "Derive section/page from the Docling JSON at chunking time; leave null when not available. source_management fields are intentionally not inherited by chunks."
+  }
+}

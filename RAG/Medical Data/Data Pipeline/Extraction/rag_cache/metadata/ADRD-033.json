@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "source_id": "ADRD-033",
+  "rag_metadata": {
+    "source_id": "ADRD-033",
+    "title": "Alzheimer's Disease Fact Sheet (NIA)",
+    "url": "https://www.nia.nih.gov/health/alzheimers-and-dementia/alzheimers-disease-fact-sheet",
+    "organization": "NIA (NIH)",
+    "document_type": "Fact sheet",
+    "publication_date": "unverified",
+    "last_updated": "unverified",
+    "categories": "1. Condition Overview & Progression; 2. Diagnosis & Care Planning; 3. Medications",
+    "audience": "Patient; Caregiver; Clinician",
+    "kb_categories": "C1 Condition Overview & Progression; C2 Diagnosis & Care Planning; C3 Medications",
+    "specific_topics": "Symptoms, stages, diagnosis, treatment, genetics (per search excerpt)",
+    "conditions_covered": "Alzheimer's disease",
+    "source_type": "Official educational resource (fact sheet)"
+  },
+  "source_management": {
+    "credibility_notes": "T3. Concise stages/diagnosis/treatment/genetics overview from the federal lead agency for Alzheimer's research.",
+    "credibility_notes_reassessed": "NIA/NIH (US federal research agency). Plain-language consumer page; no methods or reference list reviewed. US-centric; pages are revised in place, so capture 'last reviewed' date at download. Topics inferred from title/URL until full text is read.",
+    "decision": "Include",
+    "local_file": null,
+    "extraction_status": "Pending",
+    "user_note": null,
+    "academic_decision": "EXCLUDE",
+    "academic_reason": "Educational resource.",
+    "rag_decision": "INCLUDE",
+    "rag_reason": "Concise stages/diagnosis/treatment overview.",
+    "screening_notes": "Duplicate user-added row (formerly ADRD-084) has been removed.",
+    "verification_status": "PARTIAL – not re-fetched in this pass; page title/excerpt was returned by live search on 2026-11-23. Accessibility not directly confirmed.",
+    "categories_previous": "Condition Overview & Progression; Patient Education; Diagnosis & Assessment; Treatment – Pharmacological; Genetics & Pathophysiology",
+    "_original_column_names": {
+      "user_note": "user_note (unnamed in original)"
+    }
+  },
+  "extraction": {
+    "final_url": "https://www.nia.nih.gov/health/alzheimers-and-dementia/alzheimers-disease-fact-sheet",
+    "extraction_status": "EXTRACTED",
+    "extraction_method": "bs4-main-content+docling-html",
+    "extraction_date": "2026-12-06T21:34:23+00:00",
+    "raw_file_path": "rag_cache/raw_files/ADRD-033.html",
+    "markdown_path": "rag_cache/docling_md/ADRD-033.md",
+    "structured_json_path": "rag_cache/docling_json/ADRD-033.json",
+    "content_hash": "3d2cad9398d387a7883f1cf153edbe2ee45d5f2f446e8819c274bc6a5cb46fb6",
+    "extracted_characters": 21454,
+    "duplicate_of": null,
+    "quality_review_status": "OK",
+    "quality_flags": [],
+    "extraction_notes": "No quality flags.",
+    "page_count": null,
+    "docling_version": "2.145.0",
+    "pipeline_version": "1.1",
+    "reused_from_previous_run": false,
+    "fingerprint": "623286472eb90794f8719651de28c97b9ea3634586eb231c54329cf4249ee762",
+    "quality_details": {
+      "main_container": "main",
+      "link_text_ratio": 0.068,
+      "cleaned_html_chars": 18324,
+      "layout_tables_unwrapped": 0,
+      "data_tables_kept": 0
+    },
+    "raw_sha256": "8ca7b9efa745de127ccfd8b85eae09236df48a4ddd5ed391420cd9cf0f0f83d0"
+  },
+  "access_check": {
+    "check_date": "2026-12-06T21:34:23+00:00",
+    "source_kind": "url",
+    "access_status": "OK_HTML",
+    "access_note": "HTML page. 18,324 chars of main text (container: main). From cache; last live check 2026-11-28T19:08:16+00:00.",
+    "needs_manual_retrieval": false,
+    "ready_for_extraction": true,
+    "http_status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "file_size_bytes": 82057,
+    "detected_type": "html",
+    "pdf_signature_valid": null,
+    "final_url": "https://www.nia.nih.gov/health/alzheimers-and-dementia/alzheimers-disease-fact-sheet",
+    "redirected": false,
+    "cache_status": "cache_fresh",
+    "raw_file_path": "rag_cache/raw_files/ADRD-033.html",
+    "content_sha256": "8ca7b9efa745de127ccfd8b85eae09236df48a4ddd5ed391420cd9cf0f0f83d0",
+    "flags": []
+  },
+  "extracted_candidates": {
+    "extracted_title": "Alzheimer's Disease Fact Sheet",
+    "extracted_last_updated": null,
+    "extracted_publication_date": null
+  },
+  "chunking_hints": {
+    "inherit_to_chunks": [
+      "source_id",
+      "title",
+      "url",
+      "organization",
+      "document_type",
+      "publication_date",
+      "last_updated",
+      "categories",
+      "audience",
+      "kb_categories",
+      "specific_topics",
+      "conditions_covered",
+      "source_type"
+    ],
+    "chunk_level_fields": [
+      "chunk_index",
+      "section_path",
+      "page_numbers"
+    ],
+    "page_numbers_available": false,
+    "section_headings_available": true,
+    "structured_json_path": "rag_cache/docling_json/ADRD-033.json",
+    "note": "Derive section/page from the Docling JSON at chunking time; leave null when not available. source_management fields are intentionally not inherited by chunks."
+  }
+}

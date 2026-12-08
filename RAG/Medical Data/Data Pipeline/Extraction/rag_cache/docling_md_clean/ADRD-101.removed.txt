@@ -1,0 +1,16 @@
+[image_caption] graphic of a woman sitting at a desk with a laptop looking confused.
+[image_placeholder] <!-- image -->
+[image_caption] Read and share this infographic to learn about how to tell the difference between age-related forgetfulness and dementia.
+[image_placeholder] <!-- image -->
+[redirect_sentence] inside: If you, a family member, or friend has problems remembering 
+[redirect_sentence] You also may be interested in participating in research on cognitive health, agi
+[promo_or_banner] Read about [this topic in Spanish](/health/entender-la-enfermedad-de-alzheimer) 
+[section_dropped(7 blocks)] ### You may also be interested in
+[  in_section] - Learning about [what causes Alzheimer's disease](/health/alzheimers-causes-and
+[  in_section] ### For More Information About the Signs of Alzheimer's Disease
+[  in_section] **NIA Alzheimer's and related Dementias Education and Referral (ADEAR) Center** 
+[  in_section] **Alzheimers.gov** [www.alzheimers.gov](http://www.alzheimers.gov/) Explore the 
+[  in_section] **Eldercare Locator** 800-677-1116 [eldercarelocator@USAging.org](mailto:elderca
+[  in_section] **MedlinePlus** National Library of Medicine [www.medlineplus.gov](http://www.me
+[footer] This content is provided by the NIH National Institute on Aging (NIA). NIA scien
+[footer] Content reviewed: October 18, 2022

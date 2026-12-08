@@ -1,0 +1,14 @@
+{
+  "url": "https://www.nia.nih.gov/health/alzheimers-caregiving/common-medical-problems-alzheimers-disease-information-caregivers",
+  "final_url": "https://www.nia.nih.gov/health/alzheimers-caregiving/common-medical-problems-alzheimers-disease-information-caregivers",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "etag": "\"1795648976-gzip\"",
+  "last_modified": "Wed, 25 Nov 2026 23:22:56 GMT",
+  "size": 71272,
+  "sha256": "c6ad11685f9a45771183ca0cdb6eb32bc9e5c89b0d1e8bee94030ed7c2fc00f7",
+  "raw_file_path": "rag_cache/raw_files/ADRD-111.html",
+  "kind": "html",
+  "fetched_at": "2026-11-28T19:09:29+00:00",
+  "checked_at": "2026-11-28T19:09:29+00:00"
+}

@@ -1,0 +1,372 @@
+[note] HTML entities decoded (e.g. &amp; -> &)
+[image_caption] WHO guidelines, second edition
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[resource_blurb] Some rights reserved. This work is available under the Creative Commons Attribut
+[resource_blurb] Any mediation relating to disputes arising under the licence shall be conducted 
+[resource_blurb] Cataloguing-in-Publication (CIP) data. CIP data are available at http://iris.who
+[resource_blurb] Sales, rights and licensing. To purchase WHO publications, see https://www.who.i
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_caption] - y Optimizing brain health across the life course: WHO position paper (5)
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_caption] Certainty of evidence: low
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_caption] Certainty of evidence: very low
+[image_placeholder] <!-- image -->
+[image_caption] - y Tackling NCDs: best buys and other recommended interventions for the prevention and control of noncommunicable diseases (12)
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_caption] Certainty of evidence: moderate
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_caption] Certainty of evidence: moderate
+[image_placeholder] <!-- image -->
+[image_caption] - y Tackling NCDs: best buys and other recommended interventions for the prevention and control of noncommunicable diseases (12)
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_caption] Certainty of evidence: moderate
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_caption] - b This applies only to individuals without established vitamin deficiencies.
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_caption] Certainty of evidence: low to moderate
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_caption] Certainty of evidence: very low
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_caption] - y Global action plan for the prevention and control of noncommunicable diseases (35)
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_caption] - y Hearing screening: considerations for implementation (41)
+[image_placeholder] <!-- image -->
+[image_caption] Certainty of evidence: low
+[image_placeholder] <!-- image -->
+[image_caption] MHT is primarily used for symptomatic relief of vasomotor symptoms and genitourinary syndrome of menopause, not for dementia prevention.
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_caption] Certainty of evidence: very low
+[image_placeholder] <!-- image -->
+[image_caption] - y Comprehensive mental health action plan 2013-2030 (45)
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_caption] - y Global plan for the decade of action for road safety 2021-2030 (51) - y Respect women: preventing violence against women (52)
+[image_placeholder] <!-- image -->
+[image_caption] - y World report on vision (55) - y Eye care in health systems: guide for action (56)
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_caption] - y The role of HIV viral suppression in improving individual health and reducing transmission (61)
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_caption] Certainty of evidence: very low
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_caption] Dementia risk factors should be addressed holistically, because multiple risks often coexist and accumulate over the life course.
+[image_placeholder] <!-- image -->
+[resource_blurb] 61. The role of HIV viral suppression in improving individual health and reducin
+[citation_markers] 1  in: Dementia develops gradually over decades. Similarl
+[image_placeholder] <!-- image -->
+[image_caption] Cognitive inactivity
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_caption] Social isolation
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_caption] cardiometabolic factors, sensory deficits and hormones)
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_caption] Recurring stroke
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[citation_markers] 2  in: The different groups involved in the development o
+[image_caption] Fig. 4 Steps in evidence synthesis and GRADE process
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_caption] Emerging evidence from broader health research increasingly suggests that there may be no level of alcohol consumption that is riskfree for health
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_caption] Certainty of evidence: low to moderate
+[image_placeholder] <!-- image -->
+[citation_markers] 1  in: - y Obesity is a chronic condition defined by exce
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_caption] Certainty of evidence: very low
+[image_placeholder] <!-- image -->
+[image_caption] Diabetes and elevated plasma glucose levels are among the strongest and most consistently identified risk factors for cognitive decline and dementia.
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[citation_markers] 1  in: - y Hypertension affects about 33% of the global a
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_caption] Certainty of evidence: low
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_caption] MHT is primarily used for symptomatic relief of vasomotor symptoms and genitourinary syndrome of menopause, not for dementia prevention.
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_caption] Certainty of evidence: very low
+[image_placeholder] <!-- image -->
+[image_caption] MHT is widely used for menopausal symptom relief; however, its effect on cognition and dementia risk is uncertain.
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_caption] Certain sleep characteristics as well as specific sleepwake disorders have been found to increase the risk of cognitive decline and dementia.
+[image_placeholder] <!-- image -->
+[image_caption] - y The role of HIV viral suppression in improving individual health and reducing transmission (223)
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_caption] Certainty of evidence: very low
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_caption] 3.4.1 Multidomain interventions
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_caption] Dementia risk factors should be addressed holistically, because multiple risks often coexist and accumulate over the life course.
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[resource_blurb] [(https://doi.org/10.2471/B09793)](https://doi.org/10.2471/B09793)
+[resource_blurb] [(https://doi.org/10.2471/B09795)](https://doi.org/10.2471/B09795)
+[resource_blurb] [(https://doi.org/10.2471/B09796)](https://doi.org/10.2471/B09796)
+[resource_blurb] [(https://doi.org/10.2471/B09797)](https://doi.org/10.2471/B09797)
+[resource_blurb] [(https://doi.org/10.2471/B09798)](https://doi.org/10.2471/B09798)
+[resource_blurb] [(https://doi.org/10.2471/B09799)](https://doi.org/10.2471/B09799)
+[resource_blurb] [(https://doi.org/10.2471/B09800)](https://doi.org/10.2471/B09800)
+[resource_blurb] [(https://doi.org/10.2471/B09801)](https://doi.org/10.2471/B09801)
+[resource_blurb] [(https://doi.org/10.2471/B09802)](https://doi.org/10.2471/B09802)
+[resource_blurb] [(https://doi.org/10.2471/B09803)](https://doi.org/10.2471/B09803)
+[resource_blurb] [(https://doi.org/10.2471/B09804)](https://doi.org/10.2471/B09804)
+[resource_blurb] [(https://doi.org/10.2471/B09805)](https://doi.org/10.2471/B09805)
+[resource_blurb] [(https://doi.org/10.2471/B09806)](https://doi.org/10.2471/B09806)
+[resource_blurb] [(https://doi.org/10.2471/B09807)](https://doi.org/10.2471/B09807)
+[resource_blurb] [(https://doi.org/10.2471/B09808)](https://doi.org/10.2471/B09808)
+[resource_blurb] [(https://doi.org/10.2471/B09809)](https://doi.org/10.2471/B09809)
+[image_caption] WHO guidelines, second edition
+[image_placeholder] <!-- image -->
+[resource_blurb] E-mail: whodementia@who.int https://www.who.int/health-topics/dementia
+[empty_heading] ## Risk reduction of cognitive decline and dementia
+[empty_heading] ## Risk reduction of cognitive decline and dementia
+[empty_heading] ## Table A.
+[empty_heading] ## Summary of generic WHO guidance and dementia-specific recommendations
+[empty_heading] ## Interventions promoting healthy behaviours
+[empty_heading] ## Cognitive activity
+[empty_heading] ## Generic WHO guidance
+[empty_heading] ## Public health and policy:
+[empty_heading] ## Social activity
+[empty_heading] ## Generic WHO guidance
+[empty_heading] ## Strength of recommendation: conditional
+[empty_heading] ## Physical activity
+[empty_heading] ## Generic WHO guidance
+[empty_heading] ## Public health and policy:
+[empty_heading] ## Strength of recommendation: strong
+[empty_heading] ## Reduce the harmful use of alcohol
+[empty_heading] ## Generic WHO guidance
+[empty_heading] ## Strength of recommendation: conditional
+[empty_heading] ## Tobacco cessation
+[empty_heading] ## Generic WHO guidance
+[empty_heading] ## Public health and policy:
+[empty_heading] ## Healthy, balanced diet and nutrition
+[empty_heading] ## Generic WHO guidance
+[empty_heading] ## Management of health conditions and biological states
+[empty_heading] ## Management of obesity
+[empty_heading] ## Generic WHO guidance
+[empty_heading] ## Management of diabetes
+[empty_heading] ## Generic WHO guidance
+[empty_heading] ## Management of hypertension
+[empty_heading] ## Generic WHO guidance
+[empty_heading] ## Management of dyslipidaemia
+[empty_heading] ## Generic WHO guidance
+[empty_heading] ## Public health and policy:
+[empty_heading] ## Management of hearing loss
+[empty_heading] ## Generic WHO guidance
+[empty_heading] ## Public health and policy:
+[empty_heading] ## Use of menopausal hormone therapy (MHT)
+[empty_heading] ## General clinical remark
+[empty_heading] ## Recommendations
+[empty_heading] ## Management of depression
+[empty_heading] ## Strength of recommendation: conditional
+[empty_heading] ## Generic WHO guidance
+[empty_heading] ## Public health and policy:
+[empty_heading] ## Management of stroke
+[empty_heading] ## Generic WHO guidance
+[empty_heading] ## Management of traumatic brain injury (TBI)
+[empty_heading] ## Generic WHO guidance
+[empty_heading] ## Public health and policy:
+[empty_heading] ## Management of vision impairment
+[empty_heading] ## Generic WHO guidance
+[empty_heading] ## Public health and policy:
+[empty_heading] ## Management of sleep
+[empty_heading] ## General clinical remark
+[empty_heading] ## Management of HIV
+[empty_heading] ## Generic WHO guidance
+[empty_heading] ## Public health and policy:
+[empty_heading] ## Interventions addressing environmental risk factors
+[empty_heading] ## Reduce exposure to air pollution
+[empty_heading] ## Generic WHO guidance
+[empty_heading] ## Interventions addressing multiple risk factors
+[empty_heading] ## Multidomain interventions
+[empty_heading] ## General clinical remark
+[empty_heading] ## Recommendations
+[empty_heading] ## Fig. 1
+[empty_heading] ## Dementia risk factors accumulate across the life course
+[empty_heading] ## Fig. 2
+[empty_heading] ## Fig. 3
+[empty_heading] ## 2.1
+[empty_heading] ## 2.1.1
+[empty_heading] ## 2.1.2
+[empty_heading] ## 2.1.3
+[empty_heading] ## 2.1.4
+[empty_heading] ## 2.1.5
+[empty_heading] ## 2.2
+[empty_heading] ## 2.3
+[empty_heading] ## Identifying, appraising and synthesizing available evidence
+[empty_heading] ## 2.3.1
+[empty_heading] ## 2.3.2
+[empty_heading] ## 2.3.3
+[empty_heading] ## 2.3.4
+[empty_heading] ## 2.3.5
+[empty_heading] ## 2.4 Decision-making during the GDG meetings
+[empty_heading] ## 2.4.1
+[empty_heading] ## 2.4.2
+[empty_heading] ## 2.4.3
+[empty_heading] ## 2.5
+[empty_heading] ## 3.1.1 Cognitive activity
+[empty_heading] ## 3.1.2 Social activity
+[empty_heading] ## 3.1.3 Physical activity
+[empty_heading] ## 3.1.4 Reduce harmful use of alcohol
+[empty_heading] ## Implementation considerations
+[empty_heading] ## 3.1.5 Tobacco cessation
+[empty_heading] ## 3.1.6
+[empty_heading] ## Healthy, balanced diet and nutrition
+[empty_heading] ## 3.2
+[empty_heading] ## 3.2.1 Management of obesity
+[empty_heading] ## Strength of recommendation: conditional
+[empty_heading] ## 3.2.2
+[empty_heading] ## Management of diabetes
+[empty_heading] ## Implementation considerations
+[empty_heading] ## 3.2.3
+[empty_heading] ## Management of hypertension
+[empty_heading] ## Implementation considerations
+[empty_heading] ## 3.2.4
+[empty_heading] ## Management of dyslipidaemia
+[empty_heading] ## 3.2.5 Management of hearing loss
+[empty_heading] ## 3.2.6 Use of menopausal hormone therapy
+[empty_heading] ## Remarks
+[empty_heading] ## Implementation considerations
+[empty_heading] ## 3.2.7
+[empty_heading] ## Management of depression
+[empty_heading] ## Box 1
+[empty_heading] ## 3.2.8
+[empty_heading] ## Management of stroke
+[empty_heading] ## 3.2.9
+[empty_heading] ## Management of TBI
+[empty_heading] ## Implementation considerations
+[empty_heading] ## 3.2.10
+[empty_heading] ## Management of vision impairment
+[empty_heading] ## Implementation considerations
+[empty_heading] ## 3.2.11 Management of sleep
+[empty_heading] ## 3.2.12
+[empty_heading] ## Management of HIV
+[empty_heading] ## 3.3 Interventions addressing environmental risk factors
+[empty_heading] ## 3.3.1 Reduce exposure to air pollution
+[empty_heading] ## 3.3.1 Reduce exposure to air pollution
+[empty_heading] ## Justification
+[empty_heading] ## 3.4 Interventions targeting multiple risk factors
+[empty_heading] ## 3.4.1 Multidomain interventions
+[empty_heading] ## Implementation and future directions
+[empty_heading] ## 4.1
+[empty_heading] ## 4.2
+[empty_heading] ## 4.3
+[empty_heading] ## 4.4
+[empty_heading] ## Annex 1
+[empty_heading] ## Risk reduction of cognitive decline and dementia: scoping review
+[empty_heading] ## Methods
+[empty_heading] ## Table A.1.2
+[empty_heading] ## Annex 2
+[empty_heading] ## Guideline development teams
+[empty_heading] ## Steering Group
+[empty_heading] ## Peer-reviewers

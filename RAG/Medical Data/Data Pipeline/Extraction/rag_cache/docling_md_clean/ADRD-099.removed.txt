@@ -1,0 +1,23 @@
+[promo_or_banner] - Clinical trials on dementia biomarkers Volunteers are needed for clinical tria
+[redirect_sentence] inside: The different types of biomarkers for dementia detection and
+[image_caption] Doctor talking with patient before MRI
+[image_placeholder] <!-- image -->
+[image_caption] PET brain imaging scan
+[image_placeholder] <!-- image -->
+[redirect_sentence] inside: - Understanding medical exams To learn more about different 
+[redirect_callout_title] - Understanding medical exams
+[image_caption] Two scientists examining a vial containing a blood sample
+[image_placeholder] <!-- image -->
+[redirect_sentence] Read more about Alzheimer's genetics and frontotemporal disorder genetics .
+[image_caption] Two scientists examining a scientific image on a screen
+[image_placeholder] <!-- image -->
+[redirect_sentence] inside: Researchers are continuing to study and develop biomarkers t
+[link_dense] [Learn more about participating in clinical research](/health/clinical-trials) .
+[redirect_sentence] To find clinical trials and studies on Alzheimer's and related dementias, visit 
+[section_dropped(5 blocks)] ### You may also be interested in
+[  in_section] - Learning if [you can make a difference in dementia research](/health/clinical-
+[  in_section] ### For more information about dementia
+[  in_section] **NIA Alzheimer's and related Dementias Education and Referral (ADEAR) Center** 
+[  in_section] **Alzheimers.gov** [www.alzheimers.gov](http://www.alzheimers.gov/) Explore the 
+[footer] This content is provided by the NIH National Institute on Aging (NIA). NIA scien
+[footer] Content reviewed: January 21, 2022

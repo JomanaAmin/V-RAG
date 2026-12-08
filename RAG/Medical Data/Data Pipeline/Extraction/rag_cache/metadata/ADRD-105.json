@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "source_id": "ADRD-105",
+  "rag_metadata": {
+    "source_id": "ADRD-105",
+    "title": "Communicating With Someone Who Has Alzheimer’s Disease",
+    "url": "https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/communicating-someone-who-has-alzheimers",
+    "organization": "NIA (NIH)",
+    "document_type": "Patient education web page",
+    "publication_date": "unverified",
+    "last_updated": "2024-07-11",
+    "categories": "5. Daily Living & Communication; 4. Behavioral & Psychological Symptoms (BPSD)",
+    "audience": "Caregiver",
+    "kb_categories": "C5 Daily Living & Communication; C4 BPSD",
+    "specific_topics": "Communication strategies (title-based)",
+    "conditions_covered": "Alzheimer's disease",
+    "source_type": "Official educational resource (web page)"
+  },
+  "source_management": {
+    "credibility_notes": "T3. NIA (federal agency) patient education page; content last reviewed 2024-07-11.",
+    "credibility_notes_reassessed": "NIA/NIH (US federal research agency). Plain-language consumer page; no methods or reference list reviewed. Limitations: US-centric; pages are revised in place, so capture 'last reviewed' date at download. Topics inferred from title/URL until full text is read.",
+    "decision": "Include",
+    "local_file": null,
+    "extraction_status": "Pending",
+    "user_note": null,
+    "academic_decision": "EXCLUDE",
+    "academic_reason": "Educational resource, not research; RAG use only.",
+    "rag_decision": "INCLUDE",
+    "rag_reason": "Official, actionable plain-language guidance for patients/caregivers.",
+    "screening_notes": "Publication date: not shown by NIA (pages carry a 'content reviewed' date only). Decision copied from rag_decision (original 'decision' was blank).",
+    "verification_status": "NOT VERIFIED – URL supplied by user; not accessed in this session. | 2026-11-24: metadata read from page – Content reviewed: Jul 11, 2024.",
+    "categories_previous": null,
+    "_original_column_names": {
+      "user_note": "user_note (unnamed in original)"
+    }
+  },
+  "extraction": {
+    "final_url": "https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/communicating-someone-who-has-alzheimers",
+    "extraction_status": "EXTRACTED",
+    "extraction_method": "bs4-main-content+docling-html",
+    "extraction_date": "2026-12-06T21:34:37+00:00",
+    "raw_file_path": "rag_cache/raw_files/ADRD-105.html",
+    "markdown_path": "rag_cache/docling_md/ADRD-105.md",
+    "structured_json_path": "rag_cache/docling_json/ADRD-105.json",
+    "content_hash": "0b1778a952d565d483da4c379f625819a525b3477578318bf3f5085a35b270d1",
+    "extracted_characters": 5789,
+    "duplicate_of": null,
+    "quality_review_status": "OK",
+    "quality_flags": [],
+    "extraction_notes": "No quality flags.",
+    "page_count": null,
+    "docling_version": "2.145.0",
+    "pipeline_version": "1.1",
+    "reused_from_previous_run": false,
+    "fingerprint": "98c085e19862fbf57e10e7ba32c1845c90e3b32433ceeccc67f88b79e42da847",
+    "quality_details": {
+      "main_container": "main",
+      "link_text_ratio": 0.107,
+      "cleaned_html_chars": 4532,
+      "layout_tables_unwrapped": 0,
+      "data_tables_kept": 1
+    },
+    "raw_sha256": "aa043a998e72cfefd54292af544b40a9beac1b3cc6ce48029ae4a634f2edf47c"
+  },
+  "access_check": {
+    "check_date": "2026-12-06T21:34:37+00:00",
+    "source_kind": "url",
+    "access_status": "OK_HTML",
+    "access_note": "HTML page. 4,532 chars of main text (container: main). From cache; last live check 2026-11-28T19:09:20+00:00.",
+    "needs_manual_retrieval": false,
+    "ready_for_extraction": true,
+    "http_status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "file_size_bytes": 65363,
+    "detected_type": "html",
+    "pdf_signature_valid": null,
+    "final_url": "https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/communicating-someone-who-has-alzheimers",
+    "redirected": false,
+    "cache_status": "cache_fresh",
+    "raw_file_path": "rag_cache/raw_files/ADRD-105.html",
+    "content_sha256": "aa043a998e72cfefd54292af544b40a9beac1b3cc6ce48029ae4a634f2edf47c",
+    "flags": []
+  },
+  "extracted_candidates": {
+    "extracted_title": "Communicating With Someone Who Has Alzheimer’s Disease",
+    "extracted_last_updated": null,
+    "extracted_publication_date": null
+  },
+  "chunking_hints": {
+    "inherit_to_chunks": [
+      "source_id",
+      "title",
+      "url",
+      "organization",
+      "document_type",
+      "publication_date",
+      "last_updated",
+      "categories",
+      "audience",
+      "kb_categories",
+      "specific_topics",
+      "conditions_covered",
+      "source_type"
+    ],
+    "chunk_level_fields": [
+      "chunk_index",
+      "section_path",
+      "page_numbers"
+    ],
+    "page_numbers_available": false,
+    "section_headings_available": true,
+    "structured_json_path": "rag_cache/docling_json/ADRD-105.json",
+    "note": "Derive section/page from the Docling JSON at chunking time; leave null when not available. source_management fields are intentionally not inherited by chunks."
+  }
+}

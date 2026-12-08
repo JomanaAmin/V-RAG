@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0",
+  "source_id": "ADRD-069",
+  "rag_metadata": {
+    "source_id": "ADRD-069",
+    "title": "Effects of Structured vs Self-Guided Multidomain Lifestyle Interventions for Global Cognitive Function: The U.S. POINTER Randomized Clinical Trial",
+    "url": "file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/jama_baker_2025_oi_250054_1755189973.26265.pdf",
+    "organization": "JAMA",
+    "document_type": "Randomized controlled trial",
+    "publication_date": "2025-07-28",
+    "last_updated": "unverified",
+    "categories": "6. Physical Health & Comorbidities; 1. Condition Overview & Progression",
+    "audience": "Clinician; Patient",
+    "kb_categories": "C6 Physical Health & Comorbidities; C1 Condition Overview & Progression",
+    "specific_topics": "Multidomain lifestyle intervention vs self-guided: cognition",
+    "conditions_covered": "Cognitively unimpaired older adults at risk",
+    "source_type": "Primary research (RCT)"
+  },
+  "source_management": {
+    "credibility_notes": "T2. Large RCT (n=2,111) with a modest difference between arms (0.243 vs 0.213 SD/yr). Authors state clinical significance and longer-term effects need study. Funded and co-run with the Alzheimer's Association.",
+    "credibility_notes_reassessed": "JAMA 2025; n=2,111; modest between-arm difference.",
+    "decision": "Include",
+    "local_file": null,
+    "extraction_status": "Pending",
+    "user_note": null,
+    "academic_decision": "INCLUDE",
+    "academic_reason": "Large lifestyle RCT.",
+    "rag_decision": "REVIEW",
+    "rag_reason": "Participants did not have dementia.",
+    "screening_notes": null,
+    "verification_status": "PARTIAL – not re-fetched in this pass; page title/excerpt was returned by live search on 2026-11-23. Accessibility not directly confirmed.",
+    "categories_previous": "Prevention & Risk Reduction; Treatment – Non-pharmacological; MCI",
+    "_original_column_names": {
+      "user_note": "user_note (unnamed in original)"
+    }
+  },
+  "extraction": {
+    "final_url": null,
+    "extraction_status": "EXTRACTED",
+    "extraction_method": "docling-pdf",
+    "extraction_date": "2026-11-29T00:18:26+00:00",
+    "raw_file_path": "rag_cache/raw_files/ADRD-069.pdf",
+    "markdown_path": "rag_cache/docling_md/ADRD-069.md",
+    "structured_json_path": "rag_cache/docling_json/ADRD-069.json",
+    "content_hash": "1c207764c4c224abcb1ff767f1784949631ab2346b956ffc16ee813dd2711b6c",
+    "extracted_characters": 76233,
+    "duplicate_of": null,
+    "quality_review_status": "OK",
+    "quality_flags": [],
+    "extraction_notes": "No quality flags.",
+    "page_count": 11,
+    "docling_version": "2.145.0",
+    "pipeline_version": "1.1",
+    "reused_from_previous_run": true,
+    "fingerprint": "ccfdfa7db30e1c1c506177ed824d1f5d34ba9b3413d6e4573ed8ca363eb2fcd4",
+    "quality_details": {
+      "expected_pages": 11,
+      "processed_pages": 11,
+      "low_text_pages": []
+    },
+    "raw_sha256": "eba56b2903d8f773d4aa9b19ba13fa52f9062a8e9105de79e3892557248018ba"
+  },
+  "access_check": {
+    "check_date": "2026-12-06T21:34:29+00:00",
+    "source_kind": "local (file:// value in url column)",
+    "access_status": "OK_PDF",
+    "access_note": "Valid PDF signature (629,578 bytes). Source: Y:\\Grad\\GRAD1\\Methodology\\medical data collection\\Data Collection\\Data Inventory\\PDF\\include\\jama_baker_2025_oi_250054_1755189973.26265.pdf (file:// value in url column).",
+    "needs_manual_retrieval": false,
+    "ready_for_extraction": true,
+    "http_status": null,
+    "content_type": "",
+    "file_size_bytes": 629578,
+    "detected_type": "pdf",
+    "pdf_signature_valid": true,
+    "final_url": "",
+    "redirected": null,
+    "cache_status": "local",
+    "raw_file_path": "rag_cache/raw_files/ADRD-069.pdf",
+    "content_sha256": "eba56b2903d8f773d4aa9b19ba13fa52f9062a8e9105de79e3892557248018ba",
+    "flags": []
+  },
+  "extracted_candidates": {
+    "extracted_title": "JAMA | Original Investigation",
+    "extracted_last_updated": null,
+    "extracted_publication_date": null
+  },
+  "chunking_hints": {
+    "inherit_to_chunks": [
+      "source_id",
+      "title",
+      "url",
+      "organization",
+      "document_type",
+      "publication_date",
+      "last_updated",
+      "categories",
+      "audience",
+      "kb_categories",
+      "specific_topics",
+      "conditions_covered",
+      "source_type"
+    ],
+    "chunk_level_fields": [
+      "chunk_index",
+      "section_path",
+      "page_numbers"
+    ],
+    "page_numbers_available": true,
+    "section_headings_available": true,
+    "structured_json_path": "rag_cache/docling_json/ADRD-069.json",
+    "note": "Derive section/page from the Docling JSON at chunking time; leave null when not available. source_management fields are intentionally not inherited by chunks."
+  }
+}

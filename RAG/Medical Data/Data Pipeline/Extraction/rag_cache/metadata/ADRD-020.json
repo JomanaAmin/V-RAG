@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0",
+  "source_id": "ADRD-020",
+  "rag_metadata": {
+    "source_id": "ADRD-020",
+    "title": "Mild Cognitive Impairment (MCI) – Alzheimer's Association topic sheet (TS-0046)",
+    "url": "https://www.alz.org/getmedia/13f00d42-aa29-4cd0-a57a-e8119e9a850e/alzheimers-dementia-mild-cognitive-impairment-ts.pdf",
+    "organization": "Alzheimer's Association",
+    "document_type": "Patient education fact sheet",
+    "publication_date": "2025-03",
+    "last_updated": "2025-03",
+    "categories": "1. Condition Overview & Progression; 2. Diagnosis & Care Planning",
+    "audience": "Patient; Caregiver",
+    "kb_categories": "C1 Condition Overview & Progression; C2 Diagnosis & Care Planning",
+    "specific_topics": "MCI definition, symptoms, causes, diagnosis (title-based)",
+    "conditions_covered": "MCI",
+    "source_type": "Official educational resource (PDF topic sheet)"
+  },
+  "source_management": {
+    "credibility_notes": "T3. Association topic sheet, 'Updated March 2025'. Reasonable lay-language source; defer to AAN 2018 / revised criteria for clinical specifics.",
+    "credibility_notes_reassessed": "Alzheimer's Association topic sheet 'Updated March 2025' (as seen in search result).",
+    "decision": "Include",
+    "local_file": null,
+    "extraction_status": "Pending",
+    "user_note": null,
+    "academic_decision": "EXCLUDE",
+    "academic_reason": "Patient fact sheet.",
+    "rag_decision": "INCLUDE",
+    "rag_reason": "Patient-facing MCI explainer from a credible organisation.",
+    "screening_notes": "PDF not opened; confirm content/length.",
+    "verification_status": "PARTIAL – not re-fetched in this pass; page title/excerpt was returned by live search on 2026-11-23. Accessibility not directly confirmed.",
+    "categories_previous": "MCI; Patient Education; Diagnosis & Assessment",
+    "_original_column_names": {
+      "user_note": "user_note (unnamed in original)"
+    }
+  },
+  "extraction": {
+    "final_url": "https://www.alz.org/getmedia/13f00d42-aa29-4cd0-a57a-e8119e9a850e/alzheimers-dementia-mild-cognitive-impairment-ts.pdf",
+    "extraction_status": "EXTRACTED",
+    "extraction_method": "docling-pdf",
+    "extraction_date": "2026-11-28T23:36:19+00:00",
+    "raw_file_path": "rag_cache/raw_files/ADRD-020.pdf",
+    "markdown_path": "rag_cache/docling_md/ADRD-020.md",
+    "structured_json_path": "rag_cache/docling_json/ADRD-020.json",
+    "content_hash": "e6f9d02dffeefb93fae6cc6a41ce4679d026359ae0057ad60210a350972b2074",
+    "extracted_characters": 6377,
+    "duplicate_of": null,
+    "quality_review_status": "OK",
+    "quality_flags": [],
+    "extraction_notes": "No quality flags.",
+    "page_count": 4,
+    "docling_version": "2.145.0",
+    "pipeline_version": "1.1",
+    "reused_from_previous_run": true,
+    "fingerprint": "4a488140d268a2a3ec954d58cd3e1a199a82ca363b3793c9ba0a6d5c9075f18b",
+    "quality_details": {
+      "expected_pages": 4,
+      "processed_pages": 4,
+      "low_text_pages": []
+    },
+    "raw_sha256": "2c0908b63cbb8468da6e74d4578985e17d311792ee06075049a6ada28076cf65"
+  },
+  "access_check": {
+    "check_date": "2026-12-06T21:34:23+00:00",
+    "source_kind": "url",
+    "access_status": "OK_PDF",
+    "access_note": "Valid PDF signature (153,161 bytes). From cache; last live check 2026-11-28T19:08:15+00:00.",
+    "needs_manual_retrieval": false,
+    "ready_for_extraction": true,
+    "http_status": 200,
+    "content_type": "application/pdf",
+    "file_size_bytes": 153161,
+    "detected_type": "pdf",
+    "pdf_signature_valid": true,
+    "final_url": "https://www.alz.org/getmedia/13f00d42-aa29-4cd0-a57a-e8119e9a850e/alzheimers-dementia-mild-cognitive-impairment-ts.pdf",
+    "redirected": false,
+    "cache_status": "cache_fresh",
+    "raw_file_path": "rag_cache/raw_files/ADRD-020.pdf",
+    "content_sha256": "2c0908b63cbb8468da6e74d4578985e17d311792ee06075049a6ada28076cf65",
+    "flags": []
+  },
+  "extracted_candidates": {
+    "extracted_title": "Mild Cognitive Impairment (MCI)",
+    "extracted_last_updated": null,
+    "extracted_publication_date": null
+  },
+  "chunking_hints": {
+    "inherit_to_chunks": [
+      "source_id",
+      "title",
+      "url",
+      "organization",
+      "document_type",
+      "publication_date",
+      "last_updated",
+      "categories",
+      "audience",
+      "kb_categories",
+      "specific_topics",
+      "conditions_covered",
+      "source_type"
+    ],
+    "chunk_level_fields": [
+      "chunk_index",
+      "section_path",
+      "page_numbers"
+    ],
+    "page_numbers_available": true,
+    "section_headings_available": true,
+    "structured_json_path": "rag_cache/docling_json/ADRD-020.json",
+    "note": "Derive section/page from the Docling JSON at chunking time; leave null when not available. source_management fields are intentionally not inherited by chunks."
+  }
+}

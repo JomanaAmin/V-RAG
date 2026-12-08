@@ -1,0 +1,46 @@
+[note] HTML entities decoded (e.g. &amp; -> &)
+[image_placeholder] <!-- image -->
+[resource_blurb] Detailed information on this medicinal product is available on the website of th
+[image_placeholder] <!-- image -->
+[empty_bullet_or_rule] -
+[empty_bullet_or_rule] -
+[empty_bullet_or_rule] -
+[empty_bullet_or_rule] -
+[empty_bullet_or_rule] -
+[empty_bullet_or_rule] -
+[empty_bullet_or_rule] -
+[empty_bullet_or_rule] -
+[empty_bullet_or_rule] -
+[resource_blurb] Detailed information on this medicine is available on the European Medicines Age
+[empty_bullet_or_rule] -
+[empty_heading] ## ANNEX I
+[empty_heading] ## 4. CLINICAL PARTICULARS
+[empty_heading] ## Recommendations for Dosing Interruptions or Treatment Discontinuation in Pati
+[empty_heading] ## Special populations
+[empty_heading] ## 4.4 Special warnings and precautions for use
+[empty_heading] ## 4.6 Fertility, pregnancy and lactation
+[empty_heading] ## 4.8 Undesirable effects
+[empty_heading] ## Description of selected adverse reactions
+[empty_heading] ## 5. PHARMACOLOGICAL PROPERTIES
+[empty_heading] ## Pharmacodynamic effects
+[empty_heading] ## 5.3 Preclinical safety data
+[empty_heading] ## 6. PHARMACEUTICAL PARTICULARS
+[empty_heading] ## 10. DATE OF REVISION OF THE TEXT
+[empty_heading] ## MM/YYYY
+[empty_heading] ## C. OTHER CONDITIONS AND REQUIREMENTS OF THE MARKETING AUTHORISATION
+[empty_heading] ## D. CONDITIONS OR RESTRICTIONS WITH REGARD TO THE SAFE AND EFFECTIVE USE OF TH
+[empty_heading] ## ANNEX III
+[empty_heading] ## LABELLING AND PACKAGE LEAFLET
+[empty_heading] ## A. LABELLING
+[empty_heading] ## 7. OTHER SPECIAL WARNING, IF NECESSARY
+[empty_heading] ## 10. SPECIAL PRECAUTIONS FOR DISPOSAL OF UNUSED MEDICINAL PRODUCTS OR WASTE MA
+[empty_heading] ## 14. GENERAL CLASSIFICATION FOR SUPPLY
+[empty_heading] ## 15. INSTRUCTIONS ON USE
+[empty_heading] ## B. PACKAGE LEAFLET
+[empty_heading] ## Package leaflet: Information for the user
+[empty_heading] ## 1. What LEQEMBI is and what it is used for
+[empty_heading] ## 2. What you need to know before you use LEQEMBI
+[empty_heading] ## Warnings and precautions
+[empty_heading] ## Serious side effects
+[empty_heading] ## 6. Contents of the pack and other information
+[empty_heading] ## This leaflet was last revised in.

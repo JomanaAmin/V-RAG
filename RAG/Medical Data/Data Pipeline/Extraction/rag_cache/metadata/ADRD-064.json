@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0",
+  "source_id": "ADRD-064",
+  "rag_metadata": {
+    "source_id": "ADRD-064",
+    "title": "Memantine – LiverTox (NCBI Bookshelf)",
+    "url": "file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Memantine.pdf",
+    "organization": "NIDDK / NLM (LiverTox)",
+    "document_type": "Drug safety monograph",
+    "publication_date": "unverified",
+    "last_updated": "unverified",
+    "categories": "3. Medications",
+    "audience": "Clinician",
+    "kb_categories": "C3 Medications",
+    "specific_topics": "Memantine liver safety monograph",
+    "conditions_covered": "Alzheimer's disease",
+    "source_type": "Drug safety monograph"
+  },
+  "source_management": {
+    "credibility_notes": "T2. Hepatotoxicity-focused monograph; narrow scope for a dementia RAG.",
+    "credibility_notes_reassessed": "NIDDK LiverTox.",
+    "decision": "Include",
+    "local_file": null,
+    "extraction_status": "Pending",
+    "user_note": null,
+    "academic_decision": "EXCLUDE",
+    "academic_reason": "Narrow.",
+    "rag_decision": "EXCLUDE",
+    "rag_reason": "Narrow.",
+    "screening_notes": null,
+    "verification_status": "PARTIAL – not re-fetched in this pass; page title/excerpt was returned by live search on 2026-11-23. Accessibility not directly confirmed.",
+    "categories_previous": "Treatment – Pharmacological; Drug Labeling & Safety",
+    "_original_column_names": {
+      "user_note": "user_note (unnamed in original)"
+    }
+  },
+  "extraction": {
+    "final_url": null,
+    "extraction_status": "EXTRACTED",
+    "extraction_method": "docling-pdf",
+    "extraction_date": "2026-11-29T00:11:26+00:00",
+    "raw_file_path": "rag_cache/raw_files/ADRD-064.pdf",
+    "markdown_path": "rag_cache/docling_md/ADRD-064.md",
+    "structured_json_path": "rag_cache/docling_json/ADRD-064.json",
+    "content_hash": "8c07625beb40fb5e96a191a994fc30fbb7a4996a39550190c706566b2e68607c",
+    "extracted_characters": 20271,
+    "duplicate_of": null,
+    "quality_review_status": "OK",
+    "quality_flags": [],
+    "extraction_notes": "No quality flags.",
+    "page_count": 6,
+    "docling_version": "2.145.0",
+    "pipeline_version": "1.1",
+    "reused_from_previous_run": true,
+    "fingerprint": "e20fcd087795ec74b227a6b81e8f96f7f6aa8a9bc4590a7ad3da839ba0fe8f63",
+    "quality_details": {
+      "expected_pages": 6,
+      "processed_pages": 6,
+      "low_text_pages": []
+    },
+    "raw_sha256": "1d55710db6a2e7a19abfe94658df9d28ff972be263c0d213e187db60c53d3bf9"
+  },
+  "access_check": {
+    "check_date": "2026-12-06T21:34:28+00:00",
+    "source_kind": "local (file:// value in url column)",
+    "access_status": "OK_PDF",
+    "access_note": "Valid PDF signature (108,245 bytes). Source: Y:\\Grad\\GRAD1\\Methodology\\medical data collection\\Data Collection\\Data Inventory\\PDF\\include\\Memantine.pdf (file:// value in url column).",
+    "needs_manual_retrieval": false,
+    "ready_for_extraction": true,
+    "http_status": null,
+    "content_type": "",
+    "file_size_bytes": 108245,
+    "detected_type": "pdf",
+    "pdf_signature_valid": true,
+    "final_url": "",
+    "redirected": null,
+    "cache_status": "local",
+    "raw_file_path": "rag_cache/raw_files/ADRD-064.pdf",
+    "content_sha256": "1d55710db6a2e7a19abfe94658df9d28ff972be263c0d213e187db60c53d3bf9",
+    "flags": []
+  },
+  "extracted_candidates": {
+    "extracted_title": "Memantine",
+    "extracted_last_updated": null,
+    "extracted_publication_date": null
+  },
+  "chunking_hints": {
+    "inherit_to_chunks": [
+      "source_id",
+      "title",
+      "url",
+      "organization",
+      "document_type",
+      "publication_date",
+      "last_updated",
+      "categories",
+      "audience",
+      "kb_categories",
+      "specific_topics",
+      "conditions_covered",
+      "source_type"
+    ],
+    "chunk_level_fields": [
+      "chunk_index",
+      "section_path",
+      "page_numbers"
+    ],
+    "page_numbers_available": true,
+    "section_headings_available": true,
+    "structured_json_path": "rag_cache/docling_json/ADRD-064.json",
+    "note": "Derive section/page from the Docling JSON at chunking time; leave null when not available. source_management fields are intentionally not inherited by chunks."
+  }
+}

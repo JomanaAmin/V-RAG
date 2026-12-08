@@ -1,0 +1,15 @@
+[image_caption] Read and share this infographic and help spread the word about healthy lifestyle activities that may help reduce your risk of dementia.
+[image_placeholder] <!-- image -->
+[redirect_sentence] inside: While research continues, experts recommend that people cont
+[image_caption] Older woman hiking in nature
+[image_placeholder] <!-- image -->
+[redirect_sentence] inside: In the meantime, it's safe to say that experts already encou
+[redirect_sentence] inside: Many studies are ongoing to explore cognitive training as a 
+[section_dropped(5 blocks)] ### You may also be interested in
+[  in_section] - Learning more about [dementia prevention](https://www.alzheimers.gov/life-with
+[  in_section] ### For more information about Alzheimer's
+[  in_section] **NIA Alzheimer's and related Dementias Education and Referral (ADEAR) Center** 
+[  in_section] **Alzheimers.gov** [www.alzheimers.gov](http://www.alzheimers.gov/) Explore the 
+[footer] This content is provided by the NIH National Institute on Aging (NIA). NIA scien
+[footer] Content reviewed: October 10, 2023
+[empty_heading] ## What do we know about diet and Alzheimer's prevention?

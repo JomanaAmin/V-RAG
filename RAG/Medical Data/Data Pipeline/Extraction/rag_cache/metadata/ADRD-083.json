@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "source_id": "ADRD-083",
+  "rag_metadata": {
+    "source_id": "ADRD-083",
+    "title": "10 Frequently Asked Questions About Alzheimer's Disease",
+    "url": "https://www.nia.nih.gov/health/alzheimers-and-dementia/frequently-asked-questions-about-alzheimers-disease",
+    "organization": "NIA (NIH)",
+    "document_type": "Patient education web page",
+    "publication_date": "2024-11",
+    "last_updated": "unverified",
+    "categories": "1. Condition Overview & Progression; 2. Diagnosis & Care Planning; 3. Medications",
+    "audience": "Patient; Caregiver",
+    "kb_categories": "C1 Condition Overview & Progression; C2 Diagnosis & Care Planning; C3 Medications",
+    "specific_topics": "Frequently asked questions: definition, symptoms, diagnosis, treatment (title-based)",
+    "conditions_covered": "Alzheimer's disease",
+    "source_type": "Official educational resource (web page)"
+  },
+  "source_management": {
+    "credibility_notes": "T3. NIA (federal agency) plain-language FAQ page; no methods or references.",
+    "credibility_notes_reassessed": "NIA/NIH (US federal research agency). Plain-language consumer page; no methods or reference list reviewed. Limitations: US-centric; pages are revised in place, so capture 'last reviewed' date at download. Topics inferred from title/URL until full text is read.",
+    "decision": "Include",
+    "local_file": null,
+    "extraction_status": "Pending",
+    "user_note": null,
+    "academic_decision": "EXCLUDE",
+    "academic_reason": "Educational resource, not research; RAG use only.",
+    "rag_decision": "INCLUDE",
+    "rag_reason": "Official, actionable plain-language guidance for patients/caregivers.",
+    "screening_notes": "2026-11-24: blank decision filled from rag_decision; blank audience/credibility_notes completed.",
+    "verification_status": "NOT VERIFIED – URL supplied by user; not accessed in this session.",
+    "categories_previous": "Condition Overview & Progression; Definitions; Symptoms; Patient Education",
+    "_original_column_names": {
+      "user_note": "user_note (unnamed in original)"
+    }
+  },
+  "extraction": {
+    "final_url": "https://www.nia.nih.gov/health/alzheimers-and-dementia/frequently-asked-questions-about-alzheimers-disease",
+    "extraction_status": "EXTRACTED",
+    "extraction_method": "bs4-main-content+docling-html",
+    "extraction_date": "2026-12-06T21:34:30+00:00",
+    "raw_file_path": "rag_cache/raw_files/ADRD-083.html",
+    "markdown_path": "rag_cache/docling_md/ADRD-083.md",
+    "structured_json_path": "rag_cache/docling_json/ADRD-083.json",
+    "content_hash": "2ccc46aeccb6e1156545e05e534816c4d50dae7661350af536e102625b1ddf28",
+    "extracted_characters": 10689,
+    "duplicate_of": null,
+    "quality_review_status": "OK",
+    "quality_flags": [],
+    "extraction_notes": "No quality flags.",
+    "page_count": null,
+    "docling_version": "2.145.0",
+    "pipeline_version": "1.1",
+    "reused_from_previous_run": false,
+    "fingerprint": "152cbb2406cdb6b6111a1e92921fd2d0ee506d20ee26c6afc83f8db873e65a49",
+    "quality_details": {
+      "main_container": "main",
+      "link_text_ratio": 0.179,
+      "cleaned_html_chars": 8028,
+      "layout_tables_unwrapped": 0,
+      "data_tables_kept": 0
+    },
+    "raw_sha256": "c40aa19f4d309a5bdc3424d0ee1c9348c46261247ffad4c26ef9d2602ddfaddd"
+  },
+  "access_check": {
+    "check_date": "2026-12-06T21:34:30+00:00",
+    "source_kind": "url",
+    "access_status": "OK_HTML",
+    "access_note": "HTML page. 8,028 chars of main text (container: main). From cache; last live check 2026-11-28T19:08:50+00:00.",
+    "needs_manual_retrieval": false,
+    "ready_for_extraction": true,
+    "http_status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "file_size_bytes": 69690,
+    "detected_type": "html",
+    "pdf_signature_valid": null,
+    "final_url": "https://www.nia.nih.gov/health/alzheimers-and-dementia/frequently-asked-questions-about-alzheimers-disease",
+    "redirected": false,
+    "cache_status": "cache_fresh",
+    "raw_file_path": "rag_cache/raw_files/ADRD-083.html",
+    "content_sha256": "c40aa19f4d309a5bdc3424d0ee1c9348c46261247ffad4c26ef9d2602ddfaddd",
+    "flags": []
+  },
+  "extracted_candidates": {
+    "extracted_title": "10 Frequently Asked Questions About Alzheimer's Disease",
+    "extracted_last_updated": null,
+    "extracted_publication_date": null
+  },
+  "chunking_hints": {
+    "inherit_to_chunks": [
+      "source_id",
+      "title",
+      "url",
+      "organization",
+      "document_type",
+      "publication_date",
+      "last_updated",
+      "categories",
+      "audience",
+      "kb_categories",
+      "specific_topics",
+      "conditions_covered",
+      "source_type"
+    ],
+    "chunk_level_fields": [
+      "chunk_index",
+      "section_path",
+      "page_numbers"
+    ],
+    "page_numbers_available": false,
+    "section_headings_available": true,
+    "structured_json_path": "rag_cache/docling_json/ADRD-083.json",
+    "note": "Derive section/page from the Docling JSON at chunking time; leave null when not available. source_management fields are intentionally not inherited by chunks."
+  }
+}

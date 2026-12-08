@@ -1,0 +1,14 @@
+{
+  "url": "https://www.alzheimers.gov/alzheimers-dementias/alzheimers-disease",
+  "final_url": "https://www.alzheimers.gov/alzheimers-dementias/alzheimers-disease",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "etag": "",
+  "last_modified": "",
+  "size": 136714,
+  "sha256": "8b58f7b7103bbee91d4a21a68636eedc5f7bf2439485f9638e3a58fb9c48db3c",
+  "raw_file_path": "rag_cache/raw_files/ADRD-038.html",
+  "kind": "html",
+  "fetched_at": "2026-11-28T19:08:20+00:00",
+  "checked_at": "2026-11-28T19:08:20+00:00"
+}

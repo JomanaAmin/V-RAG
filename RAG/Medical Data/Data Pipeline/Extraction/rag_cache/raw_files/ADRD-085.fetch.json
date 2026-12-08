@@ -1,0 +1,14 @@
+{
+  "url": "https://www.nia.nih.gov/health/lewy-body-dementia/lewy-body-dementia-causes-symptoms-and-diagnosis",
+  "final_url": "https://www.nia.nih.gov/health/lewy-body-dementia/lewy-body-dementia-causes-symptoms-and-diagnosis",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "etag": "\"1795648545-gzip\"",
+  "last_modified": "Wed, 25 Nov 2026 23:15:45 GMT",
+  "size": 87697,
+  "sha256": "2eae8c031b1896fedbcb1897455f303c96d37f9baf4beb37cd93a15b5e7d2d8b",
+  "raw_file_path": "rag_cache/raw_files/ADRD-085.html",
+  "kind": "html",
+  "fetched_at": "2026-11-28T19:08:52+00:00",
+  "checked_at": "2026-11-28T19:08:52+00:00"
+}

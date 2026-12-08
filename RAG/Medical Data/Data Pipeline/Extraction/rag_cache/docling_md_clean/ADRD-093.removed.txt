@@ -1,0 +1,15 @@
+[language_switch] [Español](/espanol/alzheimer-causas-factores-riesgo/genetica-enfermedad-alzheimer)
+[image_caption] Graphic of a cell, chromosome, and a strand of DNA, illustrating the possible genetic cause of Alzheimer's.
+[image_placeholder] <!-- image -->
+[image_caption] Share this infographic and help spread the word about Alzheimer's genetics.
+[image_placeholder] <!-- image -->
+[redirect_sentence] inside: In addition to the three genetic variants that are known to 
+[section_dropped(7 blocks)] ### You may also be interested in
+[  in_section] - Learning more about [the causes of Alzheimer's](/health/what-causes-alzheimers
+[  in_section] ### For more information about Alzheimer's disease genetics
+[  in_section] **NIA Alzheimer's and related Dementias Education and Referral (ADEAR) Center** 
+[  in_section] **Alzheimers.gov** [www.alzheimers.gov](http://www.alzheimers.gov/) Explore the 
+[  in_section] **National Center for Biotechnology Information** National Library of Medicine [
+[  in_section] **National Human Genome Research Institute** [www.genome.gov/health](http://www.
+[footer] This content is provided by the NIH National Institute on Aging (NIA). NIA scien
+[footer] Content reviewed: March 1, 2023

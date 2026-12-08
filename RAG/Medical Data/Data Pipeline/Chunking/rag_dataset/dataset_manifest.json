@@ -1,0 +1,43 @@
+{
+  "created": "2026-12-06T22:22:12+00:00",
+  "chunker": "chunk_markdown.py",
+  "settings": {
+    "max_tokens": 512,
+    "merge_peers": true,
+    "filter_junk": true,
+    "tokenizer": "openai",
+    "openai_encoding": "cl100k_base",
+    "hf_model": null,
+    "skip_duplicates": false,
+    "only_ok": false
+  },
+  "counts": {
+    "sources_chunked": 85,
+    "sources_skipped": 0,
+    "chunks": 1651,
+    "junk_chunks_filtered": 0,
+    "tokens_min": 16,
+    "tokens_avg": 428,
+    "tokens_max": 779,
+    "chunks_over_limit": 9,
+    "chunks_with_pages": 0,
+    "chunks_with_section": 0
+  },
+  "fields": {
+    "embed_this": "contextualized_text",
+    "inherited_rag_metadata": [
+      "title",
+      "url",
+      "organization",
+      "document_type",
+      "publication_date",
+      "last_updated",
+      "categories",
+      "audience",
+      "kb_categories",
+      "specific_topics",
+      "conditions_covered",
+      "source_type"
+    ]
+  }
+}

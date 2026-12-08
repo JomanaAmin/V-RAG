@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0",
+  "source_id": "ADRD-060",
+  "rag_metadata": {
+    "source_id": "ADRD-060",
+    "title": "DONEPEZIL HYDROCHLORIDE tablets, 23 mg – Official label (Upsher-Smith, DailyMed)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=12a755c5-1ad9-43d1-832a-eb2ff17bd693&type=display",
+    "organization": "FDA / NLM DailyMed (Upsher-Smith Laboratories)",
+    "document_type": "Drug label (SPL, generic)",
+    "publication_date": "unverified (brand initial US approval 1996)",
+    "last_updated": "2026-05-09",
+    "categories": "3. Medications",
+    "audience": "Clinician",
+    "kb_categories": "C3 Medications",
+    "specific_topics": "2012 donepezil label",
+    "conditions_covered": "Alzheimer's disease",
+    "source_type": "Regulatory drug label (PDF)"
+  },
+  "source_management": {
+    "credibility_notes": "T1 label but a generic repackager for the 23 mg strength only. Many near-identical donepezil labels exist; ingest the reference-listed drug (Aricept, Eisai) plus one generic, and I did not locate the Aricept setid in this pass.",
+    "credibility_notes_reassessed": "Outdated.",
+    "decision": "Include",
+    "local_file": null,
+    "extraction_status": "Pending",
+    "user_note": null,
+    "academic_decision": "EXCLUDE",
+    "academic_reason": "Outdated.",
+    "rag_decision": "EXCLUDE",
+    "rag_reason": "Outdated.",
+    "screening_notes": null,
+    "verification_status": "PARTIAL – not re-fetched in this pass; page title/excerpt was returned by live search on 2026-11-23. Accessibility not directly confirmed.",
+    "categories_previous": "Treatment – Pharmacological; Drug Labeling & Safety",
+    "_original_column_names": {
+      "user_note": "user_note (unnamed in original)"
+    }
+  },
+  "extraction": {
+    "final_url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=12a755c5-1ad9-43d1-832a-eb2ff17bd693&type=display",
+    "extraction_status": "EXTRACTED_NEEDS_REVIEW",
+    "extraction_method": "bs4-main-content+docling-html",
+    "extraction_date": "2026-12-06T21:34:27+00:00",
+    "raw_file_path": "rag_cache/raw_files/ADRD-060.html",
+    "markdown_path": "rag_cache/docling_md/ADRD-060.md",
+    "structured_json_path": "rag_cache/docling_json/ADRD-060.json",
+    "content_hash": "68a8072e1b6691e7df3cabf6f1d651d583a0d9d6581c9a391b34e9f68c986144",
+    "extracted_characters": 83903,
+    "duplicate_of": null,
+    "quality_review_status": "NEEDS_REVIEW",
+    "quality_flags": [
+      "HTML_BODY_FALLBACK"
+    ],
+    "extraction_notes": "No <main>/<article> found; whole body used, boilerplate may remain.",
+    "page_count": null,
+    "docling_version": "2.145.0",
+    "pipeline_version": "1.1",
+    "reused_from_previous_run": false,
+    "fingerprint": "e57358de7aaf647ebeb4a566c0ef44167ffe77b370b46183cb98682d607200f4",
+    "quality_details": {
+      "main_container": "body_fallback",
+      "link_text_ratio": 0.02,
+      "cleaned_html_chars": 68043,
+      "layout_tables_unwrapped": 5,
+      "data_tables_kept": 15
+    },
+    "raw_sha256": "f3b6336c0f6a3e64c31e8385148bd4fe9f3fcd8a8b71bf8e6e5c13a78ab3c787"
+  },
+  "access_check": {
+    "check_date": "2026-12-06T21:34:27+00:00",
+    "source_kind": "url",
+    "access_status": "OK_HTML",
+    "access_note": "HTML page. 68,043 chars of main text (container: body_fallback). From cache; last live check 2026-11-28T19:08:43+00:00.",
+    "needs_manual_retrieval": false,
+    "ready_for_extraction": true,
+    "http_status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "file_size_bytes": 109974,
+    "detected_type": "html",
+    "pdf_signature_valid": null,
+    "final_url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=12a755c5-1ad9-43d1-832a-eb2ff17bd693&type=display",
+    "redirected": false,
+    "cache_status": "cache_fresh",
+    "raw_file_path": "rag_cache/raw_files/ADRD-060.html",
+    "content_sha256": "f3b6336c0f6a3e64c31e8385148bd4fe9f3fcd8a8b71bf8e6e5c13a78ab3c787",
+    "flags": []
+  },
+  "extracted_candidates": {
+    "extracted_title": "HIGHLIGHTS OF PRESCRIBING INFORMATION",
+    "extracted_last_updated": null,
+    "extracted_publication_date": null
+  },
+  "chunking_hints": {
+    "inherit_to_chunks": [
+      "source_id",
+      "title",
+      "url",
+      "organization",
+      "document_type",
+      "publication_date",
+      "last_updated",
+      "categories",
+      "audience",
+      "kb_categories",
+      "specific_topics",
+      "conditions_covered",
+      "source_type"
+    ],
+    "chunk_level_fields": [
+      "chunk_index",
+      "section_path",
+      "page_numbers"
+    ],
+    "page_numbers_available": false,
+    "section_headings_available": true,
+    "structured_json_path": "rag_cache/docling_json/ADRD-060.json",
+    "note": "Derive section/page from the Docling JSON at chunking time; leave null when not available. source_management fields are intentionally not inherited by chunks."
+  }
+}

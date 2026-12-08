@@ -1,0 +1,21 @@
+[language_switch] [Español](/espanol/cuidar-familiar-enfermedad-alzheimer/como-enfrentar-ultimas-etapas-enfermedad-alzheimer)
+[image_caption] Share this infographic and help spread the word about caring for yourself while caring for others.
+[image_placeholder] <!-- image -->
+[redirect_sentence] inside: - What to do about incontinence Incontinence means a person 
+[image_caption] Read and share this infographic on making mealtimes easier for people with Alzheimer's.
+[image_placeholder] <!-- image -->
+[image_caption] Daughter feeding soup to older mother.
+[image_placeholder] <!-- image -->
+[redirect_sentence] Learn more about care at the end of life and hospice and palliative care .
+[section_dropped(2 blocks)] ### You may also be interested in
+[  in_section] - Finding tips for [taking a person with Alzheimer's to the hospital](/health/al
+[resource_blurb] **NIA Alzheimer's and related Dementias Education and Referral (ADEAR) Center** 
+[resource_blurb] **Alzheimers.gov** [www.alzheimers.gov](http://www.alzheimers.gov/) Explore the 
+[resource_blurb] **Eldercare Locator** 800-677-1116 [eldercarelocator@USAging.org](mailto:elderca
+[resource_blurb] **CaringInfo** National Hospice and Palliative Care Organization   800-658-8898 
+[resource_blurb] **Family Caregiver Alliance** 800-445-8106 [info@caregiver.org](mailto:info@care
+[resource_blurb] **Hospice Foundation of America** 800-854-3402 [info@hospicefoundation.org](mail
+[resource_blurb] **National Respite Locator Service** [www.archrespite.org/respitelocator](https:
+[footer] This content is provided by the NIH National Institute on Aging (NIA). NIA scien
+[footer] Content reviewed: July 17, 2024
+[empty_heading] ### For more information

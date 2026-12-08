@@ -1,0 +1,14 @@
+{
+  "url": "https://www.nia.nih.gov/health/alzheimers-caregiving/tips-caregivers-helping-people-alzheimers-disease-eat-well",
+  "final_url": "https://www.nia.nih.gov/health/alzheimers-caregiving/tips-caregivers-helping-people-alzheimers-disease-eat-well",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "etag": "\"1795649081-gzip\"",
+  "last_modified": "Wed, 25 Nov 2026 23:24:41 GMT",
+  "size": 61696,
+  "sha256": "c9fa54976cc9c4bbf4c61b4a59482a7c7081d11e4473e0917a84842269b78dc2",
+  "raw_file_path": "rag_cache/raw_files/ADRD-115.html",
+  "kind": "html",
+  "fetched_at": "2026-11-28T19:09:35+00:00",
+  "checked_at": "2026-11-28T19:09:35+00:00"
+}

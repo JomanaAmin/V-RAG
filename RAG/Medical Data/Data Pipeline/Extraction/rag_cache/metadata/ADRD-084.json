@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0",
+  "source_id": "ADRD-084",
+  "rag_metadata": {
+    "source_id": "ADRD-084",
+    "title": "Understanding Different\nTypes of Dementia",
+    "url": "https://www.nia.nih.gov/sites/default/files/understanding-types-dementia_0.pdf",
+    "organization": "NIA (NIH)",
+    "document_type": "Patient education infographic (PDF)",
+    "publication_date": "unverified",
+    "last_updated": "unverified",
+    "categories": "1. Condition Overview & Progression",
+    "audience": "Patient; Caregiver",
+    "kb_categories": "C1 Condition Overview & Progression",
+    "specific_topics": "Dementia types infographic (PDF)",
+    "conditions_covered": "Dementia types",
+    "source_type": "Official educational resource (web page)"
+  },
+  "source_management": {
+    "credibility_notes": "T3. NIA (federal agency) patient education PDF; no review date retrievable.",
+    "credibility_notes_reassessed": "NIA/NIH (US federal research agency). Plain-language consumer page; no methods or reference list reviewed. Limitations: US-centric; pages are revised in place, so capture 'last reviewed' date at download. Topics inferred from title/URL until full text is read.",
+    "decision": "Include",
+    "local_file": null,
+    "extraction_status": "Pending",
+    "user_note": null,
+    "academic_decision": "EXCLUDE",
+    "academic_reason": "Educational resource, not research; RAG use only.",
+    "rag_decision": "REVIEW",
+    "rag_reason": "Duplicate of content from former ADRD-036 (row since removed); infographic text extracts poorly.",
+    "screening_notes": "PDF; not opened. | Publication date: not shown by NIA (pages carry a 'content reviewed' date only). Decision copied from rag_decision (original 'decision' was blank).",
+    "verification_status": "NOT VERIFIED – URL supplied by user; not accessed in this session. | 2026-11-24: metadata read from page – PDF text carries no date.",
+    "categories_previous": "Condition Overview & Progression",
+    "_original_column_names": {
+      "user_note": "user_note (unnamed in original)"
+    }
+  },
+  "extraction": {
+    "final_url": "https://www.nia.nih.gov/sites/default/files/understanding-types-dementia_0.pdf",
+    "extraction_status": "EXTRACTED",
+    "extraction_method": "docling-pdf",
+    "extraction_date": "2026-11-29T00:21:27+00:00",
+    "raw_file_path": "rag_cache/raw_files/ADRD-084.pdf",
+    "markdown_path": "rag_cache/docling_md/ADRD-084.md",
+    "structured_json_path": "rag_cache/docling_json/ADRD-084.json",
+    "content_hash": "54465784ed360b7e6e033d31958be5f29977e81399a1f08daf3c1e6eefbd75a6",
+    "extracted_characters": 2824,
+    "duplicate_of": null,
+    "quality_review_status": "OK",
+    "quality_flags": [],
+    "extraction_notes": "No quality flags.",
+    "page_count": 1,
+    "docling_version": "2.145.0",
+    "pipeline_version": "1.1",
+    "reused_from_previous_run": true,
+    "fingerprint": "12ca41c162f7d853a52260ae92731915456d80d810ac3dc0db37207c9d2a5610",
+    "quality_details": {
+      "expected_pages": 1,
+      "processed_pages": 1,
+      "low_text_pages": []
+    },
+    "raw_sha256": "2ea1ab167d22421fd63f0c4154b7da3b71e4f2fdb019f0df4c7ab016ff58cdf4"
+  },
+  "access_check": {
+    "check_date": "2026-12-06T21:34:31+00:00",
+    "source_kind": "url",
+    "access_status": "OK_PDF",
+    "access_note": "Valid PDF signature (2,092,929 bytes). From cache; last live check 2026-11-28T19:08:52+00:00.",
+    "needs_manual_retrieval": false,
+    "ready_for_extraction": true,
+    "http_status": 200,
+    "content_type": "application/pdf",
+    "file_size_bytes": 2092929,
+    "detected_type": "pdf",
+    "pdf_signature_valid": true,
+    "final_url": "https://www.nia.nih.gov/sites/default/files/understanding-types-dementia_0.pdf",
+    "redirected": false,
+    "cache_status": "cache_fresh",
+    "raw_file_path": "rag_cache/raw_files/ADRD-084.pdf",
+    "content_sha256": "2ea1ab167d22421fd63f0c4154b7da3b71e4f2fdb019f0df4c7ab016ff58cdf4",
+    "flags": []
+  },
+  "extracted_candidates": {
+    "extracted_title": "Understanding Different Types of Dementia",
+    "extracted_last_updated": null,
+    "extracted_publication_date": null
+  },
+  "chunking_hints": {
+    "inherit_to_chunks": [
+      "source_id",
+      "title",
+      "url",
+      "organization",
+      "document_type",
+      "publication_date",
+      "last_updated",
+      "categories",
+      "audience",
+      "kb_categories",
+      "specific_topics",
+      "conditions_covered",
+      "source_type"
+    ],
+    "chunk_level_fields": [
+      "chunk_index",
+      "section_path",
+      "page_numbers"
+    ],
+    "page_numbers_available": true,
+    "section_headings_available": true,
+    "structured_json_path": "rag_cache/docling_json/ADRD-084.json",
+    "note": "Derive section/page from the Docling JSON at chunking time; leave null when not available. source_management fields are intentionally not inherited by chunks."
+  }
+}

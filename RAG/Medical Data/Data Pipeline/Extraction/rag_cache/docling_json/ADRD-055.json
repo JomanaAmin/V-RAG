@@ -1,0 +1,2277 @@
+{
+  "schema_name": "DoclingDocument",
+  "version": "1.10.0",
+  "name": "ADRD-055",
+  "origin": {
+    "mimetype": "application/pdf",
+    "binary_hash": 17439982794256009659,
+    "filename": "ADRD-055.pdf"
+  },
+  "furniture": {
+    "self_ref": "#/furniture",
+    "children": [],
+    "content_layer": "furniture",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "body": {
+    "self_ref": "#/body",
+    "children": [
+      {
+        "$ref": "#/texts/0"
+      },
+      {
+        "$ref": "#/texts/1"
+      },
+      {
+        "$ref": "#/texts/2"
+      },
+      {
+        "$ref": "#/texts/3"
+      },
+      {
+        "$ref": "#/texts/4"
+      },
+      {
+        "$ref": "#/texts/5"
+      },
+      {
+        "$ref": "#/texts/6"
+      },
+      {
+        "$ref": "#/texts/7"
+      },
+      {
+        "$ref": "#/groups/0"
+      },
+      {
+        "$ref": "#/groups/2"
+      },
+      {
+        "$ref": "#/texts/15"
+      },
+      {
+        "$ref": "#/texts/16"
+      },
+      {
+        "$ref": "#/texts/17"
+      },
+      {
+        "$ref": "#/texts/18"
+      },
+      {
+        "$ref": "#/texts/19"
+      },
+      {
+        "$ref": "#/texts/20"
+      },
+      {
+        "$ref": "#/texts/21"
+      },
+      {
+        "$ref": "#/groups/3"
+      },
+      {
+        "$ref": "#/texts/23"
+      },
+      {
+        "$ref": "#/texts/24"
+      },
+      {
+        "$ref": "#/groups/4"
+      },
+      {
+        "$ref": "#/texts/26"
+      },
+      {
+        "$ref": "#/groups/5"
+      },
+      {
+        "$ref": "#/texts/29"
+      },
+      {
+        "$ref": "#/texts/30"
+      },
+      {
+        "$ref": "#/texts/31"
+      },
+      {
+        "$ref": "#/groups/6"
+      },
+      {
+        "$ref": "#/texts/35"
+      },
+      {
+        "$ref": "#/texts/36"
+      },
+      {
+        "$ref": "#/texts/37"
+      },
+      {
+        "$ref": "#/groups/7"
+      },
+      {
+        "$ref": "#/texts/49"
+      },
+      {
+        "$ref": "#/texts/50"
+      },
+      {
+        "$ref": "#/groups/8"
+      },
+      {
+        "$ref": "#/texts/53"
+      },
+      {
+        "$ref": "#/texts/54"
+      },
+      {
+        "$ref": "#/texts/55"
+      },
+      {
+        "$ref": "#/texts/56"
+      },
+      {
+        "$ref": "#/groups/9"
+      },
+      {
+        "$ref": "#/texts/59"
+      },
+      {
+        "$ref": "#/texts/60"
+      },
+      {
+        "$ref": "#/texts/61"
+      },
+      {
+        "$ref": "#/texts/62"
+      },
+      {
+        "$ref": "#/texts/63"
+      },
+      {
+        "$ref": "#/texts/64"
+      },
+      {
+        "$ref": "#/groups/10"
+      },
+      {
+        "$ref": "#/texts/66"
+      }
+    ],
+    "content_layer": "body",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/groups/1"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "key_value_area"
+    },
+    {
+      "self_ref": "#/groups/1",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/8"
+        },
+        {
+          "$ref": "#/texts/9"
+        },
+        {
+          "$ref": "#/texts/10"
+        },
+        {
+          "$ref": "#/texts/11"
+        },
+        {
+          "$ref": "#/texts/12"
+        },
+        {
+          "$ref": "#/texts/13"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/2",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/14"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/3",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/22"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/4",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/25"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/5",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/27"
+        },
+        {
+          "$ref": "#/texts/28"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/6",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/32"
+        },
+        {
+          "$ref": "#/texts/33"
+        },
+        {
+          "$ref": "#/texts/34"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/7",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/38"
+        },
+        {
+          "$ref": "#/texts/39"
+        },
+        {
+          "$ref": "#/texts/40"
+        },
+        {
+          "$ref": "#/texts/41"
+        },
+        {
+          "$ref": "#/texts/42"
+        },
+        {
+          "$ref": "#/texts/43"
+        },
+        {
+          "$ref": "#/texts/44"
+        },
+        {
+          "$ref": "#/texts/45"
+        },
+        {
+          "$ref": "#/texts/46"
+        },
+        {
+          "$ref": "#/texts/47"
+        },
+        {
+          "$ref": "#/texts/48"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/8",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/51"
+        },
+        {
+          "$ref": "#/texts/52"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/9",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/57"
+        },
+        {
+          "$ref": "#/texts/58"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "key_value_area"
+    },
+    {
+      "self_ref": "#/groups/10",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/65"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "key_value_area"
+    }
+  ],
+  "texts": [
+    {
+      "self_ref": "#/texts/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 569.38,
+            "t": 753.456,
+            "r": 576.052,
+            "b": 742.6750032660187,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            1
+          ]
+        }
+      ],
+      "orig": "1",
+      "text": "1"
+    },
+    {
+      "self_ref": "#/texts/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 239.93,
+            "t": 740.6611200000001,
+            "r": 376.83404000000036,
+            "b": 728.0473538212419,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "MEDICATION GUIDE",
+      "text": "MEDICATION GUIDE",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/2",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 245.81,
+            "t": 723.77088,
+            "r": 370.94668,
+            "b": 714.8226527107955,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            23
+          ]
+        }
+      ],
+      "orig": "KISUNLA\u00ae (kih-SUHN-lah)",
+      "text": "KISUNLA\u00ae (kih-SUHN-lah)"
+    },
+    {
+      "self_ref": "#/texts/3",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 265.25,
+            "t": 707.31088,
+            "r": 351.38668,
+            "b": 698.3626527107955,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "(donanemab-azbt)",
+      "text": "(donanemab-azbt)"
+    },
+    {
+      "self_ref": "#/texts/4",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 238.61,
+            "t": 690.27088,
+            "r": 377.9902400000001,
+            "b": 681.3226527107955,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            30
+          ]
+        }
+      ],
+      "orig": "injection, for intravenous use",
+      "text": "injection, for intravenous use"
+    },
+    {
+      "self_ref": "#/texts/5",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 41.64,
+            "t": 676.4708800000001,
+            "r": 381.03556,
+            "b": 667.5226527107956,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            67
+          ]
+        }
+      ],
+      "orig": "What is the most important information I should know about KISUNLA?",
+      "text": "What is the most important information I should know about KISUNLA?"
+    },
+    {
+      "self_ref": "#/texts/6",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 41.64,
+            "t": 663.9908800000001,
+            "r": 286.51007999999985,
+            "b": 655.0426527107956,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            50
+          ]
+        }
+      ],
+      "orig": "KISUNLA can cause serious side effects, including:",
+      "text": "KISUNLA can cause serious side effects, including:"
+    },
+    {
+      "self_ref": "#/texts/7",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 41.64,
+            "t": 651.51088,
+            "r": 572.0377200000001,
+            "b": 592.5226527107956,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            520
+          ]
+        }
+      ],
+      "orig": "Amyloid Related Imaging Abnormalities or ARIA. ARIA is a common side effect that does not usually cause any symptoms, but serious symptoms can occur. ARIA can be fatal. It is most commonly seen as temporary swelling in areas of the brain that usually resolves over time. Some people may also have small spots of bleeding in or on the surface of the brain, and infrequently, larger areas of bleeding in the brain can occur. Most people who develop ARIA do not get symptoms; however, some people may have symptoms such as:",
+      "text": "Amyloid Related Imaging Abnormalities or ARIA. ARIA is a common side effect that does not usually cause any symptoms, but serious symptoms can occur. ARIA can be fatal. It is most commonly seen as temporary swelling in areas of the brain that usually resolves over time. Some people may also have small spots of bleeding in or on the surface of the brain, and infrequently, larger areas of bleeding in the brain can occur. Most people who develop ARIA do not get symptoms; however, some people may have symptoms such as:"
+    },
+    {
+      "self_ref": "#/texts/8",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 64.104,
+            "t": 589.5908800000001,
+            "r": 125.90808000000006,
+            "b": 580.6426527107956,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            10
+          ]
+        }
+      ],
+      "orig": "\u00b7 headache",
+      "text": "headache",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/9",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 64.104,
+            "t": 578.0708800000001,
+            "r": 124.80252000000003,
+            "b": 569.1226527107956,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "\u00b7 confusion",
+      "text": "confusion",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/10",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 182.54,
+            "t": 589.5908800000001,
+            "r": 241.51555999999994,
+            "b": 580.6426527107956,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "\u00b7 dizziness",
+      "text": "dizziness",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 301.01,
+            "t": 589.5908800000001,
+            "r": 351.66883999999993,
+            "b": 580.6426527107956,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            8
+          ]
+        }
+      ],
+      "orig": "\u00b7 nausea",
+      "text": "nausea",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 182.54,
+            "t": 578.0708800000001,
+            "r": 266.5848799999999,
+            "b": 569.1226527107956,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "\u00b7 vision changes",
+      "text": "vision changes",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 301.01,
+            "t": 578.0708800000001,
+            "r": 356.12096,
+            "b": 569.1226527107956,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            10
+          ]
+        }
+      ],
+      "orig": "\u00b7 seizures",
+      "text": "seizures",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 419.59,
+            "t": 589.5908800000001,
+            "r": 509.68048,
+            "b": 580.6426527107956,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            20
+          ]
+        }
+      ],
+      "orig": "\u00b7 difficulty walking",
+      "text": "difficulty walking",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/15",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 41.64,
+            "t": 564.15088,
+            "r": 560.1948400000006,
+            "b": 542.6926527107955,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            212
+          ]
+        }
+      ],
+      "orig": "Some people have a genetic risk factor (homozygous apolipoprotein E \u03b54 gene carriers) that may cause an increased risk for ARIA. Talk to your healthcare provider about testing to see if you have this risk factor.",
+      "text": "Some people have a genetic risk factor (homozygous apolipoprotein E \u03b54 gene carriers) that may cause an increased risk for ARIA. Talk to your healthcare provider about testing to see if you have this risk factor."
+    },
+    {
+      "self_ref": "#/texts/16",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 41.64,
+            "t": 526.68088,
+            "r": 568.09572,
+            "b": 505.25265271079553,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            172
+          ]
+        }
+      ],
+      "orig": "You may be at a higher risk of developing bleeding in the brain if you take medicines to reduce blood clots from forming (antithrombotic medicines) while receiving KISUNLA.",
+      "text": "You may be at a higher risk of developing bleeding in the brain if you take medicines to reduce blood clots from forming (antithrombotic medicines) while receiving KISUNLA."
+    },
+    {
+      "self_ref": "#/texts/17",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 41.64,
+            "t": 489.12088,
+            "r": 537.4488,
+            "b": 467.6926527107955,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            140
+          ]
+        }
+      ],
+      "orig": "Your healthcare provider will do magnetic resonance imaging (MRI) scans before and during your treatment with KISUNLA to check you for ARIA.",
+      "text": "Your healthcare provider will do magnetic resonance imaging (MRI) scans before and during your treatment with KISUNLA to check you for ARIA."
+    },
+    {
+      "self_ref": "#/texts/18",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 41.64,
+            "t": 464.16088,
+            "r": 571.3028400000005,
+            "b": 442.73265271079555,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            135
+          ]
+        }
+      ],
+      "orig": "You should carry information that you are receiving KISUNLA which can cause ARIA, and that ARIA symptoms can look like stroke symptoms.",
+      "text": "You should carry information that you are receiving KISUNLA which can cause ARIA, and that ARIA symptoms can look like stroke symptoms."
+    },
+    {
+      "self_ref": "#/texts/19",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 41.64,
+            "t": 439.20088,
+            "r": 557.3588399999999,
+            "b": 417.65265271079556,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            131
+          ]
+        }
+      ],
+      "orig": "Call your healthcare provider or go to the nearest hospital emergency room right away if you have any of the symptoms listed above.",
+      "text": "Call your healthcare provider or go to the nearest hospital emergency room right away if you have any of the symptoms listed above."
+    },
+    {
+      "self_ref": "#/texts/20",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 41.64,
+            "t": 401.64088,
+            "r": 567.53668,
+            "b": 367.71265271079557,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            242
+          ]
+        }
+      ],
+      "orig": "There are registries that collect information on treatments for Alzheimer's disease. Your healthcare provider can help you become enrolled in these registries. For more information, go to www.kisunla.com or call 1-800-LillyRx (1-800-5455979).",
+      "text": "There are registries that collect information on treatments for Alzheimer's disease. Your healthcare provider can help you become enrolled in these registries. For more information, go to www.kisunla.com or call 1-800-LillyRx (1-800-5455979)."
+    },
+    {
+      "self_ref": "#/texts/21",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 41.64,
+            "t": 364.30088,
+            "r": 130.35371999999998,
+            "b": 355.35265271079555,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "What is KISUNLA?",
+      "text": "What is KISUNLA?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/22",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 41.64,
+            "t": 352.78087999999997,
+            "r": 423.91703999999993,
+            "b": 343.8326527107955,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            83
+          ]
+        }
+      ],
+      "orig": "\u00b7 KISUNLA is a prescription medicine used to treat people with Alzheimer's disease.",
+      "text": "KISUNLA is a prescription medicine used to treat people with Alzheimer's disease.",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/23",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 41.64,
+            "t": 341.26088,
+            "r": 300.97847999999976,
+            "b": 332.31265271079553,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            61
+          ]
+        }
+      ],
+      "orig": "It is not known if KISUNLA is safe and effective in children.",
+      "text": "It is not known if KISUNLA is safe and effective in children."
+    },
+    {
+      "self_ref": "#/texts/24",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 41.64,
+            "t": 328.66088,
+            "r": 190.40255999999997,
+            "b": 319.71265271079557,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            30
+          ]
+        }
+      ],
+      "orig": "Do not receive KISUNLA if you:",
+      "text": "Do not receive KISUNLA if you:",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/25",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 41.64,
+            "t": 316.78087999999997,
+            "r": 538.0904,
+            "b": 296.31265271079553,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            173
+          ]
+        }
+      ],
+      "orig": "\u00b7 have serious allergic reactions to donanemab-azbt or any of the ingredients in KISUNLA. See the end of this Medication Guide for a complete list of ingredients in KISUNLA.",
+      "text": "have serious allergic reactions to donanemab-azbt or any of the ingredients in KISUNLA. See the end of this Medication Guide for a complete list of ingredients in KISUNLA.",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/26",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 41.64,
+            "t": 287.26088,
+            "r": 563.6377999999999,
+            "b": 278.31265271079553,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            111
+          ]
+        }
+      ],
+      "orig": "Before receiving KISUNLA, tell your healthcare provider about all of your medical conditions, including if you:",
+      "text": "Before receiving KISUNLA, tell your healthcare provider about all of your medical conditions, including if you:",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/27",
+      "parent": {
+        "$ref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 41.64,
+            "t": 275.38087999999993,
+            "r": 530.9018800000001,
+            "b": 254.91265271079556,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            186
+          ]
+        }
+      ],
+      "orig": "\u00b7 are pregnant or plan to become pregnant. It is not known if KISUNLA will harm your unborn baby. Tell your healthcare provider if you become pregnant during your treatment with KISUNLA.",
+      "text": "are pregnant or plan to become pregnant. It is not known if KISUNLA will harm your unborn baby. Tell your healthcare provider if you become pregnant during your treatment with KISUNLA.",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/28",
+      "parent": {
+        "$ref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 41.64,
+            "t": 252.34087999999997,
+            "r": 564.4985600000005,
+            "b": 220.3526527107956,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            236
+          ]
+        }
+      ],
+      "orig": "\u00b7 are breastfeeding or plan to breastfeed. It is not known if donanemab-azbt (the active ingredient in KISUNLA) passes into your breast milk. Talk to your healthcare provider about the best way to feed your baby while receiving KISUNLA.",
+      "text": "are breastfeeding or plan to breastfeed. It is not known if donanemab-azbt (the active ingredient in KISUNLA) passes into your breast milk. Talk to your healthcare provider about the best way to feed your baby while receiving KISUNLA.",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/29",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 41.64,
+            "t": 217.15088000000003,
+            "r": 567.7781200000005,
+            "b": 170.76265271079558,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            382
+          ]
+        }
+      ],
+      "orig": "Tell your healthcare provider about all of the medicines you take, including prescription and over-the-counter medicines, vitamins, and herbal supplements. Especially tell your healthcare provider if you take medicines to reduce blood clots from forming (antithrombotic medicines, including aspirin). Ask your healthcare provider for a list of these medications if you are not sure.",
+      "text": "Tell your healthcare provider about all of the medicines you take, including prescription and over-the-counter medicines, vitamins, and herbal supplements. Especially tell your healthcare provider if you take medicines to reduce blood clots from forming (antithrombotic medicines, including aspirin). Ask your healthcare provider for a list of these medications if you are not sure."
+    },
+    {
+      "self_ref": "#/texts/30",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 41.64,
+            "t": 167.23087999999996,
+            "r": 570.3865200000001,
+            "b": 145.80265271079554,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            125
+          ]
+        }
+      ],
+      "orig": "Know the medicines you take. Keep a list of them to show your healthcare provider and pharmacist when you get a new medicine.",
+      "text": "Know the medicines you take. Keep a list of them to show your healthcare provider and pharmacist when you get a new medicine."
+    },
+    {
+      "self_ref": "#/texts/31",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 41.64,
+            "t": 141.67088,
+            "r": 177.82556,
+            "b": 132.7226527107955,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            27
+          ]
+        }
+      ],
+      "orig": "How will I receive KISUNLA?",
+      "text": "How will I receive KISUNLA?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/32",
+      "parent": {
+        "$ref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 41.64,
+            "t": 129.79088000000002,
+            "r": 554.6601200000003,
+            "b": 109.32265271079552,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            124
+          ]
+        }
+      ],
+      "orig": "\u00b7 KISUNLA is given by your healthcare provider through a needle placed in your vein (intravenous (IV) infusion) in your arm.",
+      "text": "KISUNLA is given by your healthcare provider through a needle placed in your vein (intravenous (IV) infusion) in your arm.",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/33",
+      "parent": {
+        "$ref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 41.64,
+            "t": 106.87487999999996,
+            "r": 388.75888000000003,
+            "b": 97.92665271079557,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            75
+          ]
+        }
+      ],
+      "orig": "\u00b7 KISUNLA is given every 4 weeks. Each infusion will last about 30 minutes.",
+      "text": "KISUNLA is given every 4 weeks. Each infusion will last about 30 minutes.",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/34",
+      "parent": {
+        "$ref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 41.64,
+            "t": 95.35487999999998,
+            "r": 465.50004,
+            "b": 86.40665271079558,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            92
+          ]
+        }
+      ],
+      "orig": "\u00b7 If you miss an infusion of KISUNLA, you should receive your next dose as soon as possible.",
+      "text": "If you miss an infusion of KISUNLA, you should receive your next dose as soon as possible.",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/35",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 569.38,
+            "t": 753.456,
+            "r": 576.052,
+            "b": 742.6750032660187,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            1
+          ]
+        }
+      ],
+      "orig": "2",
+      "text": "2"
+    },
+    {
+      "self_ref": "#/texts/36",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 41.64,
+            "t": 739.01088,
+            "r": 268.33556,
+            "b": 730.0626527107955,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            46
+          ]
+        }
+      ],
+      "orig": "What are the possible side effects of KISUNLA?",
+      "text": "What are the possible side effects of KISUNLA?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/37",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 41.64,
+            "t": 726.53088,
+            "r": 286.51007999999985,
+            "b": 717.5826527107955,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            50
+          ]
+        }
+      ],
+      "orig": "KISUNLA can cause serious side effects, including:",
+      "text": "KISUNLA can cause serious side effects, including:",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/38",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 41.64,
+            "t": 714.63088,
+            "r": 426.38668,
+            "b": 705.6826527107955,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            75
+          ]
+        }
+      ],
+      "orig": "\u00b7 See \"What is the most important information I should know about KISUNLA?\"",
+      "text": "See \"What is the most important information I should know about KISUNLA?\"",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/39",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 41.64,
+            "t": 703.1108800000001,
+            "r": 564.8908800000007,
+            "b": 671.1226527107956,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            269
+          ]
+        }
+      ],
+      "orig": "\u00b7 Serious allergic reactions. Swelling of the face, lips, mouth, or eyelids, difficulty breathing, and hives have happened during a KISUNLA infusion. Tell your healthcare provider if you have any symptoms of a serious allergic reaction during or after KISUNLA infusion.",
+      "text": "Serious allergic reactions. Swelling of the face, lips, mouth, or eyelids, difficulty breathing, and hives have happened during a KISUNLA infusion. Tell your healthcare provider if you have any symptoms of a serious allergic reaction during or after KISUNLA infusion.",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/40",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 41.64,
+            "t": 668.55088,
+            "r": 562.7050800000001,
+            "b": 636.6826527107955,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            279
+          ]
+        }
+      ],
+      "orig": "\u00b7 Infusion-related reactions. Infusion-related reactions, which can be serious, have happened. If you have an infusion-related reaction, your infusion may be slowed down or stopped. Tell your healthcare provider right away if you get these symptoms during an infusion of KISUNLA:",
+      "text": "Infusion-related reactions. Infusion-related reactions, which can be serious, have happened. If you have an infusion-related reaction, your infusion may be slowed down or stopped. Tell your healthcare provider right away if you get these symptoms during an infusion of KISUNLA:",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/41",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 110.3,
+            "t": 634.1108800000001,
+            "r": 144.42116,
+            "b": 625.1626527107956,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            8
+          ]
+        }
+      ],
+      "orig": "\u00b7 chills",
+      "text": "chills",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/42",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 276.77,
+            "t": 634.1108800000001,
+            "r": 328.14187999999996,
+            "b": 625.1626527107956,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            10
+          ]
+        }
+      ],
+      "orig": "\u00b7 sweating",
+      "text": "sweating",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/43",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 110.3,
+            "t": 621.51088,
+            "r": 189.32083999999986,
+            "b": 612.5626527107955,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            20
+          ]
+        }
+      ],
+      "orig": "\u00b7 irritation of skin",
+      "text": "irritation of skin",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/44",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 276.77,
+            "t": 621.51088,
+            "r": 332.5740799999999,
+            "b": 612.5626527107955,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            10
+          ]
+        }
+      ],
+      "orig": "\u00b7 headache",
+      "text": "headache",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/45",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 110.3,
+            "t": 609.9908800000001,
+            "r": 154.95883999999995,
+            "b": 601.0426527107956,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            8
+          ]
+        }
+      ],
+      "orig": "\u00b7 nausea",
+      "text": "nausea",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/46",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 276.77,
+            "t": 609.9908800000001,
+            "r": 334.22743999999994,
+            "b": 601.0426527107956,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "\u00b7 chest pain",
+      "text": "chest pain",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/47",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 110.3,
+            "t": 598.4708800000001,
+            "r": 159.40099999999998,
+            "b": 589.5226527107956,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            10
+          ]
+        }
+      ],
+      "orig": "\u00b7 vomiting",
+      "text": "vomiting",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/48",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 276.77,
+            "t": 598.4708800000001,
+            "r": 374.21684,
+            "b": 589.5226527107956,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            20
+          ]
+        }
+      ],
+      "orig": "\u00b7 problems breathing",
+      "text": "problems breathing",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/49",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 41.64,
+            "t": 586.3508800000001,
+            "r": 553.6138800000002,
+            "b": 552.4426527107955,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            283
+          ]
+        }
+      ],
+      "orig": "If you have ever had an infusion-related reaction while receiving KISUNLA, your healthcare provider may give you medicines before your KISUNLA infusions to decrease your chance of having an infusion reaction. These medicines may include an antihistamine, acetaminophen, or a steroid.",
+      "text": "If you have ever had an infusion-related reaction while receiving KISUNLA, your healthcare provider may give you medicines before your KISUNLA infusions to decrease your chance of having an infusion reaction. These medicines may include an antihistamine, acetaminophen, or a steroid."
+    },
+    {
+      "self_ref": "#/texts/50",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 41.64,
+            "t": 536.40088,
+            "r": 288.84596000000005,
+            "b": 527.4526527107955,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            48
+          ]
+        }
+      ],
+      "orig": "The most common side effects of KISUNLA include:",
+      "text": "The most common side effects of KISUNLA include:",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/51",
+      "parent": {
+        "$ref": "#/groups/8"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 41.64,
+            "t": 524.52088,
+            "r": 534.34888,
+            "b": 515.5726527107955,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            114
+          ]
+        }
+      ],
+      "orig": "\u00b7 swelling in areas of the brain with or without small spots of bleeding in or on the surface of the brain (ARIA).",
+      "text": "swelling in areas of the brain with or without small spots of bleeding in or on the surface of the brain (ARIA).",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/52",
+      "parent": {
+        "$ref": "#/groups/8"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 41.64,
+            "t": 513.00088,
+            "r": 106.17312000000005,
+            "b": 504.05265271079554,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "\u00b7 headache.",
+      "text": "headache.",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/53",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 41.64,
+            "t": 500.88088,
+            "r": 570.77668,
+            "b": 466.85265271079555,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            229
+          ]
+        }
+      ],
+      "orig": "These are not all the possible side effects of KISUNLA. For more information ask your healthcare provider or pharmacist. Call your doctor for medical advice about side effects. You may report side effects to FDA at 1-800FDA-1088.",
+      "text": "These are not all the possible side effects of KISUNLA. For more information ask your healthcare provider or pharmacist. Call your doctor for medical advice about side effects. You may report side effects to FDA at 1-800FDA-1088."
+    },
+    {
+      "self_ref": "#/texts/54",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 41.64,
+            "t": 462.84087999999997,
+            "r": 350.5418000000001,
+            "b": 453.8926527107955,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            63
+          ]
+        }
+      ],
+      "orig": "General information about the safe and effective use of KISUNLA",
+      "text": "General information about the safe and effective use of KISUNLA",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/55",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 41.64,
+            "t": 450.36088,
+            "r": 556.2521200000002,
+            "b": 428.93265271079554,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            225
+          ]
+        }
+      ],
+      "orig": "Medicines are sometimes prescribed for purposes other than those listed in this Medication Guide. You can ask your pharmacist or healthcare provider for more information about KISUNLA that is written for health professionals.",
+      "text": "Medicines are sometimes prescribed for purposes other than those listed in this Medication Guide. You can ask your pharmacist or healthcare provider for more information about KISUNLA that is written for health professionals."
+    },
+    {
+      "self_ref": "#/texts/56",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 41.64,
+            "t": 422.40088,
+            "r": 223.21555999999998,
+            "b": 413.4526527107955,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            36
+          ]
+        }
+      ],
+      "orig": "What are the ingredients in KISUNLA?",
+      "text": "What are the ingredients in KISUNLA?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/57",
+      "parent": {
+        "$ref": "#/groups/9"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 41.64,
+            "t": 409.80088,
+            "r": 203.79427999999996,
+            "b": 400.85265271079555,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            33
+          ]
+        }
+      ],
+      "orig": "Active ingredient: donanemab-azbt",
+      "text": "Active ingredient: donanemab-azbt"
+    },
+    {
+      "self_ref": "#/texts/58",
+      "parent": {
+        "$ref": "#/groups/9"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 41.64,
+            "t": 397.32088,
+            "r": 544.1534,
+            "b": 388.37265271079553,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            114
+          ]
+        }
+      ],
+      "orig": "Inactive ingredients: anhydrous citric acid, polysorbate 80, sodium citrate, sucrose, and Water for Injection, USP",
+      "text": "Inactive ingredients: anhydrous citric acid, polysorbate 80, sodium citrate, sucrose, and Water for Injection, USP"
+    },
+    {
+      "self_ref": "#/texts/59",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 41.64,
+            "t": 370.94311999999996,
+            "r": 218.9380799999998,
+            "b": 363.7198521882325,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            48
+          ]
+        }
+      ],
+      "orig": "KISUNLA is a trademark of Eli Lilly and Company.",
+      "text": "KISUNLA is a trademark of Eli Lilly and Company."
+    },
+    {
+      "self_ref": "#/texts/60",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 41.64,
+            "t": 358.46312,
+            "r": 341.29240000000004,
+            "b": 351.23985218823253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            83
+          ]
+        }
+      ],
+      "orig": "For more information, go to www.kisunla.com or call 1-800-LillyRx (1-800-545-5979).",
+      "text": "For more information, go to www.kisunla.com or call 1-800-LillyRx (1-800-545-5979)."
+    },
+    {
+      "self_ref": "#/texts/61",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 41.64,
+            "t": 345.98312,
+            "r": 234.17387999999983,
+            "b": 338.7598521882325,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            50
+          ]
+        }
+      ],
+      "orig": "Eli Lilly and Company, Indianapolis, IN 46285, USA",
+      "text": "Eli Lilly and Company, Indianapolis, IN 46285, USA"
+    },
+    {
+      "self_ref": "#/texts/62",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 41.64,
+            "t": 333.38311999999996,
+            "r": 119.98175999999997,
+            "b": 326.1598521882325,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            19
+          ]
+        }
+      ],
+      "orig": "US License No. 1891",
+      "text": "US License No. 1891"
+    },
+    {
+      "self_ref": "#/texts/63",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 41.64,
+            "t": 320.90312,
+            "r": 278.2575199999999,
+            "b": 313.67985218823253,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            67
+          ]
+        }
+      ],
+      "orig": "Copyright \u00a9 2024, 2026, Eli Lilly and Company. All rights reserved.",
+      "text": "Copyright \u00a9 2024, 2026, Eli Lilly and Company. All rights reserved."
+    },
+    {
+      "self_ref": "#/texts/64",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 41.64,
+            "t": 308.642,
+            "r": 379.7160000000001,
+            "b": 300.55625244951403,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            80
+          ]
+        }
+      ],
+      "orig": "This Medication Guide has been approved by the U.S. Food and Drug Administration",
+      "text": "This Medication Guide has been approved by the U.S. Food and Drug Administration"
+    },
+    {
+      "self_ref": "#/texts/65",
+      "parent": {
+        "$ref": "#/groups/10"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 482.5,
+            "t": 308.642,
+            "r": 541.6090000000002,
+            "b": 300.55625244951403,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            14
+          ]
+        }
+      ],
+      "orig": "Issued: 7/2024",
+      "text": "Issued: 7/2024"
+    },
+    {
+      "self_ref": "#/texts/66",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 36.0,
+            "t": 280.78087999999997,
+            "r": 144.86168,
+            "b": 271.8326527107955,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            20
+          ]
+        }
+      ],
+      "orig": "KIS-0002-MG-20260810",
+      "text": "KIS-0002-MG-20260810"
+    }
+  ],
+  "pictures": [],
+  "tables": [],
+  "key_value_items": [],
+  "form_items": [],
+  "pages": {
+    "1": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 1
+    },
+    "2": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 2
+    }
+  }
+}

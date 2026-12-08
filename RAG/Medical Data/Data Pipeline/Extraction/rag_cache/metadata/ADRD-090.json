@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "source_id": "ADRD-090",
+  "rag_metadata": {
+    "source_id": "ADRD-090",
+    "title": "Tips for Living Alone With Early-Stage Dementia",
+    "url": "https://www.nia.nih.gov/health/alzheimers-and-dementia/tips-living-alone-early-stage-dementia",
+    "organization": "NIA (NIH)",
+    "document_type": "Patient education web page",
+    "publication_date": "unverified",
+    "last_updated": "unverified",
+    "categories": "5. Daily Living & Communication; 7. Safety, Risks & Emergencies",
+    "audience": "Patient; Caregiver",
+    "kb_categories": "C5 Daily Living & Communication; C7 Safety, Risks & Emergencies",
+    "specific_topics": "Living alone with early-stage dementia: routines, safety, support (title-based)",
+    "conditions_covered": "Early-stage dementia",
+    "source_type": "Official educational resource (web page)"
+  },
+  "source_management": {
+    "credibility_notes": "T3. NIA (federal agency) patient education page; no review date retrievable.",
+    "credibility_notes_reassessed": "NIA/NIH (US federal research agency). Plain-language consumer page; no methods or reference list reviewed. Limitations: US-centric; pages are revised in place, so capture 'last reviewed' date at download. Topics inferred from title/URL until full text is read.",
+    "decision": "Include",
+    "local_file": null,
+    "extraction_status": "Pending",
+    "user_note": null,
+    "academic_decision": "EXCLUDE",
+    "academic_reason": "Educational resource, not research; RAG use only.",
+    "rag_decision": "INCLUDE",
+    "rag_reason": "Official, actionable plain-language guidance for patients/caregivers.",
+    "screening_notes": "Publication date: not shown by NIA (pages carry a 'content reviewed' date only). Decision copied from rag_decision (original 'decision' was blank). Page could not be fetched 2026-11-24, so dates are unverified and audience is inferred.",
+    "verification_status": "NOT VERIFIED – URL supplied by user; not accessed in this session. | 2026-11-24: metadata inferred (page not retrievable) – page could not be fetched; org/type from domain, audience from title.",
+    "categories_previous": "Condition Overview & Progression",
+    "_original_column_names": {
+      "user_note": "user_note (unnamed in original)"
+    }
+  },
+  "extraction": {
+    "final_url": "https://www.nia.nih.gov/health/alzheimers-and-dementia/tips-living-alone-early-stage-dementia",
+    "extraction_status": "EXTRACTED",
+    "extraction_method": "bs4-main-content+docling-html",
+    "extraction_date": "2026-12-06T21:34:33+00:00",
+    "raw_file_path": "rag_cache/raw_files/ADRD-090.html",
+    "markdown_path": "rag_cache/docling_md/ADRD-090.md",
+    "structured_json_path": "rag_cache/docling_json/ADRD-090.json",
+    "content_hash": "a492da492e78128c329c4c099459ff2cc2d730ac7c4a502a36eb346a025c1ef2",
+    "extracted_characters": 18281,
+    "duplicate_of": null,
+    "quality_review_status": "OK",
+    "quality_flags": [],
+    "extraction_notes": "No quality flags.",
+    "page_count": null,
+    "docling_version": "2.145.0",
+    "pipeline_version": "1.1",
+    "reused_from_previous_run": false,
+    "fingerprint": "577797ab3d4ee8e7be267b0479ede3fe904e0bdbad50f2a0e21006d3756080b3",
+    "quality_details": {
+      "main_container": "main",
+      "link_text_ratio": 0.093,
+      "cleaned_html_chars": 15409,
+      "layout_tables_unwrapped": 0,
+      "data_tables_kept": 0
+    },
+    "raw_sha256": "da55f1762c7a3217d9d4718875a4a4282e618012bfa555175f30bf7b06f6032b"
+  },
+  "access_check": {
+    "check_date": "2026-12-06T21:34:33+00:00",
+    "source_kind": "url",
+    "access_status": "OK_HTML",
+    "access_note": "HTML page. 15,409 chars of main text (container: main). From cache; last live check 2026-11-28T19:09:02+00:00.",
+    "needs_manual_retrieval": false,
+    "ready_for_extraction": true,
+    "http_status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "file_size_bytes": 79124,
+    "detected_type": "html",
+    "pdf_signature_valid": null,
+    "final_url": "https://www.nia.nih.gov/health/alzheimers-and-dementia/tips-living-alone-early-stage-dementia",
+    "redirected": false,
+    "cache_status": "cache_fresh",
+    "raw_file_path": "rag_cache/raw_files/ADRD-090.html",
+    "content_sha256": "da55f1762c7a3217d9d4718875a4a4282e618012bfa555175f30bf7b06f6032b",
+    "flags": []
+  },
+  "extracted_candidates": {
+    "extracted_title": "Tips for Living Alone With Early-Stage Dementia",
+    "extracted_last_updated": null,
+    "extracted_publication_date": null
+  },
+  "chunking_hints": {
+    "inherit_to_chunks": [
+      "source_id",
+      "title",
+      "url",
+      "organization",
+      "document_type",
+      "publication_date",
+      "last_updated",
+      "categories",
+      "audience",
+      "kb_categories",
+      "specific_topics",
+      "conditions_covered",
+      "source_type"
+    ],
+    "chunk_level_fields": [
+      "chunk_index",
+      "section_path",
+      "page_numbers"
+    ],
+    "page_numbers_available": false,
+    "section_headings_available": true,
+    "structured_json_path": "rag_cache/docling_json/ADRD-090.json",
+    "note": "Derive section/page from the Docling JSON at chunking time; leave null when not available. source_management fields are intentionally not inherited by chunks."
+  }
+}

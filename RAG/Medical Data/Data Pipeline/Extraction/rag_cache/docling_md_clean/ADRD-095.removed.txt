@@ -1,0 +1,23 @@
+[note] HTML entities decoded (e.g. &amp; -> &)
+[image_placeholder] <!-- image -->
+[image_caption] FACT SHEET
+[image_placeholder] <!-- image -->
+[resource_blurb] [adear@nia.nih.gov www.alzheimers.gov](https://www.alzheimers.gov/)
+[resource_blurb] [www.alz.org/alzheimers-dementia/ what-is-dementia/types-of-dementia/ down-syndr
+[resource_blurb] [www.ndss.org/about-down-syndrome/ publications](https://www.ndss.org/about-down
+[image_caption] - Alzheimer's Disease and Down Syndrome: A Practical Guidebook for Caregivers - Aging and Down Syndrome: A Health & Well-Being Guidebook
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[resource_blurb] [www.ndss.org/resources/alzheimers](https://www.ndss.org/resources/alzheimers/)
+[resource_blurb] Medical Care of Adults With Down Syndrome: A Clinical Guideline https://pubmed.n
+[resource_blurb] Down Syndrome: Condition and Research Overview www.nichd.nih.gov/health/topics/ 
+[resource_blurb] DS-Connect: The Down Syndrome Registry https://dsconnect.nih.gov
+[resource_blurb] INCLUDE (INvestigation of Co-occurring conditions across the Lifespan to Underst
+[resource_blurb] [www.globaldownsyndrome.org](https://www.globaldownsyndrome.org/)
+[resource_blurb] National Down Syndrome Congress www.ndsccenter.org
+[resource_blurb] [www.lumindidsc.org](https://www.lumindidsc.org/)
+[resource_blurb] Alzheimer's Association 800-272-3900 | www.alz.org
+[resource_blurb] Alzheimer's Foundation of America 866-232-8484 | https://alzfdn.org
+[empty_heading] ## For More Information
+[empty_heading] ## Down Syndrome and Alzheimer's Disease
+[empty_heading] ## National Down Syndrome Society Resources

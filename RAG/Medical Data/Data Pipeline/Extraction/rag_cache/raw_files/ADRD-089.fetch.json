@@ -1,0 +1,14 @@
+{
+  "url": "https://www.nia.nih.gov/health/alzheimers-and-dementia/preventing-alzheimers-disease-what-do-we-know",
+  "final_url": "https://www.nia.nih.gov/health/alzheimers-and-dementia/preventing-alzheimers-disease-what-do-we-know",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "etag": "\"1795649049-gzip\"",
+  "last_modified": "Wed, 25 Nov 2026 23:24:09 GMT",
+  "size": 74427,
+  "sha256": "d62f075811c361ddc81c7e52c0d4513c06a5dc9e03977528081909a2b087ffc6",
+  "raw_file_path": "rag_cache/raw_files/ADRD-089.html",
+  "kind": "html",
+  "fetched_at": "2026-11-28T19:09:00+00:00",
+  "checked_at": "2026-11-28T19:09:00+00:00"
+}

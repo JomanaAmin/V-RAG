@@ -1,0 +1,14 @@
+{
+  "url": "https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/alzheimers-caregiving-managing-personality-and",
+  "final_url": "https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/alzheimers-caregiving-managing-personality-and",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "etag": "\"1795649096-gzip\"",
+  "last_modified": "Wed, 25 Nov 2026 23:24:56 GMT",
+  "size": 65826,
+  "sha256": "3f4f31eb0996a9ace11051e73eca48275da68a109f6a966b4e8c919ec57a770a",
+  "raw_file_path": "rag_cache/raw_files/ADRD-125.html",
+  "kind": "html",
+  "fetched_at": "2026-11-28T19:09:50+00:00",
+  "checked_at": "2026-11-28T19:09:50+00:00"
+}

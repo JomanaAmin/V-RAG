@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "source_id": "ADRD-085",
+  "rag_metadata": {
+    "source_id": "ADRD-085",
+    "title": "Lewy Body Dementia: Causes, Symptoms, and Diagnosis",
+    "url": "https://www.nia.nih.gov/health/lewy-body-dementia/lewy-body-dementia-causes-symptoms-and-diagnosis",
+    "organization": "NIA (NIH)",
+    "document_type": "Patient education web page",
+    "publication_date": "unverified",
+    "last_updated": "2025-01-27",
+    "categories": "1. Condition Overview & Progression; 2. Diagnosis & Care Planning",
+    "audience": "Patient; Caregiver",
+    "kb_categories": "C1 Condition Overview & Progression; C2 Diagnosis & Care Planning",
+    "specific_topics": "Lewy body dementia causes, symptoms, diagnosis (title-based)",
+    "conditions_covered": "Lewy body dementia",
+    "source_type": "Official educational resource (web page)"
+  },
+  "source_management": {
+    "credibility_notes": "T3. NIA (federal agency) patient education page; content last reviewed 2025-01-27.",
+    "credibility_notes_reassessed": "NIA/NIH (US federal research agency). Plain-language consumer page; no methods or reference list reviewed. Limitations: US-centric; pages are revised in place, so capture 'last reviewed' date at download. Topics inferred from title/URL until full text is read.",
+    "decision": "Include",
+    "local_file": null,
+    "extraction_status": "Pending",
+    "user_note": null,
+    "academic_decision": "EXCLUDE",
+    "academic_reason": "Educational resource, not research; RAG use only.",
+    "rag_decision": "INCLUDE",
+    "rag_reason": "Covers a non-Alzheimer's dementia type.",
+    "screening_notes": "Publication date: not shown by NIA (pages carry a 'content reviewed' date only). Decision copied from rag_decision (original 'decision' was blank).",
+    "verification_status": "NOT VERIFIED – URL supplied by user; not accessed in this session. | 2026-11-24: metadata read from page – Content reviewed: Jan 27, 2025.",
+    "categories_previous": "Condition Overview & Progression",
+    "_original_column_names": {
+      "user_note": "user_note (unnamed in original)"
+    }
+  },
+  "extraction": {
+    "final_url": "https://www.nia.nih.gov/health/lewy-body-dementia/lewy-body-dementia-causes-symptoms-and-diagnosis",
+    "extraction_status": "EXTRACTED",
+    "extraction_method": "bs4-main-content+docling-html",
+    "extraction_date": "2026-12-06T21:34:31+00:00",
+    "raw_file_path": "rag_cache/raw_files/ADRD-085.html",
+    "markdown_path": "rag_cache/docling_md/ADRD-085.md",
+    "structured_json_path": "rag_cache/docling_json/ADRD-085.json",
+    "content_hash": "9e59fa773c7a8ab44a8e33bdce57ae89b345038ad473b7d35ed7283e39e78345",
+    "extracted_characters": 23211,
+    "duplicate_of": null,
+    "quality_review_status": "OK",
+    "quality_flags": [],
+    "extraction_notes": "No quality flags.",
+    "page_count": null,
+    "docling_version": "2.145.0",
+    "pipeline_version": "1.1",
+    "reused_from_previous_run": false,
+    "fingerprint": "096907ea4e01269130f8fe0cc0d95433582f6cc928122e0ee7f48fefb674c3df",
+    "quality_details": {
+      "main_container": "main",
+      "link_text_ratio": 0.033,
+      "cleaned_html_chars": 20813,
+      "layout_tables_unwrapped": 0,
+      "data_tables_kept": 0
+    },
+    "raw_sha256": "2eae8c031b1896fedbcb1897455f303c96d37f9baf4beb37cd93a15b5e7d2d8b"
+  },
+  "access_check": {
+    "check_date": "2026-12-06T21:34:31+00:00",
+    "source_kind": "url",
+    "access_status": "OK_HTML",
+    "access_note": "HTML page. 20,813 chars of main text (container: main). From cache; last live check 2026-11-28T19:08:52+00:00.",
+    "needs_manual_retrieval": false,
+    "ready_for_extraction": true,
+    "http_status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "file_size_bytes": 87697,
+    "detected_type": "html",
+    "pdf_signature_valid": null,
+    "final_url": "https://www.nia.nih.gov/health/lewy-body-dementia/lewy-body-dementia-causes-symptoms-and-diagnosis",
+    "redirected": false,
+    "cache_status": "cache_fresh",
+    "raw_file_path": "rag_cache/raw_files/ADRD-085.html",
+    "content_sha256": "2eae8c031b1896fedbcb1897455f303c96d37f9baf4beb37cd93a15b5e7d2d8b",
+    "flags": []
+  },
+  "extracted_candidates": {
+    "extracted_title": "Lewy Body Dementia: Causes, Symptoms, and Diagnosis",
+    "extracted_last_updated": null,
+    "extracted_publication_date": null
+  },
+  "chunking_hints": {
+    "inherit_to_chunks": [
+      "source_id",
+      "title",
+      "url",
+      "organization",
+      "document_type",
+      "publication_date",
+      "last_updated",
+      "categories",
+      "audience",
+      "kb_categories",
+      "specific_topics",
+      "conditions_covered",
+      "source_type"
+    ],
+    "chunk_level_fields": [
+      "chunk_index",
+      "section_path",
+      "page_numbers"
+    ],
+    "page_numbers_available": false,
+    "section_headings_available": true,
+    "structured_json_path": "rag_cache/docling_json/ADRD-085.json",
+    "note": "Derive section/page from the Docling JSON at chunking time; leave null when not available. source_management fields are intentionally not inherited by chunks."
+  }
+}

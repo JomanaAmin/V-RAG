@@ -1,0 +1,8 @@
+[note] HTML entities decoded (e.g. &amp; -> &)
+[image_caption] Copyright © 2022 Massachusetts Medical Society.
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[empty_heading] ## Methods
+[empty_heading] ## Results

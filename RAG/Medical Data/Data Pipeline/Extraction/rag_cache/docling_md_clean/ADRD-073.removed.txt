@@ -1,0 +1,57 @@
+[note] HTML entities decoded (e.g. &amp; -> &)
+[citation_markers] [1], [2], [2], [3], [4]  in: Memory loss is a common complaint among older adul
+[citation_markers] [4], [3], [4]  in: The American Psychiatry Association's Diagnostic a
+[citation_markers] [4], [5], [3]  in: The National Institute on Aging and the Alzheimer'
+[citation_markers] [6], [6], [4], [2], [1]  in: MCI can also be classified based on the type of co
+[citation_markers] [7]  in: In 2009, a comprehensive Neuropsychology classific
+[citation_markers] [7]  in: The phenotypic classification of MCI with clinical
+[citation_markers] [6], [8]  in: Advancing age is the strongest risk factor for MCI
+[citation_markers] [6], [8], [6]  in: Vascular risk factors such as hypertension, hyperl
+[citation_markers] [9], [6], [10], [6]  in: Numerous classes and combinations of medications c
+[citation_markers] [6], [11]  in: Depression can cause both cognitive and physical i
+[citation_markers] [6]  in: Hypothyroidism, vitamin B12 deficiency, dehydratio
+[citation_markers] [12]  in: Obstructive Sleep Apnea causes daytime fatigue and
+[citation_markers] [6]  in: Normal Pressure Hydrocephalus is caused by cerebro
+[citation_markers] [13], [6]  in: MCI may also represent a prodromal stage of dement
+[citation_markers] [11], [3]  in: Some protective factors are associated with a redu
+[citation_markers] [14], [15], [8], [15], [9], [14], [14], [16], [14]  in: MCI is a heterogeneous syndrome as there is a wide
+[citation_markers] [15], [8], [14], [14], [8], [17], [8]  in: A meta-analysis demonstrated that the cumulative i
+[citation_markers] [15], [14], [15], [14]  in: Studies have shown that the reversion rate to norm
+[citation_markers] [18], [19]  in: MCI does not have a linear trajectory for progress
+[citation_markers] [20]  in: It is difficult to distinguish between no cognitiv
+[citation_markers] [20], [20], [21]  in: Amyloid beta (Aβ) plaques are a characteristic les
+[citation_markers] [20], [22], [23], [24]  in: NFTs are composed of hyperphosphorylated aggregate
+[citation_markers] [20], [25], [26]  in: Various studies have examined the neuronal changes
+[citation_markers] [20], [27]  in: The hippocampus shows reduced synaptic plasticity 
+[citation_markers] [20], [28]  in: Reduction in the cholinergic activity in the corte
+[citation_markers] [22], [22]  in: Lewy Bodies (LB), cerebral white matter rarefactio
+[citation_markers] [15]  in: Information about the onset and progression of sym
+[citation_markers] [11]  in: A detailed assessment can identify affected cognit
+[citation_markers] [29], [15]  in: The cognitive history should be followed by a deta
+[citation_markers] [10]  in: A detailed medication review involving prescriptio
+[citation_markers] [30], [31]  in: Neuropsychiatric symptoms are quite common in MCI,
+[citation_markers] [9]  in: A complete neurological examination should be perf
+[citation_markers] [15]  in: A standardized cognitive assessment is mandatory t
+[citation_markers] [32], [9], [9], [33]  in: The MOCA is a 30-point questionnaire specifically 
+[citation_markers] [34], [35]  in: Correcting the MMSE score for education can create
+[citation_markers] [5]  in: The DSM-V or the NIA-AA MCI criteria do not specif
+[citation_markers] [9], [36]  in: Clinicians can also collect information on cogniti
+[citation_markers] [6], [9], [15]  in: The clinical utility of biomarker studies is limit
+[citation_markers] [6], [6]  in: Structural neuroimaging studies include magnetic r
+[citation_markers] [6]  in: Functional neuroimaging studies such as positron e
+[citation_markers] [37]  in: Genetic testing for the APOE genotype is not recom
+[citation_markers] [15], [15]  in: MCI is a clinical diagnosis, as there are no defin
+[citation_markers] [1]  in: Currently, there are no FDA-approved agents for th
+[citation_markers] [15], [15]  in: The 2018 AAN practice guidelines advise against ph
+[citation_markers] [2], [1], [6], [15]  in: Non-pharmacologic interventions such as exercise a
+[citation_markers] [6], [15], [15]  in: The inherent uncertainty about the progression of 
+[citation_markers] [38], [9], [7]  in: Optimizing visual and auditory function is importa
+[citation_markers] [2], [1]  in: AD can present from all 4 MCI subtypes - single or
+[citation_markers] [9], [39], [40]  in: The prognosis of MCI is uncertain. There is great 
+[citation_markers] [8], [41], [40], [9], [9]  in: Risk factors associated with MCI progression inclu
+[citation_markers] [6]  in: The most important complication of MCI is progress
+[citation_markers] [42], [43], [43]  in: Currently, there are no treatments that can reduce
+[citation_markers] [9], [43], [43], [9], [43]  in: Educating patients and families about the natural 
+[resource_blurb] This book is distributed under the terms of the Creative Commons Attribution-Non
+[empty_heading] ## Mild Cognitive Impairment
+[empty_heading] ## Modifiable or Reversible Risk Factors

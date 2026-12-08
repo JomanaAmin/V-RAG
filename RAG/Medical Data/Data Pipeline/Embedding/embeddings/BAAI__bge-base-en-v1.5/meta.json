@@ -1,0 +1,9 @@
+{
+  "model": "BAAI/bge-base-en-v1.5",
+  "dim": 768,
+  "n": 1651,
+  "text_field": "contextualized_text",
+  "max_seq_length": 512,
+  "truncated_chunks": 319,
+  "embed_seconds": 41.3
+}

@@ -1,0 +1,10 @@
+[note] HTML entities decoded (e.g. &amp; -> &)
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_caption] If patient has no cognitive impairment, recommend brain-healthy behaviors.
+[image_placeholder] <!-- image -->
+[image_caption] - [ ] Executive dysfunction: Impaired reasoning, judgment and problem solving.
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[empty_heading] ## Levels of Cognitive Impairment

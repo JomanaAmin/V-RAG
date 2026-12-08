@@ -1,0 +1,14 @@
+{
+  "url": "https://www.nia.nih.gov/health/alzheimers-and-dementia/frequently-asked-questions-about-alzheimers-disease",
+  "final_url": "https://www.nia.nih.gov/health/alzheimers-and-dementia/frequently-asked-questions-about-alzheimers-disease",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "etag": "\"1795648764-gzip\"",
+  "last_modified": "Wed, 25 Nov 2026 23:19:24 GMT",
+  "size": 69690,
+  "sha256": "c40aa19f4d309a5bdc3424d0ee1c9348c46261247ffad4c26ef9d2602ddfaddd",
+  "raw_file_path": "rag_cache/raw_files/ADRD-083.html",
+  "kind": "html",
+  "fetched_at": "2026-11-28T19:08:50+00:00",
+  "checked_at": "2026-11-28T19:08:50+00:00"
+}

@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0",
+  "source_id": "ADRD-066",
+  "rag_metadata": {
+    "source_id": "ADRD-066",
+    "title": "Donanemab in Early Symptomatic Alzheimer Disease: The TRAILBLAZER-ALZ 2 Randomized Clinical Trial",
+    "url": "file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/jama_sims_2023_oi_230087_1691423413.03317.pdf",
+    "organization": "JAMA (PMID 37459141)",
+    "document_type": "Randomized controlled trial",
+    "publication_date": "2023-07-17",
+    "last_updated": "unverified",
+    "categories": "3. Medications",
+    "audience": "Clinician",
+    "kb_categories": "C3 Medications",
+    "specific_topics": "Phase 3 RCT of donanemab (n=1,736, 76 weeks)",
+    "conditions_covered": "Early symptomatic AD",
+    "source_type": "Primary research (RCT)"
+  },
+  "source_management": {
+    "credibility_notes": "T2. Pivotal phase 3 RCT (n=1,736; 76 weeks); ARIA-E 24.0% vs 2.1% placebo. Funded by Eli Lilly. JAMA 2023;330(6):512–527. PMC copy: PMC10352931.",
+    "credibility_notes_reassessed": "JAMA; sponsor-funded (Lilly); PMID 37459141.",
+    "decision": "Include",
+    "local_file": null,
+    "extraction_status": "Pending",
+    "user_note": null,
+    "academic_decision": "INCLUDE",
+    "academic_reason": "Pivotal trial.",
+    "rag_decision": "EXCLUDE",
+    "rag_reason": "Primary trial data.",
+    "screening_notes": null,
+    "verification_status": "PARTIAL – not re-fetched in this pass; page title/excerpt was returned by live search on 2026-11-23. Accessibility not directly confirmed.",
+    "categories_previous": "Treatment – Anti-amyloid mAbs",
+    "_original_column_names": {
+      "user_note": "user_note (unnamed in original)"
+    }
+  },
+  "extraction": {
+    "final_url": null,
+    "extraction_status": "EXTRACTED",
+    "extraction_method": "docling-pdf",
+    "extraction_date": "2026-11-29T00:12:42+00:00",
+    "raw_file_path": "rag_cache/raw_files/ADRD-066.pdf",
+    "markdown_path": "rag_cache/docling_md/ADRD-066.md",
+    "structured_json_path": "rag_cache/docling_json/ADRD-066.json",
+    "content_hash": "3583af36d12a6f4ee5581ba92ae8b1ddf35bfc8015d4678fecef51386c4e465a",
+    "extracted_characters": 113249,
+    "duplicate_of": null,
+    "quality_review_status": "OK",
+    "quality_flags": [],
+    "extraction_notes": "No quality flags.",
+    "page_count": 16,
+    "docling_version": "2.145.0",
+    "pipeline_version": "1.1",
+    "reused_from_previous_run": true,
+    "fingerprint": "6c0923766e2a934383470062839d886c7a5bb6fb91e1fbe7388c16b4d7f459a6",
+    "quality_details": {
+      "expected_pages": 16,
+      "processed_pages": 16,
+      "low_text_pages": []
+    },
+    "raw_sha256": "997f71ee9731e231d0e91ce7e00467625de66f0972320a90ba9ffe9dcaa3e3df"
+  },
+  "access_check": {
+    "check_date": "2026-12-06T21:34:29+00:00",
+    "source_kind": "local (file:// value in url column)",
+    "access_status": "OK_PDF",
+    "access_note": "Valid PDF signature (600,095 bytes). Source: Y:\\Grad\\GRAD1\\Methodology\\medical data collection\\Data Collection\\Data Inventory\\PDF\\include\\jama_sims_2023_oi_230087_1691423413.03317.pdf (file:// value in url column).",
+    "needs_manual_retrieval": false,
+    "ready_for_extraction": true,
+    "http_status": null,
+    "content_type": "",
+    "file_size_bytes": 600095,
+    "detected_type": "pdf",
+    "pdf_signature_valid": true,
+    "final_url": "",
+    "redirected": null,
+    "cache_status": "local",
+    "raw_file_path": "rag_cache/raw_files/ADRD-066.pdf",
+    "content_sha256": "997f71ee9731e231d0e91ce7e00467625de66f0972320a90ba9ffe9dcaa3e3df",
+    "flags": []
+  },
+  "extracted_candidates": {
+    "extracted_title": "JAMA | Original Investigation",
+    "extracted_last_updated": null,
+    "extracted_publication_date": null
+  },
+  "chunking_hints": {
+    "inherit_to_chunks": [
+      "source_id",
+      "title",
+      "url",
+      "organization",
+      "document_type",
+      "publication_date",
+      "last_updated",
+      "categories",
+      "audience",
+      "kb_categories",
+      "specific_topics",
+      "conditions_covered",
+      "source_type"
+    ],
+    "chunk_level_fields": [
+      "chunk_index",
+      "section_path",
+      "page_numbers"
+    ],
+    "page_numbers_available": true,
+    "section_headings_available": true,
+    "structured_json_path": "rag_cache/docling_json/ADRD-066.json",
+    "note": "Derive section/page from the Docling JSON at chunking time; leave null when not available. source_management fields are intentionally not inherited by chunks."
+  }
+}

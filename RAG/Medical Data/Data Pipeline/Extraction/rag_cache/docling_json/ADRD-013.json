@@ -1,0 +1,2595 @@
+{
+  "schema_name": "DoclingDocument",
+  "version": "1.10.0",
+  "name": "ADRD-013",
+  "origin": {
+    "mimetype": "application/pdf",
+    "binary_hash": 264976945537849178,
+    "filename": "ADRD-013.pdf"
+  },
+  "furniture": {
+    "self_ref": "#/furniture",
+    "children": [],
+    "content_layer": "furniture",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "body": {
+    "self_ref": "#/body",
+    "children": [
+      {
+        "$ref": "#/pictures/0"
+      },
+      {
+        "$ref": "#/texts/0"
+      },
+      {
+        "$ref": "#/texts/1"
+      },
+      {
+        "$ref": "#/texts/2"
+      },
+      {
+        "$ref": "#/texts/3"
+      },
+      {
+        "$ref": "#/texts/4"
+      },
+      {
+        "$ref": "#/texts/5"
+      },
+      {
+        "$ref": "#/texts/6"
+      },
+      {
+        "$ref": "#/texts/7"
+      },
+      {
+        "$ref": "#/texts/8"
+      },
+      {
+        "$ref": "#/groups/0"
+      },
+      {
+        "$ref": "#/texts/10"
+      },
+      {
+        "$ref": "#/groups/1"
+      },
+      {
+        "$ref": "#/texts/15"
+      },
+      {
+        "$ref": "#/texts/16"
+      },
+      {
+        "$ref": "#/texts/17"
+      },
+      {
+        "$ref": "#/texts/18"
+      },
+      {
+        "$ref": "#/pictures/1"
+      },
+      {
+        "$ref": "#/texts/19"
+      },
+      {
+        "$ref": "#/groups/2"
+      },
+      {
+        "$ref": "#/pictures/3"
+      },
+      {
+        "$ref": "#/texts/47"
+      },
+      {
+        "$ref": "#/texts/48"
+      },
+      {
+        "$ref": "#/groups/5"
+      },
+      {
+        "$ref": "#/texts/59"
+      },
+      {
+        "$ref": "#/texts/60"
+      },
+      {
+        "$ref": "#/pictures/4"
+      },
+      {
+        "$ref": "#/texts/61"
+      },
+      {
+        "$ref": "#/texts/62"
+      },
+      {
+        "$ref": "#/texts/63"
+      },
+      {
+        "$ref": "#/texts/64"
+      },
+      {
+        "$ref": "#/texts/65"
+      },
+      {
+        "$ref": "#/texts/66"
+      },
+      {
+        "$ref": "#/texts/67"
+      },
+      {
+        "$ref": "#/texts/68"
+      },
+      {
+        "$ref": "#/texts/69"
+      },
+      {
+        "$ref": "#/texts/70"
+      },
+      {
+        "$ref": "#/texts/71"
+      },
+      {
+        "$ref": "#/texts/72"
+      },
+      {
+        "$ref": "#/pictures/5"
+      },
+      {
+        "$ref": "#/texts/73"
+      }
+    ],
+    "content_layer": "body",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/9"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/11"
+        },
+        {
+          "$ref": "#/texts/12"
+        },
+        {
+          "$ref": "#/texts/13"
+        },
+        {
+          "$ref": "#/texts/14"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/2",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/20"
+        },
+        {
+          "$ref": "#/texts/21"
+        },
+        {
+          "$ref": "#/texts/22"
+        },
+        {
+          "$ref": "#/texts/23"
+        },
+        {
+          "$ref": "#/texts/24"
+        },
+        {
+          "$ref": "#/texts/25"
+        },
+        {
+          "$ref": "#/groups/3"
+        },
+        {
+          "$ref": "#/texts/30"
+        },
+        {
+          "$ref": "#/groups/4"
+        },
+        {
+          "$ref": "#/texts/35"
+        },
+        {
+          "$ref": "#/texts/36"
+        },
+        {
+          "$ref": "#/texts/37"
+        },
+        {
+          "$ref": "#/texts/38"
+        },
+        {
+          "$ref": "#/pictures/2"
+        },
+        {
+          "$ref": "#/texts/39"
+        },
+        {
+          "$ref": "#/texts/40"
+        },
+        {
+          "$ref": "#/texts/41"
+        },
+        {
+          "$ref": "#/texts/42"
+        },
+        {
+          "$ref": "#/texts/43"
+        },
+        {
+          "$ref": "#/texts/44"
+        },
+        {
+          "$ref": "#/texts/45"
+        },
+        {
+          "$ref": "#/texts/46"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "form_area"
+    },
+    {
+      "self_ref": "#/groups/3",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/26"
+        },
+        {
+          "$ref": "#/texts/27"
+        },
+        {
+          "$ref": "#/texts/28"
+        },
+        {
+          "$ref": "#/texts/29"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/4",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/31"
+        },
+        {
+          "$ref": "#/texts/32"
+        },
+        {
+          "$ref": "#/texts/33"
+        },
+        {
+          "$ref": "#/texts/34"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/5",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/49"
+        },
+        {
+          "$ref": "#/texts/50"
+        },
+        {
+          "$ref": "#/texts/51"
+        },
+        {
+          "$ref": "#/texts/52"
+        },
+        {
+          "$ref": "#/texts/53"
+        },
+        {
+          "$ref": "#/texts/54"
+        },
+        {
+          "$ref": "#/texts/55"
+        },
+        {
+          "$ref": "#/texts/56"
+        },
+        {
+          "$ref": "#/texts/57"
+        },
+        {
+          "$ref": "#/texts/58"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "form_area"
+    }
+  ],
+  "texts": [
+    {
+      "self_ref": "#/texts/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 36.0,
+            "t": 579.0,
+            "r": 219.037,
+            "b": 474.26073619631904,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            348
+          ]
+        }
+      ],
+      "orig": "As the number of Americans living with dementia continues to grow, and with new disease-modifying therapies emerging in the field, early and accurate detection is crucial for effective management and support. Primary care clinicians play a vital role in early detection of cognitive impairment and referral for specialized assessment and treatment.",
+      "text": "As the number of Americans living with dementia continues to grow, and with new disease-modifying therapies emerging in the field, early and accurate detection is crucial for effective management and support. Primary care clinicians play a vital role in early detection of cognitive impairment and referral for specialized assessment and treatment."
+    },
+    {
+      "self_ref": "#/texts/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 36.0,
+            "t": 465.0,
+            "r": 223.991,
+            "b": 348.26073619631904,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            355
+          ]
+        }
+      ],
+      "orig": "The Alzheimer's Association expert workgroup has developed the Diagnostic Evaluation, Testing, Counseling and Disclosure of Suspected Alzheimer's Disease and Related Disorders (DETeCD-ADRD) guidance to aid clinicians in evaluating cognitive and behavioral symptoms suggested of Alzheimer's disease (AD) or Alzheimer's disease and related dementias (ADRD).",
+      "text": "The Alzheimer's Association expert workgroup has developed the Diagnostic Evaluation, Testing, Counseling and Disclosure of Suspected Alzheimer's Disease and Related Disorders (DETeCD-ADRD) guidance to aid clinicians in evaluating cognitive and behavioral symptoms suggested of Alzheimer's disease (AD) or Alzheimer's disease and related dementias (ADRD)."
+    },
+    {
+      "self_ref": "#/texts/2",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 36.0,
+            "t": 339.0,
+            "r": 224.54,
+            "b": 293.5414979757085,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            166
+          ]
+        }
+      ],
+      "orig": "The full guidance is published in Alzheimer's & Dementia: The Journal of the Alzheimer's Association. A companion guidance for specialist providers is also available.",
+      "text": "The full guidance is published in Alzheimer's & Dementia: The Journal of the Alzheimer's Association. A companion guidance for specialist providers is also available."
+    },
+    {
+      "self_ref": "#/texts/3",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 275.25,
+            "t": 683.9054000000001,
+            "r": 526.0964,
+            "b": 629.6607967611335,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            92
+          ]
+        }
+      ],
+      "orig": "Early Detection and Diagnosis of Dementia: A Practical Checklist for Primary Care Clinicians",
+      "text": "Early Detection and Diagnosis of Dementia: A Practical Checklist for Primary Care Clinicians"
+    },
+    {
+      "self_ref": "#/texts/4",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 245.25,
+            "t": 579.3088,
+            "r": 312.37679999999983,
+            "b": 567.0127473684211,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            10
+          ]
+        }
+      ],
+      "orig": "How to Use",
+      "text": "How to Use",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/5",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 245.25,
+            "t": 556.5088,
+            "r": 573.0939,
+            "b": 504.6514625766871,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            368
+          ]
+        }
+      ],
+      "orig": "This checklist and decision guide uses the DETeCD-ADRD guidance to empower clinicians in any setting to make diagnoses, inform recommendations for prevention and brain health, and identify and treat comorbid medical conditions. Note, consider referral to a dementia specialist at any time if there is suspicion of early onset, atypical or rapidly progressing dementia.",
+      "text": "This checklist and decision guide uses the DETeCD-ADRD guidance to empower clinicians in any setting to make diagnoses, inform recommendations for prevention and brain health, and identify and treat comorbid medical conditions. Note, consider referral to a dementia specialist at any time if there is suspicion of early onset, atypical or rapidly progressing dementia."
+    },
+    {
+      "self_ref": "#/texts/6",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 245.25,
+            "t": 478.41990000000004,
+            "r": 537.7018999999999,
+            "b": 450.23784736842106,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            61
+          ]
+        }
+      ],
+      "orig": "The Three-Step Diagnostic Formulation: The Goal of Evaluation",
+      "text": "The Three-Step Diagnostic Formulation: The Goal of Evaluation",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/7",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 245.25,
+            "t": 439.731,
+            "r": 575.0369999999999,
+            "b": 398.87166257668713,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            251
+          ]
+        }
+      ],
+      "orig": "The DETeCD-ADRD evaluation process does not propose dementia and Alzheimer's Disease staging criteria, which continue to evolve. Rather, it provides a rigorous framework for clinicians to establish a three-step diagnostic formulation for patient care.",
+      "text": "The DETeCD-ADRD evaluation process does not propose dementia and Alzheimer's Disease staging criteria, which continue to evolve. Rather, it provides a rigorous framework for clinicians to establish a three-step diagnostic formulation for patient care."
+    },
+    {
+      "self_ref": "#/texts/8",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 245.376,
+            "t": 383.733,
+            "r": 395.3393999999998,
+            "b": 375.22034817813767,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            35
+          ]
+        }
+      ],
+      "orig": "STEP 1: Cognitive Functional Status",
+      "text": "STEP 1: Cognitive Functional Status",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/9",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 263.259,
+            "t": 366.732,
+            "r": 551.5128000000003,
+            "b": 336.8706625766871,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            166
+          ]
+        }
+      ],
+      "orig": "Action 1: Initial Assessment & Evaluation. Evaluate patient presentation for cognitive-functional status. What is the patient's overall level of cognitive impairment?",
+      "text": "Action 1: Initial Assessment & Evaluation. Evaluate patient presentation for cognitive-functional status. What is the patient's overall level of cognitive impairment?",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/10",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 263.259,
+            "t": 327.735,
+            "r": 568.8792,
+            "b": 286.8756625766871,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            289
+          ]
+        }
+      ],
+      "orig": "The initial assessment and evaluation is a crucial step that clarifies the severity of impairment and should guide subsequent assessment and management decisions. Several validated tools are available to test a patient's level of cognitive functioning. Patient status may be classified as:",
+      "text": "The initial assessment and evaluation is a crucial step that clarifies the severity of impairment and should guide subsequent assessment and management decisions. Several validated tools are available to test a patient's level of cognitive functioning. Patient status may be classified as:"
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 263.25,
+            "t": 277.731,
+            "r": 362.4371999999998,
+            "b": 269.8656625766871,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            24
+          ]
+        }
+      ],
+      "orig": "\u00b7 Cognitively unimpaired",
+      "text": "Cognitively unimpaired",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 263.25,
+            "t": 264.731,
+            "r": 544.0743,
+            "b": 256.8656625766871,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            72
+          ]
+        }
+      ],
+      "orig": "\u00b7 Subjective cognitive decline (reported by patient and/or care partner)",
+      "text": "Subjective cognitive decline (reported by patient and/or care partner)",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 263.25,
+            "t": 251.731,
+            "r": 373.8941999999997,
+            "b": 243.8656625766871,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            27
+          ]
+        }
+      ],
+      "orig": "\u00b7 Mild cognitive impairment",
+      "text": "Mild cognitive impairment",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 263.25,
+            "t": 238.731,
+            "r": 409.04099999999994,
+            "b": 230.8656625766871,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            35
+          ]
+        }
+      ],
+      "orig": "\u00b7 Mild, moderate or severe dementia",
+      "text": "Mild, moderate or severe dementia",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/15",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 36.0,
+            "t": 160.79489999999998,
+            "r": 209.31700000000012,
+            "b": 151.33639797570845,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            33
+          ]
+        }
+      ],
+      "orig": "About the Workgroup & Methodology",
+      "text": "About the Workgroup & Methodology",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/16",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 36.0,
+            "t": 143.61709999999994,
+            "r": 293.26800000000014,
+            "b": 68.1936889570552,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            517
+          ]
+        }
+      ],
+      "orig": "The Alzheimer's Association convened the Diagnostic Evaluation, Testing, Counseling, and Disclosure Clinical Practice Guideline (DETeCD-ADRD CPG) Workgroup to develop guidance to help primary care clinicians and other providers to systematically evaluate, diagnose, and disclose information to patients with suspected AD or ADRD and their care partners. The workgroup involved 10 voting members representing primary care, specialty and subspecialty care, long-term and palliative care, health economics and bioethics.",
+      "text": "The Alzheimer's Association convened the Diagnostic Evaluation, Testing, Counseling, and Disclosure Clinical Practice Guideline (DETeCD-ADRD CPG) Workgroup to develop guidance to help primary care clinicians and other providers to systematically evaluate, diagnose, and disclose information to patients with suspected AD or ADRD and their care partners. The workgroup involved 10 voting members representing primary care, specialty and subspecialty care, long-term and palliative care, health economics and bioethics."
+    },
+    {
+      "self_ref": "#/texts/17",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 315.0,
+            "t": 160.79489999999998,
+            "r": 470.4260000000005,
+            "b": 151.33639797570845,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            33
+          ]
+        }
+      ],
+      "orig": "About the Alzheimer's Association",
+      "text": "About the Alzheimer's Association",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/18",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 315.0,
+            "t": 143.61709999999994,
+            "r": 574.2472000000005,
+            "b": 87.73678895705518,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            423
+          ]
+        }
+      ],
+      "orig": "The Alzheimer's Association is a worldwide voluntary health organization dedicated to Alzheimer's care, support and research. Our mission is to lead the way to end Alzheimer's and all other dementia - by accelerating global research, driving risk reduction and early detection, and maximizing quality care and support. Our vision is a world without Alzheimer's and all other dementia \u00ae . Visit alz.org or call 800.272.3900.",
+      "text": "The Alzheimer's Association is a worldwide voluntary health organization dedicated to Alzheimer's care, support and research. Our mission is to lead the way to end Alzheimer's and all other dementia - by accelerating global research, driving risk reduction and early detection, and maximizing quality care and support. Our vision is a world without Alzheimer's and all other dementia \u00ae . Visit alz.org or call 800.272.3900."
+    },
+    {
+      "self_ref": "#/texts/19",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 48.0,
+            "t": 28.146600000000035,
+            "r": 293.55579999999975,
+            "b": 22.448118006103755,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            93
+          ]
+        }
+      ],
+      "orig": "\u00a9 2025 Alzheimer's Association \u00ae . All rights reserved. | Visit alz.org for more information.",
+      "text": "\u00a9 2025 Alzheimer's Association \u00ae . All rights reserved. | Visit alz.org for more information."
+    },
+    {
+      "self_ref": "#/texts/20",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 52.16918182373047,
+            "t": 744.8940925598145,
+            "r": 360.1606750488281,
+            "b": 724.0420455932617,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            129
+          ]
+        }
+      ],
+      "orig": "Establish shared goals for evaluation with patient and care partner; assess patient's capacity to engage in goal-setting process.",
+      "text": "Establish shared goals for evaluation with patient and care partner; assess patient's capacity to engage in goal-setting process."
+    },
+    {
+      "self_ref": "#/texts/21",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 52.07095718383789,
+            "t": 721.3765258789062,
+            "r": 347.4665999999998,
+            "b": 688.9407958984375,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            211
+          ]
+        }
+      ],
+      "orig": "Consider referral for comprehensive neuropsychological testing or to a dementia specialist if brief cognitive tests are insufficient, the clinical picture is complex or there are significant confounding factors.",
+      "text": "Consider referral for comprehensive neuropsychological testing or to a dementia specialist if brief cognitive tests are insufficient, the clinical picture is complex or there are significant confounding factors."
+    },
+    {
+      "self_ref": "#/texts/22",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 36.1258,
+            "t": 674.4599999999999,
+            "r": 204.22780000000017,
+            "b": 665.9473481781376,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            37
+          ]
+        }
+      ],
+      "orig": "STEP 2: Cognitive-Behavioral Syndrome",
+      "text": "STEP 2: Cognitive-Behavioral Syndrome",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/23",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 35.9998,
+            "t": 657.459,
+            "r": 350.2762,
+            "b": 616.599662576687,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            255
+          ]
+        }
+      ],
+      "orig": "Cognitive-behavioral symptoms may include deficits or changes to memory, language, visuospatial abilities and executive function. Less typical but important symptoms may include changes to mood, motor skills and sensory problems, including hallucinations.",
+      "text": "Cognitive-behavioral symptoms may include deficits or changes to memory, language, visuospatial abilities and executive function. Less typical but important symptoms may include changes to mood, motor skills and sensory problems, including hallucinations."
+    },
+    {
+      "self_ref": "#/texts/24",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 34.24007797241211,
+            "t": 609.6502380371094,
+            "r": 362.73129999999975,
+            "b": 577.1714324951172,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            165
+          ]
+        }
+      ],
+      "orig": "Action 2: Gather Clinical Information. Assess patient's medical and psychological status by taking thorough histories and administering clinical and cognitive tests.",
+      "text": "Action 2: Gather Clinical Information. Assess patient's medical and psychological status by taking thorough histories and administering clinical and cognitive tests."
+    },
+    {
+      "self_ref": "#/texts/25",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 52.0914306640625,
+            "t": 570.7187957763672,
+            "r": 358.10809326171875,
+            "b": 549.2481689453125,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            132
+          ]
+        }
+      ],
+      "orig": "Take a detailed medical history and history of present illness from patient and care partner or reliable informant. Note changes in:",
+      "text": "Take a detailed medical history and history of present illness from patient and care partner or reliable informant. Note changes in:"
+    },
+    {
+      "self_ref": "#/texts/26",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 72.0,
+            "t": 543.4599999999999,
+            "r": 166.17870000000013,
+            "b": 535.594662576687,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            23
+          ]
+        }
+      ],
+      "orig": "\u00b7 Cognitive functioning",
+      "text": "Cognitive functioning",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/27",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 72.0,
+            "t": 530.4599999999999,
+            "r": 169.98659999999987,
+            "b": 522.594662576687,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            28
+          ]
+        }
+      ],
+      "orig": "\u00b7 Activities of daily living",
+      "text": "Activities of daily living",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/28",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 72.0,
+            "t": 517.46,
+            "r": 230.77169999999975,
+            "b": 509.59466257668714,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            36
+          ]
+        }
+      ],
+      "orig": "\u00b7 Mood and neuropsychiatric symptoms",
+      "text": "Mood and neuropsychiatric symptoms",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/29",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 72.0,
+            "t": 504.46000000000004,
+            "r": 192.11129999999986,
+            "b": 496.59466257668714,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            28
+          ]
+        }
+      ],
+      "orig": "\u00b7 Sensory and motor function",
+      "text": "Sensory and motor function",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/30",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 52.28691482543945,
+            "t": 489.42596435546875,
+            "r": 229.69439999999975,
+            "b": 477.14013671875,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            43
+          ]
+        }
+      ],
+      "orig": "Evaluate individual risk factors including:",
+      "text": "Evaluate individual risk factors including:"
+    },
+    {
+      "self_ref": "#/texts/31",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 72.0,
+            "t": 473.4601,
+            "r": 258.67709999999965,
+            "b": 465.5947625766871,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            49
+          ]
+        }
+      ],
+      "orig": "\u00b7 Medical conditions (vascular risk, sleep apnea)",
+      "text": "Medical conditions (vascular risk, sleep apnea)",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/32",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 72.0,
+            "t": 460.4601,
+            "r": 119.05020000000003,
+            "b": 452.5947625766871,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "\u00b7 Age (\u226565)",
+      "text": "Age (\u226565)",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/33",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 72.0,
+            "t": 447.4601,
+            "r": 144.60299999999995,
+            "b": 439.5947625766871,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            19
+          ]
+        }
+      ],
+      "orig": "\u00b7 Lifestyle factors",
+      "text": "Lifestyle factors",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/34",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 72.0,
+            "t": 434.4601,
+            "r": 136.17270000000008,
+            "b": 426.5947625766871,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "\u00b7 Family history",
+      "text": "Family history",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/35",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.003,
+            "t": 396.4621,
+            "r": 320.19209999999975,
+            "b": 344.6047625766871,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            291
+          ]
+        }
+      ],
+      "orig": "Consider referral to a specialist if patient presents with early-onset cognitive decline (<65 years old) or other atypical features, such as significant attention impairments, prominent language difficulties or social-behavioral abnormalities, or cerebral-based sensory or motor dysfunction.",
+      "text": "Consider referral to a specialist if patient presents with early-onset cognitive decline (<65 years old) or other atypical features, such as significant attention impairments, prominent language difficulties or social-behavioral abnormalities, or cerebral-based sensory or motor dysfunction."
+    },
+    {
+      "self_ref": "#/texts/36",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 52.03640365600586,
+            "t": 313.423828125,
+            "r": 339.23519999999996,
+            "b": 248.61076257668708,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            354
+          ]
+        }
+      ],
+      "orig": "Conduct mental status exams, including cognitive assessment with a validated brief cognitive test (e.g., one of the forms of the Confusion Assessment Method (CAM) to test specific aspects of mental status, or similar instrument) and dementia-focused neurologic exam. See the Alzheimer's Association's Cognitive Assessment Tools page for more information.",
+      "text": "Conduct mental status exams, including cognitive assessment with a validated brief cognitive test (e.g., one of the forms of the Confusion Assessment Method (CAM) to test specific aspects of mental status, or similar instrument) and dementia-focused neurologic exam. See the Alzheimer's Association's Cognitive Assessment Tools page for more information."
+    },
+    {
+      "self_ref": "#/texts/37",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.003,
+            "t": 218.47810000000004,
+            "r": 333.66419999999954,
+            "b": 188.61676257668705,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            222
+          ]
+        }
+      ],
+      "orig": "Consider referral for comprehensive neuropsychological testing or to a cognitive disorders specialist if brief cognitive tests are insufficient, the clinical picture is complex or there are significant confounding factors.",
+      "text": "Consider referral for comprehensive neuropsychological testing or to a cognitive disorders specialist if brief cognitive tests are insufficient, the clinical picture is complex or there are significant confounding factors."
+    },
+    {
+      "self_ref": "#/texts/38",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 51.003,
+            "t": 179.48109999999997,
+            "r": 348.5024999999996,
+            "b": 171.61576257668708,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            74
+          ]
+        }
+      ],
+      "orig": "If patient has no cognitive impairment, recommend brain-healthy behaviors.",
+      "text": "If patient has no cognitive impairment, recommend brain-healthy behaviors."
+    },
+    {
+      "self_ref": "#/texts/39",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 399.75,
+            "t": 584.9026,
+            "r": 551.2332000000001,
+            "b": 574.4982477732793,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            30
+          ]
+        }
+      ],
+      "orig": "Cognitive Deficit Presentation",
+      "text": "Cognitive Deficit Presentation",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/40",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 399.75,
+            "t": 569.5025999999999,
+            "r": 557.1600000000001,
+            "b": 495.6492625766871,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            265
+          ]
+        }
+      ],
+      "orig": "Initial, prominent cognitive deficits fall into several categories. According to the dementia diagnostic criteria, deficits in more than one domain should be present, along with worsening cognition by report or observation, which are important factors in diagnosis.",
+      "text": "Initial, prominent cognitive deficits fall into several categories. According to the dementia diagnostic criteria, deficits in more than one domain should be present, along with worsening cognition by report or observation, which are important factors in diagnosis."
+    },
+    {
+      "self_ref": "#/texts/41",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 399.75,
+            "t": 480.5106,
+            "r": 440.4831,
+            "b": 471.9979481781376,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            9
+          ]
+        }
+      ],
+      "orig": "Amnestic:",
+      "text": "Amnestic:",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/42",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 399.75,
+            "t": 463.50960000000003,
+            "r": 538.4759999999998,
+            "b": 444.6462625766871,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            66
+          ]
+        }
+      ],
+      "orig": "Impairment in learning and recall of recently learned information.",
+      "text": "Impairment in learning and recall of recently learned information."
+    },
+    {
+      "self_ref": "#/texts/43",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 399.75,
+            "t": 429.5076,
+            "r": 460.8896999999999,
+            "b": 420.99494817813763,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            13
+          ]
+        }
+      ],
+      "orig": "Non-amnestic:",
+      "text": "Non-amnestic:",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/44",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 398.9755859375,
+            "t": 414.4647216796875,
+            "r": 552.4367065429688,
+            "b": 393.13092041015625,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            48
+          ]
+        }
+      ],
+      "orig": "Language presentation: Deficits in word finding.",
+      "text": "Language presentation: Deficits in word finding."
+    },
+    {
+      "self_ref": "#/texts/45",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 398.8716735839844,
+            "t": 390.33648681640625,
+            "r": 547.8392333984375,
+            "b": 314.2127685546875,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            224
+          ]
+        }
+      ],
+      "orig": "Visuospatial presentation: Spatial cognition including inability to recognize objects, impaired facial recognition, inability to perceive and interpret multiple objects simultaneously and loss of word comprehension (alexia).",
+      "text": "Visuospatial presentation: Spatial cognition including inability to recognize objects, impaired facial recognition, inability to perceive and interpret multiple objects simultaneously and loss of word comprehension (alexia)."
+    },
+    {
+      "self_ref": "#/texts/46",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 398.8348083496094,
+            "t": 311.49884033203125,
+            "r": 543.3225708007812,
+            "b": 278.78192138671875,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            72
+          ]
+        }
+      ],
+      "orig": "Executive dysfunction: Impaired reasoning, judgment and problem solving.",
+      "text": "Executive dysfunction: Impaired reasoning, judgment and problem solving."
+    },
+    {
+      "self_ref": "#/texts/47",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 48.0,
+            "t": 28.146600000000035,
+            "r": 293.5497999999997,
+            "b": 22.448118006103755,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            93
+          ]
+        }
+      ],
+      "orig": "\u00a9 2025 Alzheimer's Association \u00ae . All rights reserved. | Visit alz.org for more information.",
+      "text": "\u00a9 2025 Alzheimer's Association \u00ae . All rights reserved. | Visit alz.org for more information."
+    },
+    {
+      "self_ref": "#/texts/48",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 36.1258,
+            "t": 728.4599999999999,
+            "r": 157.72029999999998,
+            "b": 719.9473481781376,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            29
+          ]
+        }
+      ],
+      "orig": "STEP 3: Etiological Diagnosis",
+      "text": "STEP 3: Etiological Diagnosis",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/49",
+      "parent": {
+        "$ref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 34.30143356323242,
+            "t": 713.5432052612305,
+            "r": 353.5405578613281,
+            "b": 681.1502685546875,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            174
+          ]
+        }
+      ],
+      "orig": "Action 3: Diagnostic Testing and Formulation. Obtain laboratory tests and structural brain imaging to assess for likely brain disease(s) or condition(s) causing the symptoms.",
+      "text": "Action 3: Diagnostic Testing and Formulation. Obtain laboratory tests and structural brain imaging to assess for likely brain disease(s) or condition(s) causing the symptoms."
+    },
+    {
+      "self_ref": "#/texts/50",
+      "parent": {
+        "$ref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.992408752441406,
+            "t": 674.7854614257812,
+            "r": 362.58056640625,
+            "b": 630.9519805908203,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            272
+          ]
+        }
+      ],
+      "orig": "Order Tier 1 laboratory tests (Blood \"cognitive lab panel\") including thyroid-stimulating hormone (TSH), vitamin B12, homocysteine, complete blood cell count (CBC) with differential, complete metabolic panel, erythrocyte sedimentation rate (ESR), C-reactive protein (CRP).",
+      "text": "Order Tier 1 laboratory tests (Blood \"cognitive lab panel\") including thyroid-stimulating hormone (TSH), vitamin B12, homocysteine, complete blood cell count (CBC) with differential, complete metabolic panel, erythrocyte sedimentation rate (ESR), C-reactive protein (CRP)."
+    },
+    {
+      "self_ref": "#/texts/51",
+      "parent": {
+        "$ref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.98676300048828,
+            "t": 628.5429992675781,
+            "r": 341.7010498046875,
+            "b": 607.5627899169922,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            132
+          ]
+        }
+      ],
+      "orig": "Refer for structural brain imaging (MRI without contrast preferred; if unavailable or contraindicated, obtain non-contrast head CT).",
+      "text": "Refer for structural brain imaging (MRI without contrast preferred; if unavailable or contraindicated, obtain non-contrast head CT)."
+    },
+    {
+      "self_ref": "#/texts/52",
+      "parent": {
+        "$ref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.0028,
+            "t": 577.476,
+            "r": 348.3313,
+            "b": 547.614662576687,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            171
+          ]
+        }
+      ],
+      "orig": "Consider referral to a specialist for additional tests (Tier 2-4 lab tests, CSF biomarker testing, other imaging including amyloid or tau PET) if results are inconclusive.",
+      "text": "Consider referral to a specialist for additional tests (Tier 2-4 lab tests, CSF biomarker testing, other imaging including amyloid or tau PET) if results are inconclusive."
+    },
+    {
+      "self_ref": "#/texts/53",
+      "parent": {
+        "$ref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 34.11027145385742,
+            "t": 516.7088928222656,
+            "r": 366.65350341796875,
+            "b": 473.6166625766871,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            265
+          ]
+        }
+      ],
+      "orig": "Action 4: Disclosure and Care Planning. Ensuring the patient and care partner understand the diagnosis, implications for future needs, treatments, care planning and resources are crucial for shared decision-making and goal setting that meets their individual needs.",
+      "text": "Action 4: Disclosure and Care Planning. Ensuring the patient and care partner understand the diagnosis, implications for future needs, treatments, care planning and resources are crucial for shared decision-making and goal setting that meets their individual needs."
+    },
+    {
+      "self_ref": "#/texts/54",
+      "parent": {
+        "$ref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 52.11669921875,
+            "t": 466.5224609375,
+            "r": 356.4754,
+            "b": 433.9454650878906,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            186
+          ]
+        }
+      ],
+      "orig": "Asking the patient (and documenting), \"May I speak frankly about what I think is going on with your memory and thinking problems?\" permits the patient to retain autonomy with disclosure.",
+      "text": "Asking the patient (and documenting), \"May I speak frankly about what I think is going on with your memory and thinking problems?\" permits the patient to retain autonomy with disclosure."
+    },
+    {
+      "self_ref": "#/texts/55",
+      "parent": {
+        "$ref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 52.050498962402344,
+            "t": 431.4507751464844,
+            "r": 358.53549999999996,
+            "b": 388.1161804199219,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            241
+          ]
+        }
+      ],
+      "orig": "Honestly and compassionately inform patient and care partner of provisional diagnosis. Discuss diagnosis, prognosis and initial treatment options, potential safety concerns and available medical, psychosocial and community support resources.",
+      "text": "Honestly and compassionately inform patient and care partner of provisional diagnosis. Discuss diagnosis, prognosis and initial treatment options, potential safety concerns and available medical, psychosocial and community support resources."
+    },
+    {
+      "self_ref": "#/texts/56",
+      "parent": {
+        "$ref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 52.41852951049805,
+            "t": 385.40716552734375,
+            "r": 345.73773193359375,
+            "b": 364.4067077636719,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            134
+          ]
+        }
+      ],
+      "orig": "Work with patient and care partner to develop an initial care plan that incorporates the patient's and family's goals and preferences.",
+      "text": "Work with patient and care partner to develop an initial care plan that incorporates the patient's and family's goals and preferences."
+    },
+    {
+      "self_ref": "#/texts/57",
+      "parent": {
+        "$ref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 51.997535705566406,
+            "t": 361.419677734375,
+            "r": 366.824951171875,
+            "b": 328.9963481781376,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            203
+          ]
+        }
+      ],
+      "orig": "Identify available online and community resources for medical, psychosocial and other community support (e.g., financial, household, transportation and respite care). Helpful resources can be found here.",
+      "text": "Identify available online and community resources for medical, psychosocial and other community support (e.g., financial, household, transportation and respite care). Helpful resources can be found here."
+    },
+    {
+      "self_ref": "#/texts/58",
+      "parent": {
+        "$ref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "checkbox_unselected",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 34.23820114135742,
+            "t": 322.4759521484375,
+            "r": 358.2487487792969,
+            "b": 279.648662576687,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            246
+          ]
+        }
+      ],
+      "orig": "Action 5: Referral/Further Evaluation. Refer patients for further evaluation and/or management if additional testing, consideration for therapy or biomarker testing, or complex case management is necessary, or if exams and tests are inconclusive.",
+      "text": "Action 5: Referral/Further Evaluation. Refer patients for further evaluation and/or management if additional testing, consideration for therapy or biomarker testing, or complex case management is necessary, or if exams and tests are inconclusive."
+    },
+    {
+      "self_ref": "#/texts/59",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 36.1875,
+            "t": 247.06010000000003,
+            "r": 100.2346,
+            "b": 234.76404736842107,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            10
+          ]
+        }
+      ],
+      "orig": "Conclusion",
+      "text": "Conclusion",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/60",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 36.1875,
+            "t": 224.26009999999997,
+            "r": 358.7681999999998,
+            "b": 194.3987625766871,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            210
+          ]
+        }
+      ],
+      "orig": "The DETeCD-ADRD guidance empowers primary care clinicians to improve early detection of AD/ADRD. Dementia diagnosis and treatment is an evolving field, and this guidance will be updated as new evidence emerges.",
+      "text": "The DETeCD-ADRD guidance empowers primary care clinicians to improve early detection of AD/ADRD. Dementia diagnosis and treatment is an evolving field, and this guidance will be updated as new evidence emerges."
+    },
+    {
+      "self_ref": "#/texts/61",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 215.515,
+            "t": 137.44449999999995,
+            "r": 343.6078,
+            "b": 100.15124777327935,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            76
+          ]
+        }
+      ],
+      "orig": "For additional information and professional resources, visit alz.org/ALZPro.",
+      "text": "For additional information and professional resources, visit alz.org/ALZPro."
+    },
+    {
+      "self_ref": "#/texts/62",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 396.75,
+            "t": 731.3401,
+            "r": 551.2263,
+            "b": 720.9357477732793,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            30
+          ]
+        }
+      ],
+      "orig": "Levels of Cognitive Impairment",
+      "text": "Levels of Cognitive Impairment",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/63",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 396.75,
+            "t": 709.9400999999999,
+            "r": 492.2750999999999,
+            "b": 701.4274481781376,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            22
+          ]
+        }
+      ],
+      "orig": "Cognitively unimpaired",
+      "text": "Cognitively unimpaired",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/64",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 396.75,
+            "t": 692.9390999999999,
+            "r": 562.5939,
+            "b": 652.079762576687,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            145
+          ]
+        }
+      ],
+      "orig": "Individuals may have biomarkers indicating evidence of Alzheimer's disease pathology but do not exhibit clinical signs of impairment or dementia.",
+      "text": "Individuals may have biomarkers indicating evidence of Alzheimer's disease pathology but do not exhibit clinical signs of impairment or dementia."
+    },
+    {
+      "self_ref": "#/texts/65",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 396.75,
+            "t": 636.9411,
+            "r": 511.5639,
+            "b": 628.4284481781376,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            28
+          ]
+        }
+      ],
+      "orig": "Subjective cognitive decline",
+      "text": "Subjective cognitive decline",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/66",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 396.75,
+            "t": 619.9400999999999,
+            "r": 562.6407,
+            "b": 568.0827625766871,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            175
+          ]
+        }
+      ],
+      "orig": "A patient (and/or care partner) may report experiencing more frequent or worsening confusion or memory loss even when objective cognitive testing does not indicate impairment.",
+      "text": "A patient (and/or care partner) may report experiencing more frequent or worsening confusion or memory loss even when objective cognitive testing does not indicate impairment."
+    },
+    {
+      "self_ref": "#/texts/67",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 396.75,
+            "t": 552.9440999999999,
+            "r": 504.3459,
+            "b": 544.4314481781377,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            25
+          ]
+        }
+      ],
+      "orig": "Mild cognitive impairment",
+      "text": "Mild cognitive impairment",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/68",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 396.75,
+            "t": 535.9431,
+            "r": 563.5433999999999,
+            "b": 462.08976257668706,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            267
+          ]
+        }
+      ],
+      "orig": "Patient exhibits and/or shows on objective cognitive testing early-stage memory loss or other cognitive ability loss (such as language or visual/spatial perception). These individuals can still maintain the ability to independently perform activities of daily living.",
+      "text": "Patient exhibits and/or shows on objective cognitive testing early-stage memory loss or other cognitive ability loss (such as language or visual/spatial perception). These individuals can still maintain the ability to independently perform activities of daily living."
+    },
+    {
+      "self_ref": "#/texts/69",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 396.75,
+            "t": 446.9511,
+            "r": 539.9012999999998,
+            "b": 438.43844817813766,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            33
+          ]
+        }
+      ],
+      "orig": "Mild, moderate or severe dementia",
+      "text": "Mild, moderate or severe dementia",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/70",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 396.75,
+            "t": 429.9501,
+            "r": 562.3167,
+            "b": 356.09676257668707,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            257
+          ]
+        }
+      ],
+      "orig": "Mild or early-stage symptoms may include memory loss, difficulty with finding words, misplacing objects, carrying out tasks, or difficulty with planning or organizing. Patients with mild dementia require minimal assistance with higher level of daily chores.",
+      "text": "Mild or early-stage symptoms may include memory loss, difficulty with finding words, misplacing objects, carrying out tasks, or difficulty with planning or organizing. Patients with mild dementia require minimal assistance with higher level of daily chores."
+    },
+    {
+      "self_ref": "#/texts/71",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 396.75,
+            "t": 346.9611,
+            "r": 546.4875,
+            "b": 262.1097625766871,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            284
+          ]
+        }
+      ],
+      "orig": "Moderate or middle-stage symptoms include more pronounced cognitive impairments, mood, personality or behavioral changes, and difficulty with executive functioning and activities of daily living. Patients with moderate dementia require more care and assistance to perform daily tasks.",
+      "text": "Moderate or middle-stage symptoms include more pronounced cognitive impairments, mood, personality or behavioral changes, and difficulty with executive functioning and activities of daily living. Patients with moderate dementia require more care and assistance to perform daily tasks."
+    },
+    {
+      "self_ref": "#/texts/72",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 396.75,
+            "t": 252.97410000000002,
+            "r": 556.3659000000006,
+            "b": 179.12076257668696,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            246
+          ]
+        }
+      ],
+      "orig": "Severe or late-stage symptoms include inability to respond to their environment or communicate effectively. Memory and cognitive skills worsen, and personality changes may take place. Individuals with severe dementia require round-the-clock care.",
+      "text": "Severe or late-stage symptoms include inability to respond to their environment or communicate effectively. Memory and cognitive skills worsen, and personality changes may take place. Individuals with severe dementia require round-the-clock care."
+    },
+    {
+      "self_ref": "#/texts/73",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 48.0,
+            "t": 28.146600000000035,
+            "r": 293.55579999999975,
+            "b": 22.448118006103755,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            93
+          ]
+        }
+      ],
+      "orig": "\u00a9 2025 Alzheimer's Association \u00ae . All rights reserved. | Visit alz.org for more information.",
+      "text": "\u00a9 2025 Alzheimer's Association \u00ae . All rights reserved. | Visit alz.org for more information."
+    }
+  ],
+  "pictures": [
+    {
+      "self_ref": "#/pictures/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 0.0,
+            "t": 791.4027916789055,
+            "r": 259.6111145019531,
+            "b": 620.8848876953125,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "annotations": []
+    },
+    {
+      "self_ref": "#/pictures/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 496.4668884277344,
+            "t": 33.0244140625,
+            "r": 563.0224609375,
+            "b": 19.5308837890625,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "annotations": []
+    },
+    {
+      "self_ref": "#/pictures/2",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 383.6840515136719,
+            "t": 745.2805442810059,
+            "r": 576.1439208984375,
+            "b": 594.6882476806641,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "annotations": []
+    },
+    {
+      "self_ref": "#/pictures/3",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 496.4715881347656,
+            "t": 33.04010009765625,
+            "r": 562.9261474609375,
+            "b": 19.6123046875,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "annotations": []
+    },
+    {
+      "self_ref": "#/pictures/4",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 55.9966926574707,
+            "t": 127.6805419921875,
+            "r": 189.29229736328125,
+            "b": 114.0887451171875,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "annotations": []
+    },
+    {
+      "self_ref": "#/pictures/5",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 496.4659729003906,
+            "t": 33.08953857421875,
+            "r": 562.9957885742188,
+            "b": 19.589599609375,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "annotations": []
+    }
+  ],
+  "tables": [],
+  "key_value_items": [],
+  "form_items": [],
+  "pages": {
+    "1": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 1
+    },
+    "2": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 2
+    },
+    "3": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 3
+    }
+  }
+}

@@ -1,0 +1,34 @@
+[image_caption] Alzheimer's Disease Facts and Figures Report
+[image_placeholder] <!-- image -->
+[image_caption] Alzheimer's Disease Facts and Figures Infographic
+[image_placeholder] <!-- image -->
+[image_caption] Map of the USA with text 7+ million.
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_caption] Stack of coins labeled $409 billion.
+[image_placeholder] <!-- image -->
+[image_caption] Icons of a man and a woman
+[image_placeholder] <!-- image -->
+[image_caption] Icon of a heart made out of two clasped hands.
+[image_placeholder] <!-- image -->
+[image_caption] Clock icon labeled 19 billion hours.
+[image_placeholder] <!-- image -->
+[image_caption] Icon of a sneaker shoe.
+[image_placeholder] <!-- image -->
+[image_caption] Icon of a brain.
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_caption] Deaths from Alzheimer's disease have increased 134%25 between 2000 and 2024.
+[image_placeholder] <!-- image -->
+[image_caption] About 25%25 of dementia caregivers care for an aging parent as well as at least one child.
+[image_placeholder] <!-- image -->
+[image_caption] 71% of rural primary care physicians reported shortages of dementia specialists.
+[image_placeholder] <!-- image -->
+[image_caption] The financial toll of Alzheimer's on individuals exceeds the toll on Medicaid.
+[image_placeholder] <!-- image -->
+[image_caption] Nearly 90% of Americans say maintaining brain health as they age is very important.
+[image_placeholder] <!-- image -->
+[redirect_sentence] Learn more in *Brain Health in America: Understanding and Supporting Lifelong Co
+[empty_heading] # Alzheimer's Disease Facts and Figures
+[empty_heading] ## Download the Full Report:

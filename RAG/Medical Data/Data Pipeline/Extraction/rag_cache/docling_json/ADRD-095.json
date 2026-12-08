@@ -1,0 +1,3029 @@
+{
+  "schema_name": "DoclingDocument",
+  "version": "1.10.0",
+  "name": "ADRD-095",
+  "origin": {
+    "mimetype": "application/pdf",
+    "binary_hash": 13513668534373864447,
+    "filename": "ADRD-095.pdf"
+  },
+  "furniture": {
+    "self_ref": "#/furniture",
+    "children": [],
+    "content_layer": "furniture",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "body": {
+    "self_ref": "#/body",
+    "children": [
+      {
+        "$ref": "#/texts/0"
+      },
+      {
+        "$ref": "#/texts/1"
+      },
+      {
+        "$ref": "#/groups/0"
+      },
+      {
+        "$ref": "#/pictures/0"
+      },
+      {
+        "$ref": "#/texts/7"
+      },
+      {
+        "$ref": "#/pictures/1"
+      },
+      {
+        "$ref": "#/texts/8"
+      },
+      {
+        "$ref": "#/texts/9"
+      },
+      {
+        "$ref": "#/texts/10"
+      },
+      {
+        "$ref": "#/texts/11"
+      },
+      {
+        "$ref": "#/texts/12"
+      },
+      {
+        "$ref": "#/texts/13"
+      },
+      {
+        "$ref": "#/texts/14"
+      },
+      {
+        "$ref": "#/texts/15"
+      },
+      {
+        "$ref": "#/texts/16"
+      },
+      {
+        "$ref": "#/texts/17"
+      },
+      {
+        "$ref": "#/groups/1"
+      },
+      {
+        "$ref": "#/texts/21"
+      },
+      {
+        "$ref": "#/groups/2"
+      },
+      {
+        "$ref": "#/texts/28"
+      },
+      {
+        "$ref": "#/texts/29"
+      },
+      {
+        "$ref": "#/texts/30"
+      },
+      {
+        "$ref": "#/texts/31"
+      },
+      {
+        "$ref": "#/texts/32"
+      },
+      {
+        "$ref": "#/groups/3"
+      },
+      {
+        "$ref": "#/texts/37"
+      },
+      {
+        "$ref": "#/texts/38"
+      },
+      {
+        "$ref": "#/texts/39"
+      },
+      {
+        "$ref": "#/texts/40"
+      },
+      {
+        "$ref": "#/texts/41"
+      },
+      {
+        "$ref": "#/texts/42"
+      },
+      {
+        "$ref": "#/texts/43"
+      },
+      {
+        "$ref": "#/texts/44"
+      },
+      {
+        "$ref": "#/texts/45"
+      },
+      {
+        "$ref": "#/texts/46"
+      },
+      {
+        "$ref": "#/texts/47"
+      },
+      {
+        "$ref": "#/texts/48"
+      },
+      {
+        "$ref": "#/groups/4"
+      },
+      {
+        "$ref": "#/texts/55"
+      },
+      {
+        "$ref": "#/texts/56"
+      },
+      {
+        "$ref": "#/texts/57"
+      },
+      {
+        "$ref": "#/texts/58"
+      },
+      {
+        "$ref": "#/texts/59"
+      },
+      {
+        "$ref": "#/texts/60"
+      },
+      {
+        "$ref": "#/texts/61"
+      },
+      {
+        "$ref": "#/texts/62"
+      },
+      {
+        "$ref": "#/texts/63"
+      },
+      {
+        "$ref": "#/texts/64"
+      },
+      {
+        "$ref": "#/texts/65"
+      },
+      {
+        "$ref": "#/texts/66"
+      },
+      {
+        "$ref": "#/groups/5"
+      },
+      {
+        "$ref": "#/pictures/2"
+      },
+      {
+        "$ref": "#/pictures/3"
+      },
+      {
+        "$ref": "#/texts/69"
+      },
+      {
+        "$ref": "#/texts/70"
+      },
+      {
+        "$ref": "#/texts/71"
+      },
+      {
+        "$ref": "#/texts/72"
+      },
+      {
+        "$ref": "#/texts/73"
+      },
+      {
+        "$ref": "#/texts/74"
+      },
+      {
+        "$ref": "#/groups/6"
+      },
+      {
+        "$ref": "#/texts/76"
+      },
+      {
+        "$ref": "#/texts/77"
+      },
+      {
+        "$ref": "#/texts/78"
+      },
+      {
+        "$ref": "#/texts/79"
+      },
+      {
+        "$ref": "#/texts/80"
+      },
+      {
+        "$ref": "#/texts/81"
+      },
+      {
+        "$ref": "#/texts/82"
+      },
+      {
+        "$ref": "#/groups/7"
+      },
+      {
+        "$ref": "#/texts/85"
+      },
+      {
+        "$ref": "#/texts/86"
+      },
+      {
+        "$ref": "#/texts/87"
+      }
+    ],
+    "content_layer": "body",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/2"
+        },
+        {
+          "$ref": "#/texts/3"
+        },
+        {
+          "$ref": "#/texts/4"
+        },
+        {
+          "$ref": "#/texts/5"
+        },
+        {
+          "$ref": "#/texts/6"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/18"
+        },
+        {
+          "$ref": "#/texts/19"
+        },
+        {
+          "$ref": "#/texts/20"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/2",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/22"
+        },
+        {
+          "$ref": "#/texts/23"
+        },
+        {
+          "$ref": "#/texts/24"
+        },
+        {
+          "$ref": "#/texts/25"
+        },
+        {
+          "$ref": "#/texts/26"
+        },
+        {
+          "$ref": "#/texts/27"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/3",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/33"
+        },
+        {
+          "$ref": "#/texts/34"
+        },
+        {
+          "$ref": "#/texts/35"
+        },
+        {
+          "$ref": "#/texts/36"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/4",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/49"
+        },
+        {
+          "$ref": "#/texts/50"
+        },
+        {
+          "$ref": "#/texts/51"
+        },
+        {
+          "$ref": "#/texts/52"
+        },
+        {
+          "$ref": "#/texts/53"
+        },
+        {
+          "$ref": "#/texts/54"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/5",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/67"
+        },
+        {
+          "$ref": "#/texts/68"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/6",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/75"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "key_value_area"
+    },
+    {
+      "self_ref": "#/groups/7",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/83"
+        },
+        {
+          "$ref": "#/texts/84"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "key_value_area"
+    }
+  ],
+  "texts": [
+    {
+      "self_ref": "#/texts/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 40.5,
+            "t": 750.0681999999999,
+            "r": 330.132,
+            "b": 657.3966340505144,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            48
+          ]
+        }
+      ],
+      "orig": "Alzheimer's Disease in People With Down Syndrome",
+      "text": "Alzheimer's Disease in People With Down Syndrome",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 40.5,
+            "t": 525.0098,
+            "r": 98.127,
+            "b": 476.7175231057063,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Learn About",
+      "text": "Learn About"
+    },
+    {
+      "self_ref": "#/texts/2",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 153.36,
+            "t": 622.8387,
+            "r": 359.90400000000017,
+            "b": 569.9436151572926,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            62
+          ]
+        }
+      ],
+      "orig": "\u00b7 The Connection Between Down Syndrome and Alzheimer's Disease",
+      "text": "The Connection Between Down Syndrome and Alzheimer's Disease",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/3",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 153.36,
+            "t": 546.4386999999999,
+            "r": 319.84,
+            "b": 512.7436151572925,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            30
+          ]
+        }
+      ],
+      "orig": "\u00b7 Alzheimer's Disease Symptoms",
+      "text": "Alzheimer's Disease Symptoms",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/4",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 153.36,
+            "t": 489.2386999999999,
+            "r": 331.04,
+            "b": 455.54361515729255,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            40
+          ]
+        }
+      ],
+      "orig": "\u00b7 Down Syndrome and Alzheimer's Research",
+      "text": "Down Syndrome and Alzheimer's Research",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/5",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 153.36,
+            "t": 432.0386999999999,
+            "r": 359.2160000000001,
+            "b": 417.54361515729255,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            27
+          ]
+        }
+      ],
+      "orig": "\u00b7 Participating in Research",
+      "text": "Participating in Research",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/6",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 153.36,
+            "t": 394.0386999999999,
+            "r": 351.95200000000006,
+            "b": 379.54361515729255,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            24
+          ]
+        }
+      ],
+      "orig": "\u00b7 Finding More Resources",
+      "text": "Finding More Resources",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/7",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 479.9996,
+            "t": 648.4988999999999,
+            "r": 571.5035999999998,
+            "b": 635.8157007626311,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            10
+          ]
+        }
+      ],
+      "orig": "FACT SHEET",
+      "text": "FACT SHEET"
+    },
+    {
+      "self_ref": "#/texts/8",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 35.7973,
+            "t": 335.7069304,
+            "r": 288.0157,
+            "b": 281.7180198473283,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            144
+          ]
+        }
+      ],
+      "orig": "P eople with Down syndrome are living longer than ever before. Yet growing older can bring new health challenges, including Alzheimer's disease.",
+      "text": "P eople with Down syndrome are living longer than ever before. Yet growing older can bring new health challenges, including Alzheimer's disease."
+    },
+    {
+      "self_ref": "#/texts/9",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 40.5,
+            "t": 257.1856,
+            "r": 264.22200000000004,
+            "b": 197.6110218896165,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            60
+          ]
+        }
+      ],
+      "orig": "The Connection Between Down Syndrome and Alzheimer's Disease",
+      "text": "The Connection Between Down Syndrome and Alzheimer's Disease",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/10",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 40.5,
+            "t": 177.3016,
+            "r": 288.0119999999998,
+            "b": 65.71801984732815,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            327
+          ]
+        },
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 324.0,
+            "t": 335.7016,
+            "r": 563.8199999999998,
+            "b": 310.5180198473283,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            328,
+            410
+          ]
+        }
+      ],
+      "orig": "Many but not all people with Down syndrome develop Alzheimer's disease - the most common cause of dementia - when they get older. Alzheimer's is an irreversible, progressive brain disorder that slowly destroys memory and thinking skills and, eventually, the ability to carry out simple tasks. Estimates suggest that 50% or more of people with Down syndrome will develop dementia due to Alzheimer's as they age.",
+      "text": "Many but not all people with Down syndrome develop Alzheimer's disease - the most common cause of dementia - when they get older. Alzheimer's is an irreversible, progressive brain disorder that slowly destroys memory and thinking skills and, eventually, the ability to carry out simple tasks. Estimates suggest that 50% or more of people with Down syndrome will develop dementia due to Alzheimer's as they age."
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 324.0,
+            "t": 292.5016,
+            "r": 571.5000000000002,
+            "b": 65.71801984732815,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            650
+          ]
+        }
+      ],
+      "orig": "People with Down syndrome are born with an extra copy of chromosome 21, which carries a gene that produces a specific protein called amyloid precursor protein (APP). Too much APP protein leads to a buildup of protein clumps called betaamyloid plaques in the brain. The presence of beta-amyloid plaques is one of the hallmarks of Alzheimer's. By age 40, most people with Down syndrome have these plaques, along with other protein deposits, called tau tangles, which cause problems with how brain cells function and increase the risk of developing this disease. However, not all people with these brain plaques will develop the symptoms of Alzheimer's.",
+      "text": "People with Down syndrome are born with an extra copy of chromosome 21, which carries a gene that produces a specific protein called amyloid precursor protein (APP). Too much APP protein leads to a buildup of protein clumps called betaamyloid plaques in the brain. The presence of beta-amyloid plaques is one of the hallmarks of Alzheimer's. By age 40, most people with Down syndrome have these plaques, along with other protein deposits, called tau tangles, which cause problems with how brain cells function and increase the risk of developing this disease. However, not all people with these brain plaques will develop the symptoms of Alzheimer's."
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 40.75,
+            "t": 23.106499999999983,
+            "r": 383.1740000000006,
+            "b": 15.858957578646368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            63
+          ]
+        }
+      ],
+      "orig": "ALZHEIMER'S AND RELATED DEMENTIAS EDUCATION AND REFERRAL CENTER",
+      "text": "ALZHEIMER'S AND RELATED DEMENTIAS EDUCATION AND REFERRAL CENTER"
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 433.7622,
+            "t": 23.232899999999972,
+            "r": 557.9892000000002,
+            "b": 15.045610944808232,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            29
+          ]
+        }
+      ],
+      "orig": "Get more facts at nia.nih.gov",
+      "text": "Get more facts at nia.nih.gov"
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 588.8961,
+            "t": 23.820699999999988,
+            "r": 594.6061000000001,
+            "b": 14.761271973307885,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            1
+          ]
+        }
+      ],
+      "orig": "1",
+      "text": "1"
+    },
+    {
+      "self_ref": "#/texts/15",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 40.5,
+            "t": 750.5794999999999,
+            "r": 218.01600000000002,
+            "b": 712.6049218896164,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            28
+          ]
+        }
+      ],
+      "orig": "Alzheimer's Disease Symptoms",
+      "text": "Alzheimer's Disease Symptoms",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/16",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 40.5,
+            "t": 695.8955,
+            "r": 286.8840000000002,
+            "b": 541.1119198473284,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            437
+          ]
+        }
+      ],
+      "orig": "People with Down syndrome can begin to show symptoms of Alzheimer's in their 40s. But, like in all people with Alzheimer's, changes in the brains of people with Down syndrome that lead to these symptoms are thought to begin at least 10 years earlier. These brain changes include the buildup of plaques and tangles, the loss of connections between nerve cells, the death of nerve cells, and the shrinking of brain tissue (called atrophy).",
+      "text": "People with Down syndrome can begin to show symptoms of Alzheimer's in their 40s. But, like in all people with Alzheimer's, changes in the brains of people with Down syndrome that lead to these symptoms are thought to begin at least 10 years earlier. These brain changes include the buildup of plaques and tangles, the loss of connections between nerve cells, the death of nerve cells, and the shrinking of brain tissue (called atrophy)."
+    },
+    {
+      "self_ref": "#/texts/17",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 40.5,
+            "t": 523.0955000000002,
+            "r": 284.89199999999994,
+            "b": 469.1119198473286,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            150
+          ]
+        }
+      ],
+      "orig": "The risk for Alzheimer's disease in people with Down syndrome increases with age, so it's important to watch for certain changes in behavior, such as:",
+      "text": "The risk for Alzheimer's disease in people with Down syndrome increases with age, so it's important to watch for certain changes in behavior, such as:"
+    },
+    {
+      "self_ref": "#/texts/18",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 40.5,
+            "t": 451.0955000000003,
+            "r": 166.296,
+            "b": 440.31191984732857,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            21
+          ]
+        }
+      ],
+      "orig": "\u00b7 Increased confusion",
+      "text": "Increased confusion",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/19",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 40.5,
+            "t": 432.5915000000003,
+            "r": 255.9839999999999,
+            "b": 393.0079198473286,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            83
+          ]
+        }
+      ],
+      "orig": "\u00b7 Short-term memory problems (for example, asking the same questions over and over)",
+      "text": "Short-term memory problems (for example, asking the same questions over and over)",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/20",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 40.5,
+            "t": 385.2875000000003,
+            "r": 246.91199999999992,
+            "b": 360.1039198473286,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            59
+          ]
+        }
+      ],
+      "orig": "\u00b7 Reduction in or loss of ability to do everyday activities",
+      "text": "Reduction in or loss of ability to do everyday activities",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/21",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 40.5,
+            "t": 342.0875000000003,
+            "r": 286.2359999999999,
+            "b": 316.9039198473286,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            81
+          ]
+        }
+      ],
+      "orig": "Other possible symptoms of Alzheimer's dementia in people with Down syndrome are:",
+      "text": "Other possible symptoms of Alzheimer's dementia in people with Down syndrome are:"
+    },
+    {
+      "self_ref": "#/texts/22",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 40.5,
+            "t": 298.88750000000033,
+            "r": 278.472,
+            "b": 288.1039198473286,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            40
+          ]
+        }
+      ],
+      "orig": "\u00b7 Problems with coordination and walking",
+      "text": "Problems with coordination and walking",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/23",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 40.5,
+            "t": 280.3835000000003,
+            "r": 230.7599999999999,
+            "b": 269.5999198473286,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            34
+          ]
+        }
+      ],
+      "orig": "\u00b7 Reduced ability to pay attention",
+      "text": "Reduced ability to pay attention",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/24",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 40.5,
+            "t": 261.87950000000035,
+            "r": 274.7279999999999,
+            "b": 236.69591984732858,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            78
+          ]
+        }
+      ],
+      "orig": "\u00b7 Behavior and personality changes, such as restlessness and being less social",
+      "text": "Behavior and personality changes, such as restlessness and being less social",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/25",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 40.5,
+            "t": 228.97550000000035,
+            "r": 147.732,
+            "b": 218.19191984732856,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            18
+          ]
+        }
+      ],
+      "orig": "\u00b7 Changes in sleep",
+      "text": "Changes in sleep",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/26",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 40.5,
+            "t": 210.47150000000033,
+            "r": 217.8959999999999,
+            "b": 199.68791984732866,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            30
+          ]
+        }
+      ],
+      "orig": "\u00b7 Decreased fine motor control",
+      "text": "Decreased fine motor control",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/27",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 40.5,
+            "t": 191.96750000000043,
+            "r": 246.22799999999992,
+            "b": 166.78391984732866,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            52
+          ]
+        }
+      ],
+      "orig": "\u00b7 Difficulty finding one's way around familiar areas",
+      "text": "Difficulty finding one's way around familiar areas",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/28",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 40.5,
+            "t": 148.76750000000038,
+            "r": 279.1440000000001,
+            "b": 65.9839198473286,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            217
+          ]
+        }
+      ],
+      "orig": "Changes in behavior and function may vary based on a person's abilities before symptoms of dementia were apparent. Still, if you notice any of the changes listed above, contact a health care provider to find out more.",
+      "text": "Changes in behavior and function may vary based on a person's abilities before symptoms of dementia were apparent. Still, if you notice any of the changes listed above, contact a health care provider to find out more."
+    },
+    {
+      "self_ref": "#/texts/29",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 324.0,
+            "t": 750.8864,
+            "r": 570.2640000000006,
+            "b": 639.3028198473284,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            323
+          ]
+        }
+      ],
+      "orig": "Note that not all dementia symptoms are caused by Alzheimer's, which currently has no cure, and no medications have been approved to treat this disease in people with Down syndrome. Medication side effects, depression, thyroid disease, and other conditions that can be treated and reversed may also cause dementia symptoms.",
+      "text": "Note that not all dementia symptoms are caused by Alzheimer's, which currently has no cure, and no medications have been approved to treat this disease in people with Down syndrome. Medication side effects, depression, thyroid disease, and other conditions that can be treated and reversed may also cause dementia symptoms."
+    },
+    {
+      "self_ref": "#/texts/30",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 324.0,
+            "t": 622.7703,
+            "r": 514.8900000000001,
+            "b": 584.7957218896165,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            38
+          ]
+        }
+      ],
+      "orig": "Down Syndrome and Alzheimer's Research",
+      "text": "Down Syndrome and Alzheimer's Research",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/31",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 324.0,
+            "t": 571.9863,
+            "r": 558.3960000000002,
+            "b": 431.6027198473285,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            385
+          ]
+        }
+      ],
+      "orig": "Alzheimer's can last several years or more. Symptoms get worse over time and eventually result in death. Scientists are working hard to understand why some people with Down syndrome develop this dementia while others do not. They want to know how Alzheimer's begins and progresses so they can develop drugs or other treatments that can stop, delay, or even prevent the disease process.",
+      "text": "Alzheimer's can last several years or more. Symptoms get worse over time and eventually result in death. Scientists are working hard to understand why some people with Down syndrome develop this dementia while others do not. They want to know how Alzheimer's begins and progresses so they can develop drugs or other treatments that can stop, delay, or even prevent the disease process."
+    },
+    {
+      "self_ref": "#/texts/32",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 324.0,
+            "t": 418.48230000000024,
+            "r": 492.99600000000015,
+            "b": 407.6987198473285,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            31
+          ]
+        }
+      ],
+      "orig": "Research in this area includes:",
+      "text": "Research in this area includes:"
+    },
+    {
+      "self_ref": "#/texts/33",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 324.0,
+            "t": 394.59030000000024,
+            "r": 558.5520000000001,
+            "b": 340.6067198473286,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            125
+          ]
+        }
+      ],
+      "orig": "\u00b7 Basic studies to improve understanding of the genetic and biological causes of brain abnormalities that lead to Alzheimer's",
+      "text": "Basic studies to improve understanding of the genetic and biological causes of brain abnormalities that lead to Alzheimer's",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/34",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 324.0,
+            "t": 333.3903000000003,
+            "r": 547.6199999999999,
+            "b": 308.2067198473286,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            73
+          ]
+        }
+      ],
+      "orig": "\u00b7 Observational research to measure cognitive changes in people over time",
+      "text": "Observational research to measure cognitive changes in people over time",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/35",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 324.0,
+            "t": 300.99030000000033,
+            "r": 568.4040000000002,
+            "b": 218.2067198473286,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            206
+          ]
+        }
+      ],
+      "orig": "\u00b7 Studies of biomarkers (biological signs of disease), brain scans, and other tests that may help diagnose Alzheimer's - even before symptoms appear - and show brain changes as people with Down syndrome age",
+      "text": "Studies of biomarkers (biological signs of disease), brain scans, and other tests that may help diagnose Alzheimer's - even before symptoms appear - and show brain changes as people with Down syndrome age",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/36",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 324.0,
+            "t": 210.9903000000004,
+            "r": 563.892,
+            "b": 185.80671984732862,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            78
+          ]
+        }
+      ],
+      "orig": "\u00b7 Clinical trials to test treatments for dementia in adults with Down syndrome",
+      "text": "Clinical trials to test treatments for dementia in adults with Down syndrome",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/37",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 324.0,
+            "t": 172.68630000000041,
+            "r": 570.9480000000003,
+            "b": 147.50271984732865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            92
+          ]
+        }
+      ],
+      "orig": "Clinical trials are the best way to find out if a treatment is safe and effective in people.",
+      "text": "Clinical trials are the best way to find out if a treatment is safe and effective in people."
+    },
+    {
+      "self_ref": "#/texts/38",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 324.0,
+            "t": 134.38230000000044,
+            "r": 565.9560000000002,
+            "b": 65.99871984732863,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            190
+          ]
+        }
+      ],
+      "orig": "Scientists are hopeful that research on Alzheimer's and Down syndrome will not only help those with both conditions but may also lead to effective treatments for all people with Alzheimer's.",
+      "text": "Scientists are hopeful that research on Alzheimer's and Down syndrome will not only help those with both conditions but may also lead to effective treatments for all people with Alzheimer's."
+    },
+    {
+      "self_ref": "#/texts/39",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 17.396,
+            "t": 23.820699999999988,
+            "r": 23.106,
+            "b": 14.761271973307885,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            1
+          ]
+        }
+      ],
+      "orig": "2",
+      "text": "2"
+    },
+    {
+      "self_ref": "#/texts/40",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 54.0,
+            "t": 23.106499999999983,
+            "r": 396.4240000000007,
+            "b": 15.858957578646368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            63
+          ]
+        }
+      ],
+      "orig": "ALZHEIMER'S AND RELATED DEMENTIAS EDUCATION AND REFERRAL CENTER",
+      "text": "ALZHEIMER'S AND RELATED DEMENTIAS EDUCATION AND REFERRAL CENTER"
+    },
+    {
+      "self_ref": "#/texts/41",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 40.5,
+            "t": 750.5794999999999,
+            "r": 265.356,
+            "b": 734.2049218896165,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            25
+          ]
+        }
+      ],
+      "orig": "Participating in Research",
+      "text": "Participating in Research",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/42",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 40.5,
+            "t": 718.8955,
+            "r": 287.5319999999999,
+            "b": 636.1119198473283,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            238
+          ]
+        }
+      ],
+      "orig": "New treatments, tests, and other discoveries would not be possible without volunteers who participate in clinical studies and trials. By volunteering, people can help others, possibly test new treatments, and access support and resources.",
+      "text": "New treatments, tests, and other discoveries would not be possible without volunteers who participate in clinical studies and trials. By volunteering, people can help others, possibly test new treatments, and access support and resources."
+    },
+    {
+      "self_ref": "#/texts/43",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 40.5,
+            "t": 619.4995000000001,
+            "r": 282.82800000000003,
+            "b": 450.31591984732864,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            458
+          ]
+        }
+      ],
+      "orig": "Volunteers and their caregivers should consider a study's risks as well as its benefits. For example, a new drug being tested may have potential side effects. Researchers must follow federal and international rules to ensure that all participants are safe and that their personal information remains confidential. Study staff can explain safety and other issues and answer questions as you decide whether to participate in a research study or clinical trial.",
+      "text": "Volunteers and their caregivers should consider a study's risks as well as its benefits. For example, a new drug being tested may have potential side effects. Researchers must follow federal and international rules to ensure that all participants are safe and that their personal information remains confidential. Study staff can explain safety and other issues and answer questions as you decide whether to participate in a research study or clinical trial."
+    },
+    {
+      "self_ref": "#/texts/44",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 40.5,
+            "t": 433.70350000000036,
+            "r": 288.0119999999998,
+            "b": 293.31991984732883,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            425
+          ]
+        }
+      ],
+      "orig": "Not every clinical trial or study is right for every person. Studies have specific requirements that people must meet to participate. For example, studies may require participants to be a certain age, have a certain diagnosis, or have a specific genetic makeup. These requirements help ensure that the results of a study are reliable and useful. If you are not eligible for a specific study, there may be other opportunities.",
+      "text": "Not every clinical trial or study is right for every person. Studies have specific requirements that people must meet to participate. For example, studies may require participants to be a certain age, have a certain diagnosis, or have a specific genetic makeup. These requirements help ensure that the results of a study are reliable and useful. If you are not eligible for a specific study, there may be other opportunities."
+    },
+    {
+      "self_ref": "#/texts/45",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 40.5,
+            "t": 276.70750000000055,
+            "r": 288.0023999999999,
+            "b": 136.32391984732874,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            410
+          ]
+        }
+      ],
+      "orig": "Family members and other caregivers play an important role for adults with Down syndrome who participate in clinical research. They may be asked to accompany the person to study visits, answer health questions about him or her, or provide consent or permission for the person with Down syndrome to take part in the study. Family members and caregivers may also be eligible to participate in studies themselves.",
+      "text": "Family members and other caregivers play an important role for adults with Down syndrome who participate in clinical research. They may be asked to accompany the person to study visits, answer health questions about him or her, or provide consent or permission for the person with Down syndrome to take part in the study. Family members and caregivers may also be eligible to participate in studies themselves."
+    },
+    {
+      "self_ref": "#/texts/46",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 40.5,
+            "t": 119.71150000000057,
+            "r": 280.7759999999999,
+            "b": 65.72791984732874,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            174
+          ]
+        }
+      ],
+      "orig": "\"Informed consent\" is a process in which researchers explain the study in detail, describe all the possible risks and benefits of the study, and clarify participants' rights.",
+      "text": "\"Informed consent\" is a process in which researchers explain the study in detail, describe all the possible risks and benefits of the study, and clarify participants' rights."
+    },
+    {
+      "self_ref": "#/texts/47",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 324.0,
+            "t": 750.8995000000004,
+            "r": 566.46,
+            "b": 624.9159198473288,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            370
+          ]
+        }
+      ],
+      "orig": "Those who decide to participate sign a written agreement stating they understand the risks and benefits and agree to participate in the study. If a person cannot provide this consent, a legally authorized representative, such as a family member or caregiver, may give permission. The person with Down syndrome would also need to agree, called assent, to be in the study.",
+      "text": "Those who decide to participate sign a written agreement stating they understand the risks and benefits and agree to participate in the study. If a person cannot provide this consent, a legally authorized representative, such as a family member or caregiver, may give permission. The person with Down syndrome would also need to agree, called assent, to be in the study."
+    },
+    {
+      "self_ref": "#/texts/48",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 324.0,
+            "t": 610.2955000000006,
+            "r": 540.3599999999999,
+            "b": 584.9791145930783,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            58
+          ]
+        }
+      ],
+      "orig": "There are many ways to learn about research opportunities:",
+      "text": "There are many ways to learn about research opportunities:",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/49",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 324.0,
+            "t": 569.9875000000006,
+            "r": 560.964,
+            "b": 487.1161863679703,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            191
+          ]
+        }
+      ],
+      "orig": "\u00b7 Learn about the Alzheimer's Biomarkers Consortium-Down Syndrome (ABC-DS) and how to participate at www.nia.nih.gov/alzheimers/ clinical-trials/alzheimers-biomarkersconsortium-down-syndrome.",
+      "text": "Learn about the Alzheimer's Biomarkers Consortium-Down Syndrome (ABC-DS) and how to participate at www.nia.nih.gov/alzheimers/ clinical-trials/alzheimers-biomarkersconsortium-down-syndrome.",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/50",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 324.0,
+            "t": 476.98750000000075,
+            "r": 569.5319999999999,
+            "b": 437.3161863679703,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            123
+          ]
+        }
+      ],
+      "orig": "\u00b7 Learn about the Alzheimer's Clinical Trials Consortium-Down Syndrome (ACTC-DS) and how to participate at www.actc-ds.org.",
+      "text": "Learn about the Alzheimer's Clinical Trials Consortium-Down Syndrome (ACTC-DS) and how to participate at www.actc-ds.org.",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/51",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 323.99999999999994,
+            "t": 427.1875000000008,
+            "r": 570.1680000000006,
+            "b": 243.60391984732826,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            497
+          ]
+        }
+      ],
+      "orig": "\u00b7 Join DS-Connect: The Down Syndrome Registry, a voluntary, confidential, online registry from the Eunice Kennedy Shriver National Institute of Child Health and Human Development, part of the National Institutes of Health (NIH). You, your legally authorized representative, or your guardian can submit information about your health and, if desired, choose to be contacted about research opportunities. Visit https://dsconnect.nih.gov or email DSConnect@nih.gov for more information and to sign up.",
+      "text": "Join DS-Connect: The Down Syndrome Registry, a voluntary, confidential, online registry from the Eunice Kennedy Shriver National Institute of Child Health and Human Development, part of the National Institutes of Health (NIH). You, your legally authorized representative, or your guardian can submit information about your health and, if desired, choose to be contacted about research opportunities. Visit https://dsconnect.nih.gov or email DSConnect@nih.gov for more information and to sign up.",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/52",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 324.0,
+            "t": 233.38750000000005,
+            "r": 567.3120000000001,
+            "b": 179.3161863679694,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            156
+          ]
+        }
+      ],
+      "orig": "\u00b7 Learn about the INCLUDE (INvestigation of Co-occurring conditions across the Lifespan to Understand Down syndromE) project at www.nih.gov/include-project.",
+      "text": "Learn about the INCLUDE (INvestigation of Co-occurring conditions across the Lifespan to Understand Down syndromE) project at www.nih.gov/include-project.",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/53",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 323.99999999999994,
+            "t": 169.1875,
+            "r": 560.58,
+            "b": 143.91618636796943,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            80
+          ]
+        }
+      ],
+      "orig": "\u00b7 Search NIA's Alzheimer's disease Clinical Trials Finder at www.alzheimers.gov.",
+      "text": "Search NIA's Alzheimer's disease Clinical Trials Finder at www.alzheimers.gov.",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/54",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 323.9999999999999,
+            "t": 133.7874999999999,
+            "r": 570.7199999999999,
+            "b": 65.31618636796941,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            206
+          ]
+        }
+      ],
+      "orig": "\u00b7 Visit NIH's \"Clinical Research Trials and You,\" which includes a list of questions to consider before participating in a clinical trial at www.nih.gov/health-information/ nih-clinical-research-trials-you.",
+      "text": "Visit NIH's \"Clinical Research Trials and You,\" which includes a list of questions to consider before participating in a clinical trial at www.nih.gov/health-information/ nih-clinical-research-trials-you.",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/55",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 215.5641,
+            "t": 23.106499999999983,
+            "r": 557.9881000000006,
+            "b": 15.858957578646368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            63
+          ]
+        }
+      ],
+      "orig": "ALZHEIMER'S AND RELATED DEMENTIAS EDUCATION AND REFERRAL CENTER",
+      "text": "ALZHEIMER'S AND RELATED DEMENTIAS EDUCATION AND REFERRAL CENTER"
+    },
+    {
+      "self_ref": "#/texts/56",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 588.8961,
+            "t": 23.820699999999988,
+            "r": 594.6061000000001,
+            "b": 14.761271973307885,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            1
+          ]
+        }
+      ],
+      "orig": "3",
+      "text": "3"
+    },
+    {
+      "self_ref": "#/texts/57",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 40.5,
+            "t": 750.5794999999999,
+            "r": 228.02399999999986,
+            "b": 734.2049218896165,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            20
+          ]
+        }
+      ],
+      "orig": "For More Information",
+      "text": "For More Information",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/58",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 40.5,
+            "t": 717.4956,
+            "r": 250.06800000000004,
+            "b": 706.5792145930776,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            33
+          ]
+        }
+      ],
+      "orig": "Alzheimer's and related Dementias",
+      "text": "Alzheimer's and related Dementias",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/59",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 40.5,
+            "t": 703.0956,
+            "r": 272.64000000000004,
+            "b": 677.9120198473282,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            62
+          ]
+        }
+      ],
+      "orig": "Education and Referral (ADEAR) Center 800-438-4380 (toll-free)",
+      "text": "Education and Referral (ADEAR) Center 800-438-4380 (toll-free)"
+    },
+    {
+      "self_ref": "#/texts/60",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 40.5,
+            "t": 674.2956,
+            "r": 160.26,
+            "b": 649.0242863679696,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            36
+          ]
+        }
+      ],
+      "orig": "adear@nia.nih.gov www.alzheimers.gov",
+      "text": "adear@nia.nih.gov www.alzheimers.gov",
+      "hyperlink": "https://www.alzheimers.gov/"
+    },
+    {
+      "self_ref": "#/texts/61",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 40.5,
+            "t": 631.0956000000001,
+            "r": 286.4039999999999,
+            "b": 461.9120198473286,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            494
+          ]
+        }
+      ],
+      "orig": "The National Institute on Aging's ADEAR Center offers information and publications for families, caregivers, and health professionals on Alzheimer's disease and related dementias, including information on caregiving, clinical trials, and research. Staff members answer inquiries by phone, email, and in writing and make referrals to local and national resources. Visit the ADEAR website to learn more about Alzheimer's and related dementias, find clinical trials, and sign up for email updates.",
+      "text": "The National Institute on Aging's ADEAR Center offers information and publications for families, caregivers, and health professionals on Alzheimer's disease and related dementias, including information on caregiving, clinical trials, and research. Staff members answer inquiries by phone, email, and in writing and make referrals to local and national resources. Visit the ADEAR website to learn more about Alzheimer's and related dementias, find clinical trials, and sign up for email updates."
+    },
+    {
+      "self_ref": "#/texts/62",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 40.5,
+            "t": 441.95149999999995,
+            "r": 205.97199999999998,
+            "b": 408.19631945743686,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            37
+          ]
+        }
+      ],
+      "orig": "Down Syndrome and Alzheimer's Disease",
+      "text": "Down Syndrome and Alzheimer's Disease",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/63",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 40.5,
+            "t": 391.09549999999996,
+            "r": 181.836,
+            "b": 380.1791145930776,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            23
+          ]
+        }
+      ],
+      "orig": "Alzheimer's Association",
+      "text": "Alzheimer's Association",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/64",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 40.5,
+            "t": 376.6955,
+            "r": 257.50800000000004,
+            "b": 337.02418636796955,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            82
+          ]
+        }
+      ],
+      "orig": "www.alz.org/alzheimers-dementia/ what-is-dementia/types-of-dementia/ down-syndrome",
+      "text": "www.alz.org/alzheimers-dementia/ what-is-dementia/types-of-dementia/ down-syndrome",
+      "hyperlink": "https://www.alz.org/alzheimers-dementia/what-is-dementia/types-of-dementia/down-syndrome"
+    },
+    {
+      "self_ref": "#/texts/65",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 40.5,
+            "t": 319.0955,
+            "r": 240.08400000000003,
+            "b": 293.7791145930777,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            43
+          ]
+        }
+      ],
+      "orig": "National Down Syndrome Society Publications",
+      "text": "National Down Syndrome Society Publications"
+    },
+    {
+      "self_ref": "#/texts/66",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 40.5,
+            "t": 290.29550000000006,
+            "r": 264.156,
+            "b": 265.0241863679696,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            46
+          ]
+        }
+      ],
+      "orig": "www.ndss.org/about-down-syndrome/ publications",
+      "text": "www.ndss.org/about-down-syndrome/ publications",
+      "hyperlink": "https://www.ndss.org/about-down-syndrome/publications/"
+    },
+    {
+      "self_ref": "#/texts/67",
+      "parent": {
+        "$ref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 40.5,
+            "t": 257.8955000000001,
+            "r": 287.964,
+            "b": 232.71191984732832,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            77
+          ]
+        }
+      ],
+      "orig": "\u00b7 Alzheimer's Disease and Down Syndrome: A Practical Guidebook for Caregivers",
+      "text": "Alzheimer's Disease and Down Syndrome: A Practical Guidebook for Caregivers",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/68",
+      "parent": {
+        "$ref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 40.5,
+            "t": 225.4955000000001,
+            "r": 259.428,
+            "b": 200.31191984732834,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            58
+          ]
+        }
+      ],
+      "orig": "\u00b7 Aging and Down Syndrome: A Health & Well-Being Guidebook",
+      "text": "Aging and Down Syndrome: A Health & Well-Being Guidebook",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/69",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 40.5,
+            "t": 79.14599999999996,
+            "r": 255.36599999999999,
+            "b": 71.0583148854962,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            46
+          ]
+        }
+      ],
+      "orig": "NIH Publication No. 20-AG-8021 | November 2020",
+      "text": "NIH Publication No. 20-AG-8021 | November 2020"
+    },
+    {
+      "self_ref": "#/texts/70",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 324.0,
+            "t": 750.8915,
+            "r": 523.5840000000001,
+            "b": 725.5751145930776,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            40
+          ]
+        }
+      ],
+      "orig": "National Down Syndrome Society Resources",
+      "text": "National Down Syndrome Society Resources",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/71",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 324.0,
+            "t": 722.0915,
+            "r": 535.4040000000001,
+            "b": 711.2201863679695,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            33
+          ]
+        }
+      ],
+      "orig": "www.ndss.org/resources/alzheimers",
+      "text": "www.ndss.org/resources/alzheimers",
+      "hyperlink": "https://www.ndss.org/resources/alzheimers/"
+    },
+    {
+      "self_ref": "#/texts/72",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 324.00000000000006,
+            "t": 695.6915,
+            "r": 566.9760000000001,
+            "b": 656.0201863679696,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            104
+          ]
+        }
+      ],
+      "orig": "Medical Care of Adults With Down Syndrome: A Clinical Guideline https://pubmed.ncbi.nlm.nih.gov/33079159",
+      "text": "Medical Care of Adults With Down Syndrome: A Clinical Guideline https://pubmed.ncbi.nlm.nih.gov/33079159"
+    },
+    {
+      "self_ref": "#/texts/73",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 324.0,
+            "t": 636.1424,
+            "r": 532.2560000000001,
+            "b": 602.3872194574368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            36
+          ]
+        }
+      ],
+      "orig": "Down Syndrome Research and Resources",
+      "text": "Down Syndrome Research and Resources",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/74",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 324.0,
+            "t": 587.6863,
+            "r": 526.0680000000001,
+            "b": 533.6149863679695,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            92
+          ]
+        }
+      ],
+      "orig": "Down Syndrome: Condition and Research Overview www.nichd.nih.gov/health/topics/ downsyndrome",
+      "text": "Down Syndrome: Condition and Research Overview www.nichd.nih.gov/health/topics/ downsyndrome"
+    },
+    {
+      "self_ref": "#/texts/75",
+      "parent": {
+        "$ref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 324.0,
+            "t": 518.0863,
+            "r": 570.0839999999997,
+            "b": 492.8149863679696,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            64
+          ]
+        }
+      ],
+      "orig": "DS-Connect: The Down Syndrome Registry https://dsconnect.nih.gov",
+      "text": "DS-Connect: The Down Syndrome Registry https://dsconnect.nih.gov"
+    },
+    {
+      "self_ref": "#/texts/76",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 324.0,
+            "t": 477.2863000000001,
+            "r": 558.8159999999998,
+            "b": 423.2149863679697,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            134
+          ]
+        }
+      ],
+      "orig": "INCLUDE (INvestigation of Co-occurring conditions across the Lifespan to Understand Down syndromE) Project www.nih.gov/include-project",
+      "text": "INCLUDE (INvestigation of Co-occurring conditions across the Lifespan to Understand Down syndromE) Project www.nih.gov/include-project"
+    },
+    {
+      "self_ref": "#/texts/77",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 324.0,
+            "t": 407.6863000000002,
+            "r": 535.5840000000001,
+            "b": 396.76991459307783,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            31
+          ]
+        }
+      ],
+      "orig": "Global Down Syndrome Foundation",
+      "text": "Global Down Syndrome Foundation"
+    },
+    {
+      "self_ref": "#/texts/78",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 324.0,
+            "t": 393.2863000000002,
+            "r": 504.816,
+            "b": 382.41498636796973,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            26
+          ]
+        }
+      ],
+      "orig": "www.globaldownsyndrome.org",
+      "text": "www.globaldownsyndrome.org",
+      "hyperlink": "https://www.globaldownsyndrome.org/"
+    },
+    {
+      "self_ref": "#/texts/79",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 324.0,
+            "t": 366.88630000000023,
+            "r": 534.7920000000001,
+            "b": 341.6149863679698,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            50
+          ]
+        }
+      ],
+      "orig": "National Down Syndrome Congress www.ndsccenter.org",
+      "text": "National Down Syndrome Congress www.ndsccenter.org"
+    },
+    {
+      "self_ref": "#/texts/80",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 324.0,
+            "t": 326.0863000000003,
+            "r": 471.2760000000001,
+            "b": 315.1699145930779,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            22
+          ]
+        }
+      ],
+      "orig": "LuMind IDSC Foundation",
+      "text": "LuMind IDSC Foundation"
+    },
+    {
+      "self_ref": "#/texts/81",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 324.0,
+            "t": 311.6863000000003,
+            "r": 442.68,
+            "b": 300.8149863679698,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            18
+          ]
+        }
+      ],
+      "orig": "www.lumindidsc.org",
+      "text": "www.lumindidsc.org",
+      "hyperlink": "https://www.lumindidsc.org/"
+    },
+    {
+      "self_ref": "#/texts/82",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 324.0,
+            "t": 280.94239999999996,
+            "r": 552.9440000000002,
+            "b": 266.3872194574369,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            27
+          ]
+        }
+      ],
+      "orig": "Other Alzheimer's Resources",
+      "text": "Other Alzheimer's Resources",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/83",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 324.0,
+            "t": 251.68630000000007,
+            "r": 490.64399999999995,
+            "b": 226.4149863679695,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            50
+          ]
+        }
+      ],
+      "orig": "Alzheimer's Association 800-272-3900 | www.alz.org",
+      "text": "Alzheimer's Association 800-272-3900 | www.alz.org"
+    },
+    {
+      "self_ref": "#/texts/84",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 324.0,
+            "t": 210.8863,
+            "r": 533.244,
+            "b": 185.61498636796955,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            67
+          ]
+        }
+      ],
+      "orig": "Alzheimer's Foundation of America 866-232-8484 | https://alzfdn.org",
+      "text": "Alzheimer's Foundation of America 866-232-8484 | https://alzfdn.org"
+    },
+    {
+      "self_ref": "#/texts/85",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 324.0,
+            "t": 148.95069999999998,
+            "r": 547.4599999999998,
+            "b": 70.96438320610685,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            220
+          ]
+        }
+      ],
+      "orig": "National Institute on Aging Eunice Kennedy Shriver National Institute of Child Health and Human Development National Institutes of Health NIH...Turning Discovery Into Health \u00ae U.S. Department of Health and Human Services",
+      "text": "National Institute on Aging Eunice Kennedy Shriver National Institute of Child Health and Human Development National Institutes of Health NIH...Turning Discovery Into Health \u00ae U.S. Department of Health and Human Services"
+    },
+    {
+      "self_ref": "#/texts/86",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 17.396,
+            "t": 23.820699999999988,
+            "r": 23.106,
+            "b": 14.761271973307885,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            1
+          ]
+        }
+      ],
+      "orig": "4",
+      "text": "4"
+    },
+    {
+      "self_ref": "#/texts/87",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 54.0,
+            "t": 23.106499999999983,
+            "r": 396.4240000000007,
+            "b": 15.858957578646368,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            63
+          ]
+        }
+      ],
+      "orig": "ALZHEIMER'S AND RELATED DEMENTIAS EDUCATION AND REFERRAL CENTER",
+      "text": "ALZHEIMER'S AND RELATED DEMENTIAS EDUCATION AND REFERRAL CENTER"
+    }
+  ],
+  "pictures": [
+    {
+      "self_ref": "#/pictures/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 463.0157470703125,
+            "t": 752.8173637390137,
+            "r": 578.6238403320312,
+            "b": 720.5266342163086,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "annotations": []
+    },
+    {
+      "self_ref": "#/pictures/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 307.2913513183594,
+            "t": 632.1515350341797,
+            "r": 611.4828491210938,
+            "b": 381.6590270996094,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "annotations": []
+    },
+    {
+      "self_ref": "#/pictures/2",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 38.88340759277344,
+            "t": 150.29827880859375,
+            "r": 90.31492614746094,
+            "b": 97.9127197265625,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "annotations": []
+    },
+    {
+      "self_ref": "#/pictures/3",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 102.13360595703125,
+            "t": 140.26812744140625,
+            "r": 150.3042755126953,
+            "b": 108.289306640625,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "annotations": []
+    }
+  ],
+  "tables": [],
+  "key_value_items": [],
+  "form_items": [],
+  "pages": {
+    "1": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 1
+    },
+    "2": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 2
+    },
+    "3": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 3
+    },
+    "4": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 4
+    }
+  }
+}

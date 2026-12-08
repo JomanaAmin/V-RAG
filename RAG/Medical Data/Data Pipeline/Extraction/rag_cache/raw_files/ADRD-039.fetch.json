@@ -1,0 +1,14 @@
+{
+  "url": "https://www.alzheimers.gov/alzheimers-dementias/mild-cognitive-impairment",
+  "final_url": "https://www.alzheimers.gov/alzheimers-dementias/mild-cognitive-impairment",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "etag": "",
+  "last_modified": "",
+  "size": 116762,
+  "sha256": "55dcdf4c5a51a9a4b65dad38156a0c7aebd0722a78dad15bf56614193dc0b4d5",
+  "raw_file_path": "rag_cache/raw_files/ADRD-039.html",
+  "kind": "html",
+  "fetched_at": "2026-11-28T19:08:22+00:00",
+  "checked_at": "2026-11-28T19:08:22+00:00"
+}

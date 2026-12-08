@@ -1,0 +1,14 @@
+{
+  "url": "https://www.nia.nih.gov/health/alzheimers-causes-and-risk-factors/what-happens-brain-alzheimers-disease",
+  "final_url": "https://www.nia.nih.gov/health/alzheimers-causes-and-risk-factors/what-happens-brain-alzheimers-disease",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "etag": "\"1795648552-gzip\"",
+  "last_modified": "Wed, 25 Nov 2026 23:15:52 GMT",
+  "size": 71335,
+  "sha256": "153092a8fa48cf4d7485e3054effb545f177f511d9ac6ba7b66cf4e6abf5774b",
+  "raw_file_path": "rag_cache/raw_files/ADRD-035.html",
+  "kind": "html",
+  "fetched_at": "2026-11-28T19:08:18+00:00",
+  "checked_at": "2026-11-28T19:08:18+00:00"
+}

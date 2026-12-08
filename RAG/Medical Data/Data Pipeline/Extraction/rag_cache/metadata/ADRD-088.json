@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "source_id": "ADRD-088",
+  "rag_metadata": {
+    "source_id": "ADRD-088",
+    "title": "Steps to Take After a Dementia Diagnosis",
+    "url": "https://www.nia.nih.gov/sites/default/files/2024-09/support-after-dementia-diagnosis.pdf",
+    "organization": "NIA (NIH)",
+    "document_type": "Patient education infographic (PDF)",
+    "publication_date": "2024-09",
+    "last_updated": "2026-01-27",
+    "categories": "2. Diagnosis & Care Planning; 8. Caregiver Health & Support",
+    "audience": "Patient; Caregiver",
+    "kb_categories": "C2 Diagnosis & Care Planning; C8 Caregiver Health & Support",
+    "specific_topics": "Steps after a dementia diagnosis (PDF, 2024-09 path)",
+    "conditions_covered": "Dementia",
+    "source_type": "Official educational resource (web page)"
+  },
+  "source_management": {
+    "credibility_notes": "T3. NIA (federal agency) patient education PDF; content last reviewed 2026-01-27.",
+    "credibility_notes_reassessed": "NIA/NIH (US federal research agency). Plain-language consumer page; no methods or reference list reviewed. Limitations: US-centric; pages are revised in place, so capture 'last reviewed' date at download. Topics inferred from title/URL until full text is read.",
+    "decision": "Include",
+    "local_file": null,
+    "extraction_status": "Pending",
+    "user_note": "weak",
+    "academic_decision": "EXCLUDE",
+    "academic_reason": "Educational resource, not research; RAG use only.",
+    "rag_decision": "REVIEW",
+    "rag_reason": "Title suggests actionable planning content, but user annotated 'weak' in the unnamed column; PDF not read; verify before extraction.",
+    "screening_notes": "User note 'weak' preserved in column N. | Publication date: see publication_date. Decision copied from rag_decision (original 'decision' was blank).",
+    "verification_status": "NOT VERIFIED – URL supplied by user; not accessed in this session. | 2026-11-24: metadata read from page – PDF path /2024-09/; linked HTML page shows Last updated Jan 27, 2026.",
+    "categories_previous": "Condition Overview & Progression",
+    "_original_column_names": {
+      "user_note": "user_note (unnamed in original)"
+    }
+  },
+  "extraction": {
+    "final_url": "https://www.nia.nih.gov/sites/default/files/2024-09/support-after-dementia-diagnosis.pdf",
+    "extraction_status": "EXTRACTED_NEEDS_REVIEW",
+    "extraction_method": "docling-pdf",
+    "extraction_date": "2026-11-29T00:21:41+00:00",
+    "raw_file_path": "rag_cache/raw_files/ADRD-088.pdf",
+    "markdown_path": "rag_cache/docling_md/ADRD-088.md",
+    "structured_json_path": "rag_cache/docling_json/ADRD-088.json",
+    "content_hash": "086cc4a2d0e3f53f6294efdf67c9b6e16681785c93f978c6f9e26f179be73a7f",
+    "extracted_characters": 586,
+    "duplicate_of": null,
+    "quality_review_status": "NEEDS_REVIEW",
+    "quality_flags": [
+      "SHORT_OUTPUT"
+    ],
+    "extraction_notes": "Only 586 chars (may be legitimate for a short source).",
+    "page_count": 1,
+    "docling_version": "2.145.0",
+    "pipeline_version": "1.1",
+    "reused_from_previous_run": true,
+    "fingerprint": "7152ca985e5fef7bdbbe3a5e145f6887db848b3ec1c8a637e0f338a641450587",
+    "quality_details": {
+      "expected_pages": 1,
+      "processed_pages": 1,
+      "low_text_pages": []
+    },
+    "raw_sha256": "05b4a78f82752b5ec81b5d02d66fb5346b9c3e358f0f5e0b1e39fed23bfc0d5e"
+  },
+  "access_check": {
+    "check_date": "2026-12-06T21:34:32+00:00",
+    "source_kind": "url",
+    "access_status": "OK_PDF",
+    "access_note": "Valid PDF signature (3,261,398 bytes). From cache; last live check 2026-11-28T19:08:59+00:00.",
+    "needs_manual_retrieval": false,
+    "ready_for_extraction": true,
+    "http_status": 200,
+    "content_type": "application/pdf",
+    "file_size_bytes": 3261398,
+    "detected_type": "pdf",
+    "pdf_signature_valid": true,
+    "final_url": "https://www.nia.nih.gov/sites/default/files/2024-09/support-after-dementia-diagnosis.pdf",
+    "redirected": false,
+    "cache_status": "cache_fresh",
+    "raw_file_path": "rag_cache/raw_files/ADRD-088.pdf",
+    "content_sha256": "05b4a78f82752b5ec81b5d02d66fb5346b9c3e358f0f5e0b1e39fed23bfc0d5e",
+    "flags": []
+  },
+  "extracted_candidates": {
+    "extracted_title": "Steps to Take After a Dementia Diagnosis",
+    "extracted_last_updated": null,
+    "extracted_publication_date": null
+  },
+  "chunking_hints": {
+    "inherit_to_chunks": [
+      "source_id",
+      "title",
+      "url",
+      "organization",
+      "document_type",
+      "publication_date",
+      "last_updated",
+      "categories",
+      "audience",
+      "kb_categories",
+      "specific_topics",
+      "conditions_covered",
+      "source_type"
+    ],
+    "chunk_level_fields": [
+      "chunk_index",
+      "section_path",
+      "page_numbers"
+    ],
+    "page_numbers_available": true,
+    "section_headings_available": true,
+    "structured_json_path": "rag_cache/docling_json/ADRD-088.json",
+    "note": "Derive section/page from the Docling JSON at chunking time; leave null when not available. source_management fields are intentionally not inherited by chunks."
+  }
+}

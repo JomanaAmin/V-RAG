@@ -1,0 +1,14 @@
+{
+  "url": "https://www.nia.nih.gov/health/alzheimers-treatment/how-alzheimers-disease-treated",
+  "final_url": "https://www.nia.nih.gov/health/alzheimers-treatment/how-alzheimers-disease-treated",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "etag": "\"1795648490-gzip\"",
+  "last_modified": "Wed, 25 Nov 2026 23:14:50 GMT",
+  "size": 73010,
+  "sha256": "c15557c84d82a5b5901ac5727a248e935b32912b0075d18b59b1104c7cb2abb9",
+  "raw_file_path": "rag_cache/raw_files/ADRD-102.html",
+  "kind": "html",
+  "fetched_at": "2026-11-28T19:09:15+00:00",
+  "checked_at": "2026-11-28T19:09:15+00:00"
+}

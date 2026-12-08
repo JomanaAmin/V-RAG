@@ -1,0 +1,14 @@
+{
+  "url": "https://www.alz.org/getmedia/30685514-99c8-4f4a-9474-e2779b1d3b5c/e224a154-a199-4de6-92da-0b2f87727b70.pdf",
+  "final_url": "https://www.alz.org/getmedia/30685514-99c8-4f4a-9474-e2779b1d3b5c/e224a154-a199-4de6-92da-0b2f87727b70.pdf",
+  "http_status": 200,
+  "content_type": "application/pdf",
+  "etag": "\"639106296323777154\"",
+  "last_modified": "Wed, 01 Apr 2026 13:40:32 GMT",
+  "size": 4828289,
+  "sha256": "3170009b17dd8177e2cf2e557447e126fe630e094a2070c3f02572c80b196319",
+  "raw_file_path": "rag_cache/raw_files/ADRD-009.pdf",
+  "kind": "pdf",
+  "fetched_at": "2026-11-28T19:08:11+00:00",
+  "checked_at": "2026-11-28T19:08:11+00:00"
+}

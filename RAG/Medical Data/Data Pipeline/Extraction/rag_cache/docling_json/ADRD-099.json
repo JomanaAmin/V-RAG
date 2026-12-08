@@ -1,0 +1,2533 @@
+{
+  "schema_name": "DoclingDocument",
+  "version": "1.10.0",
+  "name": "ADRD-099.clean",
+  "origin": {
+    "mimetype": "text/html",
+    "binary_hash": 12818769901371224956,
+    "filename": "ADRD-099.clean.html"
+  },
+  "furniture": {
+    "self_ref": "#/furniture",
+    "children": [],
+    "content_layer": "furniture",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "body": {
+    "self_ref": "#/body",
+    "children": [
+      {
+        "$ref": "#/texts/0"
+      },
+      {
+        "$ref": "#/texts/1"
+      },
+      {
+        "$ref": "#/texts/28"
+      },
+      {
+        "$ref": "#/texts/35"
+      },
+      {
+        "$ref": "#/texts/71"
+      },
+      {
+        "$ref": "#/texts/90"
+      }
+    ],
+    "content_layer": "body",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "$ref": "#/texts/1"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/3"
+        },
+        {
+          "$ref": "#/texts/4"
+        },
+        {
+          "$ref": "#/texts/5"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/1",
+      "parent": {
+        "$ref": "#/texts/1"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/6"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/2",
+      "parent": {
+        "$ref": "#/texts/6"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/7"
+        },
+        {
+          "$ref": "#/texts/8"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/3",
+      "parent": {
+        "$ref": "#/texts/1"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/9"
+        },
+        {
+          "$ref": "#/texts/10"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/4",
+      "parent": {
+        "$ref": "#/texts/1"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/12"
+        },
+        {
+          "$ref": "#/texts/13"
+        },
+        {
+          "$ref": "#/texts/14"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/5",
+      "parent": {
+        "$ref": "#/texts/16"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/17"
+        },
+        {
+          "$ref": "#/texts/18"
+        },
+        {
+          "$ref": "#/texts/19"
+        },
+        {
+          "$ref": "#/texts/20"
+        },
+        {
+          "$ref": "#/texts/21"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/6",
+      "parent": {
+        "$ref": "#/texts/22"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/23"
+        },
+        {
+          "$ref": "#/texts/24"
+        },
+        {
+          "$ref": "#/texts/25"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/7",
+      "parent": {
+        "$ref": "#/texts/26"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/29"
+        },
+        {
+          "$ref": "#/texts/30"
+        },
+        {
+          "$ref": "#/texts/31"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/8",
+      "parent": {
+        "$ref": "#/texts/33"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/36"
+        },
+        {
+          "$ref": "#/texts/41"
+        },
+        {
+          "$ref": "#/texts/44"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/9",
+      "parent": {
+        "$ref": "#/texts/36"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/37"
+        },
+        {
+          "$ref": "#/texts/38"
+        },
+        {
+          "$ref": "#/texts/39"
+        },
+        {
+          "$ref": "#/texts/40"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/10",
+      "parent": {
+        "$ref": "#/texts/41"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/42"
+        },
+        {
+          "$ref": "#/texts/43"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/11",
+      "parent": {
+        "$ref": "#/texts/44"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/45"
+        },
+        {
+          "$ref": "#/texts/46"
+        },
+        {
+          "$ref": "#/texts/47"
+        },
+        {
+          "$ref": "#/texts/48"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/12",
+      "parent": {
+        "$ref": "#/texts/33"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/49"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/13",
+      "parent": {
+        "$ref": "#/texts/49"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/50"
+        },
+        {
+          "$ref": "#/texts/51"
+        },
+        {
+          "$ref": "#/texts/52"
+        },
+        {
+          "$ref": "#/texts/53"
+        },
+        {
+          "$ref": "#/texts/54"
+        },
+        {
+          "$ref": "#/texts/55"
+        },
+        {
+          "$ref": "#/texts/56"
+        },
+        {
+          "$ref": "#/texts/57"
+        },
+        {
+          "$ref": "#/texts/58"
+        },
+        {
+          "$ref": "#/texts/59"
+        },
+        {
+          "$ref": "#/texts/60"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/14",
+      "parent": {
+        "$ref": "#/texts/61"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/63"
+        },
+        {
+          "$ref": "#/texts/64"
+        },
+        {
+          "$ref": "#/texts/65"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/15",
+      "parent": {
+        "$ref": "#/texts/61"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/66"
+        },
+        {
+          "$ref": "#/texts/67"
+        },
+        {
+          "$ref": "#/texts/68"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/16",
+      "parent": {
+        "$ref": "#/texts/72"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/73"
+        },
+        {
+          "$ref": "#/texts/74"
+        },
+        {
+          "$ref": "#/texts/75"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/17",
+      "parent": {
+        "$ref": "#/texts/72"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/76"
+        },
+        {
+          "$ref": "#/texts/77"
+        },
+        {
+          "$ref": "#/texts/78"
+        },
+        {
+          "$ref": "#/texts/79"
+        },
+        {
+          "$ref": "#/texts/80"
+        },
+        {
+          "$ref": "#/texts/81"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/18",
+      "parent": {
+        "$ref": "#/texts/72"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/83"
+        },
+        {
+          "$ref": "#/texts/84"
+        },
+        {
+          "$ref": "#/texts/85"
+        },
+        {
+          "$ref": "#/texts/86"
+        },
+        {
+          "$ref": "#/texts/87"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/19",
+      "parent": {
+        "$ref": "#/texts/88"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/91"
+        },
+        {
+          "$ref": "#/texts/92"
+        },
+        {
+          "$ref": "#/texts/93"
+        },
+        {
+          "$ref": "#/texts/94"
+        },
+        {
+          "$ref": "#/texts/95"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/20",
+      "parent": {
+        "$ref": "#/texts/96"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/97"
+        },
+        {
+          "$ref": "#/texts/98"
+        },
+        {
+          "$ref": "#/texts/99"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/21",
+      "parent": {
+        "$ref": "#/texts/96"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/100"
+        },
+        {
+          "$ref": "#/texts/101"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/22",
+      "parent": {
+        "$ref": "#/texts/96"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/102"
+        },
+        {
+          "$ref": "#/texts/103"
+        },
+        {
+          "$ref": "#/texts/104"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/23",
+      "parent": {
+        "$ref": "#/texts/105"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/106"
+        },
+        {
+          "$ref": "#/texts/109"
+        },
+        {
+          "$ref": "#/texts/112"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/24",
+      "parent": {
+        "$ref": "#/texts/106"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/107"
+        },
+        {
+          "$ref": "#/texts/108"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/25",
+      "parent": {
+        "$ref": "#/texts/109"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/110"
+        },
+        {
+          "$ref": "#/texts/111"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/26",
+      "parent": {
+        "$ref": "#/texts/112"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/113"
+        },
+        {
+          "$ref": "#/texts/114"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/27",
+      "parent": {
+        "$ref": "#/texts/115"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/116"
+        },
+        {
+          "$ref": "#/texts/117"
+        },
+        {
+          "$ref": "#/texts/118"
+        },
+        {
+          "$ref": "#/texts/119"
+        },
+        {
+          "$ref": "#/texts/120"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    },
+    {
+      "self_ref": "#/groups/28",
+      "parent": {
+        "$ref": "#/texts/115"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/121"
+        },
+        {
+          "$ref": "#/texts/122"
+        },
+        {
+          "$ref": "#/texts/123"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "inline"
+    }
+  ],
+  "texts": [
+    {
+      "self_ref": "#/texts/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "title",
+      "prov": [],
+      "orig": "How Biomarkers Help Diagnose Dementia | National Institute on Aging",
+      "text": "How Biomarkers Help Diagnose Dementia | National Institute on Aging"
+    },
+    {
+      "self_ref": "#/texts/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/2"
+        },
+        {
+          "$ref": "#/groups/0"
+        },
+        {
+          "$ref": "#/groups/1"
+        },
+        {
+          "$ref": "#/groups/3"
+        },
+        {
+          "$ref": "#/texts/11"
+        },
+        {
+          "$ref": "#/groups/4"
+        },
+        {
+          "$ref": "#/texts/15"
+        },
+        {
+          "$ref": "#/texts/88"
+        },
+        {
+          "$ref": "#/texts/96"
+        }
+      ],
+      "content_layer": "body",
+      "label": "title",
+      "prov": [],
+      "orig": "How Biomarkers Help Diagnose Dementia",
+      "text": "How Biomarkers Help Diagnose Dementia"
+    },
+    {
+      "self_ref": "#/texts/2",
+      "parent": {
+        "$ref": "#/texts/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Biomarkers are measurable indicators of what\u2019s happening in the body. These can be found in blood, other body fluids, organs, and tissues. Some can even be measured digitally. Biomarkers can help doctors and researchers track healthy processes, diagnose diseases and other health conditions, monitor responses to medication, and identify health risks in a person. For example, an increased level of cholesterol in the blood is a biomarker for heart attack risk.",
+      "text": "Biomarkers are measurable indicators of what's happening in the body. These can be found in blood, other body fluids, organs, and tissues. Some can even be measured digitally. Biomarkers can help doctors and researchers track healthy processes, diagnose diseases and other health conditions, monitor responses to medication, and identify health risks in a person. For example, an increased level of cholesterol in the blood is a biomarker for heart attack risk."
+    },
+    {
+      "self_ref": "#/texts/3",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Before the early 2000s, the only sure way to know whether a person had",
+      "text": "Before the early 2000s, the only sure way to know whether a person had"
+    },
+    {
+      "self_ref": "#/texts/4",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Alzheimer\u2019s disease or another form of dementia",
+      "text": "Alzheimer's disease or another form of dementia",
+      "hyperlink": "\\health\\alzheimers"
+    },
+    {
+      "self_ref": "#/texts/5",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "was after death through autopsy. But thanks to advances in research, tests are now available to help doctors and researchers see biomarkers associated with dementia in a living person.",
+      "text": "was after death through autopsy. But thanks to advances in research, tests are now available to help doctors and researchers see biomarkers associated with dementia in a living person."
+    },
+    {
+      "self_ref": "#/texts/6",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [
+        {
+          "$ref": "#/groups/2"
+        }
+      ],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "",
+      "text": "",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/7",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Clinical trials on dementia biomarkers Volunteers are needed for clinical trials that are exploring new ways to detect dementia early. By joining one of these studies, you may learn more about the biological signs of dementia and contribute useful information to help diagnose and treat dementia.",
+      "text": "Clinical trials on dementia biomarkers Volunteers are needed for clinical trials that are exploring new ways to detect dementia early. By joining one of these studies, you may learn more about the biological signs of dementia and contribute useful information to help diagnose and treat dementia."
+    },
+    {
+      "self_ref": "#/texts/8",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Find clinical trials near you",
+      "text": "Find clinical trials near you",
+      "hyperlink": "https://www.alzheimers.gov/clinical-trials/find-clinical-trials"
+    },
+    {
+      "self_ref": "#/texts/9",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "The different types of biomarkers for dementia detection and diagnosis are outlined below. When combined with other tests, these biomarkers can help doctors determine whether a person might have or be at risk of developing Alzheimer\u2019s or a related dementia. However, no single test can diagnose these conditions. Biomarkers are only part of a complete assessment.",
+      "text": "The different types of biomarkers for dementia detection and diagnosis are outlined below. When combined with other tests, these biomarkers can help doctors determine whether a person might have or be at risk of developing Alzheimer's or a related dementia. However, no single test can diagnose these conditions. Biomarkers are only part of a complete assessment."
+    },
+    {
+      "self_ref": "#/texts/10",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Read more about diagnosing dementia.",
+      "text": "Read more about diagnosing dementia.",
+      "hyperlink": "\\health\\diagnosing-dementia"
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "$ref": "#/texts/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "In some cases, these biomarker tests are only available through a specialty clinic or medical research facility. Physicians with expertise in this area include neurologists, geriatric psychiatrists, neuropsychologists, and geriatricians. Medicare and other health insurance plans may cover only certain, limited types of biomarker tests for dementia symptoms. Check with Medicare or your insurance plan to find out what\u2019s covered.",
+      "text": "In some cases, these biomarker tests are only available through a specialty clinic or medical research facility. Physicians with expertise in this area include neurologists, geriatric psychiatrists, neuropsychologists, and geriatricians. Medicare and other health insurance plans may cover only certain, limited types of biomarker tests for dementia symptoms. Check with Medicare or your insurance plan to find out what's covered."
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Biomarkers are also an important part of dementia research. They help researchers detect early brain changes, better understand how risk factors are involved, identify participants who meet particular requirements for",
+      "text": "Biomarkers are also an important part of dementia research. They help researchers detect early brain changes, better understand how risk factors are involved, identify participants who meet particular requirements for"
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "clinical trials and studies",
+      "text": "clinical trials and studies",
+      "hyperlink": "\\health\\what-are-clinical-trials-and-studies"
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": ", and track participants' responses to a test drug or other intervention, such as physical exercise. The following information notes how some of these biomarkers are used for research purposes, in addition to diagnosis.",
+      "text": ", and track participants' responses to a test drug or other intervention, such as physical exercise. The following information notes how some of these biomarkers are used for research purposes, in addition to diagnosis."
+    },
+    {
+      "self_ref": "#/texts/15",
+      "parent": {
+        "$ref": "#/texts/1"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/16"
+        },
+        {
+          "$ref": "#/texts/61"
+        },
+        {
+          "$ref": "#/texts/69"
+        },
+        {
+          "$ref": "#/texts/72"
+        }
+      ],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [],
+      "orig": "Types of biomarkers and tests",
+      "text": "Types of biomarkers and tests",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/16",
+      "parent": {
+        "$ref": "#/texts/15"
+      },
+      "children": [
+        {
+          "$ref": "#/groups/5"
+        },
+        {
+          "$ref": "#/texts/22"
+        },
+        {
+          "$ref": "#/texts/26"
+        },
+        {
+          "$ref": "#/texts/33"
+        }
+      ],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [],
+      "orig": "Brain imaging",
+      "text": "Brain imaging",
+      "level": 2
+    },
+    {
+      "self_ref": "#/texts/17",
+      "parent": {
+        "$ref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Several types of brain scans enable doctors and scientists to see different factors that may help diagnose Alzheimer\u2019s or a related dementia. Doctors also use brain scans to find evidence of other sources of damage, such as",
+      "text": "Several types of brain scans enable doctors and scientists to see different factors that may help diagnose Alzheimer's or a related dementia. Doctors also use brain scans to find evidence of other sources of damage, such as"
+    },
+    {
+      "self_ref": "#/texts/18",
+      "parent": {
+        "$ref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "tumors",
+      "text": "tumors",
+      "hyperlink": "https://www.cancer.gov/types/brain"
+    },
+    {
+      "self_ref": "#/texts/19",
+      "parent": {
+        "$ref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "or",
+      "text": "or"
+    },
+    {
+      "self_ref": "#/texts/20",
+      "parent": {
+        "$ref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "stroke",
+      "text": "stroke",
+      "hyperlink": "\\health\\stroke"
+    },
+    {
+      "self_ref": "#/texts/21",
+      "parent": {
+        "$ref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": ", that may aid in diagnosis. Brain scans used to help diagnose dementia include CT, MRI, and PET scans.",
+      "text": ", that may aid in diagnosis. Brain scans used to help diagnose dementia include CT, MRI, and PET scans."
+    },
+    {
+      "self_ref": "#/texts/22",
+      "parent": {
+        "$ref": "#/texts/16"
+      },
+      "children": [
+        {
+          "$ref": "#/groups/6"
+        }
+      ],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [],
+      "orig": "Computerized tomography (CT)",
+      "text": "Computerized tomography (CT)",
+      "level": 3
+    },
+    {
+      "self_ref": "#/texts/23",
+      "parent": {
+        "$ref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "A CT scan is a type of X-ray that uses radiation to produce images of the brain or other parts of the body. A head CT can show shrinkage of brain regions that may occur in",
+      "text": "A CT scan is a type of X-ray that uses radiation to produce images of the brain or other parts of the body. A head CT can show shrinkage of brain regions that may occur in"
+    },
+    {
+      "self_ref": "#/texts/24",
+      "parent": {
+        "$ref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "dementia",
+      "text": "dementia",
+      "hyperlink": "\\health\\what-dementia"
+    },
+    {
+      "self_ref": "#/texts/25",
+      "parent": {
+        "$ref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": ", as well as signs of other possible sources of disease, such as an infection or blood clot. To help determine if a person has dementia, a doctor might compare the size of certain brain regions to previous scans or to what would be expected for a person of the same age and size. Sometimes a CT scan is used when a person isn\u2019t eligible for an MRI due to metal in their body, such as a pacemaker.",
+      "text": ", as well as signs of other possible sources of disease, such as an infection or blood clot. To help determine if a person has dementia, a doctor might compare the size of certain brain regions to previous scans or to what would be expected for a person of the same age and size. Sometimes a CT scan is used when a person isn't eligible for an MRI due to metal in their body, such as a pacemaker."
+    },
+    {
+      "self_ref": "#/texts/26",
+      "parent": {
+        "$ref": "#/texts/16"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/27"
+        },
+        {
+          "$ref": "#/pictures/0"
+        },
+        {
+          "$ref": "#/groups/7"
+        },
+        {
+          "$ref": "#/texts/32"
+        }
+      ],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [],
+      "orig": "Magnetic resonance imaging (MRI)",
+      "text": "Magnetic resonance imaging (MRI)",
+      "level": 3
+    },
+    {
+      "self_ref": "#/texts/27",
+      "parent": {
+        "$ref": "#/texts/26"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "MRI uses magnetic fields and radio waves to produce detailed images of body structures, including the size and shape of the brain and brain regions. Because MRI uses strong magnetic fields to obtain images, people with certain types of metal in their bodies, such as a pacemaker, surgical clips, or shrapnel, cannot undergo the procedure.",
+      "text": "MRI uses magnetic fields and radio waves to produce detailed images of body structures, including the size and shape of the brain and brain regions. Because MRI uses strong magnetic fields to obtain images, people with certain types of metal in their bodies, such as a pacemaker, surgical clips, or shrapnel, cannot undergo the procedure."
+    },
+    {
+      "self_ref": "#/texts/28",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "caption",
+      "prov": [],
+      "orig": "Doctor talking with patient before MRI",
+      "text": "Doctor talking with patient before MRI"
+    },
+    {
+      "self_ref": "#/texts/29",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Similar to CT scans, MRIs can show whether areas of the brain have atrophied (shrunk). Repeat scans can show how a person's brain changes over time. Evidence of shrinkage may support a diagnosis of Alzheimer's or",
+      "text": "Similar to CT scans, MRIs can show whether areas of the brain have atrophied (shrunk). Repeat scans can show how a person's brain changes over time. Evidence of shrinkage may support a diagnosis of Alzheimer's or"
+    },
+    {
+      "self_ref": "#/texts/30",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "another neurodegenerative dementia",
+      "text": "another neurodegenerative dementia",
+      "hyperlink": "\\health\\alzheimers\\related-dementias"
+    },
+    {
+      "self_ref": "#/texts/31",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "but cannot indicate a specific diagnosis. MRI also provides a detailed picture of brain blood vessels. Before making a dementia diagnosis, doctors often view MRI results to rule out other causes of memory changes such as bleeding or a build-up of fluid in the brain.",
+      "text": "but cannot indicate a specific diagnosis. MRI also provides a detailed picture of brain blood vessels. Before making a dementia diagnosis, doctors often view MRI results to rule out other causes of memory changes such as bleeding or a build-up of fluid in the brain."
+    },
+    {
+      "self_ref": "#/texts/32",
+      "parent": {
+        "$ref": "#/texts/26"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "In research, various types of MRI scans are used to study the structure and function of the brain in both healthy aging and in Alzheimer's disease. MRIs can also be used to monitor the safety of novel drugs and examine how treatment may affect the brain over time.",
+      "text": "In research, various types of MRI scans are used to study the structure and function of the brain in both healthy aging and in Alzheimer's disease. MRIs can also be used to monitor the safety of novel drugs and examine how treatment may affect the brain over time."
+    },
+    {
+      "self_ref": "#/texts/33",
+      "parent": {
+        "$ref": "#/texts/16"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/34"
+        },
+        {
+          "$ref": "#/pictures/1"
+        },
+        {
+          "$ref": "#/groups/8"
+        },
+        {
+          "$ref": "#/groups/12"
+        }
+      ],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [],
+      "orig": "Positron emission tomography (PET)",
+      "text": "Positron emission tomography (PET)",
+      "level": 3
+    },
+    {
+      "self_ref": "#/texts/34",
+      "parent": {
+        "$ref": "#/texts/33"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "PET uses small amounts of a radioactive substance, called a tracer, to measure specific activity \u2014 such as energy use \u2014 or a specific molecule in different brain regions. PET scans take pictures of the brain, revealing regions of normal and abnormal chemical activity. There are several types of PET scans that can help doctors diagnose dementia.",
+      "text": "PET uses small amounts of a radioactive substance, called a tracer, to measure specific activity - such as energy use - or a specific molecule in different brain regions. PET scans take pictures of the brain, revealing regions of normal and abnormal chemical activity. There are several types of PET scans that can help doctors diagnose dementia."
+    },
+    {
+      "self_ref": "#/texts/35",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "caption",
+      "prov": [],
+      "orig": "PET brain imaging scan",
+      "text": "PET brain imaging scan"
+    },
+    {
+      "self_ref": "#/texts/36",
+      "parent": {
+        "$ref": "#/groups/8"
+      },
+      "children": [
+        {
+          "$ref": "#/groups/9"
+        }
+      ],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "",
+      "text": "",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/37",
+      "parent": {
+        "$ref": "#/groups/9"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Amyloid PET scans",
+      "text": "Amyloid PET scans",
+      "formatting": {
+        "bold": true,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "baseline"
+      }
+    },
+    {
+      "self_ref": "#/texts/38",
+      "parent": {
+        "$ref": "#/groups/9"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "measure abnormal deposits of a protein called beta-amyloid. Higher levels of beta-amyloid are consistent with the presence of",
+      "text": "measure abnormal deposits of a protein called beta-amyloid. Higher levels of beta-amyloid are consistent with the presence of"
+    },
+    {
+      "self_ref": "#/texts/39",
+      "parent": {
+        "$ref": "#/groups/9"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "amyloid plaques",
+      "text": "amyloid plaques",
+      "hyperlink": "\\health\\alzheimers-disease-fact-sheet#changes"
+    },
+    {
+      "self_ref": "#/texts/40",
+      "parent": {
+        "$ref": "#/groups/9"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": ", a hallmark of Alzheimer's disease. Medical specialists may use amyloid PET imaging to help diagnose Alzheimer\u2019s. A positive amyloid scan may mean symptoms are due to Alzheimer\u2019s or a person is experiencing the early stages of Alzheimer\u2019s. But it\u2019s possible for people to have amyloid plaques and never develop the symptoms of Alzheimer\u2019s, so doctors will consider these findings along with the results of other tests. An amyloid scan that shows just a few or no amyloid plaques usually means that Alzheimer\u2019s is not the cause of the symptoms. These types of scans are often used in research settings to identify those at risk of developing Alzheimer\u2019s disease and to test potential treatments.",
+      "text": ", a hallmark of Alzheimer's disease. Medical specialists may use amyloid PET imaging to help diagnose Alzheimer's. A positive amyloid scan may mean symptoms are due to Alzheimer's or a person is experiencing the early stages of Alzheimer's. But it's possible for people to have amyloid plaques and never develop the symptoms of Alzheimer's, so doctors will consider these findings along with the results of other tests. An amyloid scan that shows just a few or no amyloid plaques usually means that Alzheimer's is not the cause of the symptoms. These types of scans are often used in research settings to identify those at risk of developing Alzheimer's disease and to test potential treatments."
+    },
+    {
+      "self_ref": "#/texts/41",
+      "parent": {
+        "$ref": "#/groups/8"
+      },
+      "children": [
+        {
+          "$ref": "#/groups/10"
+        }
+      ],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "",
+      "text": "",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/42",
+      "parent": {
+        "$ref": "#/groups/10"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Tau PET scans",
+      "text": "Tau PET scans",
+      "formatting": {
+        "bold": true,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "baseline"
+      }
+    },
+    {
+      "self_ref": "#/texts/43",
+      "parent": {
+        "$ref": "#/groups/10"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "detect the abnormal accumulation of the tau protein. Tau forms tangles within nerve cells in Alzheimer's disease and many other dementias. Tau PET scans may be used by doctors to monitor progression of Alzheimer's, but they are not commonly used in standard medical practice. These scans are more often used in research settings to help identify people who are at risk of developing Alzheimer\u2019s and test potential treatments.",
+      "text": "detect the abnormal accumulation of the tau protein. Tau forms tangles within nerve cells in Alzheimer's disease and many other dementias. Tau PET scans may be used by doctors to monitor progression of Alzheimer's, but they are not commonly used in standard medical practice. These scans are more often used in research settings to help identify people who are at risk of developing Alzheimer's and test potential treatments."
+    },
+    {
+      "self_ref": "#/texts/44",
+      "parent": {
+        "$ref": "#/groups/8"
+      },
+      "children": [
+        {
+          "$ref": "#/groups/11"
+        }
+      ],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "",
+      "text": "",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/45",
+      "parent": {
+        "$ref": "#/groups/11"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Fluorodeoxyglucose (FDG) PET scans",
+      "text": "Fluorodeoxyglucose (FDG) PET scans",
+      "formatting": {
+        "bold": true,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "baseline"
+      }
+    },
+    {
+      "self_ref": "#/texts/46",
+      "parent": {
+        "$ref": "#/groups/11"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "measure energy use in the brain. Glucose, a type of sugar, is the primary source of energy for cells. Studies show that people with dementia often have abnormal patterns of decreased glucose use in specific areas of the brain. In clinical care, FDG PET scans may be used if a doctor strongly suspects",
+      "text": "measure energy use in the brain. Glucose, a type of sugar, is the primary source of energy for cells. Studies show that people with dementia often have abnormal patterns of decreased glucose use in specific areas of the brain. In clinical care, FDG PET scans may be used if a doctor strongly suspects"
+    },
+    {
+      "self_ref": "#/texts/47",
+      "parent": {
+        "$ref": "#/groups/11"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "frontotemporal dementia",
+      "text": "frontotemporal dementia",
+      "hyperlink": "\\health\\what-are-frontotemporal-disorders"
+    },
+    {
+      "self_ref": "#/texts/48",
+      "parent": {
+        "$ref": "#/groups/11"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "as opposed to Alzheimer's.",
+      "text": "as opposed to Alzheimer's."
+    },
+    {
+      "self_ref": "#/texts/49",
+      "parent": {
+        "$ref": "#/groups/12"
+      },
+      "children": [
+        {
+          "$ref": "#/groups/13"
+        }
+      ],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "",
+      "text": "",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/50",
+      "parent": {
+        "$ref": "#/groups/13"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Understanding medical exams To learn more about different types of imaging, check out the",
+      "text": "Understanding medical exams To learn more about different types of imaging, check out the"
+    },
+    {
+      "self_ref": "#/texts/51",
+      "parent": {
+        "$ref": "#/groups/13"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "CT",
+      "text": "CT",
+      "hyperlink": "https://www.nibib.nih.gov/science-education/science-topics/computed-tomography-ct"
+    },
+    {
+      "self_ref": "#/texts/52",
+      "parent": {
+        "$ref": "#/groups/13"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": ",",
+      "text": ","
+    },
+    {
+      "self_ref": "#/texts/53",
+      "parent": {
+        "$ref": "#/groups/13"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "MRI",
+      "text": "MRI",
+      "hyperlink": "https://www.nibib.nih.gov/science-education/science-topics/magnetic-resonance-imaging-mri"
+    },
+    {
+      "self_ref": "#/texts/54",
+      "parent": {
+        "$ref": "#/groups/13"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": ", and",
+      "text": ", and"
+    },
+    {
+      "self_ref": "#/texts/55",
+      "parent": {
+        "$ref": "#/groups/13"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "PET scan",
+      "text": "PET scan",
+      "hyperlink": "https://www.nibib.nih.gov/science-education/science-topics/nuclear-medicine"
+    },
+    {
+      "self_ref": "#/texts/56",
+      "parent": {
+        "$ref": "#/groups/13"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "webpages from the NIH",
+      "text": "webpages from the NIH"
+    },
+    {
+      "self_ref": "#/texts/57",
+      "parent": {
+        "$ref": "#/groups/13"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "National Institute of Biomedical Imaging and Bioengineering",
+      "text": "National Institute of Biomedical Imaging and Bioengineering",
+      "hyperlink": "https://www.nibib.nih.gov/"
+    },
+    {
+      "self_ref": "#/texts/58",
+      "parent": {
+        "$ref": "#/groups/13"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "or",
+      "text": "or"
+    },
+    {
+      "self_ref": "#/texts/59",
+      "parent": {
+        "$ref": "#/groups/13"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "download their app",
+      "text": "download their app",
+      "hyperlink": "https://www.nibib.nih.gov/Understanding-Medical-Scans-App"
+    },
+    {
+      "self_ref": "#/texts/60",
+      "parent": {
+        "$ref": "#/groups/13"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": ".",
+      "text": "."
+    },
+    {
+      "self_ref": "#/texts/61",
+      "parent": {
+        "$ref": "#/texts/15"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/62"
+        },
+        {
+          "$ref": "#/groups/14"
+        },
+        {
+          "$ref": "#/groups/15"
+        }
+      ],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [],
+      "orig": "Cerebrospinal fluid biomarkers (CSF)",
+      "text": "Cerebrospinal fluid biomarkers (CSF)",
+      "level": 2
+    },
+    {
+      "self_ref": "#/texts/62",
+      "parent": {
+        "$ref": "#/texts/61"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "CSF is a clear fluid that surrounds the brain and spinal cord, providing protection and insulation. CSF also supplies numerous nutrients and chemicals that help keep brain cells healthy. Proteins and other substances made by brain cells can be detected in CSF. Measuring changes in the levels of these substances can help diagnose neurological problems.",
+      "text": "CSF is a clear fluid that surrounds the brain and spinal cord, providing protection and insulation. CSF also supplies numerous nutrients and chemicals that help keep brain cells healthy. Proteins and other substances made by brain cells can be detected in CSF. Measuring changes in the levels of these substances can help diagnose neurological problems."
+    },
+    {
+      "self_ref": "#/texts/63",
+      "parent": {
+        "$ref": "#/groups/14"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Doctors perform a",
+      "text": "Doctors perform a"
+    },
+    {
+      "self_ref": "#/texts/64",
+      "parent": {
+        "$ref": "#/groups/14"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "lumbar puncture, also called a spinal tap",
+      "text": "lumbar puncture, also called a spinal tap",
+      "hyperlink": "https://medlineplus.gov/ency/article/003428.htm"
+    },
+    {
+      "self_ref": "#/texts/65",
+      "parent": {
+        "$ref": "#/groups/14"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": ", to get CSF. The most widely used CSF biomarkers for Alzheimer's disease measure beta-amyloid 42 (the major component of amyloid plaques in the brain), tau, and phospho-tau (major components of tau tangles in the brain, which are another hallmark of Alzheimer\u2019s).",
+      "text": ", to get CSF. The most widely used CSF biomarkers for Alzheimer's disease measure beta-amyloid 42 (the major component of amyloid plaques in the brain), tau, and phospho-tau (major components of tau tangles in the brain, which are another hallmark of Alzheimer's)."
+    },
+    {
+      "self_ref": "#/texts/66",
+      "parent": {
+        "$ref": "#/groups/15"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "In clinical practice, CSF biomarkers may be used to help diagnose Alzheimer's or other",
+      "text": "In clinical practice, CSF biomarkers may be used to help diagnose Alzheimer's or other"
+    },
+    {
+      "self_ref": "#/texts/67",
+      "parent": {
+        "$ref": "#/groups/15"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "types of dementia",
+      "text": "types of dementia",
+      "hyperlink": "\\health\\types-dementia"
+    },
+    {
+      "self_ref": "#/texts/68",
+      "parent": {
+        "$ref": "#/groups/15"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": ". In research, CSF biomarkers are valuable tools for early detection of a neurodegenerative disease and to assess the impact of experimental medications.",
+      "text": ". In research, CSF biomarkers are valuable tools for early detection of a neurodegenerative disease and to assess the impact of experimental medications."
+    },
+    {
+      "self_ref": "#/texts/69",
+      "parent": {
+        "$ref": "#/texts/15"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/70"
+        },
+        {
+          "$ref": "#/pictures/2"
+        }
+      ],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [],
+      "orig": "Blood tests",
+      "text": "Blood tests",
+      "level": 2
+    },
+    {
+      "self_ref": "#/texts/70",
+      "parent": {
+        "$ref": "#/texts/69"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Proteins that originate in the brain may be measured with sensitive blood tests. Levels of these proteins may change because of Alzheimer's, a stroke, or other brain disorders. These blood biomarkers have historically been less accurate than CSF biomarkers for identifying Alzheimer's and related dementias. However, thanks to more research advances, improved methods to measure these brain-derived proteins are now available. For example, it is now possible for scientists and some doctors, dependent on state-specific availability reflecting U.S. Food and Drug Administration guidelines, to order a blood test to measure levels of beta-amyloid. Several other similar tests are in development. Still, the availability of these diagnostic tests is limited: They are more common in research settings where scientists use blood biomarkers to study early detection, prevention, and the effects of potential treatments.",
+      "text": "Proteins that originate in the brain may be measured with sensitive blood tests. Levels of these proteins may change because of Alzheimer's, a stroke, or other brain disorders. These blood biomarkers have historically been less accurate than CSF biomarkers for identifying Alzheimer's and related dementias. However, thanks to more research advances, improved methods to measure these brain-derived proteins are now available. For example, it is now possible for scientists and some doctors, dependent on state-specific availability reflecting U.S. Food and Drug Administration guidelines, to order a blood test to measure levels of beta-amyloid. Several other similar tests are in development. Still, the availability of these diagnostic tests is limited: They are more common in research settings where scientists use blood biomarkers to study early detection, prevention, and the effects of potential treatments."
+    },
+    {
+      "self_ref": "#/texts/71",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "caption",
+      "prov": [],
+      "orig": "Two scientists examining a vial containing a blood sample",
+      "text": "Two scientists examining a vial containing a blood sample"
+    },
+    {
+      "self_ref": "#/texts/72",
+      "parent": {
+        "$ref": "#/texts/15"
+      },
+      "children": [
+        {
+          "$ref": "#/groups/16"
+        },
+        {
+          "$ref": "#/groups/17"
+        },
+        {
+          "$ref": "#/texts/82"
+        },
+        {
+          "$ref": "#/groups/18"
+        }
+      ],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [],
+      "orig": "Genetic testing",
+      "text": "Genetic testing",
+      "level": 2
+    },
+    {
+      "self_ref": "#/texts/73",
+      "parent": {
+        "$ref": "#/groups/16"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Genes are structures in a body's cells that are passed down from a person's birth parents. They carry information that determines a person's traits and keep the body's cells healthy. Mutations in genes can lead to diseases such as Alzheimer's. A",
+      "text": "Genes are structures in a body's cells that are passed down from a person's birth parents. They carry information that determines a person's traits and keep the body's cells healthy. Mutations in genes can lead to diseases such as Alzheimer's. A"
+    },
+    {
+      "self_ref": "#/texts/74",
+      "parent": {
+        "$ref": "#/groups/16"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "genetic test",
+      "text": "genetic test",
+      "hyperlink": "https://medlineplus.gov/genetictesting.html"
+    },
+    {
+      "self_ref": "#/texts/75",
+      "parent": {
+        "$ref": "#/groups/16"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "is a type of medical test that analyzes DNA from blood or saliva to determine a person's genetic makeup. A number of genetic combinations may change the risk of developing a disease that causes dementia.",
+      "text": "is a type of medical test that analyzes DNA from blood or saliva to determine a person's genetic makeup. A number of genetic combinations may change the risk of developing a disease that causes dementia."
+    },
+    {
+      "self_ref": "#/texts/76",
+      "parent": {
+        "$ref": "#/groups/17"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Genetic tests",
+      "text": "Genetic tests",
+      "hyperlink": "https://ghr.nlm.nih.gov/primer/testing/genetictesting"
+    },
+    {
+      "self_ref": "#/texts/77",
+      "parent": {
+        "$ref": "#/groups/17"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "are not routinely used in clinical settings to diagnose or predict the risk of developing Alzheimer's or a related dementia. However, a neurologist or other medical specialist may order a genetic test in certain situations, such as when a person has an early age of onset with a strong",
+      "text": "are not routinely used in clinical settings to diagnose or predict the risk of developing Alzheimer's or a related dementia. However, a neurologist or other medical specialist may order a genetic test in certain situations, such as when a person has an early age of onset with a strong"
+    },
+    {
+      "self_ref": "#/texts/78",
+      "parent": {
+        "$ref": "#/groups/17"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "family history of Alzheimer's",
+      "text": "family history of Alzheimer's",
+      "hyperlink": "\\health\\assessing-risk-alzheimers-disease"
+    },
+    {
+      "self_ref": "#/texts/79",
+      "parent": {
+        "$ref": "#/groups/17"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "or frontotemporal dementia. A genetic test is typically accompanied by",
+      "text": "or frontotemporal dementia. A genetic test is typically accompanied by"
+    },
+    {
+      "self_ref": "#/texts/80",
+      "parent": {
+        "$ref": "#/groups/17"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "genetic counseling",
+      "text": "genetic counseling",
+      "hyperlink": "https://www.genome.gov/genetics-glossary/Genetic-Counseling"
+    },
+    {
+      "self_ref": "#/texts/81",
+      "parent": {
+        "$ref": "#/groups/17"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "for the person before the test and when results are received. Genetic counseling includes a discussion of the risks, benefits, and limitations of test results.",
+      "text": "for the person before the test and when results are received. Genetic counseling includes a discussion of the risks, benefits, and limitations of test results."
+    },
+    {
+      "self_ref": "#/texts/82",
+      "parent": {
+        "$ref": "#/texts/72"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "In research studies, genetic tests may be used, in addition to other assessments, to predict disease risk, help study early detection, explain disease progression, and study whether a person's genetic makeup influences the effects of a treatment.",
+      "text": "In research studies, genetic tests may be used, in addition to other assessments, to predict disease risk, help study early detection, explain disease progression, and study whether a person's genetic makeup influences the effects of a treatment."
+    },
+    {
+      "self_ref": "#/texts/83",
+      "parent": {
+        "$ref": "#/groups/18"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Read more about",
+      "text": "Read more about"
+    },
+    {
+      "self_ref": "#/texts/84",
+      "parent": {
+        "$ref": "#/groups/18"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Alzheimer's genetics",
+      "text": "Alzheimer's genetics",
+      "hyperlink": "\\health\\alzheimers-causes-and-risk-factors\\alzheimers-disease-genetics-fact-sheet"
+    },
+    {
+      "self_ref": "#/texts/85",
+      "parent": {
+        "$ref": "#/groups/18"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "and",
+      "text": "and"
+    },
+    {
+      "self_ref": "#/texts/86",
+      "parent": {
+        "$ref": "#/groups/18"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "frontotemporal disorder genetics",
+      "text": "frontotemporal disorder genetics",
+      "hyperlink": "\\health\\what-are-frontotemporal-disorders#causes"
+    },
+    {
+      "self_ref": "#/texts/87",
+      "parent": {
+        "$ref": "#/groups/18"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": ".",
+      "text": "."
+    },
+    {
+      "self_ref": "#/texts/88",
+      "parent": {
+        "$ref": "#/texts/1"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/89"
+        },
+        {
+          "$ref": "#/pictures/3"
+        },
+        {
+          "$ref": "#/groups/19"
+        }
+      ],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [],
+      "orig": "What is the future of biomarkers?",
+      "text": "What is the future of biomarkers?",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/89",
+      "parent": {
+        "$ref": "#/texts/88"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Advances in biomarkers during the past decade have led to exciting new findings. Researchers can now see Alzheimer's-related changes in the brain while people are alive, track the disease's onset and progression, and test the effectiveness of promising drugs and other potential treatments.",
+      "text": "Advances in biomarkers during the past decade have led to exciting new findings. Researchers can now see Alzheimer's-related changes in the brain while people are alive, track the disease's onset and progression, and test the effectiveness of promising drugs and other potential treatments."
+    },
+    {
+      "self_ref": "#/texts/90",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "caption",
+      "prov": [],
+      "orig": "Two scientists examining a scientific image on a screen",
+      "text": "Two scientists examining a scientific image on a screen"
+    },
+    {
+      "self_ref": "#/texts/91",
+      "parent": {
+        "$ref": "#/groups/19"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Researchers are continuing to study and develop biomarkers to improve dementia detection, diagnosis, and treatment. These may one day be used more widely in doctors' offices and other clinical settings. Learn more about",
+      "text": "Researchers are continuing to study and develop biomarkers to improve dementia detection, diagnosis, and treatment. These may one day be used more widely in doctors' offices and other clinical settings. Learn more about"
+    },
+    {
+      "self_ref": "#/texts/92",
+      "parent": {
+        "$ref": "#/groups/19"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "biomarker advancements",
+      "text": "biomarker advancements",
+      "hyperlink": "\\report-2020-2021-scientific-advances-prevention-treatment-and-care-dementia\\biomarker-research"
+    },
+    {
+      "self_ref": "#/texts/93",
+      "parent": {
+        "$ref": "#/groups/19"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "and",
+      "text": "and"
+    },
+    {
+      "self_ref": "#/texts/94",
+      "parent": {
+        "$ref": "#/groups/19"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "biomarkers for dementia detection and research",
+      "text": "biomarkers for dementia detection and research",
+      "hyperlink": "https://order.nia.nih.gov/publication/biomarkers-for-dementia-detection-and-research"
+    },
+    {
+      "self_ref": "#/texts/95",
+      "parent": {
+        "$ref": "#/groups/19"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": ".",
+      "text": "."
+    },
+    {
+      "self_ref": "#/texts/96",
+      "parent": {
+        "$ref": "#/texts/1"
+      },
+      "children": [
+        {
+          "$ref": "#/groups/20"
+        },
+        {
+          "$ref": "#/groups/21"
+        },
+        {
+          "$ref": "#/groups/22"
+        },
+        {
+          "$ref": "#/texts/105"
+        },
+        {
+          "$ref": "#/texts/115"
+        }
+      ],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [],
+      "orig": "How you can help move biomarker research forward",
+      "text": "How you can help move biomarker research forward",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/97",
+      "parent": {
+        "$ref": "#/groups/20"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "The use of biomarkers is enabling scientists to make great strides in identifying potential new treatments and ways to prevent or delay dementia. These and similar advances have been possible only because of the thousands of volunteers who have participated in clinical trials and studies. Clinical trials need participants of",
+      "text": "The use of biomarkers is enabling scientists to make great strides in identifying potential new treatments and ways to prevent or delay dementia. These and similar advances have been possible only because of the thousands of volunteers who have participated in clinical trials and studies. Clinical trials need participants of"
+    },
+    {
+      "self_ref": "#/texts/98",
+      "parent": {
+        "$ref": "#/groups/20"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "all different ages, sexes, races, and ethnicities",
+      "text": "all different ages, sexes, races, and ethnicities",
+      "hyperlink": "\\health\\clinical-trials-and-studies\\what-are-clinical-trials-and-studies#diversity"
+    },
+    {
+      "self_ref": "#/texts/99",
+      "parent": {
+        "$ref": "#/groups/20"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "to ensure that study results apply to as many people as possible, and that treatments will be safe and effective for everyone who will use them. Major medical breakthroughs could not happen without the generosity of research participants who essentially become partners in these scientific discoveries.",
+      "text": "to ensure that study results apply to as many people as possible, and that treatments will be safe and effective for everyone who will use them. Major medical breakthroughs could not happen without the generosity of research participants who essentially become partners in these scientific discoveries."
+    },
+    {
+      "self_ref": "#/texts/100",
+      "parent": {
+        "$ref": "#/groups/21"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Learn more about participating in clinical research",
+      "text": "Learn more about participating in clinical research",
+      "hyperlink": "\\health\\clinical-trials"
+    },
+    {
+      "self_ref": "#/texts/101",
+      "parent": {
+        "$ref": "#/groups/21"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": ".",
+      "text": "."
+    },
+    {
+      "self_ref": "#/texts/102",
+      "parent": {
+        "$ref": "#/groups/22"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "To find clinical trials and studies on Alzheimer's and related dementias, visit the",
+      "text": "To find clinical trials and studies on Alzheimer's and related dementias, visit the"
+    },
+    {
+      "self_ref": "#/texts/103",
+      "parent": {
+        "$ref": "#/groups/22"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Alzheimers.gov Clinical Trials Finder",
+      "text": "Alzheimers.gov Clinical Trials Finder",
+      "hyperlink": "https://www.alzheimers.gov/clinical-trials/find-clinical-trials"
+    },
+    {
+      "self_ref": "#/texts/104",
+      "parent": {
+        "$ref": "#/groups/22"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": ".",
+      "text": "."
+    },
+    {
+      "self_ref": "#/texts/105",
+      "parent": {
+        "$ref": "#/texts/96"
+      },
+      "children": [
+        {
+          "$ref": "#/groups/23"
+        }
+      ],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [],
+      "orig": "You may also be interested in",
+      "text": "You may also be interested in",
+      "level": 2
+    },
+    {
+      "self_ref": "#/texts/106",
+      "parent": {
+        "$ref": "#/groups/23"
+      },
+      "children": [
+        {
+          "$ref": "#/groups/24"
+        }
+      ],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "",
+      "text": "",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/107",
+      "parent": {
+        "$ref": "#/groups/24"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Learning if",
+      "text": "Learning if"
+    },
+    {
+      "self_ref": "#/texts/108",
+      "parent": {
+        "$ref": "#/groups/24"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "you can make a difference in dementia research",
+      "text": "you can make a difference in dementia research",
+      "hyperlink": "\\health\\clinical-trials-and-studies\\could-you-make-difference-dementia-research"
+    },
+    {
+      "self_ref": "#/texts/109",
+      "parent": {
+        "$ref": "#/groups/23"
+      },
+      "children": [
+        {
+          "$ref": "#/groups/25"
+        }
+      ],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "",
+      "text": "",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/110",
+      "parent": {
+        "$ref": "#/groups/25"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Finding out more about",
+      "text": "Finding out more about"
+    },
+    {
+      "self_ref": "#/texts/111",
+      "parent": {
+        "$ref": "#/groups/25"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Alzheimer's disease genetics",
+      "text": "Alzheimer's disease genetics",
+      "hyperlink": "\\health\\genetics-and-family-history\\alzheimers-disease-genetics-fact-sheet"
+    },
+    {
+      "self_ref": "#/texts/112",
+      "parent": {
+        "$ref": "#/groups/23"
+      },
+      "children": [
+        {
+          "$ref": "#/groups/26"
+        }
+      ],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [],
+      "orig": "",
+      "text": "",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/113",
+      "parent": {
+        "$ref": "#/groups/26"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Exploring",
+      "text": "Exploring"
+    },
+    {
+      "self_ref": "#/texts/114",
+      "parent": {
+        "$ref": "#/groups/26"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "five questions to assess your risk for Alzheimer's",
+      "text": "five questions to assess your risk for Alzheimer's",
+      "hyperlink": "\\health\\alzheimers-causes-and-risk-factors\\thinking-about-your-risk-alzheimers-disease-five"
+    },
+    {
+      "self_ref": "#/texts/115",
+      "parent": {
+        "$ref": "#/texts/96"
+      },
+      "children": [
+        {
+          "$ref": "#/groups/27"
+        },
+        {
+          "$ref": "#/groups/28"
+        },
+        {
+          "$ref": "#/texts/124"
+        },
+        {
+          "$ref": "#/texts/125"
+        }
+      ],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [],
+      "orig": "For more information about dementia",
+      "text": "For more information about dementia",
+      "level": 2
+    },
+    {
+      "self_ref": "#/texts/116",
+      "parent": {
+        "$ref": "#/groups/27"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "NIA Alzheimer\u2019s and related Dementias Education and Referral (ADEAR) Center",
+      "text": "NIA Alzheimer's and related Dementias Education and Referral (ADEAR) Center",
+      "formatting": {
+        "bold": true,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "baseline"
+      }
+    },
+    {
+      "self_ref": "#/texts/117",
+      "parent": {
+        "$ref": "#/groups/27"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "800-438-4380",
+      "text": "800-438-4380"
+    },
+    {
+      "self_ref": "#/texts/118",
+      "parent": {
+        "$ref": "#/groups/27"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "adear@nia.nih.gov",
+      "text": "adear@nia.nih.gov",
+      "hyperlink": "mailto:adear@nia.nih.gov"
+    },
+    {
+      "self_ref": "#/texts/119",
+      "parent": {
+        "$ref": "#/groups/27"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "www.nia.nih.gov/alzheimers",
+      "text": "www.nia.nih.gov/alzheimers",
+      "hyperlink": "https://www.nia.nih.gov/alzheimers"
+    },
+    {
+      "self_ref": "#/texts/120",
+      "parent": {
+        "$ref": "#/groups/27"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "The NIA ADEAR Center offers information and publications for download (PDF) about Alzheimer\u2019s and related dementias for families, caregivers, and health professionals. ADEAR Center staff answer telephone, email, and written requests and make referrals to local and national resources.",
+      "text": "The NIA ADEAR Center offers information and publications for download (PDF) about Alzheimer's and related dementias for families, caregivers, and health professionals. ADEAR Center staff answer telephone, email, and written requests and make referrals to local and national resources."
+    },
+    {
+      "self_ref": "#/texts/121",
+      "parent": {
+        "$ref": "#/groups/28"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Alzheimers.gov",
+      "text": "Alzheimers.gov",
+      "formatting": {
+        "bold": true,
+        "italic": false,
+        "underline": false,
+        "strikethrough": false,
+        "script": "baseline"
+      }
+    },
+    {
+      "self_ref": "#/texts/122",
+      "parent": {
+        "$ref": "#/groups/28"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "www.alzheimers.gov",
+      "text": "www.alzheimers.gov",
+      "hyperlink": "http://www.alzheimers.gov/"
+    },
+    {
+      "self_ref": "#/texts/123",
+      "parent": {
+        "$ref": "#/groups/28"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Explore the Alzheimers.gov website for information and resources on Alzheimer\u2019s and related dementias from across the federal government.",
+      "text": "Explore the Alzheimers.gov website for information and resources on Alzheimer's and related dementias from across the federal government."
+    },
+    {
+      "self_ref": "#/texts/124",
+      "parent": {
+        "$ref": "#/texts/115"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "This content is provided by the NIH National Institute on Aging (NIA). NIA scientists and other experts review this content to ensure it is accurate and up to date.",
+      "text": "This content is provided by the NIH National Institute on Aging (NIA). NIA scientists and other experts review this content to ensure it is accurate and up to date."
+    },
+    {
+      "self_ref": "#/texts/125",
+      "parent": {
+        "$ref": "#/texts/115"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [],
+      "orig": "Content reviewed: January 21, 2022",
+      "text": "Content reviewed: January 21, 2022"
+    }
+  ],
+  "pictures": [
+    {
+      "self_ref": "#/pictures/0",
+      "parent": {
+        "$ref": "#/texts/26"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [],
+      "captions": [
+        {
+          "$ref": "#/texts/28"
+        }
+      ],
+      "references": [],
+      "footnotes": [],
+      "annotations": []
+    },
+    {
+      "self_ref": "#/pictures/1",
+      "parent": {
+        "$ref": "#/texts/33"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [],
+      "captions": [
+        {
+          "$ref": "#/texts/35"
+        }
+      ],
+      "references": [],
+      "footnotes": [],
+      "annotations": []
+    },
+    {
+      "self_ref": "#/pictures/2",
+      "parent": {
+        "$ref": "#/texts/69"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [],
+      "captions": [
+        {
+          "$ref": "#/texts/71"
+        }
+      ],
+      "references": [],
+      "footnotes": [],
+      "annotations": []
+    },
+    {
+      "self_ref": "#/pictures/3",
+      "parent": {
+        "$ref": "#/texts/88"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [],
+      "captions": [
+        {
+          "$ref": "#/texts/90"
+        }
+      ],
+      "references": [],
+      "footnotes": [],
+      "annotations": []
+    }
+  ],
+  "tables": [],
+  "key_value_items": [],
+  "form_items": [],
+  "pages": {}
+}

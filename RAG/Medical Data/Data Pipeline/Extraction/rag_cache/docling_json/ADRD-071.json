@@ -1,0 +1,2951 @@
+{
+  "schema_name": "DoclingDocument",
+  "version": "1.10.0",
+  "name": "ADRD-071",
+  "origin": {
+    "mimetype": "application/pdf",
+    "binary_hash": 16659699351359427613,
+    "filename": "ADRD-071.pdf"
+  },
+  "furniture": {
+    "self_ref": "#/furniture",
+    "children": [],
+    "content_layer": "furniture",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "body": {
+    "self_ref": "#/body",
+    "children": [
+      {
+        "$ref": "#/pictures/0"
+      },
+      {
+        "$ref": "#/texts/0"
+      },
+      {
+        "$ref": "#/texts/1"
+      },
+      {
+        "$ref": "#/texts/2"
+      },
+      {
+        "$ref": "#/texts/3"
+      },
+      {
+        "$ref": "#/texts/4"
+      },
+      {
+        "$ref": "#/texts/5"
+      },
+      {
+        "$ref": "#/texts/6"
+      },
+      {
+        "$ref": "#/texts/7"
+      },
+      {
+        "$ref": "#/texts/8"
+      },
+      {
+        "$ref": "#/texts/9"
+      },
+      {
+        "$ref": "#/texts/10"
+      },
+      {
+        "$ref": "#/texts/11"
+      },
+      {
+        "$ref": "#/texts/12"
+      },
+      {
+        "$ref": "#/texts/13"
+      },
+      {
+        "$ref": "#/pictures/1"
+      },
+      {
+        "$ref": "#/texts/14"
+      },
+      {
+        "$ref": "#/texts/15"
+      },
+      {
+        "$ref": "#/texts/16"
+      },
+      {
+        "$ref": "#/texts/17"
+      },
+      {
+        "$ref": "#/groups/0"
+      },
+      {
+        "$ref": "#/texts/29"
+      },
+      {
+        "$ref": "#/texts/30"
+      },
+      {
+        "$ref": "#/texts/31"
+      },
+      {
+        "$ref": "#/texts/32"
+      },
+      {
+        "$ref": "#/texts/33"
+      },
+      {
+        "$ref": "#/texts/34"
+      },
+      {
+        "$ref": "#/groups/1"
+      },
+      {
+        "$ref": "#/texts/44"
+      },
+      {
+        "$ref": "#/texts/45"
+      },
+      {
+        "$ref": "#/texts/46"
+      },
+      {
+        "$ref": "#/texts/47"
+      },
+      {
+        "$ref": "#/texts/48"
+      },
+      {
+        "$ref": "#/texts/49"
+      },
+      {
+        "$ref": "#/texts/50"
+      },
+      {
+        "$ref": "#/texts/51"
+      },
+      {
+        "$ref": "#/texts/52"
+      },
+      {
+        "$ref": "#/texts/53"
+      },
+      {
+        "$ref": "#/texts/54"
+      },
+      {
+        "$ref": "#/texts/55"
+      },
+      {
+        "$ref": "#/texts/56"
+      },
+      {
+        "$ref": "#/texts/57"
+      },
+      {
+        "$ref": "#/texts/58"
+      },
+      {
+        "$ref": "#/texts/59"
+      },
+      {
+        "$ref": "#/texts/60"
+      },
+      {
+        "$ref": "#/texts/61"
+      },
+      {
+        "$ref": "#/texts/62"
+      },
+      {
+        "$ref": "#/texts/63"
+      },
+      {
+        "$ref": "#/texts/64"
+      },
+      {
+        "$ref": "#/texts/65"
+      },
+      {
+        "$ref": "#/texts/66"
+      },
+      {
+        "$ref": "#/texts/67"
+      },
+      {
+        "$ref": "#/texts/68"
+      },
+      {
+        "$ref": "#/texts/69"
+      },
+      {
+        "$ref": "#/texts/70"
+      },
+      {
+        "$ref": "#/groups/2"
+      },
+      {
+        "$ref": "#/texts/72"
+      },
+      {
+        "$ref": "#/groups/3"
+      },
+      {
+        "$ref": "#/texts/77"
+      },
+      {
+        "$ref": "#/groups/4"
+      },
+      {
+        "$ref": "#/texts/83"
+      },
+      {
+        "$ref": "#/texts/84"
+      },
+      {
+        "$ref": "#/groups/5"
+      },
+      {
+        "$ref": "#/texts/86"
+      },
+      {
+        "$ref": "#/texts/87"
+      },
+      {
+        "$ref": "#/texts/88"
+      }
+    ],
+    "content_layer": "body",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/18"
+        },
+        {
+          "$ref": "#/texts/19"
+        },
+        {
+          "$ref": "#/texts/20"
+        },
+        {
+          "$ref": "#/texts/21"
+        },
+        {
+          "$ref": "#/texts/22"
+        },
+        {
+          "$ref": "#/texts/23"
+        },
+        {
+          "$ref": "#/texts/24"
+        },
+        {
+          "$ref": "#/texts/25"
+        },
+        {
+          "$ref": "#/texts/26"
+        },
+        {
+          "$ref": "#/texts/27"
+        },
+        {
+          "$ref": "#/texts/28"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/35"
+        },
+        {
+          "$ref": "#/texts/36"
+        },
+        {
+          "$ref": "#/texts/37"
+        },
+        {
+          "$ref": "#/texts/38"
+        },
+        {
+          "$ref": "#/texts/39"
+        },
+        {
+          "$ref": "#/texts/40"
+        },
+        {
+          "$ref": "#/texts/41"
+        },
+        {
+          "$ref": "#/texts/42"
+        },
+        {
+          "$ref": "#/texts/43"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/2",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/71"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "key_value_area"
+    },
+    {
+      "self_ref": "#/groups/3",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/73"
+        },
+        {
+          "$ref": "#/texts/74"
+        },
+        {
+          "$ref": "#/texts/75"
+        },
+        {
+          "$ref": "#/texts/76"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "key_value_area"
+    },
+    {
+      "self_ref": "#/groups/4",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/78"
+        },
+        {
+          "$ref": "#/texts/79"
+        },
+        {
+          "$ref": "#/texts/80"
+        },
+        {
+          "$ref": "#/texts/81"
+        },
+        {
+          "$ref": "#/texts/82"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "key_value_area"
+    },
+    {
+      "self_ref": "#/groups/5",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/85"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "key_value_area"
+    }
+  ],
+  "texts": [
+    {
+      "self_ref": "#/texts/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 36.0,
+            "t": 576.8001,
+            "r": 385.20000000000005,
+            "b": 558.7116044247788,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            28
+          ]
+        }
+      ],
+      "orig": "PATIENT AND CAREGIVER GUIDE:",
+      "text": "PATIENT AND CAREGIVER GUIDE:",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 36.0,
+            "t": 554.0001000000001,
+            "r": 408.4288000000001,
+            "b": 520.2443190669371,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            81
+          ]
+        }
+      ],
+      "orig": "Antipsychotic Medications to Treat Agitation or Psychosis in Adults with Dementia",
+      "text": "Antipsychotic Medications to Treat Agitation or Psychosis in Adults with Dementia"
+    },
+    {
+      "self_ref": "#/texts/2",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 36.0,
+            "t": 500.0588,
+            "r": 123.09,
+            "b": 486.4924283185841,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            8
+          ]
+        }
+      ],
+      "orig": "OVERVIEW",
+      "text": "OVERVIEW",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/3",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 36.0,
+            "t": 467.85880000000003,
+            "r": 572.2083000000005,
+            "b": 376.1211732251522,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            749
+          ]
+        }
+      ],
+      "orig": "Dementia-a group of symptoms that includes memory loss, confusion, and trouble with problem-solving that is severe enough to disrupt daily life-affects over 5 million Americans, particularly those age 65 and older. Many people living with dementia can develop agitation or psychosis. These symptoms may come and go or last for longer periods of time. They can be stressful and possibly dangerous for the people living with dementia and their caregivers. If these symptoms are not treated, families may have a harder time providing care and the person living with dementia may ultimately need long-term care. Treating agitation and psychosis can improve the quality of life for people living with dementia and provide some relief to their caregivers.",
+      "text": "Dementia-a group of symptoms that includes memory loss, confusion, and trouble with problem-solving that is severe enough to disrupt daily life-affects over 5 million Americans, particularly those age 65 and older. Many people living with dementia can develop agitation or psychosis. These symptoms may come and go or last for longer periods of time. They can be stressful and possibly dangerous for the people living with dementia and their caregivers. If these symptoms are not treated, families may have a harder time providing care and the person living with dementia may ultimately need long-term care. Treating agitation and psychosis can improve the quality of life for people living with dementia and provide some relief to their caregivers."
+    },
+    {
+      "self_ref": "#/texts/4",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 36.0,
+            "t": 355.85880000000003,
+            "r": 565.3314,
+            "b": 320.1211732251522,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            270
+          ]
+        }
+      ],
+      "orig": "This guide provides information about the causes of agitation and psychosis in adults living with dementia and available treatment options. It can help patients and families begin the discussion with their doctor to make an informed decision about appropriate treatment.",
+      "text": "This guide provides information about the causes of agitation and psychosis in adults living with dementia and available treatment options. It can help patients and families begin the discussion with their doctor to make an informed decision about appropriate treatment."
+    },
+    {
+      "self_ref": "#/texts/5",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 36.0,
+            "t": 299.85880000000003,
+            "r": 570.9654,
+            "b": 250.12117322515212,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            376
+          ]
+        }
+      ],
+      "orig": "The patient and caregiver guide is based on the practice guideline the American Psychiatric Association (APA) published in 2016 for psychiatrists and other health professionals. The complete guideline, The Use of Antipsychotics to Treat Agitation or Psychosis in Patients with Dementia, is available from APA Publishing, along with more information about how it was developed.",
+      "text": "The patient and caregiver guide is based on the practice guideline the American Psychiatric Association (APA) published in 2016 for psychiatrists and other health professionals. The complete guideline, The Use of Antipsychotics to Treat Agitation or Psychosis in Patients with Dementia, is available from APA Publishing, along with more information about how it was developed."
+    },
+    {
+      "self_ref": "#/texts/6",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 45.0,
+            "t": 230.21759999999995,
+            "r": 134.475,
+            "b": 216.65122831858412,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            9
+          ]
+        }
+      ],
+      "orig": "KEY TERMS",
+      "text": "KEY TERMS",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/7",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 45.0,
+            "t": 198.01760000000002,
+            "r": 88.389,
+            "b": 189.99884999999995,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            8
+          ]
+        }
+      ],
+      "orig": "Dementia",
+      "text": "Dementia",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/8",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 45.0,
+            "t": 184.01760000000002,
+            "r": 292.6268999999996,
+            "b": 120.27997322515216,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            272
+          ]
+        }
+      ],
+      "orig": "A group of symptoms, including memory loss, confusion, and trouble with problem solving or finding words, that is severe enough to disrupt daily life due to a decline in mental function. Many conditions can cause dementia, but the most common cause is Alzheimer's disease.",
+      "text": "A group of symptoms, including memory loss, confusion, and trouble with problem solving or finding words, that is severe enough to disrupt daily life due to a decline in mental function. Many conditions can cause dementia, but the most common cause is Alzheimer's disease."
+    },
+    {
+      "self_ref": "#/texts/9",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 45.0,
+            "t": 100.01760000000002,
+            "r": 274.20029999999997,
+            "b": 64.27997322515216,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            146
+          ]
+        }
+      ],
+      "orig": "Dementia can cause other symptoms such as depression, anxiety, irritability, aggression, agitation, hallucinations, delusions, and sleep problems.",
+      "text": "Dementia can cause other symptoms such as depression, anxiety, irritability, aggression, agitation, hallucinations, delusions, and sleep problems."
+    },
+    {
+      "self_ref": "#/texts/10",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 318.0,
+            "t": 198.01760000000002,
+            "r": 359.6790000000001,
+            "b": 189.99884999999995,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            9
+          ]
+        }
+      ],
+      "orig": "Agitation",
+      "text": "Agitation",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 318.0,
+            "t": 184.01760000000002,
+            "r": 558.6762,
+            "b": 148.27997322515216,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            146
+          ]
+        }
+      ],
+      "orig": "A state of excessive physical movement, verbal aggression, or physical aggression to oneself or others that is associated with emotional distress.",
+      "text": "A state of excessive physical movement, verbal aggression, or physical aggression to oneself or others that is associated with emotional distress."
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 318.0,
+            "t": 128.01760000000002,
+            "r": 361.52399999999994,
+            "b": 119.99884999999995,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            9
+          ]
+        }
+      ],
+      "orig": "Psychosis",
+      "text": "Psychosis",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 318.0,
+            "t": 114.01760000000002,
+            "r": 562.6191000000005,
+            "b": 64.27997322515216,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            209
+          ]
+        }
+      ],
+      "orig": "A condition that includes symptoms such as delusions (firmly maintained and false beliefs), hallucinations (seeing or hearing things that are not there), and other disorganized thoughts, speech, and behaviors.",
+      "text": "A condition that includes symptoms such as delusions (firmly maintained and false beliefs), hallucinations (seeing or hearing things that are not there), and other disorganized thoughts, speech, and behaviors."
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 304.4926,
+            "t": 25.500099999999975,
+            "r": 307.50759999999997,
+            "b": 17.76247322515212,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            1
+          ]
+        }
+      ],
+      "orig": "1",
+      "text": "1"
+    },
+    {
+      "self_ref": "#/texts/15",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 324.6152,
+            "t": 772.2002,
+            "r": 576.0013999999999,
+            "b": 756.5072422535211,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            27
+          ]
+        }
+      ],
+      "orig": "Patient and Caregiver Guide",
+      "text": "Patient and Caregiver Guide",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/16",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 36.0,
+            "t": 717.0136,
+            "r": 337.91700000000003,
+            "b": 703.447228318584,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            32
+          ]
+        }
+      ],
+      "orig": "CAUSES OF AGITATION OR PSYCHOSIS",
+      "text": "CAUSES OF AGITATION OR PSYCHOSIS",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/17",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 36.0,
+            "t": 684.8136,
+            "r": 557.6823,
+            "b": 663.0759732251521,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            234
+          ]
+        }
+      ],
+      "orig": "Changes in the brain may make it difficult for a person with dementia to express discomfort, pain, or basic needs. As a result, many situations can cause a person living with dementia to feel agitated. Some of the common ones include:",
+      "text": "Changes in the brain may make it difficult for a person with dementia to express discomfort, pain, or basic needs. As a result, many situations can cause a person living with dementia to feel agitated. Some of the common ones include:"
+    },
+    {
+      "self_ref": "#/texts/18",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 36.0,
+            "t": 640.8136,
+            "r": 197.09109999999995,
+            "b": 633.0759732251521,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            35
+          ]
+        }
+      ],
+      "orig": "\u00b7 problems with eyesight or hearing",
+      "text": "problems with eyesight or hearing",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/19",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 36.0,
+            "t": 624.8136,
+            "r": 260.00829999999996,
+            "b": 617.0759732251521,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            51
+          ]
+        }
+      ],
+      "orig": "\u00b7 experiencing hunger, fatigue, pain, or discomfort",
+      "text": "experiencing hunger, fatigue, pain, or discomfort",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/20",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 36.0,
+            "t": 608.8136,
+            "r": 259.10919999999993,
+            "b": 587.0759732251521,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            63
+          ]
+        }
+      ],
+      "orig": "\u00b7 recent medication changes, side effects, or drug interactions",
+      "text": "recent medication changes, side effects, or drug interactions",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/21",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 36.0,
+            "t": 578.8136,
+            "r": 134.2081,
+            "b": 571.0759732251521,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            21
+          ]
+        }
+      ],
+      "orig": "\u00b7 boredom, loneliness",
+      "text": "boredom, loneliness",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/22",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 36.0,
+            "t": 562.8136,
+            "r": 257.66020000000003,
+            "b": 541.0759732251521,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            61
+          ]
+        }
+      ],
+      "orig": "\u00b7 distractions and excess stimulation such as loud noises, TV",
+      "text": "distractions and excess stimulation such as loud noises, TV",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/23",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 36.0,
+            "t": 532.8136,
+            "r": 147.3121,
+            "b": 525.0759732251521,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            23
+          ]
+        }
+      ],
+      "orig": "\u00b7 change in environment",
+      "text": "change in environment",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/24",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 309.0,
+            "t": 640.8136,
+            "r": 471.1882,
+            "b": 633.0759732251521,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            38
+          ]
+        }
+      ],
+      "orig": "\u00b7 difficulty carrying out simple tasks",
+      "text": "difficulty carrying out simple tasks",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/25",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 309.0,
+            "t": 624.8136,
+            "r": 537.3823000000002,
+            "b": 603.0759732251521,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            87
+          ]
+        }
+      ],
+      "orig": "\u00b7 feeling rushed to complete tasks such as bathing, dressing, or other daily activities",
+      "text": "feeling rushed to complete tasks such as bathing, dressing, or other daily activities",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/26",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 309.0,
+            "t": 594.8136,
+            "r": 547.3902999999998,
+            "b": 573.0759732251521,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            64
+          ]
+        }
+      ],
+      "orig": "\u00b7 feeling a loss of privacy or modesty, or other loss of control",
+      "text": "feeling a loss of privacy or modesty, or other loss of control",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/27",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 309.0,
+            "t": 564.8136,
+            "r": 560.9712999999998,
+            "b": 543.0759732251521,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            71
+          ]
+        }
+      ],
+      "orig": "\u00b7 sensing frustration, anxiety, or other emotional distress from others",
+      "text": "sensing frustration, anxiety, or other emotional distress from others",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/28",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 309.0,
+            "t": 534.8136,
+            "r": 395.8770999999999,
+            "b": 527.0759732251521,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            19
+          ]
+        }
+      ],
+      "orig": "\u00b7 perceived threats",
+      "text": "perceived threats",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/29",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 36.0,
+            "t": 504.8136,
+            "r": 548.1332999999997,
+            "b": 469.07597322515215,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            281
+          ]
+        }
+      ],
+      "orig": "Symptoms of psychosis in people with dementia are often due to changes happening in the brain. They may also be caused by medical illness, or by medication changes, side effects, or interactions. It's important to talk with a doctor about all the possible causes of these symptoms.",
+      "text": "Symptoms of psychosis in people with dementia are often due to changes happening in the brain. They may also be caused by medical illness, or by medication changes, side effects, or interactions. It's important to talk with a doctor about all the possible causes of these symptoms."
+    },
+    {
+      "self_ref": "#/texts/30",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 36.0,
+            "t": 447.0136,
+            "r": 527.9835000000003,
+            "b": 433.44722831858405,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            51
+          ]
+        }
+      ],
+      "orig": "EVALUATION AND TREATMENT OF AGITATION AND PSYCHOSIS",
+      "text": "EVALUATION AND TREATMENT OF AGITATION AND PSYCHOSIS",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/31",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 36.0,
+            "t": 414.8136,
+            "r": 207.07020000000006,
+            "b": 406.79485,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            35
+          ]
+        }
+      ],
+      "orig": "See a Doctor for a Thorough Checkup",
+      "text": "See a Doctor for a Thorough Checkup",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/32",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 36.0,
+            "t": 400.8136,
+            "r": 575.7335999999998,
+            "b": 365.07597322515215,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            339
+          ]
+        }
+      ],
+      "orig": "It is important to see a doctor for a thorough checkup. Agitation and psychosis may worsen if they are not addressed. The doctor will recommend appropriate treatment options based on the type of dementia, specific symptoms and severity, and the unique situation and preferences of both the person living with dementia and their caregivers.",
+      "text": "It is important to see a doctor for a thorough checkup. Agitation and psychosis may worsen if they are not addressed. The doctor will recommend appropriate treatment options based on the type of dementia, specific symptoms and severity, and the unique situation and preferences of both the person living with dementia and their caregivers."
+    },
+    {
+      "self_ref": "#/texts/33",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 36.0,
+            "t": 344.8136,
+            "r": 186.9102,
+            "b": 336.79485,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            32
+          ]
+        }
+      ],
+      "orig": "Try Non-Medication Options First",
+      "text": "Try Non-Medication Options First",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/34",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 36.0,
+            "t": 330.8136,
+            "r": 561.5252999999999,
+            "b": 295.07597322515215,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            334
+          ]
+        }
+      ],
+      "orig": "Experts recommend starting with non-medication options for treating agitation or psychosis, except in cases of emergency. It is important to know that everyone responds differently to treatment. If one approach does not work, try another one. These non-medication options are not usually harmful, and may include having the caregiver:",
+      "text": "Experts recommend starting with non-medication options for treating agitation or psychosis, except in cases of emergency. It is important to know that everyone responds differently to treatment. If one approach does not work, try another one. These non-medication options are not usually harmful, and may include having the caregiver:"
+    },
+    {
+      "self_ref": "#/texts/35",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 36.0,
+            "t": 272.81359999999995,
+            "r": 453.13029999999986,
+            "b": 265.0759732251522,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            92
+          ]
+        }
+      ],
+      "orig": "\u00b7 modify the environment, for example, reduce noise, or remove items that could be upsetting",
+      "text": "modify the environment, for example, reduce noise, or remove items that could be upsetting",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/36",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 36.0,
+            "t": 256.81359999999995,
+            "r": 175.68009999999995,
+            "b": 249.0759732251521,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            30
+          ]
+        }
+      ],
+      "orig": "\u00b7 encourage positive behaviors",
+      "text": "encourage positive behaviors",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/37",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 36.0,
+            "t": 240.81359999999995,
+            "r": 226.0,
+            "b": 233.0759732251521,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            45
+          ]
+        }
+      ],
+      "orig": "\u00b7 involving the person in activities such as:",
+      "text": "involving the person in activities such as:",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/38",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 48.0,
+            "t": 224.81359999999995,
+            "r": 116.08510000000001,
+            "b": 217.0759732251521,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            15
+          ]
+        }
+      ],
+      "orig": "\u00b7 taking a walk",
+      "text": "taking a walk",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/39",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 48.0,
+            "t": 208.81359999999995,
+            "r": 255.05229999999992,
+            "b": 201.0759732251521,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            45
+          ]
+        }
+      ],
+      "orig": "\u00b7 talking about memories or looking at photos",
+      "text": "talking about memories or looking at photos",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/40",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 48.0,
+            "t": 192.81359999999995,
+            "r": 105.97899999999997,
+            "b": 185.0759732251521,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "\u00b7 meditating",
+      "text": "meditating",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/41",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 48.0,
+            "t": 176.81359999999995,
+            "r": 177.76209999999995,
+            "b": 169.0759732251521,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            30
+          ]
+        }
+      ],
+      "orig": "\u00b7 playing their favorite music",
+      "text": "playing their favorite music",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/42",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 48.0,
+            "t": 160.81359999999995,
+            "r": 132.30309999999997,
+            "b": 153.0759732251521,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            19
+          ]
+        }
+      ],
+      "orig": "\u00b7 coloring pictures",
+      "text": "coloring pictures",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/43",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 48.0,
+            "t": 144.81359999999995,
+            "r": 232.03119999999996,
+            "b": 137.0759732251521,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            42
+          ]
+        }
+      ],
+      "orig": "\u00b7 playing with or petting a trained animal",
+      "text": "playing with or petting a trained animal",
+      "enumerated": false,
+      "marker": "\u00b7"
+    },
+    {
+      "self_ref": "#/texts/44",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 36.0,
+            "t": 116.81359999999995,
+            "r": 569.0934000000003,
+            "b": 53.0759732251521,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            513
+          ]
+        }
+      ],
+      "orig": "It is important to continue to use non-medication approaches even if medication treatment is also being used. More information and tips for managing the symptoms of dementia are included under the Additional Resources section. Caregivers can learn to understand these symptoms better and improve communication skills with the person living with dementia. By learning how to care for and cope with the symptoms of agitation and psychosis, families can reduce their sense of burden and improve their own well-being.",
+      "text": "It is important to continue to use non-medication approaches even if medication treatment is also being used. More information and tips for managing the symptoms of dementia are included under the Additional Resources section. Caregivers can learn to understand these symptoms better and improve communication skills with the person living with dementia. By learning how to care for and cope with the symptoms of agitation and psychosis, families can reduce their sense of burden and improve their own well-being."
+    },
+    {
+      "self_ref": "#/texts/45",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 303.345,
+            "t": 25.500099999999975,
+            "r": 308.65500000000003,
+            "b": 17.76247322515212,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            1
+          ]
+        }
+      ],
+      "orig": "2",
+      "text": "2"
+    },
+    {
+      "self_ref": "#/texts/46",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 36.0,
+            "t": 717.9001,
+            "r": 198.75420000000008,
+            "b": 709.88135,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            34
+          ]
+        }
+      ],
+      "orig": "Consider Antipsychotic Medications",
+      "text": "Consider Antipsychotic Medications",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/47",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 36.0,
+            "t": 703.9001,
+            "r": 573.9623999999999,
+            "b": 654.1624732251521,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            456
+          ]
+        }
+      ],
+      "orig": "Medication options to treat agitation or psychosis may involve using antipsychotics. Common antipsychotic medications include risperidone, olanzapine, aripiprazole, quetiapine, and haloperidol. The decision to use these medications should be made carefully and in consultation with a doctor. Antipsychotic medications should only be used in cases of emergency or when agitation or symptoms of psychosis are severe, dangerous, or cause significant distress.",
+      "text": "Medication options to treat agitation or psychosis may involve using antipsychotics. Common antipsychotic medications include risperidone, olanzapine, aripiprazole, quetiapine, and haloperidol. The decision to use these medications should be made carefully and in consultation with a doctor. Antipsychotic medications should only be used in cases of emergency or when agitation or symptoms of psychosis are severe, dangerous, or cause significant distress."
+    },
+    {
+      "self_ref": "#/texts/48",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 36.0,
+            "t": 633.9001,
+            "r": 560.6432999999998,
+            "b": 584.1624732251521,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            371
+          ]
+        }
+      ],
+      "orig": "How effective antipsychotic medications are may vary depending on things such as the type of dementia, severity of symptoms, and other unique situations. On average, the benefit of antipsychotic medications in clinical studies is small. For some individuals, they may reduce distress, make it easier for caregivers to provide care, and improve safety and quality of life.",
+      "text": "How effective antipsychotic medications are may vary depending on things such as the type of dementia, severity of symptoms, and other unique situations. On average, the benefit of antipsychotic medications in clinical studies is small. For some individuals, they may reduce distress, make it easier for caregivers to provide care, and improve safety and quality of life."
+    },
+    {
+      "self_ref": "#/texts/49",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 36.0,
+            "t": 563.9001,
+            "r": 303.74730000000005,
+            "b": 555.88135,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            58
+          ]
+        }
+      ],
+      "orig": "Review Possible Side Effects of Medication with the Doctor",
+      "text": "Review Possible Side Effects of Medication with the Doctor",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/50",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 36.0,
+            "t": 549.9001,
+            "r": 571.3082999999998,
+            "b": 458.16247322515216,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            752
+          ]
+        }
+      ],
+      "orig": "Like all prescription medications, antipsychotics have a risk of side effects that can range from mild to severe. Drowsiness is very common with antipsychotic treatment. Some people who take an antipsychotic medication experience weight gain, lightheadedness, and changes in walking. Although rare, older adults may have an increased chance of having more severe side effects such as a stroke or dying. The FDA has placed a warning on the labeling of all antipsychotic medications that describes this risk. Although younger individuals who take antipsychotic medication have an increased risk of developing diabetes or changes in blood lipids, close monitoring is important in individuals of all ages. The doctor will also check for these side effects.",
+      "text": "Like all prescription medications, antipsychotics have a risk of side effects that can range from mild to severe. Drowsiness is very common with antipsychotic treatment. Some people who take an antipsychotic medication experience weight gain, lightheadedness, and changes in walking. Although rare, older adults may have an increased chance of having more severe side effects such as a stroke or dying. The FDA has placed a warning on the labeling of all antipsychotic medications that describes this risk. Although younger individuals who take antipsychotic medication have an increased risk of developing diabetes or changes in blood lipids, close monitoring is important in individuals of all ages. The doctor will also check for these side effects."
+    },
+    {
+      "self_ref": "#/texts/51",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 36.0,
+            "t": 437.9001,
+            "r": 293.5863000000001,
+            "b": 429.88135,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            56
+          ]
+        }
+      ],
+      "orig": "Discuss Benefits and Risks of Medication with the Doctor",
+      "text": "Discuss Benefits and Risks of Medication with the Doctor",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/52",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 36.0,
+            "t": 423.9001,
+            "r": 574.5833999999999,
+            "b": 332.16247322515216,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            745
+          ]
+        }
+      ],
+      "orig": "People living with dementia and caregivers should discuss the potential risks and benefits of any antipsychotic medication with their doctor. This will help them make an informed decision about prescription medication use. Be sure to communicate to the doctor any previous side effects from a specific medication, as well as preferred treatment choices. It is important to know that everyone responds to medications differently. If one medicine does not work, the doctor may suggest trying another one. It is also important to understand that treating agitation or psychosis with medications involves coordination among care providers, including pharmacists. This helps prevent harmful drug interactions or impacting on other chronic conditions.",
+      "text": "People living with dementia and caregivers should discuss the potential risks and benefits of any antipsychotic medication with their doctor. This will help them make an informed decision about prescription medication use. Be sure to communicate to the doctor any previous side effects from a specific medication, as well as preferred treatment choices. It is important to know that everyone responds to medications differently. If one medicine does not work, the doctor may suggest trying another one. It is also important to understand that treating agitation or psychosis with medications involves coordination among care providers, including pharmacists. This helps prevent harmful drug interactions or impacting on other chronic conditions."
+    },
+    {
+      "self_ref": "#/texts/53",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 36.0,
+            "t": 311.0001,
+            "r": 418.9643999999999,
+            "b": 300.14700265486726,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            49
+          ]
+        }
+      ],
+      "orig": "WHAT TO DO WHEN USING AN ANTIPSYCHOTIC MEDICATION",
+      "text": "WHAT TO DO WHEN USING AN ANTIPSYCHOTIC MEDICATION",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/54",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 36.0,
+            "t": 280.9001,
+            "r": 239.30820000000003,
+            "b": 272.88135,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            43
+          ]
+        }
+      ],
+      "orig": "Ask the Doctor about Starting at a Low Dose",
+      "text": "Ask the Doctor about Starting at a Low Dose",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/55",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 36.0,
+            "t": 266.90010000000007,
+            "r": 556.3494,
+            "b": 245.1624732251521,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            235
+          ]
+        }
+      ],
+      "orig": "For older people with dementia, a common starting dose is one-third to one-half the dose that is used with a younger adult, or the smallest tablet available. Doses should be increased slowly to the lowest amount that relieves symptoms.",
+      "text": "For older people with dementia, a common starting dose is one-third to one-half the dose that is used with a younger adult, or the smallest tablet available. Doses should be increased slowly to the lowest amount that relieves symptoms."
+    },
+    {
+      "self_ref": "#/texts/56",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 36.0,
+            "t": 224.90010000000007,
+            "r": 306.8163,
+            "b": 216.88135,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            57
+          ]
+        }
+      ],
+      "orig": "Work with the Doctor to Monitor Response and Side Effects",
+      "text": "Work with the Doctor to Monitor Response and Side Effects",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/57",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 36.0,
+            "t": 210.90010000000007,
+            "r": 573.0174000000002,
+            "b": 147.1624732251521,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            529
+          ]
+        }
+      ],
+      "orig": "Talk to the doctor regularly to see if symptoms have improved and if there are any side effects. It may be helpful to write down and share information with the doctor about any responses or side effects to the prescribed medication, or changes in other medications or medical conditions.. If there are side effects, discuss with the doctor whether to continue the medication, decrease the amount, or stop taking it. (Sample symptom tracker: http://alzlive.com/wp-content/ uploads/2015/08/Biography_Based_Care-Symptom_Tracker.pdf)",
+      "text": "Talk to the doctor regularly to see if symptoms have improved and if there are any side effects. It may be helpful to write down and share information with the doctor about any responses or side effects to the prescribed medication, or changes in other medications or medical conditions.. If there are side effects, discuss with the doctor whether to continue the medication, decrease the amount, or stop taking it. (Sample symptom tracker: http://alzlive.com/wp-content/ uploads/2015/08/Biography_Based_Care-Symptom_Tracker.pdf)"
+    },
+    {
+      "self_ref": "#/texts/58",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 36.0,
+            "t": 126.90009999999995,
+            "r": 306.2223,
+            "b": 118.88135,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            56
+          ]
+        }
+      ],
+      "orig": "Talk to the Doctor about Checking Response at Four Weeks",
+      "text": "Talk to the Doctor about Checking Response at Four Weeks",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/59",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 36.0,
+            "t": 112.90009999999995,
+            "r": 571.8843,
+            "b": 77.1624732251521,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            277
+          ]
+        }
+      ],
+      "orig": "If the symptoms have not changed after taking an adequate amount of the medication for four weeks, a doctor should lower the dose and stop the medication to avoid potential harms. If severe, dangerous, or distressing symptoms continue, talk to the doctor about what to do next.",
+      "text": "If the symptoms have not changed after taking an adequate amount of the medication for four weeks, a doctor should lower the dose and stop the medication to avoid potential harms. If severe, dangerous, or distressing symptoms continue, talk to the doctor about what to do next."
+    },
+    {
+      "self_ref": "#/texts/60",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 324.6152,
+            "t": 772.2002,
+            "r": 576.0013999999999,
+            "b": 756.5072422535211,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            27
+          ]
+        }
+      ],
+      "orig": "Patient and Caregiver Guide",
+      "text": "Patient and Caregiver Guide",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/61",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 303.2551,
+            "t": 25.500099999999975,
+            "r": 308.74510000000004,
+            "b": 17.76247322515212,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            1
+          ]
+        }
+      ],
+      "orig": "3",
+      "text": "3"
+    },
+    {
+      "self_ref": "#/texts/62",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 324.6152,
+            "t": 772.2002,
+            "r": 576.0013999999999,
+            "b": 756.5072422535211,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            27
+          ]
+        }
+      ],
+      "orig": "Patient and Caregiver Guide",
+      "text": "Patient and Caregiver Guide",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/63",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 36.0,
+            "t": 717.9001,
+            "r": 337.67730000000006,
+            "b": 709.88135,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            63
+          ]
+        }
+      ],
+      "orig": "Ask the Doctor about Stopping the Medication within Four Months",
+      "text": "Ask the Doctor about Stopping the Medication within Four Months",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/64",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 36.0,
+            "t": 703.9001,
+            "r": 569.6343,
+            "b": 654.1624732251521,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            469
+          ]
+        }
+      ],
+      "orig": "To reduce potential harms from the antipsychotic medication, the doctor should try to slowly stop the medication within four months or sooner, if appropriate. The person living with dementia should see the doctor each month and for at least four months after the medication is stopped. If the symptoms return while decreasing or stopping the medication, talk with the doctor about what to do next, which may include continuing the medication or other treatment options.",
+      "text": "To reduce potential harms from the antipsychotic medication, the doctor should try to slowly stop the medication within four months or sooner, if appropriate. The person living with dementia should see the doctor each month and for at least four months after the medication is stopped. If the symptoms return while decreasing or stopping the medication, talk with the doctor about what to do next, which may include continuing the medication or other treatment options."
+    },
+    {
+      "self_ref": "#/texts/65",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 36.0,
+            "t": 634.4418,
+            "r": 421.0635000000001,
+            "b": 603.875428318584,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            65
+          ]
+        }
+      ],
+      "orig": "OTHER IMPORTANT INFORMATION ABOUT USING ANTIPSYCHOTIC MEDICATIONS",
+      "text": "OTHER IMPORTANT INFORMATION ABOUT USING ANTIPSYCHOTIC MEDICATIONS",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/66",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 36.0,
+            "t": 585.2417999999999,
+            "r": 564.9471000000001,
+            "b": 563.504173225152,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            228
+          ]
+        }
+      ],
+      "orig": "Haloperidol may be appropriate for short-term use in emergencies, but not as a first line treatment. Haloperidol can be less effective than other antipsychotic medications, and though unlikely, risks, such as death, are greater.",
+      "text": "Haloperidol may be appropriate for short-term use in emergencies, but not as a first line treatment. Haloperidol can be less effective than other antipsychotic medications, and though unlikely, risks, such as death, are greater."
+    },
+    {
+      "self_ref": "#/texts/67",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 36.0,
+            "t": 543.2417999999999,
+            "r": 573.7112999999999,
+            "b": 507.50417322515216,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            305
+          ]
+        }
+      ],
+      "orig": "Some antipsychotic medications are available in a long-acting form that a doctor or nurse injects with a needle. Due to its potential harm compared to pills, long-acting antipsychotic medication should only be used if the doctor ensures that it is needed to treat a psychotic disorder other than dementia.",
+      "text": "Some antipsychotic medications are available in a long-acting form that a doctor or nurse injects with a needle. Due to its potential harm compared to pills, long-acting antipsychotic medication should only be used if the doctor ensures that it is needed to treat a psychotic disorder other than dementia."
+    },
+    {
+      "self_ref": "#/texts/68",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 119.7572,
+            "t": 477.40009999999995,
+            "r": 492.24320000000023,
+            "b": 450.54700265486724,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            112
+          ]
+        }
+      ],
+      "orig": "APA would like to thank the Alzheimer's Association for their thoughtful input in the development of this guide.",
+      "text": "APA would like to thank the Alzheimer's Association for their thoughtful input in the development of this guide.",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/69",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 36.0,
+            "t": 421.1584,
+            "r": 237.495,
+            "b": 407.592028318584,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            20
+          ]
+        }
+      ],
+      "orig": "ADDITIONAL RESOURCES",
+      "text": "ADDITIONAL RESOURCES",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/70",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 36.0,
+            "t": 380.9584,
+            "r": 186.58710000000005,
+            "b": 372.93965,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            32
+          ]
+        }
+      ],
+      "orig": "American Psychiatric Association",
+      "text": "American Psychiatric Association",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/71",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 42.0,
+            "t": 366.9584,
+            "r": 429.7261,
+            "b": 359.11192112676054,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            86
+          ]
+        }
+      ],
+      "orig": "Help With Alzheimer's Disease: https://www.psychiatry.org/patients-families/alzheimers",
+      "text": "Help With Alzheimer's Disease: https://www.psychiatry.org/patients-families/alzheimers"
+    },
+    {
+      "self_ref": "#/texts/72",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 36.0,
+            "t": 346.9584,
+            "r": 144.44910000000002,
+            "b": 338.93965,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            23
+          ]
+        }
+      ],
+      "orig": "Alzheimer's Association",
+      "text": "Alzheimer's Association",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/73",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 42.0,
+            "t": 332.9584,
+            "r": 404.85099999999994,
+            "b": 325.11192112676054,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            79
+          ]
+        }
+      ],
+      "orig": "Overview of Alzheimer's Disease: http://www.alz.org/alzheimers_disease_1973.asp",
+      "text": "Overview of Alzheimer's Disease: http://www.alz.org/alzheimers_disease_1973.asp"
+    },
+    {
+      "self_ref": "#/texts/74",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 42.0,
+            "t": 318.9584,
+            "r": 286.66310000000004,
+            "b": 311.11192112676054,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            54
+          ]
+        }
+      ],
+      "orig": "Caregiver Center: http://www.alz.org/care/overview.asp",
+      "text": "Caregiver Center: http://www.alz.org/care/overview.asp"
+    },
+    {
+      "self_ref": "#/texts/75",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 42.0,
+            "t": 304.9584,
+            "r": 445.99859999999995,
+            "b": 297.11192112676054,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            89
+          ]
+        }
+      ],
+      "orig": "Anxiety and Agitation: https://www.alz.org/care/alzheimers-dementia-agitation-anxiety.asp",
+      "text": "Anxiety and Agitation: https://www.alz.org/care/alzheimers-dementia-agitation-anxiety.asp"
+    },
+    {
+      "self_ref": "#/texts/76",
+      "parent": {
+        "$ref": "#/groups/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 42.0,
+            "t": 290.9584,
+            "r": 447.22299999999996,
+            "b": 283.11192112676054,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            87
+          ]
+        }
+      ],
+      "orig": "Behavior Treatments: https://www.alz.org/alzheimers_disease_treatments_for_behavior.asp",
+      "text": "Behavior Treatments: https://www.alz.org/alzheimers_disease_treatments_for_behavior.asp"
+    },
+    {
+      "self_ref": "#/texts/77",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 36.0,
+            "t": 270.9584,
+            "r": 351.0234000000001,
+            "b": 262.93965000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            68
+          ]
+        }
+      ],
+      "orig": "National Institute on Aging: Alzheimer's Disease & Related Dementias",
+      "text": "National Institute on Aging: Alzheimer's Disease & Related Dementias",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/78",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 42.0,
+            "t": 256.9584,
+            "r": 373.86349999999993,
+            "b": 249.11192112676054,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            72
+          ]
+        }
+      ],
+      "orig": "Overview of Alzheimer's and Dementia: https://www.nia.nih.gov/alzheimers",
+      "text": "Overview of Alzheimer's and Dementia: https://www.nia.nih.gov/alzheimers"
+    },
+    {
+      "self_ref": "#/texts/79",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 42.0,
+            "t": 242.95839999999998,
+            "r": 374.6386,
+            "b": 235.11192112676054,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            72
+          ]
+        }
+      ],
+      "orig": "Treatment: https://www.nia.nih.gov/health/how-alzheimers-disease-treated",
+      "text": "Treatment: https://www.nia.nih.gov/health/how-alzheimers-disease-treated"
+    },
+    {
+      "self_ref": "#/texts/80",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 42.0,
+            "t": 228.95839999999998,
+            "r": 400.26059999999995,
+            "b": 221.11192112676054,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            80
+          ]
+        }
+      ],
+      "orig": "Information for Caregivers: https://www.nia.nih.gov/health/alzheimers/caregiving",
+      "text": "Information for Caregivers: https://www.nia.nih.gov/health/alzheimers/caregiving"
+    },
+    {
+      "self_ref": "#/texts/81",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 42.0,
+            "t": 214.95839999999998,
+            "r": 463.90869999999995,
+            "b": 207.11192112676054,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            89
+          ]
+        }
+      ],
+      "orig": "Managing Medications: https://www.nia.nih.gov/health/managing-medicines-person-alzheimers",
+      "text": "Managing Medications: https://www.nia.nih.gov/health/managing-medicines-person-alzheimers"
+    },
+    {
+      "self_ref": "#/texts/82",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 42.0,
+            "t": 200.95839999999998,
+            "r": 470.5328000000001,
+            "b": 193.11192112676054,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            93
+          ]
+        }
+      ],
+      "orig": "Medication Tracking Sheet: https://www.nia.nih.gov/health/tracking-your-medications-worksheet",
+      "text": "Medication Tracking Sheet: https://www.nia.nih.gov/health/tracking-your-medications-worksheet"
+    },
+    {
+      "self_ref": "#/texts/83",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 36.0,
+            "t": 180.95839999999998,
+            "r": 87.71399999999998,
+            "b": 172.93965000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Mayo Clinic",
+      "text": "Mayo Clinic",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/84",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 42.0,
+            "t": 166.95839999999998,
+            "r": 477.4008000000011,
+            "b": 159.11192112676054,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            91
+          ]
+        }
+      ],
+      "orig": "Dementia Overview: http://www.mayoclinic.org/diseases-conditions/dementia/home/ovc-20198502",
+      "text": "Dementia Overview: http://www.mayoclinic.org/diseases-conditions/dementia/home/ovc-20198502"
+    },
+    {
+      "self_ref": "#/texts/85",
+      "parent": {
+        "$ref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 36.0,
+            "t": 146.95839999999998,
+            "r": 293.47830000000016,
+            "b": 138.93965000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            56
+          ]
+        }
+      ],
+      "orig": "Family Caregiver Alliance: National Center on Caregiving",
+      "text": "Family Caregiver Alliance: National Center on Caregiving",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/86",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 42.0,
+            "t": 132.95839999999998,
+            "r": 160.38510000000002,
+            "b": 125.11192112676054,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            26
+          ]
+        }
+      ],
+      "orig": "https://www.caregiver.org/",
+      "text": "https://www.caregiver.org/"
+    },
+    {
+      "self_ref": "#/texts/87",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 36.0,
+            "t": 106.29999999999995,
+            "r": 574.1922000000004,
+            "b": 55.28184584178496,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            822
+          ]
+        }
+      ],
+      "orig": "This Patient and Caregiver Guide, including all text, graphics, images and any other material contained herein, is for informational purposes only and is not a substitute for, is not designed to, and does not provide medical advice, diagnosis or treatment. You should always seek the advice of a qualified health provider regarding your questions about any medical condition. Do not ever disregard professional medical advice or delay in seeking it because of something you have read in this Patient and Caregiver Guide. The American Psychiatric Association does not recommend nor endorse any specific products, procedures, opinions or other information that may be mentioned in this Patient and Caregiver Guide. Reliance on any information contained in this Patient and Caregiver Guide is solely at the reader's own risk.",
+      "text": "This Patient and Caregiver Guide, including all text, graphics, images and any other material contained herein, is for informational purposes only and is not a substitute for, is not designed to, and does not provide medical advice, diagnosis or treatment. You should always seek the advice of a qualified health provider regarding your questions about any medical condition. Do not ever disregard professional medical advice or delay in seeking it because of something you have read in this Patient and Caregiver Guide. The American Psychiatric Association does not recommend nor endorse any specific products, procedures, opinions or other information that may be mentioned in this Patient and Caregiver Guide. Reliance on any information contained in this Patient and Caregiver Guide is solely at the reader's own risk."
+    },
+    {
+      "self_ref": "#/texts/88",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 303.0121,
+            "t": 25.500099999999975,
+            "r": 308.9881,
+            "b": 17.76247322515212,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            1
+          ]
+        }
+      ],
+      "orig": "4",
+      "text": "4"
+    }
+  ],
+  "pictures": [
+    {
+      "self_ref": "#/pictures/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 0.0,
+            "t": 791.8227027654648,
+            "r": 611.8595581054688,
+            "b": 588.3046264648438,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "annotations": []
+    },
+    {
+      "self_ref": "#/pictures/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 453.9370422363281,
+            "t": 571.0319213867188,
+            "r": 575.383056640625,
+            "b": 530.1892700195312,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "annotations": []
+    }
+  ],
+  "tables": [],
+  "key_value_items": [],
+  "form_items": [],
+  "pages": {
+    "1": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 1
+    },
+    "2": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 2
+    },
+    "3": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 3
+    },
+    "4": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 4
+    }
+  }
+}

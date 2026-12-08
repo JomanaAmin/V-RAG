@@ -1,0 +1,14 @@
+{
+  "url": "https://www.nia.nih.gov/health/alzheimers-symptoms-and-diagnosis/how-alzheimers-disease-diagnosed",
+  "final_url": "https://www.nia.nih.gov/health/alzheimers-symptoms-and-diagnosis/how-alzheimers-disease-diagnosed",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "etag": "\"1795649059-gzip\"",
+  "last_modified": "Wed, 25 Nov 2026 23:24:19 GMT",
+  "size": 65308,
+  "sha256": "d5e358d8b4a84d5740ad1ba0f856e319c15cdc0647bad936ff0a3a845901a261",
+  "raw_file_path": "rag_cache/raw_files/ADRD-100.html",
+  "kind": "html",
+  "fetched_at": "2026-11-28T19:09:12+00:00",
+  "checked_at": "2026-11-28T19:09:12+00:00"
+}

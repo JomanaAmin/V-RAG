@@ -1,0 +1,14 @@
+{
+  "url": "https://www.nia.nih.gov/health/alzheimers-caregiving/alzheimers-caregiving-finding-long-term-care",
+  "final_url": "https://www.nia.nih.gov/health/alzheimers-caregiving/alzheimers-caregiving-finding-long-term-care",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "etag": "\"1795649072-gzip\"",
+  "last_modified": "Wed, 25 Nov 2026 23:24:32 GMT",
+  "size": 66627,
+  "sha256": "369de34b8471aebffef3787702eb49e0fad291e855b9f8ce5277cf14c2ef930b",
+  "raw_file_path": "rag_cache/raw_files/ADRD-109.html",
+  "kind": "html",
+  "fetched_at": "2026-11-28T19:09:26+00:00",
+  "checked_at": "2026-11-28T19:09:26+00:00"
+}

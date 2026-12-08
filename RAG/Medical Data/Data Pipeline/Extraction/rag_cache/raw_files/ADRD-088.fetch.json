@@ -1,0 +1,14 @@
+{
+  "url": "https://www.nia.nih.gov/sites/default/files/2024-09/support-after-dementia-diagnosis.pdf",
+  "final_url": "https://www.nia.nih.gov/sites/default/files/2024-09/support-after-dementia-diagnosis.pdf",
+  "http_status": 200,
+  "content_type": "application/pdf",
+  "etag": "W/\"31c3d6-622f3978f1188\"",
+  "last_modified": "Wed, 25 Sep 2024 15:51:15 GMT",
+  "size": 3261398,
+  "sha256": "05b4a78f82752b5ec81b5d02d66fb5346b9c3e358f0f5e0b1e39fed23bfc0d5e",
+  "raw_file_path": "rag_cache/raw_files/ADRD-088.pdf",
+  "kind": "pdf",
+  "fetched_at": "2026-11-28T19:08:59+00:00",
+  "checked_at": "2026-11-28T19:08:59+00:00"
+}

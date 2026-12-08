@@ -1,0 +1,13 @@
+[language_switch] [Español](/espanol/caidas/como-prevenir-caidas-cada-habitacion-hogar)
+[image_caption] Read and share this infographic and help spread the word about how to help prevent falls.
+[image_placeholder] <!-- image -->
+[section_dropped(2 blocks)] ### You may also be interested in
+[  in_section] - Reading more about [falls and falls prevention](/health/prevent-falls-and-frac
+[resource_blurb] **National Resource Center on Supportive Housing and Home Modifications** 213-74
+[resource_blurb] **Rebuilding Together** 800-473-4229 [info@rebuildingtogether.org](mailto:info@r
+[resource_blurb] **Centers for Disease Control and Prevention** 800-232-4636 [cdcinfo@cdc.gov](ma
+[resource_blurb] **National Center for Injury Prevention and Control** Centers for Disease Contro
+[resource_blurb] **National Falls Prevention Resource Center** 571-527-3900 [www.ncoa.org/center-
+[footer] This content is provided by the NIH National Institute on Aging (NIA). NIA scien
+[footer] Content reviewed: September 12, 2022
+[empty_heading] ### For more information

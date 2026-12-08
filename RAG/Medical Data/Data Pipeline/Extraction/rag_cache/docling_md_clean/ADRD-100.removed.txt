@@ -1,0 +1,14 @@
+[redirect_sentence] Learn more about biomarkers and Alzheimer's detection and research .
+[promo_or_banner] - Clinical trials on Alzheimer's disease An early diagnosis can provide people w
+[image_caption] Doctor showing brain scan images to an older couple.
+[image_placeholder] <!-- image -->
+[redirect_sentence] inside: Early, accurate diagnosis may be beneficial to some people f
+[section_dropped(7 blocks)] ### You may also be interested in
+[  in_section] - Exploring [next steps after a dementia diagnosis](/health/alzheimers-treatment
+[  in_section] ### For more information about Alzheimer's
+[  in_section] **NIA Alzheimer's and related Dementias Education and Referral (ADEAR) Center** 
+[  in_section] **Alzheimers.gov** [www.alzheimers.gov](http://www.alzheimers.gov/) Explore the 
+[  in_section] **Eldercare Locator** 800-677-1116 [eldercarelocator@USAging.org](mailto:elderca
+[  in_section] **MedlinePlus** National Library of Medicine [www.medlineplus.gov](http://www.me
+[footer] This content is provided by the NIH National Institute on Aging (NIA). NIA scien
+[footer] Content reviewed: December 8, 2022

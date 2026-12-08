@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0",
+  "source_id": "ADRD-002",
+  "rag_metadata": {
+    "source_id": "ADRD-002",
+    "title": "Dementia: assessment, management and support for people living with dementia and their carers (NG97) – PDF",
+    "url": "https://nice.org.uk/guidance/ng97/resources/AD-assessment-management-and-support-for-people-living-with-AD-and-their-carers-pdf-1837760199109",
+    "organization": "NICE (UK)",
+    "document_type": "Guideline",
+    "publication_date": "2018-06-20",
+    "last_updated": "unverified (PDF footer shows © NICE 2024)",
+    "categories": "1. Condition Overview & Progression; 2. Diagnosis & Care Planning; 3. Medications; 4. Behavioral & Psychological Symptoms (BPSD); 5. Daily Living & Communication; 6. Physical Health & Comorbidities; 7. Safety, Risks & Emergencies; 8. Caregiver Health & Support",
+    "audience": "Clinician; Caregiver",
+    "kb_categories": "C1 Condition Overview & Progression; C2 Diagnosis & Care Planning; C3 Medications; C4 BPSD; C5 Daily Living & Communication; C6 Physical Health & Comorbidities; C7 Safety, Risks & Emergencies; C8 Caregiver Health & Support",
+    "specific_topics": "C1 subtypes & progression; C2 history, brief cognitive tests (6CIT, Mini-Cog), referral, subtype diagnosis, CSF/PET/SPECT, advance care planning, care coordination, memory services; C3 AChE inhibitors & memantine by subtype, anticholinergic burden, do-not-offer list; C4 distress assessment, psychosocial first, antipsychotic limits (lowest dose, review ≥6-weekly), depression/anxiety, sleep (no melatonin); C5 activities, cognitive stimulation, eating & drinking, communication; C6 pain, falls, diabetes, incontinence, hearing/vision; C7 hospital admission & delirium risk, driving info, restraint; C8 carer psychoeducation, carer assessment, respite, carer depression risk",
+    "conditions_covered": "Dementia: Alzheimer's, vascular, DLB, Parkinson's disease dementia, FTD, mixed",
+    "source_type": "Clinical guideline (full text)"
+  },
+  "source_management": {
+    "credibility_notes": "T1. Authoritative clinical guidelines. Final Version. 46 pages.",
+    "credibility_notes_reassessed": "NICE; published 20 Jun 2018, © NICE 2024; 'Update information' lists minor changes Oct 2024 (valproate links) and Oct 2021. Recommendations graded offer/consider. Read in full this pass.",
+    "decision": "Include",
+    "local_file": null,
+    "extraction_status": "Pending",
+    "user_note": null,
+    "academic_decision": "INCLUDE",
+    "academic_reason": "Authoritative guideline; best single source for categories 2–8.",
+    "rag_decision": "INCLUDE",
+    "rag_reason": "Only source read in full; covers all eight categories. Needs plain-language rewriting (clinician wording); UK-specific (DVLA, Care Act, NHS); © NICE Notice of Rights restricts reuse.",
+    "screening_notes": "Ingestion artefact of choice. UK-specific items (DVLA, Mental Capacity Act, Care Act) should be tagged 'UK'.",
+    "verification_status": "VERIFIED – fetched directly 2026-11-23; URL accessible and title matches. PDF fetched and read in full (46 pp).",
+    "categories_previous": "Diagnosis & Assessment; Treatment – Non-pharmacological; Caregiving & Support",
+    "_original_column_names": {
+      "user_note": "user_note (unnamed in original)"
+    }
+  },
+  "extraction": {
+    "final_url": "https://www.nice.org.uk/guidance/ng97/resources/AD-assessment-management-and-support-for-people-living-with-AD-and-their-carers-pdf-1837760199109",
+    "extraction_status": "EXTRACTED",
+    "extraction_method": "docling-pdf",
+    "extraction_date": "2026-11-28T23:30:08+00:00",
+    "raw_file_path": "rag_cache/raw_files/ADRD-002.pdf",
+    "markdown_path": "rag_cache/docling_md/ADRD-002.md",
+    "structured_json_path": "rag_cache/docling_json/ADRD-002.json",
+    "content_hash": "fbd7afb0567269624a57f98aa74ead251643cf7908629cb7a4ba9ff50add8176",
+    "extracted_characters": 76791,
+    "duplicate_of": null,
+    "quality_review_status": "OK",
+    "quality_flags": [],
+    "extraction_notes": "No quality flags.",
+    "page_count": 46,
+    "docling_version": "2.145.0",
+    "pipeline_version": "1.1",
+    "reused_from_previous_run": true,
+    "fingerprint": "cd7802698b436da4719717b0dee5f8baf5184f3307f7f5a28b590baa40b5eda9",
+    "quality_details": {
+      "expected_pages": 46,
+      "processed_pages": 46,
+      "low_text_pages": []
+    },
+    "raw_sha256": "f6fbfd68b0f58941a690ac45d580e2df0d5f03642ae20a896184ed81f3147195"
+  },
+  "access_check": {
+    "check_date": "2026-12-06T21:34:10+00:00",
+    "source_kind": "url",
+    "access_status": "OK_PDF",
+    "access_note": "Valid PDF signature (243,762 bytes). From cache; last live check 2026-11-28T19:08:06+00:00.",
+    "needs_manual_retrieval": false,
+    "ready_for_extraction": true,
+    "http_status": 200,
+    "content_type": "application/pdf",
+    "file_size_bytes": 243762,
+    "detected_type": "pdf",
+    "pdf_signature_valid": true,
+    "final_url": "https://www.nice.org.uk/guidance/ng97/resources/AD-assessment-management-and-support-for-people-living-with-AD-and-their-carers-pdf-1837760199109",
+    "redirected": true,
+    "cache_status": "cache_fresh",
+    "raw_file_path": "rag_cache/raw_files/ADRD-002.pdf",
+    "content_sha256": "f6fbfd68b0f58941a690ac45d580e2df0d5f03642ae20a896184ed81f3147195",
+    "flags": []
+  },
+  "extracted_candidates": {
+    "extracted_title": "Dementia: assessment, management and support for people living with dementia and their carers",
+    "extracted_last_updated": null,
+    "extracted_publication_date": null
+  },
+  "chunking_hints": {
+    "inherit_to_chunks": [
+      "source_id",
+      "title",
+      "url",
+      "organization",
+      "document_type",
+      "publication_date",
+      "last_updated",
+      "categories",
+      "audience",
+      "kb_categories",
+      "specific_topics",
+      "conditions_covered",
+      "source_type"
+    ],
+    "chunk_level_fields": [
+      "chunk_index",
+      "section_path",
+      "page_numbers"
+    ],
+    "page_numbers_available": true,
+    "section_headings_available": true,
+    "structured_json_path": "rag_cache/docling_json/ADRD-002.json",
+    "note": "Derive section/page from the Docling JSON at chunking time; leave null when not available. source_management fields are intentionally not inherited by chunks."
+  }
+}

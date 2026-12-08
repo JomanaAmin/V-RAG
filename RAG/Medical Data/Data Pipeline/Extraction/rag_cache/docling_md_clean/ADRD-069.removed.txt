@@ -1,0 +1,21 @@
+[note] HTML entities decoded (e.g. &amp; -> &)
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[citation_markers] 1, 6  in: I dentifying efficacious interventions to slow or 
+[citation_markers] 18, 8, 9  in: Nonpharmacological strategies targeting modifiable
+[citation_markers] 19  in: The US Study to Protect Brain Health Through Lifes
+[citation_markers] 21, 20  in: Figure 1. US POINTER was a phase 3, 5-site, 2-year
+[citation_markers] 19, 19  in: Participants were recruited via electronic health 
+[image_placeholder] <!-- image -->
+[citation_markers] 19  in: Eligibility was determined via mailed outreach, ph
+[image_placeholder] <!-- image -->
+[citation_markers] 22  in: Trajectories of change in cognitive z scores from 
+[image_caption] Figure 3. Change From Baseline in Global Cognitive Function Composite Score (Primary Outcome) by Structured vs Self-Guided Lifestyle Interventions
+[image_placeholder] <!-- image -->
+[citation_markers] 3  in: by 0.037 SD (95% CI, 0.010-0.064) per year. Proces
+[image_placeholder] <!-- image -->
+[citation_markers] 4  in: Data Sharing Statement: See Supplement.
+[resource_blurb] 1. Alzheimer's Association. 2025 Alzheimer's Disease Facts and Figures. Accessed
+[empty_heading] ## JAMA | Original Investigation
+[empty_heading] ## Methods

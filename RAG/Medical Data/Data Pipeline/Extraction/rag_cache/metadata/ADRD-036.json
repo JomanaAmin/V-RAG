@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "source_id": "ADRD-036",
+  "rag_metadata": {
+    "source_id": "ADRD-036",
+    "title": "What Is Dementia? Symptoms, Types, and Diagnosis (NIA)",
+    "url": "https://www.nia.nih.gov/health/alzheimers-and-dementia/what-dementia-symptoms-types-and-diagnosis",
+    "organization": "NIA (NIH)",
+    "document_type": "Patient education web page",
+    "publication_date": "unverified",
+    "last_updated": "unverified",
+    "categories": "1. Condition Overview & Progression; 2. Diagnosis & Care Planning",
+    "audience": "Patient; Caregiver; Clinician",
+    "kb_categories": "C1 Condition Overview & Progression; C2 Diagnosis & Care Planning",
+    "specific_topics": "Dementia definition, types, diagnosis, reversible causes",
+    "conditions_covered": "Dementia (all types)",
+    "source_type": "Official educational resource (web page)"
+  },
+  "source_management": {
+    "credibility_notes": "T3. Core dementia primer; covers CSF testing and reversible causes.",
+    "credibility_notes_reassessed": "NIA/NIH (US federal research agency). Plain-language consumer page; no methods or reference list reviewed. US-centric; pages are revised in place, so capture 'last reviewed' date at download. Topics inferred from title/URL until full text is read.",
+    "decision": "Include",
+    "local_file": null,
+    "extraction_status": "Pending",
+    "user_note": null,
+    "academic_decision": "EXCLUDE",
+    "academic_reason": "Educational resource.",
+    "rag_decision": "INCLUDE",
+    "rag_reason": "Core dementia primer.",
+    "screening_notes": "Duplicate user-added row (formerly ADRD-089) has been removed.",
+    "verification_status": "PARTIAL – not re-fetched in this pass; page title/excerpt was returned by live search on 2026-11-23. Accessibility not directly confirmed.",
+    "categories_previous": "Dementia Types (general); Diagnosis & Assessment; Patient Education",
+    "_original_column_names": {
+      "user_note": "user_note (unnamed in original)"
+    }
+  },
+  "extraction": {
+    "final_url": "https://www.nia.nih.gov/health/alzheimers-and-dementia/what-dementia-symptoms-types-and-diagnosis",
+    "extraction_status": "EXTRACTED",
+    "extraction_method": "bs4-main-content+docling-html",
+    "extraction_date": "2026-12-06T21:34:24+00:00",
+    "raw_file_path": "rag_cache/raw_files/ADRD-036.html",
+    "markdown_path": "rag_cache/docling_md/ADRD-036.md",
+    "structured_json_path": "rag_cache/docling_json/ADRD-036.json",
+    "content_hash": "9c969e99079931d251af1d5fb6633247df83db2371c65a6d7459743e22771773",
+    "extracted_characters": 16161,
+    "duplicate_of": null,
+    "quality_review_status": "OK",
+    "quality_flags": [],
+    "extraction_notes": "No quality flags.",
+    "page_count": null,
+    "docling_version": "2.145.0",
+    "pipeline_version": "1.1",
+    "reused_from_previous_run": false,
+    "fingerprint": "c6ab462ef1beb97749bf9a05797f81930ba9d0cdcc718f2591d4d9cf8931b984",
+    "quality_details": {
+      "main_container": "main",
+      "link_text_ratio": 0.061,
+      "cleaned_html_chars": 14035,
+      "layout_tables_unwrapped": 0,
+      "data_tables_kept": 0
+    },
+    "raw_sha256": "01d7fba097e9e54cdc03fcdfae9ee88c1449869def062f0db84f33c0fe9d69c1"
+  },
+  "access_check": {
+    "check_date": "2026-12-06T21:34:24+00:00",
+    "source_kind": "url",
+    "access_status": "OK_HTML",
+    "access_note": "HTML page. 14,035 chars of main text (container: main). From cache; last live check 2026-11-28T19:08:20+00:00.",
+    "needs_manual_retrieval": false,
+    "ready_for_extraction": true,
+    "http_status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "file_size_bytes": 74876,
+    "detected_type": "html",
+    "pdf_signature_valid": null,
+    "final_url": "https://www.nia.nih.gov/health/alzheimers-and-dementia/what-dementia-symptoms-types-and-diagnosis",
+    "redirected": false,
+    "cache_status": "cache_fresh",
+    "raw_file_path": "rag_cache/raw_files/ADRD-036.html",
+    "content_sha256": "01d7fba097e9e54cdc03fcdfae9ee88c1449869def062f0db84f33c0fe9d69c1",
+    "flags": []
+  },
+  "extracted_candidates": {
+    "extracted_title": "What Is Dementia? Symptoms, Types, and Diagnosis",
+    "extracted_last_updated": null,
+    "extracted_publication_date": null
+  },
+  "chunking_hints": {
+    "inherit_to_chunks": [
+      "source_id",
+      "title",
+      "url",
+      "organization",
+      "document_type",
+      "publication_date",
+      "last_updated",
+      "categories",
+      "audience",
+      "kb_categories",
+      "specific_topics",
+      "conditions_covered",
+      "source_type"
+    ],
+    "chunk_level_fields": [
+      "chunk_index",
+      "section_path",
+      "page_numbers"
+    ],
+    "page_numbers_available": false,
+    "section_headings_available": true,
+    "structured_json_path": "rag_cache/docling_json/ADRD-036.json",
+    "note": "Derive section/page from the Docling JSON at chunking time; leave null when not available. source_management fields are intentionally not inherited by chunks."
+  }
+}

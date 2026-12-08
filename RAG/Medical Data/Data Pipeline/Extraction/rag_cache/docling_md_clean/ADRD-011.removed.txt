@@ -1,0 +1,44 @@
+[note] HTML entities decoded (e.g. &amp; -> &)
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[citation_markers] 3  in: A major global health challenge is the timely dete
+[citation_markers] 13  in: To address these gaps, the Alzheimer's Association
+[image_placeholder] <!-- image -->
+[citation_markers] 13  in: BOX 1: DETeCD-ADRD Recommendations RECOMMENDATION 
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[citation_markers] 23  in: Any middle-aged or older patient who self-reports-
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[citation_markers] 39  in: The 2024 revision of the diagnostic and staging cr
+[citation_markers] 48, 47, 47  in: Such a scenario includes (but is not limited to) c
+[image_placeholder] <!-- image -->
+[citation_markers] 34  in: TABLE 2A National Institute onAging-Alzheimer'sAss
+[citation_markers] 25  in: TABLE 2B National Institute onAging-Alzheimer'sAss
+[citation_markers] 48  in: *As this manuscript was in press, an international
+[citation_markers] 13  in: When considering risk profile, it is important to 
+[citation_markers] 18  in: Basic (Tier 1) diagnostic tests, including a cogni
+[citation_markers] 13  in: Several readily treatable common comorbid conditio
+[citation_markers] 57, 56  in: A description of first-line routine laboratory tes
+[citation_markers] 70  in: Recommendations 10 and 11 provide guidance regardi
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[citation_markers] 21  in: Note: Tier 1 tests involve a serum cognitive lab p
+[citation_markers] 74  in: Specialized neurobehavioral assessments and neurol
+[citation_markers] 61  in: When neuropsychiatric or sensorimotor dysfunction 
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[citation_markers] 88  in: As detailed in Recommendation 14, a neuropsycholog
+[citation_markers] 92  in: The neuropsychological evaluation goes beyond the 
+[citation_markers] 37  in: Beyond AD and ADRD, the list of conditions or dise
+[citation_markers] 60  in: Because CSF is obtained via lumbar puncture, this 
+[citation_markers] 16  in: A new AIT updated the appropriate use criteria for
+[image_placeholder] <!-- image -->
+[citation_markers] 18  in: In June 2021, the US FDA granted accelerated appro
+[citation_markers] 18  in: The availability of these disease-modifying therap
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[resource_blurb] How to cite this article: Dickerson BC, Atri A, Clevenger C, et al. The Alzheime
+[empty_heading] ## PERSPECT I VE

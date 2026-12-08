@@ -1,0 +1,14 @@
+{
+  "url": "https://www.nia.nih.gov/health/caregiving/taking-care-yourself-tips-caregivers",
+  "final_url": "https://www.nia.nih.gov/health/caregiving/taking-care-yourself-tips-caregivers",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "etag": "\"1795648668-gzip\"",
+  "last_modified": "Wed, 25 Nov 2026 23:17:48 GMT",
+  "size": 70809,
+  "sha256": "afaf3978a7062b65912a46699319c05c276fc61dcb2cd8527e7e36e9705ff36e",
+  "raw_file_path": "rag_cache/raw_files/ADRD-126.html",
+  "kind": "html",
+  "fetched_at": "2026-11-28T19:09:51+00:00",
+  "checked_at": "2026-11-28T19:09:51+00:00"
+}

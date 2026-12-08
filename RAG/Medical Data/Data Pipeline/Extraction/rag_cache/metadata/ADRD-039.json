@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0",
+  "source_id": "ADRD-039",
+  "rag_metadata": {
+    "source_id": "ADRD-039",
+    "title": "Mild Cognitive Impairment (Alzheimers.gov – HHS/NIA)",
+    "url": "https://www.alzheimers.gov/alzheimers-dementias/mild-cognitive-impairment",
+    "organization": "HHS / NIA (Alzheimers.gov)",
+    "document_type": "Patient education web page",
+    "publication_date": "unverified",
+    "last_updated": "unverified",
+    "categories": "1. Condition Overview & Progression; 2. Diagnosis & Care Planning",
+    "audience": "Patient; Caregiver",
+    "kb_categories": "C1 Condition Overview & Progression; C2 Diagnosis & Care Planning",
+    "specific_topics": "MCI overview (mirror of NIA content)",
+    "conditions_covered": "MCI",
+    "source_type": "Official educational resource (web page)"
+  },
+  "source_management": {
+    "credibility_notes": "T3. Federal portal mirror of NIA MCI content; dedupe against the nia.nih.gov page.",
+    "credibility_notes_reassessed": "HHS/NIA portal.",
+    "decision": "Include",
+    "local_file": null,
+    "extraction_status": "Pending",
+    "user_note": null,
+    "academic_decision": "EXCLUDE",
+    "academic_reason": "Educational.",
+    "rag_decision": "REVIEW",
+    "rag_reason": "Likely duplicate of ADRD-037.",
+    "screening_notes": null,
+    "verification_status": "PARTIAL – not re-fetched in this pass; page title/excerpt was returned by live search on 2026-11-23. Accessibility not directly confirmed.",
+    "categories_previous": "MCI; Patient Education",
+    "_original_column_names": {
+      "user_note": "user_note (unnamed in original)"
+    }
+  },
+  "extraction": {
+    "final_url": "https://www.alzheimers.gov/alzheimers-dementias/mild-cognitive-impairment",
+    "extraction_status": "EXTRACTED_NEEDS_REVIEW",
+    "extraction_method": "bs4-main-content+docling-html",
+    "extraction_date": "2026-12-06T21:34:24+00:00",
+    "raw_file_path": "rag_cache/raw_files/ADRD-039.html",
+    "markdown_path": "rag_cache/docling_md/ADRD-039.md",
+    "structured_json_path": "rag_cache/docling_json/ADRD-039.json",
+    "content_hash": "db300cc0f840cfe68037490707a4bd983eecff13adbbd9bd932216bdddd468c9",
+    "extracted_characters": 7417,
+    "duplicate_of": null,
+    "quality_review_status": "NEEDS_REVIEW",
+    "quality_flags": [
+      "HTML_BODY_FALLBACK"
+    ],
+    "extraction_notes": "No <main>/<article> found; whole body used, boilerplate may remain.",
+    "page_count": null,
+    "docling_version": "2.145.0",
+    "pipeline_version": "1.1",
+    "reused_from_previous_run": false,
+    "fingerprint": "37e6c779c0e68e9ada636e4399973e38523e6ff701faa087005773d3a4d9af33",
+    "quality_details": {
+      "main_container": "body_fallback",
+      "link_text_ratio": 0.078,
+      "cleaned_html_chars": 6620,
+      "layout_tables_unwrapped": 0,
+      "data_tables_kept": 0
+    },
+    "raw_sha256": "55dcdf4c5a51a9a4b65dad38156a0c7aebd0722a78dad15bf56614193dc0b4d5"
+  },
+  "access_check": {
+    "check_date": "2026-12-06T21:34:24+00:00",
+    "source_kind": "url",
+    "access_status": "OK_HTML",
+    "access_note": "HTML page. 6,620 chars of main text (container: body_fallback). From cache; last live check 2026-11-28T19:08:22+00:00.",
+    "needs_manual_retrieval": false,
+    "ready_for_extraction": true,
+    "http_status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "file_size_bytes": 116762,
+    "detected_type": "html",
+    "pdf_signature_valid": null,
+    "final_url": "https://www.alzheimers.gov/alzheimers-dementias/mild-cognitive-impairment",
+    "redirected": false,
+    "cache_status": "cache_fresh",
+    "raw_file_path": "rag_cache/raw_files/ADRD-039.html",
+    "content_sha256": "55dcdf4c5a51a9a4b65dad38156a0c7aebd0722a78dad15bf56614193dc0b4d5",
+    "flags": []
+  },
+  "extracted_candidates": {
+    "extracted_title": "What Is Mild Cognitive Impairment?",
+    "extracted_last_updated": null,
+    "extracted_publication_date": null
+  },
+  "chunking_hints": {
+    "inherit_to_chunks": [
+      "source_id",
+      "title",
+      "url",
+      "organization",
+      "document_type",
+      "publication_date",
+      "last_updated",
+      "categories",
+      "audience",
+      "kb_categories",
+      "specific_topics",
+      "conditions_covered",
+      "source_type"
+    ],
+    "chunk_level_fields": [
+      "chunk_index",
+      "section_path",
+      "page_numbers"
+    ],
+    "page_numbers_available": false,
+    "section_headings_available": true,
+    "structured_json_path": "rag_cache/docling_json/ADRD-039.json",
+    "note": "Derive section/page from the Docling JSON at chunking time; leave null when not available. source_management fields are intentionally not inherited by chunks."
+  }
+}

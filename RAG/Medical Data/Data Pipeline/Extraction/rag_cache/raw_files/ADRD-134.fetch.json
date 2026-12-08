@@ -1,0 +1,14 @@
+{
+  "url": "https://www.cdc.gov/alzheimers-dementia/prevention/index.html",
+  "final_url": "https://www.cdc.gov/alzheimers-dementia/prevention/index.html",
+  "http_status": 200,
+  "content_type": "text/html",
+  "etag": "",
+  "last_modified": "",
+  "size": 55236,
+  "sha256": "4440f736321269e044cdeaf871fbced9072ada06c3cc1fae4022ee80ad510ab2",
+  "raw_file_path": "rag_cache/raw_files/ADRD-134.html",
+  "kind": "html",
+  "fetched_at": "2026-11-28T19:09:57+00:00",
+  "checked_at": "2026-11-28T19:09:57+00:00"
+}

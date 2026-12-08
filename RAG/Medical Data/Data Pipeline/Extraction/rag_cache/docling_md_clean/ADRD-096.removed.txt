@@ -1,0 +1,28 @@
+[note] HTML entities decoded (e.g. &amp; -> &)
+[image_caption] Photo of an older man who has Down syndrome
+[image_placeholder] <!-- image -->
+[redirect_sentence] inside: In October 2017, Biogen committed more than $500,000 and add
+[image_placeholder] <!-- image -->
+[link_dense] [Learn about CJD symptoms, diagnosis, causes and treatments and how this disorde
+[image_caption] Three older adults sitting together outdoors, reflecting caregiving support, companionship, and resilience in aging.
+[image_placeholder] <!-- image -->
+[link_dense] [Caring for someone with Alzheimer's or dementia requires a support system. Get 
+[image_placeholder] <!-- image -->
+[link_dense] [DLB is a type of progressive dementia that leads to a decline in thinking, reas
+[image_placeholder] <!-- image -->
+[link_dense] [FTD refers to a group of disorders caused by progressive nerve cell loss in the
+[image_placeholder] <!-- image -->
+[image_caption] [Find Your Local Chapter](/local_resources/find_your_local_chapter)
+[image_placeholder] <!-- image -->
+[image_caption] [Take the Brain Tour](/alzheimers-dementia/what-is-alzheimers/brain-tour)
+[image_placeholder] <!-- image -->
+[section_dropped(2 blocks)] ## Don't just hope for a cure. Help us find one.
+[  in_section] [Learn More](/alzheimers-dementia/research-and-progress/clinical-trials)
+[empty_heading] # Down Syndrome and Alzheimer's Disease
+[empty_heading] ## Related Pages
+[empty_heading] ## Creutzfeldt-Jakob Disease
+[empty_heading] ## Caregiving
+[empty_heading] ## Dementia with Lewy Bodies
+[empty_heading] ## Frontotemporal Dementia
+[empty_heading] ## The Alzheimer's Association is in your community.
+[empty_heading] ## Learn how Alzheimer's disease affects the brain.

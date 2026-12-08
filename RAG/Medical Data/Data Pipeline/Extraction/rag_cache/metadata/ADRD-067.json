@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0",
+  "source_id": "ADRD-067",
+  "rag_metadata": {
+    "source_id": "ADRD-067",
+    "title": "Donanemab in early symptomatic Alzheimer's disease: results from the TRAILBLAZER-ALZ 2 long-term extension",
+    "url": "file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Donanemab%20in%20early%20symptomatic%20Alzheimer%E2%80%99s%20disease.pdf",
+    "organization": "J Prev Alzheimers Dis (PubMed)",
+    "document_type": "Randomized controlled trial (extension)",
+    "publication_date": "2025-12-01",
+    "last_updated": "unverified",
+    "categories": "3. Medications",
+    "audience": "Clinician",
+    "kb_categories": "C3 Medications",
+    "specific_topics": "Long-term extension of donanemab",
+    "conditions_covered": "Early symptomatic AD",
+    "source_type": "Primary research (RCT extension)"
+  },
+  "source_management": {
+    "credibility_notes": "T2. Sponsor-run 3-year extension compared to an external ADNI control; hence lower certainty than the placebo-controlled period. J Prev Alzheimers Dis 2026;13(2):100446.",
+    "credibility_notes_reassessed": "Sponsor-run; external ADNI comparator.",
+    "decision": "Include",
+    "local_file": null,
+    "extraction_status": "Pending",
+    "user_note": null,
+    "academic_decision": "REVIEW",
+    "academic_reason": "Lower certainty.",
+    "rag_decision": "EXCLUDE",
+    "rag_reason": "Primary data.",
+    "screening_notes": null,
+    "verification_status": "NOT VERIFIED – direct fetch blocked (reCAPTCHA) 2026-11-23; title/metadata seen only in search-result copy.",
+    "categories_previous": "Treatment – Anti-amyloid mAbs",
+    "_original_column_names": {
+      "user_note": "user_note (unnamed in original)"
+    }
+  },
+  "extraction": {
+    "final_url": null,
+    "extraction_status": "EXTRACTED",
+    "extraction_method": "docling-pdf",
+    "extraction_date": "2026-11-29T00:14:51+00:00",
+    "raw_file_path": "rag_cache/raw_files/ADRD-067.pdf",
+    "markdown_path": "rag_cache/docling_md/ADRD-067.md",
+    "structured_json_path": "rag_cache/docling_json/ADRD-067.json",
+    "content_hash": "2af6b75a8618238f6d6e36ffb77e35cf037583345a9be428e4ed52139acea94c",
+    "extracted_characters": 62070,
+    "duplicate_of": null,
+    "quality_review_status": "OK",
+    "quality_flags": [],
+    "extraction_notes": "No quality flags.",
+    "page_count": 9,
+    "docling_version": "2.145.0",
+    "pipeline_version": "1.1",
+    "reused_from_previous_run": true,
+    "fingerprint": "47cd05ee14a16640cddaedc0712bb01da35b0a69bb7969c19ca182c52c58c6c8",
+    "quality_details": {
+      "expected_pages": 9,
+      "processed_pages": 9,
+      "low_text_pages": []
+    },
+    "raw_sha256": "3dcad633bd6d1427a751094528301382f7df9f5a314b7469a42ba5dcac635449"
+  },
+  "access_check": {
+    "check_date": "2026-12-06T21:34:29+00:00",
+    "source_kind": "local (file:// value in url column)",
+    "access_status": "OK_PDF",
+    "access_note": "Valid PDF signature (1,728,263 bytes). Source: Y:\\Grad\\GRAD1\\Methodology\\medical data collection\\Data Collection\\Data Inventory\\PDF\\include\\Donanemab in early symptomatic Alzheimer’s disease.pdf (file:// value in url column).",
+    "needs_manual_retrieval": false,
+    "ready_for_extraction": true,
+    "http_status": null,
+    "content_type": "",
+    "file_size_bytes": 1728263,
+    "detected_type": "pdf",
+    "pdf_signature_valid": true,
+    "final_url": "",
+    "redirected": null,
+    "cache_status": "local",
+    "raw_file_path": "rag_cache/raw_files/ADRD-067.pdf",
+    "content_sha256": "3dcad633bd6d1427a751094528301382f7df9f5a314b7469a42ba5dcac635449",
+    "flags": []
+  },
+  "extracted_candidates": {
+    "extracted_title": "Contents lists available at ScienceDirect",
+    "extracted_last_updated": null,
+    "extracted_publication_date": null
+  },
+  "chunking_hints": {
+    "inherit_to_chunks": [
+      "source_id",
+      "title",
+      "url",
+      "organization",
+      "document_type",
+      "publication_date",
+      "last_updated",
+      "categories",
+      "audience",
+      "kb_categories",
+      "specific_topics",
+      "conditions_covered",
+      "source_type"
+    ],
+    "chunk_level_fields": [
+      "chunk_index",
+      "section_path",
+      "page_numbers"
+    ],
+    "page_numbers_available": true,
+    "section_headings_available": true,
+    "structured_json_path": "rag_cache/docling_json/ADRD-067.json",
+    "note": "Derive section/page from the Docling JSON at chunking time; leave null when not available. source_management fields are intentionally not inherited by chunks."
+  }
+}

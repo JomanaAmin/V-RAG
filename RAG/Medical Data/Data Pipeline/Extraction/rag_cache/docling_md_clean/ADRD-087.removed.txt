@@ -1,0 +1,14 @@
+[promo_or_banner] - Clinical trials on vascular dementia Volunteers are needed for clinical trials
+[image_caption] Share this infographic and help spread the word about understanding different types of dementia.
+[image_placeholder] <!-- image -->
+[promo_or_banner] - Resource list: Vascular dementias and related conditions People with vascular 
+[promo_or_banner] Read about [this topic in Spanish](https://www.alzheimers.gov/es/alzheimer-demen
+[section_dropped(7 blocks)] ### You may also be interested in
+[  in_section] - Learning about [frontotemporal disorders](/health/frontotemporal-disorders/wha
+[  in_section] ### For more information about vascular dementia
+[  in_section] **NIA Alzheimer's and related Dementias Education and Referral (ADEAR) Center** 
+[  in_section] **Alzheimers.gov** [www.alzheimers.gov](http://www.alzheimers.gov/) Explore the 
+[  in_section] **National Institute of Neurological Disorders and Stroke** 800-352-9424 [www.ni
+[  in_section] **MedlinePlus** National Library of Medicine [www.medlineplus.gov](http://www.me
+[footer] This content is provided by the NIH National Institute on Aging (NIA). NIA scien
+[footer] Content reviewed: November 1, 2021

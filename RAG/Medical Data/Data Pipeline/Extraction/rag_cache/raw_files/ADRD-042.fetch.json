@@ -1,0 +1,14 @@
+{
+  "url": "https://medlineplus.gov/druginfo/meds/a623004.html",
+  "final_url": "https://medlineplus.gov/druginfo/meds/a623004.html",
+  "http_status": 200,
+  "content_type": "text/html",
+  "etag": "W/\"7bec6b40f915fe4f21b0b6fa329c0d56\"",
+  "last_modified": "Fri, 27 Nov 2026 14:58:18 GMT",
+  "size": 31685,
+  "sha256": "386120c0ebce96dc1baa5dfa14f9458376ed98b9be52bc475bbe19444076a8dd",
+  "raw_file_path": "rag_cache/raw_files/ADRD-042.html",
+  "kind": "html",
+  "fetched_at": "2026-11-28T19:08:22+00:00",
+  "checked_at": "2026-11-28T19:08:22+00:00"
+}

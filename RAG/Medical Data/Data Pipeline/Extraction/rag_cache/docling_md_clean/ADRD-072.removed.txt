@@ -1,0 +1,25 @@
+[note] HTML entities decoded (e.g. &amp; -> &)
+[image_caption] JAMA. 2020;323(8):757-763. doi:10.1001/jama.2020.0435
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[citation_markers] 2, 1  in: According to the American Psychiatric Association'
+[citation_markers] 3  in: Mild cognitive impairment (MCI) differs from demen
+[citation_markers] 9, 10  in: Increasing age is the strongest known risk factor 
+[redirect_sentence] inside: The most well-studied screening instrument is the MiniMental
+[citation_markers] 2  in: Dementia affects an estimated 2.4 to 5.5million pe
+[citation_markers] 26  in: Most commonly, evaluation for or diagnosis of cogn
+[citation_markers] 27  in: The National Institute on Aging has useful informa
+[citation_markers] 35  in: The USPSTF has recommendations related to several 
+[citation_markers] 36  in: This recommendation updates the 2014 USPSTF recomm
+[citation_markers] 38  in: The USPSTF found 48 trials (n = 22 431) that evalu
+[citation_markers] 42, 41  in: The American Academy of Family Physicians supports
+[resource_blurb] Conflict of Interest Disclosures: Authors followed the policy regarding conflict
+[resource_blurb] 26. Center forMedicare&Medicaid Services (CMS). Annual wellness visit. CMS websi
+[resource_blurb] 27. National Institute onAgingwebsite. https://www.nia.nih.gov/. Accessed Januar
+[resource_blurb] 41. AmericanAcademy of Family Physicians (AAFP). Clinical preventive service rec
+[resource_blurb] 42. AmericanAcademy of Neurology (AAN). Practice guideline update: mild cognitiv
+[empty_heading] ## JAMA | USPreventiveServices TaskForce | RECOMMENDATIONSTATEMENT
+[empty_heading] ## Practice Considerations
+[empty_heading] ## Suggestions for Practice Regarding the I Statement
+[empty_heading] ## Supporting Evidence

@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "source_id": "ADRD-128",
+  "rag_metadata": {
+    "source_id": "ADRD-128",
+    "title": "Overlooked cases of mild cognitive impairment: Implications to early Alzheimer's disease",
+    "url": "file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Overlooked%20Cases%20of%20Mild%20Cognitive%20Impairment%20Implications%20to.pdf",
+    "organization": "Ageing Research Reviews (Elsevier)",
+    "document_type": "Systematic review",
+    "publication_date": "2024-05-12",
+    "last_updated": "2024-07",
+    "categories": "1. Condition Overview & Progression; 2. Diagnosis & Care Planning",
+    "audience": "Clinician",
+    "kb_categories": "C1 Condition Overview & Progression; C2 Diagnosis & Care Planning",
+    "specific_topics": "MCI under-diagnosis; MoCA vs MMSE for early detection; effects of ethnicity, gender, lifestyle and comorbidity on cognitive health and diagnosis",
+    "conditions_covered": "MCI; early Alzheimer's disease; ADRD",
+    "source_type": "Systematic review (peer-reviewed)"
+  },
+  "source_management": {
+    "credibility_notes": "T2. Peer-reviewed systematic review (>100 articles) of MCI/AD/ADRD in older adults; NIH-funded. Ageing Res Rev 2024;98:102335. doi:10.1016/j.arr.2024.102335. PMID 38744405; PMC11180381. Texas Tech University HSC authors. Reports MoCA outperforms MMSE for early MCI.",
+    "credibility_notes_reassessed": "Peer-reviewed, NIH-funded systematic review; single-review evidence, not a guideline.",
+    "decision": "Include",
+    "local_file": null,
+    "extraction_status": "Pending",
+    "user_note": null,
+    "academic_decision": "INCLUDE",
+    "academic_reason": "Systematic review on MCI detection and risk modifiers.",
+    "rag_decision": "REVIEW",
+    "rag_reason": "Clinician/research-facing; usable for plain-language MCI content only after rewriting and cross-checking against NIA MCI pages.",
+    "screening_notes": "Added 2026-11-24 at user request. Licence not checked (PMC open access; confirm reuse terms).",
+    "verification_status": "VERIFIED – PubMed record (PMID 38744405) fetched 2026-11-24; title, journal, dates, DOI, PMCID and publication type read. PMC page itself blocked by reCAPTCHA.",
+    "categories_previous": "MCI; Diagnosis & Assessment",
+    "_original_column_names": {
+      "user_note": "user_note (unnamed in original)"
+    }
+  },
+  "extraction": {
+    "final_url": null,
+    "extraction_status": "EXTRACTED",
+    "extraction_method": "docling-pdf",
+    "extraction_date": "2026-11-29T00:23:30+00:00",
+    "raw_file_path": "rag_cache/raw_files/ADRD-128.pdf",
+    "markdown_path": "rag_cache/docling_md/ADRD-128.md",
+    "structured_json_path": "rag_cache/docling_json/ADRD-128.json",
+    "content_hash": "d951575bcddc22f4b4d816da7f6aee5146fb47063a2222f6a2f650e6687f14f0",
+    "extracted_characters": 122075,
+    "duplicate_of": null,
+    "quality_review_status": "OK",
+    "quality_flags": [],
+    "extraction_notes": "Low-text pages: [39]",
+    "page_count": 41,
+    "docling_version": "2.145.0",
+    "pipeline_version": "1.1",
+    "reused_from_previous_run": true,
+    "fingerprint": "093b4668220ebb6f34a8453909ab9a996091ba5e444e8d32351102a98e4e0402",
+    "quality_details": {
+      "expected_pages": 41,
+      "processed_pages": 41,
+      "low_text_pages": [
+        39
+      ]
+    },
+    "raw_sha256": "f88bd41b500fe0608a1c47c6f986a72cfab06d60d5ede1578a21e61a018e61e2"
+  },
+  "access_check": {
+    "check_date": "2026-12-06T21:34:45+00:00",
+    "source_kind": "local (file:// value in url column)",
+    "access_status": "OK_PDF",
+    "access_note": "Valid PDF signature (1,293,214 bytes). Source: Y:\\Grad\\GRAD1\\Methodology\\medical data collection\\Data Collection\\Data Inventory\\PDF\\include\\Overlooked Cases of Mild Cognitive Impairment Implications to.pdf (file:// value in url column).",
+    "needs_manual_retrieval": false,
+    "ready_for_extraction": true,
+    "http_status": null,
+    "content_type": "",
+    "file_size_bytes": 1293214,
+    "detected_type": "pdf",
+    "pdf_signature_valid": true,
+    "final_url": "",
+    "redirected": null,
+    "cache_status": "local",
+    "raw_file_path": "rag_cache/raw_files/ADRD-128.pdf",
+    "content_sha256": "f88bd41b500fe0608a1c47c6f986a72cfab06d60d5ede1578a21e61a018e61e2",
+    "flags": []
+  },
+  "extracted_candidates": {
+    "extracted_title": "HHS Public Access",
+    "extracted_last_updated": null,
+    "extracted_publication_date": null
+  },
+  "chunking_hints": {
+    "inherit_to_chunks": [
+      "source_id",
+      "title",
+      "url",
+      "organization",
+      "document_type",
+      "publication_date",
+      "last_updated",
+      "categories",
+      "audience",
+      "kb_categories",
+      "specific_topics",
+      "conditions_covered",
+      "source_type"
+    ],
+    "chunk_level_fields": [
+      "chunk_index",
+      "section_path",
+      "page_numbers"
+    ],
+    "page_numbers_available": true,
+    "section_headings_available": true,
+    "structured_json_path": "rag_cache/docling_json/ADRD-128.json",
+    "note": "Derive section/page from the Docling JSON at chunking time; leave null when not available. source_management fields are intentionally not inherited by chunks."
+  }
+}

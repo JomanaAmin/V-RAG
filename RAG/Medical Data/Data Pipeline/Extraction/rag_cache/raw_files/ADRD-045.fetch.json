@@ -1,0 +1,14 @@
+{
+  "url": "https://www.who.int/news-room/fact-sheets/detail/dementia",
+  "final_url": "https://www.who.int/news-room/fact-sheets/detail/dementia",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "etag": "",
+  "last_modified": "Sat, 28 Nov 2026 19:05:21 GMT",
+  "size": 136944,
+  "sha256": "d31dc6a979440bd341f6077175c779187fa45a43c6c7ff5bebcbecac8fc62821",
+  "raw_file_path": "rag_cache/raw_files/ADRD-045.html",
+  "kind": "html",
+  "fetched_at": "2026-11-28T19:08:25+00:00",
+  "checked_at": "2026-11-28T19:08:25+00:00"
+}

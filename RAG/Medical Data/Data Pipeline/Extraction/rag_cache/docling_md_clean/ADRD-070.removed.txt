@@ -1,0 +1,32 @@
+[note] HTML entities decoded (e.g. &amp; -> &)
+[image_caption] [NPub.org/ojn0w9](http://npub.org/ojn0w9)
+[image_placeholder] <!-- image -->
+[citation_markers] 2, 4  in: Mild cognitive impairment (MCI) is a condition in 
+[citation_markers] 5  in: This practice guideline updates a 2001 American Ac
+[citation_markers] 6  in: This guideline does not review the rapidly evolvin
+[citation_markers] 8, 7, 8  in: This practice guideline principally follows the me
+[citation_markers] 7  in: The American Academy of Neurology (AAN) is committ
+[empty_heading] ## Abstract
+[empty_heading] ## MORE ONLINE
+[empty_heading] ## Analysis of evidence What is the prevalence of MCI in the general population?
+[empty_heading] ## What is the prognosis for patients diagnosed with MCI for progression to a di
+[empty_heading] ## What pharmacologic treatments are available for patients diagnosed with MCI, 
+[empty_heading] ## What nonpharmacologic treatments are effective for patients diagnosed with MC
+[empty_heading] ## Practice recommendations Section A: Recommendations for assessing for MCI
+[empty_heading] ## Recommendation A1
+[empty_heading] ## Recommendation A2
+[empty_heading] ## Recommendation A3
+[empty_heading] ## Recommendation A4
+[empty_heading] ## Recommendation A5
+[empty_heading] ## Recommendation A6
+[empty_heading] ## Recommendation A7
+[empty_heading] ## Recommendation A8
+[empty_heading] ## Section B: Recommendations for management of MCI
+[empty_heading] ## Recommendation B1
+[empty_heading] ## Recommendation B2
+[empty_heading] ## Recommendation B3
+[empty_heading] ## Recommendation B4
+[empty_heading] ## Recommendation B5
+[empty_heading] ## Recommendation B6
+[empty_heading] ## Recommendation B7
+[empty_heading] ## Recommendation B8

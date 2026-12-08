@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0",
+  "source_id": "ADRD-009",
+  "rag_metadata": {
+    "source_id": "ADRD-009",
+    "title": "Alzheimer's Association Clinical Practice Guideline: Integrating Blood-Based Biomarkers in Alzheimer's Disease Specialized Care – A Summary for Health Care Providers",
+    "url": "https://www.alz.org/getmedia/30685514-99c8-4f4a-9474-e2779b1d3b5c/e224a154-a199-4de6-92da-0b2f87727b70.pdf",
+    "organization": "Alzheimer's Association",
+    "document_type": "Guideline summary",
+    "publication_date": "2025",
+    "last_updated": "unverified",
+    "categories": "2. Diagnosis & Care Planning",
+    "audience": "Clinician",
+    "kb_categories": "C2 Diagnosis & Care Planning",
+    "specific_topics": "Clinician summary of BBM CPG",
+    "conditions_covered": "Alzheimer's disease",
+    "source_type": "Guideline summary"
+  },
+  "source_management": {
+    "credibility_notes": "T2. Official clinician summary of the BBM CPG. Useful as a compact chunk-friendly companion; the full guideline remains the authority. Literature search window Jan 2019–Nov 2024.",
+    "credibility_notes_reassessed": "Alzheimer's Association official derivative.",
+    "decision": "Include",
+    "local_file": null,
+    "extraction_status": "Pending",
+    "user_note": null,
+    "academic_decision": "REVIEW",
+    "academic_reason": "Duplicates ADRD-008.",
+    "rag_decision": "EXCLUDE",
+    "rag_reason": "Clinician-facing duplicate.",
+    "screening_notes": "PDF not opened.",
+    "verification_status": "PARTIAL – not re-fetched in this pass; page title/excerpt was returned by live search on 2026-11-23. Accessibility not directly confirmed.",
+    "categories_previous": "Biomarkers; Diagnosis & Assessment",
+    "_original_column_names": {
+      "user_note": "user_note (unnamed in original)"
+    }
+  },
+  "extraction": {
+    "final_url": "https://www.alz.org/getmedia/30685514-99c8-4f4a-9474-e2779b1d3b5c/e224a154-a199-4de6-92da-0b2f87727b70.pdf",
+    "extraction_status": "EXTRACTED",
+    "extraction_method": "docling-pdf",
+    "extraction_date": "2026-11-28T23:33:55+00:00",
+    "raw_file_path": "rag_cache/raw_files/ADRD-009.pdf",
+    "markdown_path": "rag_cache/docling_md/ADRD-009.md",
+    "structured_json_path": "rag_cache/docling_json/ADRD-009.json",
+    "content_hash": "94e63d6bb4b7752d8e21138f848b38e090021b329210bfc5a5ed894827e07bbe",
+    "extracted_characters": 13007,
+    "duplicate_of": null,
+    "quality_review_status": "OK",
+    "quality_flags": [],
+    "extraction_notes": "No quality flags.",
+    "page_count": 5,
+    "docling_version": "2.145.0",
+    "pipeline_version": "1.1",
+    "reused_from_previous_run": true,
+    "fingerprint": "e7c7e856b68d5fa696b45102690c8cee4a52f71b49201699595fa5cfb5aff064",
+    "quality_details": {
+      "expected_pages": 5,
+      "processed_pages": 5,
+      "low_text_pages": []
+    },
+    "raw_sha256": "3170009b17dd8177e2cf2e557447e126fe630e094a2070c3f02572c80b196319"
+  },
+  "access_check": {
+    "check_date": "2026-12-06T21:34:10+00:00",
+    "source_kind": "url",
+    "access_status": "OK_PDF",
+    "access_note": "Valid PDF signature (4,828,289 bytes). From cache; last live check 2026-11-28T19:08:11+00:00.",
+    "needs_manual_retrieval": false,
+    "ready_for_extraction": true,
+    "http_status": 200,
+    "content_type": "application/pdf",
+    "file_size_bytes": 4828289,
+    "detected_type": "pdf",
+    "pdf_signature_valid": true,
+    "final_url": "https://www.alz.org/getmedia/30685514-99c8-4f4a-9474-e2779b1d3b5c/e224a154-a199-4de6-92da-0b2f87727b70.pdf",
+    "redirected": false,
+    "cache_status": "cache_fresh",
+    "raw_file_path": "rag_cache/raw_files/ADRD-009.pdf",
+    "content_sha256": "3170009b17dd8177e2cf2e557447e126fe630e094a2070c3f02572c80b196319",
+    "flags": []
+  },
+  "extracted_candidates": {
+    "extracted_title": "Recommendations",
+    "extracted_last_updated": null,
+    "extracted_publication_date": null
+  },
+  "chunking_hints": {
+    "inherit_to_chunks": [
+      "source_id",
+      "title",
+      "url",
+      "organization",
+      "document_type",
+      "publication_date",
+      "last_updated",
+      "categories",
+      "audience",
+      "kb_categories",
+      "specific_topics",
+      "conditions_covered",
+      "source_type"
+    ],
+    "chunk_level_fields": [
+      "chunk_index",
+      "section_path",
+      "page_numbers"
+    ],
+    "page_numbers_available": true,
+    "section_headings_available": true,
+    "structured_json_path": "rag_cache/docling_json/ADRD-009.json",
+    "note": "Derive section/page from the Docling JSON at chunking time; leave null when not available. source_management fields are intentionally not inherited by chunks."
+  }
+}

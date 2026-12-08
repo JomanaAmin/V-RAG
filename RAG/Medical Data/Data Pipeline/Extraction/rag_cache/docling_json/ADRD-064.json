@@ -1,0 +1,5587 @@
+{
+  "schema_name": "DoclingDocument",
+  "version": "1.10.0",
+  "name": "ADRD-064",
+  "origin": {
+    "mimetype": "application/pdf",
+    "binary_hash": 16251198989062192121,
+    "filename": "ADRD-064.pdf"
+  },
+  "furniture": {
+    "self_ref": "#/furniture",
+    "children": [],
+    "content_layer": "furniture",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "body": {
+    "self_ref": "#/body",
+    "children": [
+      {
+        "$ref": "#/pictures/0"
+      },
+      {
+        "$ref": "#/texts/0"
+      },
+      {
+        "$ref": "#/groups/0"
+      },
+      {
+        "$ref": "#/pictures/1"
+      },
+      {
+        "$ref": "#/texts/2"
+      },
+      {
+        "$ref": "#/texts/3"
+      },
+      {
+        "$ref": "#/texts/4"
+      },
+      {
+        "$ref": "#/texts/5"
+      },
+      {
+        "$ref": "#/texts/6"
+      },
+      {
+        "$ref": "#/texts/7"
+      },
+      {
+        "$ref": "#/texts/8"
+      },
+      {
+        "$ref": "#/texts/9"
+      },
+      {
+        "$ref": "#/texts/10"
+      },
+      {
+        "$ref": "#/texts/11"
+      },
+      {
+        "$ref": "#/texts/12"
+      },
+      {
+        "$ref": "#/texts/13"
+      },
+      {
+        "$ref": "#/texts/14"
+      },
+      {
+        "$ref": "#/texts/15"
+      },
+      {
+        "$ref": "#/texts/16"
+      },
+      {
+        "$ref": "#/texts/17"
+      },
+      {
+        "$ref": "#/texts/18"
+      },
+      {
+        "$ref": "#/groups/1"
+      },
+      {
+        "$ref": "#/texts/19"
+      },
+      {
+        "$ref": "#/texts/20"
+      },
+      {
+        "$ref": "#/texts/21"
+      },
+      {
+        "$ref": "#/texts/22"
+      },
+      {
+        "$ref": "#/texts/23"
+      },
+      {
+        "$ref": "#/tables/0"
+      },
+      {
+        "$ref": "#/texts/24"
+      },
+      {
+        "$ref": "#/tables/1"
+      },
+      {
+        "$ref": "#/texts/25"
+      },
+      {
+        "$ref": "#/texts/26"
+      },
+      {
+        "$ref": "#/texts/27"
+      },
+      {
+        "$ref": "#/texts/28"
+      },
+      {
+        "$ref": "#/texts/29"
+      },
+      {
+        "$ref": "#/texts/30"
+      },
+      {
+        "$ref": "#/texts/31"
+      },
+      {
+        "$ref": "#/texts/32"
+      },
+      {
+        "$ref": "#/texts/33"
+      },
+      {
+        "$ref": "#/texts/34"
+      },
+      {
+        "$ref": "#/texts/35"
+      },
+      {
+        "$ref": "#/texts/36"
+      },
+      {
+        "$ref": "#/tables/2"
+      },
+      {
+        "$ref": "#/texts/37"
+      },
+      {
+        "$ref": "#/groups/2"
+      },
+      {
+        "$ref": "#/texts/39"
+      },
+      {
+        "$ref": "#/groups/3"
+      },
+      {
+        "$ref": "#/texts/40"
+      },
+      {
+        "$ref": "#/groups/4"
+      },
+      {
+        "$ref": "#/texts/42"
+      },
+      {
+        "$ref": "#/texts/43"
+      },
+      {
+        "$ref": "#/texts/44"
+      },
+      {
+        "$ref": "#/groups/5"
+      },
+      {
+        "$ref": "#/texts/46"
+      },
+      {
+        "$ref": "#/groups/6"
+      },
+      {
+        "$ref": "#/texts/48"
+      },
+      {
+        "$ref": "#/groups/7"
+      },
+      {
+        "$ref": "#/texts/56"
+      },
+      {
+        "$ref": "#/groups/8"
+      },
+      {
+        "$ref": "#/texts/63"
+      },
+      {
+        "$ref": "#/texts/64"
+      },
+      {
+        "$ref": "#/texts/65"
+      },
+      {
+        "$ref": "#/texts/66"
+      },
+      {
+        "$ref": "#/texts/67"
+      },
+      {
+        "$ref": "#/texts/68"
+      },
+      {
+        "$ref": "#/texts/69"
+      },
+      {
+        "$ref": "#/texts/70"
+      },
+      {
+        "$ref": "#/texts/71"
+      },
+      {
+        "$ref": "#/texts/72"
+      },
+      {
+        "$ref": "#/texts/73"
+      },
+      {
+        "$ref": "#/texts/74"
+      },
+      {
+        "$ref": "#/groups/9"
+      },
+      {
+        "$ref": "#/texts/77"
+      },
+      {
+        "$ref": "#/groups/10"
+      },
+      {
+        "$ref": "#/texts/79"
+      },
+      {
+        "$ref": "#/texts/80"
+      },
+      {
+        "$ref": "#/texts/81"
+      },
+      {
+        "$ref": "#/texts/82"
+      },
+      {
+        "$ref": "#/groups/11"
+      }
+    ],
+    "content_layer": "body",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/1"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "key_value_area"
+    },
+    {
+      "self_ref": "#/groups/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "name": "group",
+      "label": "key_value_area"
+    },
+    {
+      "self_ref": "#/groups/2",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/38"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/3",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "name": "group",
+      "label": "key_value_area"
+    },
+    {
+      "self_ref": "#/groups/4",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/41"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/5",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/45"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/6",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/47"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/7",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/49"
+        },
+        {
+          "$ref": "#/texts/50"
+        },
+        {
+          "$ref": "#/texts/51"
+        },
+        {
+          "$ref": "#/texts/52"
+        },
+        {
+          "$ref": "#/texts/53"
+        },
+        {
+          "$ref": "#/texts/54"
+        },
+        {
+          "$ref": "#/texts/55"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/8",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/57"
+        },
+        {
+          "$ref": "#/texts/58"
+        },
+        {
+          "$ref": "#/texts/59"
+        },
+        {
+          "$ref": "#/texts/60"
+        },
+        {
+          "$ref": "#/texts/61"
+        },
+        {
+          "$ref": "#/texts/62"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/9",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/75"
+        },
+        {
+          "$ref": "#/texts/76"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/10",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/78"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    },
+    {
+      "self_ref": "#/groups/11",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/83"
+        },
+        {
+          "$ref": "#/texts/84"
+        },
+        {
+          "$ref": "#/texts/85"
+        },
+        {
+          "$ref": "#/texts/86"
+        },
+        {
+          "$ref": "#/texts/87"
+        },
+        {
+          "$ref": "#/texts/88"
+        },
+        {
+          "$ref": "#/texts/89"
+        },
+        {
+          "$ref": "#/texts/90"
+        },
+        {
+          "$ref": "#/texts/91"
+        },
+        {
+          "$ref": "#/texts/92"
+        },
+        {
+          "$ref": "#/texts/93"
+        },
+        {
+          "$ref": "#/texts/94"
+        },
+        {
+          "$ref": "#/texts/95"
+        },
+        {
+          "$ref": "#/texts/96"
+        },
+        {
+          "$ref": "#/texts/97"
+        },
+        {
+          "$ref": "#/texts/98"
+        }
+      ],
+      "content_layer": "body",
+      "name": "list",
+      "label": "list"
+    }
+  ],
+  "texts": [
+    {
+      "self_ref": "#/texts/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 252.0,
+            "t": 738.87,
+            "r": 554.8199999999999,
+            "b": 690.4599999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            219
+          ]
+        }
+      ],
+      "orig": "NLM Citation: LiverTox: Clinical and Research Information on DrugInduced Liver Injury [Internet]. Bethesda (MD): National Institute of Diabetes and Digestive and Kidney Diseases; 2012-. Memantine. [Updated 2020 Jan 28].",
+      "text": "NLM Citation: LiverTox: Clinical and Research Information on DrugInduced Liver Injury [Internet]. Bethesda (MD): National Institute of Diabetes and Digestive and Kidney Diseases; 2012-. Memantine. [Updated 2020 Jan 28]."
+    },
+    {
+      "self_ref": "#/texts/1",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 252.0,
+            "t": 690.87,
+            "r": 491.79,
+            "b": 678.4599999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            50
+          ]
+        }
+      ],
+      "orig": "Bookshelf URL: https://www.ncbi.nlm.nih.gov/books/",
+      "text": "Bookshelf URL: https://www.ncbi.nlm.nih.gov/books/"
+    },
+    {
+      "self_ref": "#/texts/2",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 116.0,
+            "t": 650.632,
+            "r": 209.728,
+            "b": 629.7679999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            9
+          ]
+        }
+      ],
+      "orig": "Memantine",
+      "text": "Memantine",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/3",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 116.00319,
+            "t": 623.2144,
+            "r": 234.81279,
+            "b": 611.6175999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            26
+          ]
+        }
+      ],
+      "orig": "Updated: January 28, 2020.",
+      "text": "Updated: January 28, 2020."
+    },
+    {
+      "self_ref": "#/texts/4",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 36.0,
+            "t": 550.95601,
+            "r": 125.76,
+            "b": 530.0920100000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            8
+          ]
+        }
+      ],
+      "orig": "OVERVIEW",
+      "text": "OVERVIEW",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/5",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 36.006,
+            "t": 521.65201,
+            "r": 123.52000000000001,
+            "b": 503.39601,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "Introduction",
+      "text": "Introduction",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/6",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 36.00393,
+            "t": 498.06800999999996,
+            "r": 568.5879800000001,
+            "b": 453.07997,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            302
+          ]
+        }
+      ],
+      "orig": "Memantine is an oral N-methyl-D-aspartate glutamate receptor antagonist used in the therapy of Alzheimer disease and dementia. Memantine is associated with a minimal rate of serum enzyme elevations during therapy and has only rarely been implicated as a cause of clinically apparent acute liver injury.",
+      "text": "Memantine is an oral N-methyl-D-aspartate glutamate receptor antagonist used in the therapy of Alzheimer disease and dementia. Memantine is associated with a minimal rate of serum enzyme elevations during therapy and has only rarely been implicated as a cause of clinically apparent acute liver injury."
+    },
+    {
+      "self_ref": "#/texts/7",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 36.00391,
+            "t": 443.65195,
+            "r": 124.28791000000001,
+            "b": 425.39594999999997,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            10
+          ]
+        }
+      ],
+      "orig": "Background",
+      "text": "Background",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/8",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 36.00392,
+            "t": 420.06795,
+            "r": 575.33213,
+            "b": 274.27973999999995,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            1077
+          ]
+        }
+      ],
+      "orig": "Memantine (mem' an teen) is an antagonist of the N-methyl-D-aspartate (NMDA) glutamate receptors and has been shown to reduce the rate of clinical deterioration in moderate-to-severe Alzheimer disease. The mechanism by which inhibition of NMDA receptors is beneficial in dementia is not known, but Alzheimer disease is characterized by persistent activation of these receptors and their antagonism may reduce excitotoxicity. Memantine was approved for use in the United States in 2003 as therapy for moderate-to-severe dementia due to Alzheimer disease. Memantine is available in tablets of 5 and 10 mg and in capsules of extended release capsules of 7, 14, 21 and 28 mg generically and under the brand name Namenda. It is also available as an oral solution (2 mg/mL) and combination forms with donepezil. The usual maintenance dose is 10 to 20 mg daily of the standard formulation or 14 to 28 mg daily of the extended release capsules. Side effects are not common but can include headache, dizziness, agitation, anxiety, fatigue, insomnia, diarrhea, nausea, vomiting and rash.",
+      "text": "Memantine (mem' an teen) is an antagonist of the N-methyl-D-aspartate (NMDA) glutamate receptors and has been shown to reduce the rate of clinical deterioration in moderate-to-severe Alzheimer disease. The mechanism by which inhibition of NMDA receptors is beneficial in dementia is not known, but Alzheimer disease is characterized by persistent activation of these receptors and their antagonism may reduce excitotoxicity. Memantine was approved for use in the United States in 2003 as therapy for moderate-to-severe dementia due to Alzheimer disease. Memantine is available in tablets of 5 and 10 mg and in capsules of extended release capsules of 7, 14, 21 and 28 mg generically and under the brand name Namenda. It is also available as an oral solution (2 mg/mL) and combination forms with donepezil. The usual maintenance dose is 10 to 20 mg daily of the standard formulation or 14 to 28 mg daily of the extended release capsules. Side effects are not common but can include headache, dizziness, agitation, anxiety, fatigue, insomnia, diarrhea, nausea, vomiting and rash."
+    },
+    {
+      "self_ref": "#/texts/9",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 35.99841,
+            "t": 264.85172,
+            "r": 142.87441,
+            "b": 246.59572000000003,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            14
+          ]
+        }
+      ],
+      "orig": "Hepatotoxicity",
+      "text": "Hepatotoxicity",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/10",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 36.00243,
+            "t": 241.26772000000005,
+            "r": 574.2264799999999,
+            "b": 153.0796099999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            609
+          ]
+        }
+      ],
+      "orig": "In large placebo controlled trials, the rate of serum enzyme elevations during memantine therapy was similar to that in patients on placebo and no instances of clinically apparent liver injury were reported. Nevertheless, since its introduction into clinical use, memantine has been implicated in at least one report of clinically apparent hepatotoxicity. The time to onset was 3 weeks and the clinical syndrome was that of an acute cholestatic hepatitis which was mild-to-moderate in severity and rapidly reversible upon drug discontinuation (Case 1). Immunoallergic and autoimmune features were not present.",
+      "text": "In large placebo controlled trials, the rate of serum enzyme elevations during memantine therapy was similar to that in patients on placebo and no instances of clinically apparent liver injury were reported. Nevertheless, since its introduction into clinical use, memantine has been implicated in at least one report of clinically apparent hepatotoxicity. The time to onset was 3 weeks and the clinical syndrome was that of an acute cholestatic hepatitis which was mild-to-moderate in severity and rapidly reversible upon drug discontinuation (Case 1). Immunoallergic and autoimmune features were not present."
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 36.00253,
+            "t": 146.86757,
+            "r": 392.2585299999999,
+            "b": 130.6795699999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            78
+          ]
+        }
+      ],
+      "orig": "Likelihood score: D (possible rare cause of clinically apparent liver injury).",
+      "text": "Likelihood score: D (possible rare cause of clinically apparent liver injury)."
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 36.00049,
+            "t": 121.25152999999989,
+            "r": 185.67449000000005,
+            "b": 102.99552999999992,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            19
+          ]
+        }
+      ],
+      "orig": "Mechanism of Injury",
+      "text": "Mechanism of Injury",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 35.99852,
+            "t": 97.66750000000002,
+            "r": 567.51446,
+            "b": 67.07947999999988,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            148
+          ]
+        }
+      ],
+      "orig": "Memantine is minimally metabolized by the liver and excreted mainly in the urine. The mechanism by which it might cause hepatotoxicity is not known.",
+      "text": "Memantine is minimally metabolized by the liver and excreted mainly in the urine. The mechanism by which it might cause hepatotoxicity is not known."
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 35.99999999999997,
+            "t": 774.64,
+            "r": 41.559999999999974,
+            "b": 762.56,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            1
+          ]
+        }
+      ],
+      "orig": "2",
+      "text": "2"
+    },
+    {
+      "self_ref": "#/texts/15",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 539.5177,
+            "t": 774.64,
+            "r": 575.9976999999999,
+            "b": 762.56,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            8
+          ]
+        }
+      ],
+      "orig": "LiverTox",
+      "text": "LiverTox"
+    },
+    {
+      "self_ref": "#/texts/16",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 36.0,
+            "t": 732.728,
+            "r": 235.864,
+            "b": 714.472,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            22
+          ]
+        }
+      ],
+      "orig": "Outcome and Management",
+      "text": "Outcome and Management",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/17",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 36.00403,
+            "t": 709.144,
+            "r": 542.8121200000002,
+            "b": 649.7560100000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            394
+          ]
+        }
+      ],
+      "orig": "Cases of hepatotoxicity from memantine have been too few to characterize clinically. There have been no published reports of acute liver failure, chronic hepatitis or vanishing bile duct syndrome attributed to memantine. There is no information on the possible cross sensitivity to liver injury of memantine with the acetylcholinesterase inhibitors or other NMDA antagonists such as amantadine.",
+      "text": "Cases of hepatotoxicity from memantine have been too few to characterize clinically. There have been no published reports of acute liver failure, chronic hepatitis or vanishing bile duct syndrome attributed to memantine. There is no information on the possible cross sensitivity to liver injury of memantine with the acetylcholinesterase inhibitors or other NMDA antagonists such as amantadine."
+    },
+    {
+      "self_ref": "#/texts/18",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 36.00413,
+            "t": 643.54401,
+            "r": 531.2201500000001,
+            "b": 612.95602,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            178
+          ]
+        }
+      ],
+      "orig": "References regarding the safety and potential hepatotoxicity of the drugs used for Alzheimer disease are provided together after the Overview section of Alzheimer Disease Agents.",
+      "text": "References regarding the safety and potential hepatotoxicity of the drugs used for Alzheimer disease are provided together after the Overview section of Alzheimer Disease Agents."
+    },
+    {
+      "self_ref": "#/texts/19",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 36.00415,
+            "t": 606.74402,
+            "r": 220.25214999999997,
+            "b": 590.55602,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            36
+          ]
+        }
+      ],
+      "orig": "Drug Class: Alzheimer Disease Agents",
+      "text": "Drug Class: Alzheimer Disease Agents",
+      "hyperlink": "https://www.ncbi.nlm.nih.gov/books/n/livertox/AlzheimersDrugs/"
+    },
+    {
+      "self_ref": "#/texts/20",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 35.99615,
+            "t": 579.23203,
+            "r": 147.05215000000004,
+            "b": 558.36803,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "CASE REPORT",
+      "text": "CASE REPORT",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/21",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 36.00416,
+            "t": 549.92801,
+            "r": 402.65017,
+            "b": 531.67201,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            50
+          ]
+        }
+      ],
+      "orig": "Case 1. Cholestatic hepatitis due to memantine.(1)",
+      "text": "Case 1. Cholestatic hepatitis due to memantine.(1)",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/22",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 36.00222999999998,
+            "t": 526.34403,
+            "r": 569.57033,
+            "b": 394.95588,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            908
+          ]
+        }
+      ],
+      "orig": "A 92 year old woman with dementia developed pruritus, dark urine and jaundice 16 days after starting memantine (5 mg daily for 8 days followed by 10 mg daily). She had no history of liver disease, risk factors for viral hepatitis or alcohol use. Her other medications included digoxin, lisinopril, tiapride, alprazolam and promazine which she had taken chronically. She had no history of drug allergies. She had no fever or rash. Liver tests showed serum bilirubin of 4.3 mg/dL (2.5 mg/dL direct), ALT 132 U/L, AST 74 U/L, alkaline phosphatase 912 U/L and GGT 155 U/L. Serum immunoglobulins were normal and AMA was negative as were tests for hepatitis A, B and C. Ultrasound of the abdomen showed no evidence of biliary obstruction. Memantine was discontinued and laboratory results began to improve (Table). Her other medications were continued. All liver tests were normal 20 days after stopping memantine.",
+      "text": "A 92 year old woman with dementia developed pruritus, dark urine and jaundice 16 days after starting memantine (5 mg daily for 8 days followed by 10 mg daily). She had no history of liver disease, risk factors for viral hepatitis or alcohol use. Her other medications included digoxin, lisinopril, tiapride, alprazolam and promazine which she had taken chronically. She had no history of drug allergies. She had no fever or rash. Liver tests showed serum bilirubin of 4.3 mg/dL (2.5 mg/dL direct), ALT 132 U/L, AST 74 U/L, alkaline phosphatase 912 U/L and GGT 155 U/L. Serum immunoglobulins were normal and AMA was negative as were tests for hepatitis A, B and C. Ultrasound of the abdomen showed no evidence of biliary obstruction. Memantine was discontinued and laboratory results began to improve (Table). Her other medications were continued. All liver tests were normal 20 days after stopping memantine."
+    },
+    {
+      "self_ref": "#/texts/23",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 36.00238,
+            "t": 387.47587,
+            "r": 107.81438000000001,
+            "b": 370.52387,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            10
+          ]
+        }
+      ],
+      "orig": "Key Points",
+      "text": "Key Points",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/24",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 36.0,
+            "t": 247.2258999999999,
+            "r": 160.78699999999998,
+            "b": 230.2738999999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            17
+          ]
+        }
+      ],
+      "orig": "Laboratory Values",
+      "text": "Laboratory Values",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/25",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 35.99999999999997,
+            "t": 94.92593999999997,
+            "r": 100.10299999999998,
+            "b": 77.97393999999997,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            7
+          ]
+        }
+      ],
+      "orig": "Comment",
+      "text": "Comment",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/26",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 35.998999999999974,
+            "t": 72.59395000000006,
+            "r": 567.9230100000002,
+            "b": 27.605899999999906,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            319
+          ]
+        },
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 36.0,
+            "t": 735.944,
+            "r": 543.8520000000001,
+            "b": 705.356,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            320,
+            477
+          ]
+        }
+      ],
+      "orig": "An elderly woman developed a mild cholestatic hepatitis within 2 to 3 weeks of starting memantine and recovered promptly with its discontinuation. The major differential diagnosis is biliary obstruction from gallstones or malignancy which was effectively excluded on the basis of the normal ultrasound, absence of fever and abdominal pain and full recovery on stopping the implicated medication. Memantine is generally well tolerated and liver injury from its use is very rare.",
+      "text": "An elderly woman developed a mild cholestatic hepatitis within 2 to 3 weeks of starting memantine and recovered promptly with its discontinuation. The major differential diagnosis is biliary obstruction from gallstones or malignancy which was effectively excluded on the basis of the normal ultrasound, absence of fever and abdominal pain and full recovery on stopping the implicated medication. Memantine is generally well tolerated and liver injury from its use is very rare."
+    },
+    {
+      "self_ref": "#/texts/27",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 36.0,
+            "t": 774.64,
+            "r": 86.57000000000001,
+            "b": 762.56,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            9
+          ]
+        }
+      ],
+      "orig": "Memantine",
+      "text": "Memantine"
+    },
+    {
+      "self_ref": "#/texts/28",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 570.43986,
+            "t": 774.64,
+            "r": 575.99986,
+            "b": 762.56,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            1
+          ]
+        }
+      ],
+      "orig": "3",
+      "text": "3"
+    },
+    {
+      "self_ref": "#/texts/29",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 36.00009,
+            "t": 694.032,
+            "r": 242.99209000000002,
+            "b": 673.168,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            19
+          ]
+        }
+      ],
+      "orig": "PRODUCT INFORMATION",
+      "text": "PRODUCT INFORMATION",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/30",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 36.0041,
+            "t": 668.364,
+            "r": 222.46010000000004,
+            "b": 651.756,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            26
+          ]
+        }
+      ],
+      "orig": "REPRESENTATIVE TRADE NAMES",
+      "text": "REPRESENTATIVE TRADE NAMES",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/31",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 36.00412,
+            "t": 645.54401,
+            "r": 153.88011999999998,
+            "b": 629.35601,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            20
+          ]
+        }
+      ],
+      "orig": "Memantine - Namenda\u00ae",
+      "text": "Memantine - Namenda\u00ae"
+    },
+    {
+      "self_ref": "#/texts/32",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 36.00416,
+            "t": 623.56402,
+            "r": 107.95616000000001,
+            "b": 606.95602,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            10
+          ]
+        }
+      ],
+      "orig": "DRUG CLASS",
+      "text": "DRUG CLASS"
+    },
+    {
+      "self_ref": "#/texts/33",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 36.00417,
+            "t": 600.74402,
+            "r": 161.56016999999997,
+            "b": 584.55602,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            24
+          ]
+        }
+      ],
+      "orig": "Alzheimer Disease Agents",
+      "text": "Alzheimer Disease Agents"
+    },
+    {
+      "self_ref": "#/texts/34",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 36.00418,
+            "t": 578.34403,
+            "r": 157.04818,
+            "b": 562.15603,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            17
+          ]
+        }
+      ],
+      "orig": "COMPLETE LABELING",
+      "text": "COMPLETE LABELING",
+      "hyperlink": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=Memantine"
+    },
+    {
+      "self_ref": "#/texts/35",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 36.00421,
+            "t": 555.94403,
+            "r": 350.33221000000003,
+            "b": 539.75603,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            63
+          ]
+        }
+      ],
+      "orig": "Product labeling at DailyMed, National Library of Medicine, NIH",
+      "text": "Product labeling at DailyMed, National Library of Medicine, NIH"
+    },
+    {
+      "self_ref": "#/texts/36",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 35.99625,
+            "t": 528.4320399999999,
+            "r": 350.44425,
+            "b": 507.56804,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            30
+          ]
+        }
+      ],
+      "orig": "CHEMICAL FORMULA AND STRUCTURE",
+      "text": "CHEMICAL FORMULA AND STRUCTURE",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/37",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 36.0,
+            "t": 235.28013999999996,
+            "r": 176.88,
+            "b": 214.41613999999993,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            15
+          ]
+        }
+      ],
+      "orig": "CITED REFERENCE",
+      "text": "CITED REFERENCE",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/38",
+      "parent": {
+        "$ref": "#/groups/2"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 36.00002,
+            "t": 209.19216000000006,
+            "r": 573.3840200000004,
+            "b": 178.60412999999994,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            183
+          ]
+        }
+      ],
+      "orig": "1. Ferrara N, Corbi G, Capuano A, Filippelli A, Rossi F. Memantine-induced hepatitis with cholestasis in a very elderly patient. Ann Intern Med. 2008;148:631-2. PubMed PMID: 18413635.",
+      "text": "Ferrara N, Corbi G, Capuano A, Filippelli A, Rossi F. Memantine-induced hepatitis with cholestasis in a very elderly patient. Ann Intern Med. 2008;148:631-2. PubMed PMID: 18413635.",
+      "enumerated": true,
+      "marker": "1."
+    },
+    {
+      "self_ref": "#/texts/39",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 36.00793,
+            "t": 167.28013999999996,
+            "r": 270.67993,
+            "b": 146.41613999999993,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            22
+          ]
+        }
+      ],
+      "orig": "ANNOTATED BIBLIOGRAPHY",
+      "text": "ANNOTATED BIBLIOGRAPHY",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/40",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 35.99597,
+            "t": 141.19216000000006,
+            "r": 212.35996999999998,
+            "b": 125.00415999999996,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            35
+          ]
+        }
+      ],
+      "orig": "References updated: 28 January 2020",
+      "text": "References updated: 28 January 2020"
+    },
+    {
+      "self_ref": "#/texts/41",
+      "parent": {
+        "$ref": "#/groups/4"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 37.99999,
+            "t": 108.79213000000004,
+            "r": 567.30812,
+            "b": 78.2041099999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            208
+          ]
+        }
+      ],
+      "orig": "Zimmerman HJ. Miscellaneous drugs and diagnostic chemicals. In, Zimmerman HJ. Hepatotoxicity: the adverse effects of drugs and other chemicals on the liver. 2nd ed. Philadelphia: Lippincott, 1999, pp. 709-42.",
+      "text": "Zimmerman HJ. Miscellaneous drugs and diagnostic chemicals. In, Zimmerman HJ. Hepatotoxicity: the adverse effects of drugs and other chemicals on the liver. 2nd ed. Philadelphia: Lippincott, 1999, pp. 709-42.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/42",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 38.00009,
+            "t": 72.14808000000005,
+            "r": 553.7480499999998,
+            "b": 27.004039999999918,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            310
+          ]
+        }
+      ],
+      "orig": "(Expert review of hepatotoxicity published in 1999; tacrine, the first cholinesterase inhibitor approved for use in Alzheimer disease, was associated with a very high rate of serum ALT elevations [~50%], but rarely caused clinically apparent liver injury; the other Alzheimer disease agents are not discussed).",
+      "text": "(Expert review of hepatotoxicity published in 1999; tacrine, the first cholinesterase inhibitor approved for use in Alzheimer disease, was associated with a very high rate of serum ALT elevations [~50%], but rarely caused clinically apparent liver injury; the other Alzheimer disease agents are not discussed)."
+    },
+    {
+      "self_ref": "#/texts/43",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 36.0,
+            "t": 774.64,
+            "r": 41.56,
+            "b": 762.56,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            1
+          ]
+        }
+      ],
+      "orig": "4",
+      "text": "4"
+    },
+    {
+      "self_ref": "#/texts/44",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_header",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 539.5177,
+            "t": 774.64,
+            "r": 575.9976999999999,
+            "b": 762.56,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            8
+          ]
+        }
+      ],
+      "orig": "LiverTox",
+      "text": "LiverTox"
+    },
+    {
+      "self_ref": "#/texts/45",
+      "parent": {
+        "$ref": "#/groups/5"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 38.004,
+            "t": 739.944,
+            "r": 559.308,
+            "b": 709.356,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            183
+          ]
+        }
+      ],
+      "orig": "Larrey D, Ripault MP. Hepatotoxicity of psychotropic drugs and drugs of abuse. In, Kaplowitz N, DeLeve LD, eds. Drug-induced liver disease. 3rd ed. Amsterdam: Elsevier, 2013, pp. 518.",
+      "text": "Larrey D, Ripault MP. Hepatotoxicity of psychotropic drugs and drugs of abuse. In, Kaplowitz N, DeLeve LD, eds. Drug-induced liver disease. 3rd ed. Amsterdam: Elsevier, 2013, pp. 518.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/46",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 38.00415,
+            "t": 703.29999,
+            "r": 537.63613,
+            "b": 686.95599,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            111
+          ]
+        }
+      ],
+      "orig": "(Review of hepatotoxicity of psychotropic agents ; drugs for Alzheimer disease are not specifically discussed).",
+      "text": "(Review of hepatotoxicity of psychotropic agents ; drugs for Alzheimer disease are not specifically discussed)."
+    },
+    {
+      "self_ref": "#/texts/47",
+      "parent": {
+        "$ref": "#/groups/6"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 38.00421,
+            "t": 684.74399,
+            "r": 572.04021,
+            "b": 639.7560100000001,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            254
+          ]
+        }
+      ],
+      "orig": "Roberson ED. Alzheimer's disease. Treatment of central nervous system degenerative disorders. In, Brunton LL, Hilal-Dandan R, Knollman BC, eds. Goodman & Gilman's the pharmacological basis of therapeutics. 13th ed. New York: McGraw-Hill, 2018, pp. 333-5.",
+      "text": "Roberson ED. Alzheimer's disease. Treatment of central nervous system degenerative disorders. In, Brunton LL, Hilal-Dandan R, Knollman BC, eds. Goodman & Gilman's the pharmacological basis of therapeutics. 13th ed. New York: McGraw-Hill, 2018, pp. 333-5.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/48",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 38.00415,
+            "t": 633.70001,
+            "r": 252.06014999999994,
+            "b": 617.35601,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            44
+          ]
+        }
+      ],
+      "orig": "(Textbook of pharmacology and therapeutics).",
+      "text": "(Textbook of pharmacology and therapeutics)."
+    },
+    {
+      "self_ref": "#/texts/49",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 38.00417,
+            "t": 615.14402,
+            "r": 564.54017,
+            "b": 584.55602,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            188
+          ]
+        }
+      ],
+      "orig": "Reisberg B, Doody R, St\u00f6er A, Schmitt F, Ferris S, M\u00f6s HJ; Memantine Study Group. Memantine in moderateto-severe Alzheimer's disease. N Engl J Med. 2003;348:1333-41. PubMed PMID: 12672860.",
+      "text": "Reisberg B, Doody R, St\u00f6er A, Schmitt F, Ferris S, M\u00f6s HJ; Memantine Study Group. Memantine in moderateto-severe Alzheimer's disease. N Engl J Med. 2003;348:1333-41. PubMed PMID: 12672860.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/50",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 38.00427,
+            "t": 578.50003,
+            "r": 575.2202,
+            "b": 547.75603,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            191
+          ]
+        }
+      ],
+      "orig": "(Controlled trial of 28 weeks of memantine vs placebo in 252 patients with Alzheimer disease; no differences in rates of any adverse event; serum ALT levels and hepatotoxicity not mentioned).",
+      "text": "(Controlled trial of 28 weeks of memantine vs placebo in 252 patients with Alzheimer disease; no differences in rates of any adverse event; serum ALT levels and hepatotoxicity not mentioned).",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/51",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 38.004220000000004,
+            "t": 545.54404,
+            "r": 575.4842199999997,
+            "b": 500.55605,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            271
+          ]
+        }
+      ],
+      "orig": "Tariot PN, Farlow MR, Grossberg GT, Graham SM, McDonald S, Gergel I; Memantine Study Group. Memantine treatment in patients with moderate to severe Alzheimer disease already receiving donepezil: a randomized controlled trial. JAMA. 2004;291:317-24. PubMed PMID: 14734594.",
+      "text": "Tariot PN, Farlow MR, Grossberg GT, Graham SM, McDonald S, Gergel I; Memantine Study Group. Memantine treatment in patients with moderate to severe Alzheimer disease already receiving donepezil: a randomized controlled trial. JAMA. 2004;291:317-24. PubMed PMID: 14734594.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/52",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 38.00424,
+            "t": 494.50004,
+            "r": 562.99224,
+            "b": 449.35599,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            295
+          ]
+        }
+      ],
+      "orig": "(Controlled trial of 24 weeks of memantine vs placebo in 404 patients with Alzheimer disease receiving donepezil: side effects that were more common with memantine were confusion and headache; \"No clinically significant differences were detected between treatment groups...in laboratory tests\").",
+      "text": "(Controlled trial of 24 weeks of memantine vs placebo in 404 patients with Alzheimer disease receiving donepezil: side effects that were more common with memantine were confusion and headache; \"No clinically significant differences were detected between treatment groups...in laboratory tests\").",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/53",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 38.00438,
+            "t": 447.14396999999997,
+            "r": 551.4963900000002,
+            "b": 416.55595,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            171
+          ]
+        }
+      ],
+      "orig": "Bullock R. Efficacy and safety of memantine in moderate-to-severe Alzheimer disease: the evidence to date. Alzheimer Dis Assoc Disord. 2006;20:23-9. PubMed PMID: 16493232.",
+      "text": "Bullock R. Efficacy and safety of memantine in moderate-to-severe Alzheimer disease: the evidence to date. Alzheimer Dis Assoc Disord. 2006;20:23-9. PubMed PMID: 16493232.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/54",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 38.00449,
+            "t": 410.49992,
+            "r": 553.0324899999996,
+            "b": 365.35587,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            260
+          ]
+        }
+      ],
+      "orig": "(Review of the safety of memantine from 3 pivotal controlled trials and more than 100,000 patient-years of use: overall rates of side effects were not different from placebo, were mild-to-moderate, and often considered unrelated; no mention of hepatotoxicity).",
+      "text": "(Review of the safety of memantine from 3 pivotal controlled trials and more than 100,000 patient-years of use: overall rates of side effects were not different from placebo, were mild-to-moderate, and often considered unrelated; no mention of hepatotoxicity).",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/55",
+      "parent": {
+        "$ref": "#/groups/7"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 38.00469,
+            "t": 363.14385,
+            "r": 516.3367,
+            "b": 332.55582,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            132
+          ]
+        }
+      ],
+      "orig": "Farlow MR, Cummings JL. Effective pharmacologic management of Alzheimer's disease. Am J Med. 2007;120:388-97. PubMed PMID: 17466645.",
+      "text": "Farlow MR, Cummings JL. Effective pharmacologic management of Alzheimer's disease. Am J Med. 2007;120:388-97. PubMed PMID: 17466645.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/56",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 38.00485,
+            "t": 326.4998,
+            "r": 502.2728399999998,
+            "b": 310.1558,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            102
+          ]
+        }
+      ],
+      "orig": "(Review of safety and efficacy of medications for Alzheimer disease; no discussion of hepatotoxicity).",
+      "text": "(Review of safety and efficacy of medications for Alzheimer disease; no discussion of hepatotoxicity)."
+    },
+    {
+      "self_ref": "#/texts/57",
+      "parent": {
+        "$ref": "#/groups/8"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 38.00493,
+            "t": 307.94378,
+            "r": 560.7610299999998,
+            "b": 262.95573,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            224
+          ]
+        }
+      ],
+      "orig": "Bakchine S, Loft H. Memantine treatment in patients with mild to moderate Alzheimer's disease: results of a randomised, double-blind, placebo-controlled 6-month study. J Alzheimers Dis. 2008;13:97-107. PubMed PMID: 18334761.",
+      "text": "Bakchine S, Loft H. Memantine treatment in patients with mild to moderate Alzheimer's disease: results of a randomised, double-blind, placebo-controlled 6-month study. J Alzheimers Dis. 2008;13:97-107. PubMed PMID: 18334761.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/58",
+      "parent": {
+        "$ref": "#/groups/8"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 38.00504,
+            "t": 256.89969999999994,
+            "r": 568.5370800000001,
+            "b": 211.7556199999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            290
+          ]
+        }
+      ],
+      "orig": "(Controlled trial of 24 weeks of memantine vs placebo in 470 patients with Alzheimer disease: adverse events occurred in similar rates with memantine and placebo, were all mild-to-moderate, and there \"were no clinically meaningful differences between treatment groups\" in laboratory tests).",
+      "text": "(Controlled trial of 24 weeks of memantine vs placebo in 470 patients with Alzheimer disease: adverse events occurred in similar rates with memantine and placebo, were all mild-to-moderate, and there \"were no clinically meaningful differences between treatment groups\" in laboratory tests).",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/59",
+      "parent": {
+        "$ref": "#/groups/8"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 38.00507,
+            "t": 209.54360000000008,
+            "r": 557.3890700000003,
+            "b": 178.95556999999997,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            180
+          ]
+        }
+      ],
+      "orig": "Ferrara N, Corbi G, Capuano A, Filippelli A, Rossi F. Memantine-induced hepatitis with cholestasis in a very elderly patient. Ann Intern Med. 2008;148:631-2. PubMed PMID: 18413635.",
+      "text": "Ferrara N, Corbi G, Capuano A, Filippelli A, Rossi F. Memantine-induced hepatitis with cholestasis in a very elderly patient. Ann Intern Med. 2008;148:631-2. PubMed PMID: 18413635.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/60",
+      "parent": {
+        "$ref": "#/groups/8"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 38.00507,
+            "t": 172.89954999999998,
+            "r": 568.0930400000003,
+            "b": 142.1555199999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            186
+          ]
+        }
+      ],
+      "orig": "(92 year old woman developed jaundice and pruritus 16 days after starting memantine for dementia [bilirubin 4.3 mg/dL, ALT 132 U/L, Alk P 912 U/L], resolving within 3 weeks of stopping).",
+      "text": "(92 year old woman developed jaundice and pruritus 16 days after starting memantine for dementia [bilirubin 4.3 mg/dL, ALT 132 U/L, Alk P 912 U/L], resolving within 3 weeks of stopping).",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/61",
+      "parent": {
+        "$ref": "#/groups/8"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 38.00502,
+            "t": 139.94350000000009,
+            "r": 559.16496,
+            "b": 94.95544999999993,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            306
+          ]
+        }
+      ],
+      "orig": "Chalasani N, Fontana RJ, Bonkovsky HL, Watkins PB, Davern T, Serrano J, Yang H, Rochon J; Drug Induced Liver Injury Network (DILIN). Causes, clinical features, and outcomes from a prospective study of druginduced liver injury in the United States. Gastroenterology. 2008;135:1924-34. PubMed PMID: 18955056.",
+      "text": "Chalasani N, Fontana RJ, Bonkovsky HL, Watkins PB, Davern T, Serrano J, Yang H, Rochon J; Drug Induced Liver Injury Network (DILIN). Causes, clinical features, and outcomes from a prospective study of druginduced liver injury in the United States. Gastroenterology. 2008;135:1924-34. PubMed PMID: 18955056.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/62",
+      "parent": {
+        "$ref": "#/groups/8"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 38.00507,
+            "t": 88.89943000000005,
+            "r": 572.72507,
+            "b": 58.155399999999986,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            154
+          ]
+        }
+      ],
+      "orig": "(Among 300 cases of drug induced liver disease in the US collected between 2004 and 2008; none were attributed to a drug used to treat Alzheimer disease).",
+      "text": "(Among 300 cases of drug induced liver disease in the US collected between 2004 and 2008; none were attributed to a drug used to treat Alzheimer disease).",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/63",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 4,
+          "bbox": {
+            "l": 38.00509,
+            "t": 55.94338000000005,
+            "r": 515.49708,
+            "b": 39.755379999999946,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            92
+          ]
+        }
+      ],
+      "orig": "Mayeux R. Early Alzheimer's disease. N Engl J Med. 2010;362:2194-201. PubMed PMID: 20558370.",
+      "text": "Mayeux R. Early Alzheimer's disease. N Engl J Med. 2010;362:2194-201. PubMed PMID: 20558370."
+    },
+    {
+      "self_ref": "#/texts/64",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 36.0,
+            "t": 774.64,
+            "r": 86.57000000000001,
+            "b": 762.56,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            9
+          ]
+        }
+      ],
+      "orig": "Memantine",
+      "text": "Memantine"
+    },
+    {
+      "self_ref": "#/texts/65",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_header",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 570.43986,
+            "t": 774.64,
+            "r": 575.99986,
+            "b": 762.56,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            1
+          ]
+        }
+      ],
+      "orig": "5",
+      "text": "5"
+    },
+    {
+      "self_ref": "#/texts/66",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 38.004,
+            "t": 740.1,
+            "r": 568.6919999999999,
+            "b": 680.55599,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            349
+          ]
+        }
+      ],
+      "orig": "(Case discussion and review of current understanding of Alzheimer disease including role of therapy; common side effects of cholinesterase inhibitors include nausea, vomiting, anorexia, diarrhea, dizziness, muscle cramps, insomnia and vivid dreams; memantine can cause constipation, dizziness, headache and body pains; no mention of hepatotoxicity).",
+      "text": "(Case discussion and review of current understanding of Alzheimer disease including role of therapy; common side effects of cholinesterase inhibitors include nausea, vomiting, anorexia, diarrhea, dizziness, muscle cramps, insomnia and vivid dreams; memantine can cause constipation, dizziness, headache and body pains; no mention of hepatotoxicity)."
+    },
+    {
+      "self_ref": "#/texts/67",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 38.00418,
+            "t": 678.344,
+            "r": 561.1681800000001,
+            "b": 647.756,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            195
+          ]
+        }
+      ],
+      "orig": "Reuben A, Koch DG, Lee WM; Acute Liver Failure Study Group. Drug-induced acute liver failure: results of a U.S. multicenter, prospective study. Hepatology. 2010;52:2065-76. PubMed PMID: 20949552.",
+      "text": "Reuben A, Koch DG, Lee WM; Acute Liver Failure Study Group. Drug-induced acute liver failure: results of a U.S. multicenter, prospective study. Hepatology. 2010;52:2065-76. PubMed PMID: 20949552."
+    },
+    {
+      "self_ref": "#/texts/68",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 38.00427,
+            "t": 641.70001,
+            "r": 568.8122699999997,
+            "b": 610.95602,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            221
+          ]
+        }
+      ],
+      "orig": "(Among 1198 patients with acute liver failure enrolled in a US prospective study between 1998 and 2007, 133 were attributed to drug induced liver injury, but none were attributed to drugs used to treat Alzheimer disease).",
+      "text": "(Among 1198 patients with acute liver failure enrolled in a US prospective study between 1998 and 2007, 133 were attributed to drug induced liver injury, but none were attributed to drugs used to treat Alzheimer disease)."
+    },
+    {
+      "self_ref": "#/texts/69",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 38.00445,
+            "t": 608.74402,
+            "r": 571.4044600000001,
+            "b": 563.75603,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            277
+          ]
+        }
+      ],
+      "orig": "Tan CC, Yu JT, Wang HF, Tan MS, Meng XF, Wang C, Jiang T, et al. Efficacy and Safety of donepezil, galantamine, rivastigmine, and memantine for the treatment of Alzheimer's disease: a systematic review and meta-analysis. J Alzheimers Dis. 2014;41:615-31. PubMed PMID: 24662102.",
+      "text": "Tan CC, Yu JT, Wang HF, Tan MS, Meng XF, Wang C, Jiang T, et al. Efficacy and Safety of donepezil, galantamine, rivastigmine, and memantine for the treatment of Alzheimer's disease: a systematic review and meta-analysis. J Alzheimers Dis. 2014;41:615-31. PubMed PMID: 24662102."
+    },
+    {
+      "self_ref": "#/texts/70",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 38.00461,
+            "t": 557.70004,
+            "r": 567.0006099999998,
+            "b": 541.35604,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            114
+          ]
+        }
+      ],
+      "orig": "(Systematic review of safety and efficacy of 4 Alzheimer drugs does not mention ALT elevations or hepatotoxicity).",
+      "text": "(Systematic review of safety and efficacy of 4 Alzheimer drugs does not mention ALT elevations or hepatotoxicity)."
+    },
+    {
+      "self_ref": "#/texts/71",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 38.00459,
+            "t": 539.14405,
+            "r": 575.6047,
+            "b": 494.15606,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            270
+          ]
+        }
+      ],
+      "orig": "Tricco AC, Soobiah C, Berliner S, Ho JM, Ng CH, Ashoor HM, Chen MH, Hemmelgarn B, Straus SE. Efficacy and safety of cognitive enhancers for patients with mild cognitive impairment: a systematic review and metaanalysis. CMAJ. 2013;185(16):1393-401. PubMed PMID: 24043661.",
+      "text": "Tricco AC, Soobiah C, Berliner S, Ho JM, Ng CH, Ashoor HM, Chen MH, Hemmelgarn B, Straus SE. Efficacy and safety of cognitive enhancers for patients with mild cognitive impairment: a systematic review and metaanalysis. CMAJ. 2013;185(16):1393-401. PubMed PMID: 24043661."
+    },
+    {
+      "self_ref": "#/texts/72",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 38.00485,
+            "t": 488.10005,
+            "r": 570.88881,
+            "b": 442.956,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            307
+          ]
+        }
+      ],
+      "orig": "(Systematic review of 8 clinical trials and 3 reports on the safety and efficacy of Alzheimer drugs mentions that side effects of nausea, diarrhea, vomiting and headaches were usually more frequent with the active drugs compared to placebo; no mention of ALT elevations or clinically apparent liver injury).",
+      "text": "(Systematic review of 8 clinical trials and 3 reports on the safety and efficacy of Alzheimer drugs mentions that side effects of nausea, diarrhea, vomiting and headaches were usually more frequent with the active drugs compared to placebo; no mention of ALT elevations or clinically apparent liver injury)."
+    },
+    {
+      "self_ref": "#/texts/73",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 38.00497,
+            "t": 440.74398,
+            "r": 574.1169800000001,
+            "b": 381.3559,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            375
+          ]
+        }
+      ],
+      "orig": "Wang HF, Yu JT, Tang SW, Jiang T, Tan CC, Meng XF, Wang C, et al. Efficacy and safety of cholinesterase inhibitors and memantine in cognitive impairment in Parkinson's disease, Parkinson's disease dementia, and dementia with Lewy bodies: systematic review with meta-analysis and trial sequential analysis. J Neurol Neurosurg Psychiatry. 2015;86:135-43. PubMed PMID: 24828899.",
+      "text": "Wang HF, Yu JT, Tang SW, Jiang T, Tan CC, Meng XF, Wang C, et al. Efficacy and safety of cholinesterase inhibitors and memantine in cognitive impairment in Parkinson's disease, Parkinson's disease dementia, and dementia with Lewy bodies: systematic review with meta-analysis and trial sequential analysis. J Neurol Neurosurg Psychiatry. 2015;86:135-43. PubMed PMID: 24828899."
+    },
+    {
+      "self_ref": "#/texts/74",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 38.00497,
+            "t": 375.29988,
+            "r": 568.4650300000001,
+            "b": 315.75581,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            360
+          ]
+        }
+      ],
+      "orig": "(Systematic review of 10 trials of Alzheimer disease drugs in Parkinson disease and other forms of dementia reported that the common adverse events were cholinergic in nature [anorexia, nausea, diarrhea] and were generally mild-to-moderate in severity; serious adverse events were similar to rates with placebo; no mention of ALT elevations or hepatotoxicity).",
+      "text": "(Systematic review of 10 trials of Alzheimer disease drugs in Parkinson disease and other forms of dementia reported that the common adverse events were cholinergic in nature [anorexia, nausea, diarrhea] and were generally mild-to-moderate in severity; serious adverse events were similar to rates with placebo; no mention of ALT elevations or hepatotoxicity)."
+    },
+    {
+      "self_ref": "#/texts/75",
+      "parent": {
+        "$ref": "#/groups/9"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 38.00506,
+            "t": 313.54377999999997,
+            "r": 566.60501,
+            "b": 268.55573000000004,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            308
+          ]
+        }
+      ],
+      "orig": "Nakamura Y, Kitamura S, Homma A, Shiosakai K, Matsui D. Efficacy and safety of memantine in patients with moderate-to-severe Alzheimer's disease: results of a pooled analysis of two randomized, double-blind, placebo-controlled trials in Japan. Expert Opin Pharmacother. 2014;15:913-25. PubMed PMID: 24673497.",
+      "text": "Nakamura Y, Kitamura S, Homma A, Shiosakai K, Matsui D. Efficacy and safety of memantine in patients with moderate-to-severe Alzheimer's disease: results of a pooled analysis of two randomized, double-blind, placebo-controlled trials in Japan. Expert Opin Pharmacother. 2014;15:913-25. PubMed PMID: 24673497.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/76",
+      "parent": {
+        "$ref": "#/groups/9"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 38.00507,
+            "t": 262.49971000000005,
+            "r": 574.02107,
+            "b": 231.75567999999998,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            218
+          ]
+        }
+      ],
+      "orig": "(Among 633 Japanese patients with Alzheimer disease treated with either memantine or placebo, the rate of adverse events was similar in the two groups; no mention of ALT elevations or clinically apparent liver injury).",
+      "text": "(Among 633 Japanese patients with Alzheimer disease treated with either memantine or placebo, the rate of adverse events was similar in the two groups; no mention of ALT elevations or clinically apparent liver injury).",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/77",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 38.005250000000004,
+            "t": 229.54366000000005,
+            "r": 556.3693199999999,
+            "b": 184.55561,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            248
+          ]
+        }
+      ],
+      "orig": "Dysken MW, Sano M, Asthana S, Vertrees JE, Pallaki M, Llorente M, Love S, et al. Effect of vitamin E and memantine on functional decline in Alzheimer disease: the TEAM-AD VA cooperative randomized trial. JAMA. 2014;311:33-44. PubMed PMID: 24381967.",
+      "text": "Dysken MW, Sano M, Asthana S, Vertrees JE, Pallaki M, Llorente M, Love S, et al. Effect of vitamin E and memantine on functional decline in Alzheimer disease: the TEAM-AD VA cooperative randomized trial. JAMA. 2014;311:33-44. PubMed PMID: 24381967."
+    },
+    {
+      "self_ref": "#/texts/78",
+      "parent": {
+        "$ref": "#/groups/10"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 38.00531,
+            "t": 178.49959,
+            "r": 575.1733100000001,
+            "b": 133.3555399999999,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            316
+          ]
+        }
+      ],
+      "orig": "(Among 561 patients with Alzheimer disease treated with vitamin E, memantine, the combination or placebo for an average of 2.3 years, overall adverse events were similar in the 4 groups, but serious infections were more common with memantine than placebo (15% vs 7%); no mention of ALT elevations or hepatotoxicity).",
+      "text": "(Among 561 patients with Alzheimer disease treated with vitamin E, memantine, the combination or placebo for an average of 2.3 years, overall adverse events were similar in the 4 groups, but serious infections were more common with memantine than placebo (15% vs 7%); no mention of ALT elevations or hepatotoxicity).",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/79",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 38.00544,
+            "t": 131.1435100000001,
+            "r": 566.50944,
+            "b": 86.15545999999995,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            240
+          ]
+        }
+      ],
+      "orig": "Bj\u00f6rnsson ES, Bergmann OM, Bj\u00f6rnsson HK, Kvaran RB, Olafsson S. Incidence, presentation and outcomes in patients with drug-induced liver injury in the general population of Iceland. Gastroenterology. 2013;144:1419-25. PubMed PMID: 23419359.",
+      "text": "Bj\u00f6rnsson ES, Bergmann OM, Bj\u00f6rnsson HK, Kvaran RB, Olafsson S. Incidence, presentation and outcomes in patients with drug-induced liver injury in the general population of Iceland. Gastroenterology. 2013;144:1419-25. PubMed PMID: 23419359."
+    },
+    {
+      "self_ref": "#/texts/80",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 5,
+          "bbox": {
+            "l": 38.00568,
+            "t": 80.09943999999996,
+            "r": 575.6415999999998,
+            "b": 49.35541999999998,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            200
+          ]
+        }
+      ],
+      "orig": "(In a population based study of drug induced liver injury from Iceland, 96 cases were identified over a 2 year period, but none of the cases were attributed to a drug used to treat Alzheimer disease).",
+      "text": "(In a population based study of drug induced liver injury from Iceland, 96 cases were identified over a 2 year period, but none of the cases were attributed to a drug used to treat Alzheimer disease)."
+    },
+    {
+      "self_ref": "#/texts/81",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_header",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 36.0,
+            "t": 774.64,
+            "r": 41.56,
+            "b": 762.56,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            1
+          ]
+        }
+      ],
+      "orig": "6",
+      "text": "6"
+    },
+    {
+      "self_ref": "#/texts/82",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_header",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 539.5177,
+            "t": 774.64,
+            "r": 575.9976999999999,
+            "b": 762.56,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            8
+          ]
+        }
+      ],
+      "orig": "LiverTox",
+      "text": "LiverTox"
+    },
+    {
+      "self_ref": "#/texts/83",
+      "parent": {
+        "$ref": "#/groups/11"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 38.004,
+            "t": 739.944,
+            "r": 564.19191,
+            "b": 694.956,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            239
+          ]
+        }
+      ],
+      "orig": "Hern\u00e1ndez N, Bessone F, S\u00e1nchez A, di Pace M, Brahm J, Zapata R, A, Chirino R, et al. Profile of idiosyncratic drug induced liver injury in Latin America: an analysis of published reports. Ann Hepatol. 2014;13:231-9. PubMed PMID: 24552865.",
+      "text": "Hern\u00e1ndez N, Bessone F, S\u00e1nchez A, di Pace M, Brahm J, Zapata R, A, Chirino R, et al. Profile of idiosyncratic drug induced liver injury in Latin America: an analysis of published reports. Ann Hepatol. 2014;13:231-9. PubMed PMID: 24552865.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/84",
+      "parent": {
+        "$ref": "#/groups/11"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 38.00392,
+            "t": 688.89999,
+            "r": 570.9599199999999,
+            "b": 658.156,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            154
+          ]
+        }
+      ],
+      "orig": "(Among 176 reports of drug induced liver injury from Latin America published between 1996 and 2012, none were attributed to a drug for Alzheimer disease).",
+      "text": "(Among 176 reports of drug induced liver injury from Latin America published between 1996 and 2012, none were attributed to a drug for Alzheimer disease).",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/85",
+      "parent": {
+        "$ref": "#/groups/11"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 38.00382,
+            "t": 655.944,
+            "r": 559.15174,
+            "b": 610.95602,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            293
+          ]
+        }
+      ],
+      "orig": "Chalasani N, Bonkovsky HL, Fontana R, Lee W, Stolz A, Talwalkar J, Reddy KR, et al; United States Drug Induced Liver Injury Network. Features and outcomes of 899 patients with drug-induced liver injury: The DILIN Prospective Study. Gastroenterology. 2015;148:1340-52.e7. PubMed PMID: 25754159.",
+      "text": "Chalasani N, Bonkovsky HL, Fontana R, Lee W, Stolz A, Talwalkar J, Reddy KR, et al; United States Drug Induced Liver Injury Network. Features and outcomes of 899 patients with drug-induced liver injury: The DILIN Prospective Study. Gastroenterology. 2015;148:1340-52.e7. PubMed PMID: 25754159.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/86",
+      "parent": {
+        "$ref": "#/groups/11"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 38.00385,
+            "t": 604.90002,
+            "r": 553.4158499999998,
+            "b": 574.15603,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            151
+          ]
+        }
+      ],
+      "orig": "(Among 899 cases of drug induced liver injury enrolled in a US prospective study between 2004 and 2013, none were due to a drug for Alzheimer disease).",
+      "text": "(Among 899 cases of drug induced liver injury enrolled in a US prospective study between 2004 and 2013, none were due to a drug for Alzheimer disease).",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/87",
+      "parent": {
+        "$ref": "#/groups/11"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 38.00387,
+            "t": 571.94403,
+            "r": 571.4279099999998,
+            "b": 526.95605,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            283
+          ]
+        }
+      ],
+      "orig": "Dou KX, Tan MS, Tan CC, Cao XP, Hou XH, Guo QH, Tan L, et al. Comparative safety and effectiveness of cholinesterase inhibitors and memantine for Alzheimer's disease: a network meta-analysis of 41 randomized controlled trials. Alzheimers Res Ther. 2018;10:126. PubMed PMID: 30591071.",
+      "text": "Dou KX, Tan MS, Tan CC, Cao XP, Hou XH, Guo QH, Tan L, et al. Comparative safety and effectiveness of cholinesterase inhibitors and memantine for Alzheimer's disease: a network meta-analysis of 41 randomized controlled trials. Alzheimers Res Ther. 2018;10:126. PubMed PMID: 30591071.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/88",
+      "parent": {
+        "$ref": "#/groups/11"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 38.00391,
+            "t": 520.90005,
+            "r": 564.15591,
+            "b": 475.75605,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            331
+          ]
+        }
+      ],
+      "orig": "(Meta-analysis of 41 published randomized controlled trials of drugs for Alzheimer disease concluded that all had beneficial effects on cognition and function but not on neuropsychiatric symptoms, and all had adverse effects but memantine showed \"the best profile of acceptability\"; no mention of ALT elevations or hepatotoxicity).",
+      "text": "(Meta-analysis of 41 published randomized controlled trials of drugs for Alzheimer disease concluded that all had beneficial effects on cognition and function but not on neuropsychiatric symptoms, and all had adverse effects but memantine showed \"the best profile of acceptability\"; no mention of ALT elevations or hepatotoxicity).",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/89",
+      "parent": {
+        "$ref": "#/groups/11"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 38.00412,
+            "t": 473.54403,
+            "r": 573.2401200000004,
+            "b": 442.956,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            188
+          ]
+        }
+      ],
+      "orig": "Khoury R, Rajamanickam J, Grossberg GT. An update on the safety of current therapies for Alzheimer's disease: focus on rivastigmine. Ther Adv Drug Saf. 2018;9:171-8. PubMed PMID: 29492246.",
+      "text": "Khoury R, Rajamanickam J, Grossberg GT. An update on the safety of current therapies for Alzheimer's disease: focus on rivastigmine. Ther Adv Drug Saf. 2018;9:171-8. PubMed PMID: 29492246.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/90",
+      "parent": {
+        "$ref": "#/groups/11"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 38.00418,
+            "t": 436.89998,
+            "r": 567.0721900000001,
+            "b": 406.15595,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            222
+          ]
+        }
+      ],
+      "orig": "(Review of the safety of Alzheimer disease agents discusses gastrointestinal adverse events, cardiac side effects, skin reactions [to transdermal formulations] and neuropsychiatric effects, but not hepatic adverse events).",
+      "text": "(Review of the safety of Alzheimer disease agents discusses gastrointestinal adverse events, cardiac side effects, skin reactions [to transdermal formulations] and neuropsychiatric effects, but not hepatic adverse events).",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/91",
+      "parent": {
+        "$ref": "#/groups/11"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 38.0043,
+            "t": 403.94393,
+            "r": 574.93235,
+            "b": 373.3559,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            209
+          ]
+        }
+      ],
+      "orig": "Matsunaga S, Kishi T, Nomura I, Sakuma K, Okuya M, Ikuta T, Iwata N. The efficacy and safety of memantine for the treatment of Alzheimer's disease. Expert Opin Drug Saf. 2018;17:1053-61. PubMed PMID: 30222469.",
+      "text": "Matsunaga S, Kishi T, Nomura I, Sakuma K, Okuya M, Ikuta T, Iwata N. The efficacy and safety of memantine for the treatment of Alzheimer's disease. Expert Opin Drug Saf. 2018;17:1053-61. PubMed PMID: 30222469.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/92",
+      "parent": {
+        "$ref": "#/groups/11"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 38.00446,
+            "t": 367.29988,
+            "r": 571.2486099999999,
+            "b": 307.75581,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            351
+          ]
+        }
+      ],
+      "orig": "(Review of the literature on efficacy and safety of memantine concluded that it improves cognitive function and behavioral disturbances and is well tolerated, most common adverse events being somnolence and weight gain; does not discuss ALT elevations or hepatotoxicity, but mentions that hepatitis is listed as an adverse event in the product label).",
+      "text": "(Review of the literature on efficacy and safety of memantine concluded that it improves cognitive function and behavioral disturbances and is well tolerated, most common adverse events being somnolence and weight gain; does not discuss ALT elevations or hepatotoxicity, but mentions that hepatitis is listed as an adverse event in the product label).",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/93",
+      "parent": {
+        "$ref": "#/groups/11"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 38.00458,
+            "t": 305.54377999999997,
+            "r": 568.44061,
+            "b": 260.55573000000004,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            284
+          ]
+        }
+      ],
+      "orig": "Bhattacharjee S, Patanwala AE, Lo-Ciganic WH, Malone DC, Lee JK, Knapp SM, Warholak T, Burke WJ. Alzheimer's disease medication and risk of all-cause mortality and all-cause hospitalization: A retrospective cohort study. Alzheimers Dement (N Y). 2019;5:294-302. PubMed PMID: 31338414.",
+      "text": "Bhattacharjee S, Patanwala AE, Lo-Ciganic WH, Malone DC, Lee JK, Knapp SM, Warholak T, Burke WJ. Alzheimer's disease medication and risk of all-cause mortality and all-cause hospitalization: A retrospective cohort study. Alzheimers Dement (N Y). 2019;5:294-302. PubMed PMID: 31338414.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/94",
+      "parent": {
+        "$ref": "#/groups/11"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 38.00461,
+            "t": 254.49971000000005,
+            "r": 575.6887899999997,
+            "b": 209.35565999999994,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            235
+          ]
+        }
+      ],
+      "orig": "(Among more than 20,000 Medicare beneficiaries receiving Alzheimer disease drugs, overall survival was better for those on donepezil than memantine or rivastigmine; no mention of serious hepatic adverse events or liver related deaths).",
+      "text": "(Among more than 20,000 Medicare beneficiaries receiving Alzheimer disease drugs, overall survival was better for those on donepezil than memantine or rivastigmine; no mention of serious hepatic adverse events or liver related deaths).",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/95",
+      "parent": {
+        "$ref": "#/groups/11"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 38.00485,
+            "t": 207.14363000000003,
+            "r": 569.76085,
+            "b": 162.15558999999985,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            232
+          ]
+        }
+      ],
+      "orig": "Shumar J, Ordway S, Junga Z, Sadowski B, Torres D. Memantine-induced liver injury with probable causality as assessed using the Roussel Uclaf Causality Assessment Method (RUCAM). ACG Case Rep J. 2019;6:e00184. PubMed PMID: 31737715.",
+      "text": "Shumar J, Ordway S, Junga Z, Sadowski B, Torres D. Memantine-induced liver injury with probable causality as assessed using the Roussel Uclaf Causality Assessment Method (RUCAM). ACG Case Rep J. 2019;6:e00184. PubMed PMID: 31737715.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/96",
+      "parent": {
+        "$ref": "#/groups/11"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 38.00494,
+            "t": 156.09956,
+            "r": 573.8889399999999,
+            "b": 110.95551,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            274
+          ]
+        }
+      ],
+      "orig": "(An 86 year old man with Alzheimer disease was found to have abnormal liver tests without symptoms or jaundice, 2 months after adding memantine to his usual medications [ALT 439 U/L, Alk P 169 U/L, bilirubin 0.9 mg/dL], resolving within 6 months of stopping memantine only).",
+      "text": "(An 86 year old man with Alzheimer disease was found to have abnormal liver tests without symptoms or jaundice, 2 months after adding memantine to his usual medications [ALT 439 U/L, Alk P 169 U/L, bilirubin 0.9 mg/dL], resolving within 6 months of stopping memantine only).",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/97",
+      "parent": {
+        "$ref": "#/groups/11"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 38.0052,
+            "t": 108.74349000000007,
+            "r": 569.3650700000001,
+            "b": 63.75543999999991,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            255
+          ]
+        }
+      ],
+      "orig": "Li DD, Zhang YH, Zhang W, Zhao P. Meta-analysis of randomized controlled trials on the efficacy and safety of donepezil, galantamine, rivastigmine, and memantine for the treatment of Alzheimer's disease. Front Neurosci. 2019;13:472. PubMed PMID: 31156366.",
+      "text": "Li DD, Zhang YH, Zhang W, Zhao P. Meta-analysis of randomized controlled trials on the efficacy and safety of donepezil, galantamine, rivastigmine, and memantine for the treatment of Alzheimer's disease. Front Neurosci. 2019;13:472. PubMed PMID: 31156366.",
+      "enumerated": false,
+      "marker": ""
+    },
+    {
+      "self_ref": "#/texts/98",
+      "parent": {
+        "$ref": "#/groups/11"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "list_item",
+      "prov": [
+        {
+          "page_no": 6,
+          "bbox": {
+            "l": 38.00528,
+            "t": 57.69942000000003,
+            "r": 550.5613199999999,
+            "b": 26.955389999999966,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            157
+          ]
+        }
+      ],
+      "orig": "(Meta-analysis of 36 controlled trials of drugs for Alzheimer disease focusing upon relative efficacy and rates of discontinuation in comparison to placebo).",
+      "text": "(Meta-analysis of 36 controlled trials of drugs for Alzheimer disease focusing upon relative efficacy and rates of discontinuation in comparison to placebo).",
+      "enumerated": false,
+      "marker": ""
+    }
+  ],
+  "pictures": [
+    {
+      "self_ref": "#/pictures/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 35.942874908447266,
+            "t": 724.9195938110352,
+            "r": 234.447998046875,
+            "b": 696.8690643310547,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "annotations": []
+    },
+    {
+      "self_ref": "#/pictures/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 35.034202575683594,
+            "t": 658.0715942382812,
+            "r": 108.36410522460938,
+            "b": 566.3358459472656,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "annotations": []
+    }
+  ],
+  "tables": [
+    {
+      "self_ref": "#/tables/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "table",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 34.72346878051758,
+            "t": 364.5192565917969,
+            "r": 345.9590759277344,
+            "b": 254.37530517578125,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "data": {
+        "table_cells": [
+          {
+            "bbox": {
+              "l": 39.05,
+              "t": 430.28010000000006,
+              "r": 87.12,
+              "b": 443.7701,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Medication:",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 122.47,
+              "t": 430.28011000000004,
+              "r": 224.26000000000002,
+              "b": 443.77011000000005,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Memantine (10 mg daily)",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 39.05,
+              "t": 448.38011,
+              "r": 70.56,
+              "b": 461.87011,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Pattern:",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 122.47,
+              "t": 448.38011,
+              "r": 200.48999999999998,
+              "b": 461.87011,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Cholestatic (R=0.3)",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 39.05,
+              "t": 466.48011,
+              "r": 73.65,
+              "b": 479.97011000000003,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 2,
+            "end_row_offset_idx": 3,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Severity:",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 122.47,
+              "t": 466.48011,
+              "r": 299.3299999999999,
+              "b": 479.97011000000003,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 2,
+            "end_row_offset_idx": 3,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "2+ (jaundice, no mention of hospitalization)",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 39.05,
+              "t": 484.58011000000005,
+              "r": 73.21000000000001,
+              "b": 498.07011000000006,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 3,
+            "end_row_offset_idx": 4,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Latency:",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 122.47,
+              "t": 484.58011000000005,
+              "r": 152.3,
+              "b": 498.07011000000006,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 3,
+            "end_row_offset_idx": 4,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "16 days",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 39.05,
+              "t": 502.68011,
+              "r": 78.74,
+              "b": 516.17011,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 4,
+            "end_row_offset_idx": 5,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Recovery:",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 122.47,
+              "t": 502.68011,
+              "r": 183.06,
+              "b": 516.17011,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 4,
+            "end_row_offset_idx": 5,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Within 20 days",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 39.05,
+              "t": 520.78011,
+              "r": 116.36999999999999,
+              "b": 534.27011,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 5,
+            "end_row_offset_idx": 6,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Other medications:",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 122.47,
+              "t": 520.78011,
+              "r": 342.65999999999997,
+              "b": 534.27011,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 5,
+            "end_row_offset_idx": 6,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Digoxin, lisinopril, tiapride, alprazolam and promazine",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          }
+        ],
+        "num_rows": 6,
+        "num_cols": 2,
+        "orientation": "rot_0",
+        "grid": [
+          [
+            {
+              "bbox": {
+                "l": 39.05,
+                "t": 430.28010000000006,
+                "r": 87.12,
+                "b": 443.7701,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Medication:",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 122.47,
+                "t": 430.28011000000004,
+                "r": 224.26000000000002,
+                "b": 443.77011000000005,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Memantine (10 mg daily)",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 39.05,
+                "t": 448.38011,
+                "r": 70.56,
+                "b": 461.87011,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Pattern:",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 122.47,
+                "t": 448.38011,
+                "r": 200.48999999999998,
+                "b": 461.87011,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Cholestatic (R=0.3)",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 39.05,
+                "t": 466.48011,
+                "r": 73.65,
+                "b": 479.97011000000003,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Severity:",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 122.47,
+                "t": 466.48011,
+                "r": 299.3299999999999,
+                "b": 479.97011000000003,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "2+ (jaundice, no mention of hospitalization)",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 39.05,
+                "t": 484.58011000000005,
+                "r": 73.21000000000001,
+                "b": 498.07011000000006,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 3,
+              "end_row_offset_idx": 4,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Latency:",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 122.47,
+                "t": 484.58011000000005,
+                "r": 152.3,
+                "b": 498.07011000000006,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 3,
+              "end_row_offset_idx": 4,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "16 days",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 39.05,
+                "t": 502.68011,
+                "r": 78.74,
+                "b": 516.17011,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 4,
+              "end_row_offset_idx": 5,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Recovery:",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 122.47,
+                "t": 502.68011,
+                "r": 183.06,
+                "b": 516.17011,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 4,
+              "end_row_offset_idx": 5,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Within 20 days",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 39.05,
+                "t": 520.78011,
+                "r": 116.36999999999999,
+                "b": 534.27011,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 5,
+              "end_row_offset_idx": 6,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Other medications:",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 122.47,
+                "t": 520.78011,
+                "r": 342.65999999999997,
+                "b": 534.27011,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 5,
+              "end_row_offset_idx": 6,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Digoxin, lisinopril, tiapride, alprazolam and promazine",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ]
+        ]
+      },
+      "annotations": []
+    },
+    {
+      "self_ref": "#/tables/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "table",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 35.08921432495117,
+            "t": 224.07037353515625,
+            "r": 380.5686340332031,
+            "b": 101.680908203125,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "data": {
+        "table_cells": [
+          {
+            "bbox": {
+              "l": 39.05,
+              "t": 570.48004,
+              "r": 93.74,
+              "b": 595.9700500000001,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Time After Starting",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 99.84,
+              "t": 570.4800500000001,
+              "r": 158.35000000000002,
+              "b": 595.9700500000001,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Time After Stopping",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 168.53,
+              "t": 570.4800500000001,
+              "r": 191.5,
+              "b": 595.9700500000001,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "ALT (U/L)",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 205.76501000000002,
+              "t": 570.4800500000001,
+              "r": 228.73501,
+              "b": 595.9700500000001,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 3,
+            "end_col_offset_idx": 4,
+            "text": "Alk P (U/L)",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 243.00001,
+              "t": 570.4800500000001,
+              "r": 278.93001,
+              "b": 595.9700500000001,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 4,
+            "end_col_offset_idx": 5,
+            "text": "Bilirubin (mg/dL)",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 321.30501,
+              "t": 570.4800500000001,
+              "r": 345.19500999999997,
+              "b": 583.9700500000001,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 5,
+            "end_col_offset_idx": 6,
+            "text": "Other",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 63.99999999999997,
+              "t": 600.68005,
+              "r": 68.79999999999997,
+              "b": 614.1700500000001,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "0",
+            "column_header": false,
+            "row_header": true,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 164.44999999999996,
+              "t": 600.68005,
+              "r": 377.38,
+              "b": 614.1700500000001,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 4,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 6,
+            "text": "Memantine started (5 mg/d for 8 days, then 10 mg/d)",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 51.47999999999997,
+              "t": 618.7800500000001,
+              "r": 81.30999999999997,
+              "b": 632.2700500000001,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 2,
+            "end_row_offset_idx": 3,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "16 days",
+            "column_header": false,
+            "row_header": true,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 118.41999999999997,
+              "t": 618.7800500000001,
+              "r": 139.77999999999997,
+              "b": 632.2700500000001,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 2,
+            "end_row_offset_idx": 3,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "1 day",
+            "column_header": false,
+            "row_header": true,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 172.81999999999996,
+              "t": 618.7800500000001,
+              "r": 187.21999999999997,
+              "b": 632.2700500000001,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 2,
+            "end_row_offset_idx": 3,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "132",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 210.05500999999998,
+              "t": 618.7800500000001,
+              "r": 224.45501,
+              "b": 632.2700500000001,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 2,
+            "end_row_offset_idx": 3,
+            "start_col_offset_idx": 3,
+            "end_col_offset_idx": 4,
+            "text": "912",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 255.03000999999995,
+              "t": 618.7800500000001,
+              "r": 266.91000999999994,
+              "b": 632.2700500000001,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 2,
+            "end_row_offset_idx": 3,
+            "start_col_offset_idx": 4,
+            "end_col_offset_idx": 5,
+            "text": "4.3",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 293.19500999999997,
+              "t": 618.7800500000001,
+              "r": 373.29501,
+              "b": 632.2700500000001,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 2,
+            "end_row_offset_idx": 3,
+            "start_col_offset_idx": 5,
+            "end_col_offset_idx": 6,
+            "text": "Memantine stopped",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 51.47999999999997,
+              "t": 636.8800500000001,
+              "r": 81.30999999999997,
+              "b": 650.3700500000001,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 3,
+            "end_row_offset_idx": 4,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "20 days",
+            "column_header": false,
+            "row_header": true,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 116.57999999999997,
+              "t": 636.8800500000001,
+              "r": 141.60999999999996,
+              "b": 650.3700500000001,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 3,
+            "end_row_offset_idx": 4,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "5 days",
+            "column_header": false,
+            "row_header": true,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 175.21999999999997,
+              "t": 636.8800500000001,
+              "r": 184.81999999999996,
+              "b": 650.3700500000001,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 3,
+            "end_row_offset_idx": 4,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "71",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 207.65500999999998,
+              "t": 636.8800500000001,
+              "r": 226.85501,
+              "b": 650.3700500000001,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 3,
+            "end_row_offset_idx": 4,
+            "start_col_offset_idx": 3,
+            "end_col_offset_idx": 4,
+            "text": "1013",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 255.03000999999995,
+              "t": 636.8800500000001,
+              "r": 266.91000999999994,
+              "b": 650.3700500000001,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 3,
+            "end_row_offset_idx": 4,
+            "start_col_offset_idx": 4,
+            "end_col_offset_idx": 5,
+            "text": "1.8",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 294.74501,
+              "t": 636.8800500000001,
+              "r": 371.75500999999997,
+              "b": 650.3700500000001,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 3,
+            "end_row_offset_idx": 4,
+            "start_col_offset_idx": 5,
+            "end_col_offset_idx": 6,
+            "text": "Normal ultrasound",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 51.47999999999997,
+              "t": 654.9800500000001,
+              "r": 81.30999999999997,
+              "b": 668.4700500000001,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 4,
+            "end_row_offset_idx": 5,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "35 days",
+            "column_header": false,
+            "row_header": true,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 114.17999999999998,
+              "t": 654.9800500000001,
+              "r": 144.01,
+              "b": 668.4700500000001,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 4,
+            "end_row_offset_idx": 5,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "20 days",
+            "column_header": false,
+            "row_header": true,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 175.21999999999997,
+              "t": 654.9800500000001,
+              "r": 184.81999999999996,
+              "b": 668.4700500000001,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 4,
+            "end_row_offset_idx": 5,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "50",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 210.05500999999998,
+              "t": 654.9800500000001,
+              "r": 224.45501,
+              "b": 668.4700500000001,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 4,
+            "end_row_offset_idx": 5,
+            "start_col_offset_idx": 3,
+            "end_col_offset_idx": 4,
+            "text": "110",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 255.03000999999995,
+              "t": 654.9800500000001,
+              "r": 266.91000999999994,
+              "b": 668.4700500000001,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 4,
+            "end_row_offset_idx": 5,
+            "start_col_offset_idx": 4,
+            "end_col_offset_idx": 5,
+            "text": "1.7",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 67.80999999999997,
+              "t": 672.73005,
+              "r": 129.57999999999998,
+              "b": 686.57005,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 2,
+            "start_row_offset_idx": 5,
+            "end_row_offset_idx": 6,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 2,
+            "text": "Normal Values",
+            "column_header": false,
+            "row_header": true,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 172.27999999999997,
+              "t": 672.73005,
+              "r": 187.75999999999996,
+              "b": 686.57005,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 5,
+            "end_row_offset_idx": 6,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "<56",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 207.01501,
+              "t": 672.73005,
+              "r": 227.49500999999998,
+              "b": 686.57005,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 5,
+            "end_row_offset_idx": 6,
+            "start_col_offset_idx": 3,
+            "end_col_offset_idx": 4,
+            "text": "<126",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 251.96000999999995,
+              "t": 672.73005,
+              "r": 269.98000999999994,
+              "b": 686.57005,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 5,
+            "end_row_offset_idx": 6,
+            "start_col_offset_idx": 4,
+            "end_col_offset_idx": 5,
+            "text": "<1.2",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          }
+        ],
+        "num_rows": 6,
+        "num_cols": 6,
+        "orientation": "rot_0",
+        "grid": [
+          [
+            {
+              "bbox": {
+                "l": 39.05,
+                "t": 570.48004,
+                "r": 93.74,
+                "b": 595.9700500000001,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Time After Starting",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 99.84,
+                "t": 570.4800500000001,
+                "r": 158.35000000000002,
+                "b": 595.9700500000001,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Time After Stopping",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 168.53,
+                "t": 570.4800500000001,
+                "r": 191.5,
+                "b": 595.9700500000001,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "ALT (U/L)",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 205.76501000000002,
+                "t": 570.4800500000001,
+                "r": 228.73501,
+                "b": 595.9700500000001,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 3,
+              "end_col_offset_idx": 4,
+              "text": "Alk P (U/L)",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 243.00001,
+                "t": 570.4800500000001,
+                "r": 278.93001,
+                "b": 595.9700500000001,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 4,
+              "end_col_offset_idx": 5,
+              "text": "Bilirubin (mg/dL)",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 321.30501,
+                "t": 570.4800500000001,
+                "r": 345.19500999999997,
+                "b": 583.9700500000001,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 5,
+              "end_col_offset_idx": 6,
+              "text": "Other",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 63.99999999999997,
+                "t": 600.68005,
+                "r": 68.79999999999997,
+                "b": 614.1700500000001,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "0",
+              "column_header": false,
+              "row_header": true,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 164.44999999999996,
+                "t": 600.68005,
+                "r": 377.38,
+                "b": 614.1700500000001,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 4,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 6,
+              "text": "Memantine started (5 mg/d for 8 days, then 10 mg/d)",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 164.44999999999996,
+                "t": 600.68005,
+                "r": 377.38,
+                "b": 614.1700500000001,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 4,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 6,
+              "text": "Memantine started (5 mg/d for 8 days, then 10 mg/d)",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 164.44999999999996,
+                "t": 600.68005,
+                "r": 377.38,
+                "b": 614.1700500000001,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 4,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 6,
+              "text": "Memantine started (5 mg/d for 8 days, then 10 mg/d)",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 164.44999999999996,
+                "t": 600.68005,
+                "r": 377.38,
+                "b": 614.1700500000001,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 4,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 6,
+              "text": "Memantine started (5 mg/d for 8 days, then 10 mg/d)",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 51.47999999999997,
+                "t": 618.7800500000001,
+                "r": 81.30999999999997,
+                "b": 632.2700500000001,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "16 days",
+              "column_header": false,
+              "row_header": true,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 118.41999999999997,
+                "t": 618.7800500000001,
+                "r": 139.77999999999997,
+                "b": 632.2700500000001,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "1 day",
+              "column_header": false,
+              "row_header": true,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 172.81999999999996,
+                "t": 618.7800500000001,
+                "r": 187.21999999999997,
+                "b": 632.2700500000001,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "132",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 210.05500999999998,
+                "t": 618.7800500000001,
+                "r": 224.45501,
+                "b": 632.2700500000001,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 3,
+              "end_col_offset_idx": 4,
+              "text": "912",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 255.03000999999995,
+                "t": 618.7800500000001,
+                "r": 266.91000999999994,
+                "b": 632.2700500000001,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 4,
+              "end_col_offset_idx": 5,
+              "text": "4.3",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 293.19500999999997,
+                "t": 618.7800500000001,
+                "r": 373.29501,
+                "b": 632.2700500000001,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 5,
+              "end_col_offset_idx": 6,
+              "text": "Memantine stopped",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 51.47999999999997,
+                "t": 636.8800500000001,
+                "r": 81.30999999999997,
+                "b": 650.3700500000001,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 3,
+              "end_row_offset_idx": 4,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "20 days",
+              "column_header": false,
+              "row_header": true,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 116.57999999999997,
+                "t": 636.8800500000001,
+                "r": 141.60999999999996,
+                "b": 650.3700500000001,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 3,
+              "end_row_offset_idx": 4,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "5 days",
+              "column_header": false,
+              "row_header": true,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 175.21999999999997,
+                "t": 636.8800500000001,
+                "r": 184.81999999999996,
+                "b": 650.3700500000001,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 3,
+              "end_row_offset_idx": 4,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "71",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 207.65500999999998,
+                "t": 636.8800500000001,
+                "r": 226.85501,
+                "b": 650.3700500000001,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 3,
+              "end_row_offset_idx": 4,
+              "start_col_offset_idx": 3,
+              "end_col_offset_idx": 4,
+              "text": "1013",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 255.03000999999995,
+                "t": 636.8800500000001,
+                "r": 266.91000999999994,
+                "b": 650.3700500000001,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 3,
+              "end_row_offset_idx": 4,
+              "start_col_offset_idx": 4,
+              "end_col_offset_idx": 5,
+              "text": "1.8",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 294.74501,
+                "t": 636.8800500000001,
+                "r": 371.75500999999997,
+                "b": 650.3700500000001,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 3,
+              "end_row_offset_idx": 4,
+              "start_col_offset_idx": 5,
+              "end_col_offset_idx": 6,
+              "text": "Normal ultrasound",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 51.47999999999997,
+                "t": 654.9800500000001,
+                "r": 81.30999999999997,
+                "b": 668.4700500000001,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 4,
+              "end_row_offset_idx": 5,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "35 days",
+              "column_header": false,
+              "row_header": true,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 114.17999999999998,
+                "t": 654.9800500000001,
+                "r": 144.01,
+                "b": 668.4700500000001,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 4,
+              "end_row_offset_idx": 5,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "20 days",
+              "column_header": false,
+              "row_header": true,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 175.21999999999997,
+                "t": 654.9800500000001,
+                "r": 184.81999999999996,
+                "b": 668.4700500000001,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 4,
+              "end_row_offset_idx": 5,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "50",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 210.05500999999998,
+                "t": 654.9800500000001,
+                "r": 224.45501,
+                "b": 668.4700500000001,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 4,
+              "end_row_offset_idx": 5,
+              "start_col_offset_idx": 3,
+              "end_col_offset_idx": 4,
+              "text": "110",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 255.03000999999995,
+                "t": 654.9800500000001,
+                "r": 266.91000999999994,
+                "b": 668.4700500000001,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 4,
+              "end_row_offset_idx": 5,
+              "start_col_offset_idx": 4,
+              "end_col_offset_idx": 5,
+              "text": "1.7",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 4,
+              "end_row_offset_idx": 5,
+              "start_col_offset_idx": 5,
+              "end_col_offset_idx": 6,
+              "text": "",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 67.80999999999997,
+                "t": 672.73005,
+                "r": 129.57999999999998,
+                "b": 686.57005,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 2,
+              "start_row_offset_idx": 5,
+              "end_row_offset_idx": 6,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 2,
+              "text": "Normal Values",
+              "column_header": false,
+              "row_header": true,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 67.80999999999997,
+                "t": 672.73005,
+                "r": 129.57999999999998,
+                "b": 686.57005,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 2,
+              "start_row_offset_idx": 5,
+              "end_row_offset_idx": 6,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 2,
+              "text": "Normal Values",
+              "column_header": false,
+              "row_header": true,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 172.27999999999997,
+                "t": 672.73005,
+                "r": 187.75999999999996,
+                "b": 686.57005,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 5,
+              "end_row_offset_idx": 6,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "<56",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 207.01501,
+                "t": 672.73005,
+                "r": 227.49500999999998,
+                "b": 686.57005,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 5,
+              "end_row_offset_idx": 6,
+              "start_col_offset_idx": 3,
+              "end_col_offset_idx": 4,
+              "text": "<126",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 251.96000999999995,
+                "t": 672.73005,
+                "r": 269.98000999999994,
+                "b": 686.57005,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 5,
+              "end_row_offset_idx": 6,
+              "start_col_offset_idx": 4,
+              "end_col_offset_idx": 5,
+              "text": "<1.2",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 5,
+              "end_row_offset_idx": 6,
+              "start_col_offset_idx": 5,
+              "end_col_offset_idx": 6,
+              "text": "",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ]
+        ]
+      },
+      "annotations": []
+    },
+    {
+      "self_ref": "#/tables/2",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "table",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 34.2686767578125,
+            "t": 500.68060302734375,
+            "r": 551.0068969726562,
+            "b": 246.4461669921875,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "data": {
+        "table_cells": [
+          {
+            "bbox": {
+              "l": 39.05,
+              "t": 293.07998,
+              "r": 66.66,
+              "b": 306.56998,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "DRUG",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 91.34,
+              "t": 293.07998,
+              "r": 200.79999999999995,
+              "b": 306.56998,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "CAS REGISTRY NUMBER",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 206.89999,
+              "t": 293.07998,
+              "r": 316.55998999999997,
+              "b": 306.56998,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "MOLECULAR FORMULA",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 322.65997,
+              "t": 293.07998,
+              "r": 378.73996999999997,
+              "b": 306.56998,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 3,
+            "end_col_offset_idx": 4,
+            "text": "STRUCTURE",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 39.05,
+              "t": 311.17997999999994,
+              "r": 85.24,
+              "b": 324.66997999999995,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Memantine",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 91.34,
+              "t": 311.17997999999994,
+              "r": 136.86,
+              "b": 324.66997999999995,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "19982-08-2",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 206.89999,
+              "t": 311.17997999999994,
+              "r": 254.95999,
+              "b": 324.66997999999995,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "C12-H21-N",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          }
+        ],
+        "num_rows": 2,
+        "num_cols": 4,
+        "orientation": "rot_0",
+        "grid": [
+          [
+            {
+              "bbox": {
+                "l": 39.05,
+                "t": 293.07998,
+                "r": 66.66,
+                "b": 306.56998,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "DRUG",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 91.34,
+                "t": 293.07998,
+                "r": 200.79999999999995,
+                "b": 306.56998,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "CAS REGISTRY NUMBER",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 206.89999,
+                "t": 293.07998,
+                "r": 316.55998999999997,
+                "b": 306.56998,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "MOLECULAR FORMULA",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 322.65997,
+                "t": 293.07998,
+                "r": 378.73996999999997,
+                "b": 306.56998,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 3,
+              "end_col_offset_idx": 4,
+              "text": "STRUCTURE",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 39.05,
+                "t": 311.17997999999994,
+                "r": 85.24,
+                "b": 324.66997999999995,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Memantine",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 91.34,
+                "t": 311.17997999999994,
+                "r": 136.86,
+                "b": 324.66997999999995,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "19982-08-2",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 206.89999,
+                "t": 311.17997999999994,
+                "r": 254.95999,
+                "b": 324.66997999999995,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "C12-H21-N",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 3,
+              "end_col_offset_idx": 4,
+              "text": "",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ]
+        ]
+      },
+      "annotations": []
+    }
+  ],
+  "key_value_items": [],
+  "form_items": [],
+  "pages": {
+    "1": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 1
+    },
+    "2": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 2
+    },
+    "3": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 3
+    },
+    "4": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 4
+    },
+    "5": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 5
+    },
+    "6": {
+      "size": {
+        "width": 612.0,
+        "height": 792.0
+      },
+      "page_no": 6
+    }
+  }
+}

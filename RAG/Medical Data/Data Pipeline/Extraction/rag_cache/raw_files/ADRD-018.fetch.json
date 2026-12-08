@@ -1,0 +1,14 @@
+{
+  "url": "https://www.alz.org/FACTS/",
+  "final_url": "https://www.alz.org/alzheimers-dementia/facts-figures",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "etag": "",
+  "last_modified": "",
+  "size": 260810,
+  "sha256": "0821be7ea2f07b36a4d92fd838f66524ad240901a6f59e4b71e0395a05288d93",
+  "raw_file_path": "rag_cache/raw_files/ADRD-018.html",
+  "kind": "html",
+  "fetched_at": "2026-11-28T19:08:14+00:00",
+  "checked_at": "2026-11-28T19:08:14+00:00"
+}

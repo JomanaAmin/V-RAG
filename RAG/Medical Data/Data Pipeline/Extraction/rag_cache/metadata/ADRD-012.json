@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0",
+  "source_id": "ADRD-012",
+  "rag_metadata": {
+    "source_id": "ADRD-012",
+    "title": "The Alzheimer's Association clinical practice guideline for the DETeCD-ADRD: Executive summary of recommendations for primary care",
+    "url": "file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/Alzheimer%20s%20%20%20Dementia%20-%202024%20-%20Atri%20-%20Alzheimer%20s%20Association%20clinical%20practice%20guideline%20for%20the%20Diagnostic%20Evaluation.pdf",
+    "organization": "Alzheimer's Association (Alzheimer's & Dementia)",
+    "document_type": "Guideline (executive summary)",
+    "publication_date": "2024-12-23",
+    "last_updated": "unverified",
+    "categories": "2. Diagnosis & Care Planning; 7. Safety, Risks & Emergencies; 8. Caregiver Health & Support",
+    "audience": "Clinician",
+    "kb_categories": "C2 Diagnosis & Care Planning; C7 Safety, Risks & Emergencies; C8 Caregiver Health & Support",
+    "specific_topics": "Primary-care diagnostic evaluation; disclosure to patient and care partner; delirium; psychiatric mimics; brain-healthy behaviours (as described in companion article)",
+    "conditions_covered": "Alzheimer's disease and related dementias, MCI",
+    "source_type": "Clinical practice guideline (executive summary)"
+  },
+  "source_management": {
+    "credibility_notes": "T1. Primary-care companion to the specialty-care summary (PMID 39713942). DOI link verified from a bibliographic record; confirm open-access full-text URL (PMC) when downloading.",
+    "credibility_notes_reassessed": "Alzheimer's Association; companion to ADRD-011.",
+    "decision": "Include",
+    "local_file": null,
+    "extraction_status": "Pending",
+    "user_note": null,
+    "academic_decision": "INCLUDE",
+    "academic_reason": "Primary-care companion guideline.",
+    "rag_decision": "REVIEW",
+    "rag_reason": "Clinician-facing; disclosure/safety content is valuable but needs expert-gated handling.",
+    "screening_notes": "Contents inferred from companion article, not read.",
+    "verification_status": "NOT VERIFIED – URL not confirmed to appear in retrieved results (identifier came from a citation/bibliographic record); open manually. DOI link only seen in bibliographic record.",
+    "categories_previous": "Diagnosis & Assessment; MCI; Screening",
+    "_original_column_names": {
+      "user_note": "user_note (unnamed in original)"
+    }
+  },
+  "extraction": {
+    "final_url": null,
+    "extraction_status": "EXTRACTED",
+    "extraction_method": "docling-pdf",
+    "extraction_date": "2026-11-28T23:35:08+00:00",
+    "raw_file_path": "rag_cache/raw_files/ADRD-012.pdf",
+    "markdown_path": "rag_cache/docling_md/ADRD-012.md",
+    "structured_json_path": "rag_cache/docling_json/ADRD-012.json",
+    "content_hash": "41b27eae67b1e2adf1f7c7431ea23ed505fa81b8c81a067ce99f44fa0a40c55b",
+    "extracted_characters": 190890,
+    "duplicate_of": null,
+    "quality_review_status": "OK",
+    "quality_flags": [],
+    "extraction_notes": "No quality flags.",
+    "page_count": 32,
+    "docling_version": "2.145.0",
+    "pipeline_version": "1.1",
+    "reused_from_previous_run": true,
+    "fingerprint": "05fa337b9b6ee061205f2718348f34a0e8b5d52a42e2626b6cc68662d9962131",
+    "quality_details": {
+      "expected_pages": 32,
+      "processed_pages": 32,
+      "low_text_pages": []
+    },
+    "raw_sha256": "b5f8f8edd58ddb663df1b3097f7ad3dfb1ee5e3858c5c5c3a676b541d6d5d483"
+  },
+  "access_check": {
+    "check_date": "2026-12-06T21:34:10+00:00",
+    "source_kind": "local (file:// value in url column)",
+    "access_status": "OK_PDF",
+    "access_note": "Valid PDF signature (2,552,821 bytes). Source: Y:\\Grad\\GRAD1\\Methodology\\medical data collection\\Data Collection\\Data Inventory\\PDF\\include\\Alzheimer s   Dementia - 2024 - Atri - Alzheimer s Association clinical practice guideline for the Diagnostic Evaluation.pdf (file:// value in url column).",
+    "needs_manual_retrieval": false,
+    "ready_for_extraction": true,
+    "http_status": null,
+    "content_type": "",
+    "file_size_bytes": 2552821,
+    "detected_type": "pdf",
+    "pdf_signature_valid": true,
+    "final_url": "",
+    "redirected": null,
+    "cache_status": "local",
+    "raw_file_path": "rag_cache/raw_files/ADRD-012.pdf",
+    "content_sha256": "b5f8f8edd58ddb663df1b3097f7ad3dfb1ee5e3858c5c5c3a676b541d6d5d483",
+    "flags": []
+  },
+  "extracted_candidates": {
+    "extracted_title": "PERSPECT I VE",
+    "extracted_last_updated": null,
+    "extracted_publication_date": null
+  },
+  "chunking_hints": {
+    "inherit_to_chunks": [
+      "source_id",
+      "title",
+      "url",
+      "organization",
+      "document_type",
+      "publication_date",
+      "last_updated",
+      "categories",
+      "audience",
+      "kb_categories",
+      "specific_topics",
+      "conditions_covered",
+      "source_type"
+    ],
+    "chunk_level_fields": [
+      "chunk_index",
+      "section_path",
+      "page_numbers"
+    ],
+    "page_numbers_available": true,
+    "section_headings_available": true,
+    "structured_json_path": "rag_cache/docling_json/ADRD-012.json",
+    "note": "Derive section/page from the Docling JSON at chunking time; leave null when not available. source_management fields are intentionally not inherited by chunks."
+  }
+}

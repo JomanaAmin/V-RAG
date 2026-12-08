@@ -1,0 +1,18 @@
+[language_switch] [Español](/health/causa-enfermedad-alzheimer)
+[image_caption] Caregiver helping an older woman with Alzheimer's disease
+[image_placeholder] <!-- image -->
+[redirect_sentence] Read more about what happens to the brain in Alzheimer's .
+[promo_or_banner] - Clinical trials on Alzheimer's disease Researchers need volunteers to take par
+[image_caption] Share this infographic and help spread the word about Alzheimer's genetics.
+[image_placeholder] <!-- image -->
+[redirect_sentence] You may be interested in learning more about the genetics of Alzheimer's .
+[redirect_sentence] inside: - Alzheimer's and Down syndrome People with Down syndrome ha
+[section_dropped(7 blocks)] ### You may also be interested in
+[  in_section] - Learning the [signs of Alzheimer's](/health/alzheimers-symptoms-and-diagnosis/
+[  in_section] ### For more information about causes of Alzheimer's disease
+[  in_section] **NIA Alzheimer's and related Dementias Education and Referral (ADEAR) Center** 
+[  in_section] **Alzheimers.gov** [www.alzheimers.gov](http://www.alzheimers.gov/) Explore the 
+[  in_section] **MedlinePlus** National Library of Medicine [www.medlineplus.gov](http://www.me
+[  in_section] **National Human Genome Research Institute** [www.genome.gov/health](http://www.
+[footer] This content is provided by the NIH National Institute on Aging (NIA). NIA scien
+[footer] Content reviewed: July 2, 2024

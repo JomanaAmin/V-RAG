@@ -1,0 +1,14 @@
+{
+  "url": "https://www.nia.nih.gov/health/safety/driving-safety-and-alzheimers-disease",
+  "final_url": "https://www.nia.nih.gov/health/safety/driving-safety-and-alzheimers-disease",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "etag": "\"1795648884-gzip\"",
+  "last_modified": "Wed, 25 Nov 2026 23:21:24 GMT",
+  "size": 65929,
+  "sha256": "cc4f4ce16fe2d0d26b8c88123bd5c07114600ebdd621a5922a375d2c855133cf",
+  "raw_file_path": "rag_cache/raw_files/ADRD-116.html",
+  "kind": "html",
+  "fetched_at": "2026-11-28T19:09:36+00:00",
+  "checked_at": "2026-11-28T19:09:36+00:00"
+}

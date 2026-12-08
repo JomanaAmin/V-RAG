@@ -1,0 +1,15 @@
+[language_switch] [Español](/espanol/cuidar-familiar-enfermedad-alzheimer/llevar-persona-enfermedad-alzheimer-al-hospital)
+[image_caption] Older adult in hospital bed holding caregiver's hand.
+[image_placeholder] <!-- image -->
+[redirect_sentence] inside: - Pain alert People who have dementia may not be able to tel
+[redirect_sentence] For more information on dealing with dementia and hospitalization, see the Unive
+[section_dropped(2 blocks)] ### You may also be interested in
+[  in_section] - Reading more about [advance care planning](/health/advance-care-planning/advan
+[resource_blurb] **NIA Alzheimer's and related Dementias Education and Referral (ADEAR) Center** 
+[resource_blurb] **Alzheimers.gov** [www.alzheimers.gov](http://www.alzheimers.gov/) Explore the 
+[resource_blurb] **Eldercare Locator** 800-677-1116 [eldercarelocator@USAging.org](mailto:elderca
+[resource_blurb] **Alzheimer's Association** 800-272-3900   866-403-3073 (TTY) [info@alz.org](mai
+[resource_blurb] **Alzheimer's Foundation of America** 866-232-8484 [info@alzfdn.org](mailto:info
+[footer] This content is provided by the NIH National Institute on Aging (NIA). NIA scien
+[footer] Content reviewed: July 8, 2024
+[empty_heading] ### For more information

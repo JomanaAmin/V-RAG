@@ -1,0 +1,14 @@
+{
+  "url": "https://www.nia.nih.gov/health/alzheimers-and-relationships/helping-family-and-friends-understand-alzheimers-disease",
+  "final_url": "https://www.nia.nih.gov/health/alzheimers-and-relationships/helping-family-and-friends-understand-alzheimers-disease",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "etag": "\"1795649068-gzip\"",
+  "last_modified": "Wed, 25 Nov 2026 23:24:28 GMT",
+  "size": 64540,
+  "sha256": "7591156119c9d8c19729f15ab97e68152d6caa5867511b53492cd751467d9386",
+  "raw_file_path": "rag_cache/raw_files/ADRD-106.html",
+  "kind": "html",
+  "fetched_at": "2026-11-28T19:09:21+00:00",
+  "checked_at": "2026-11-28T19:09:21+00:00"
+}

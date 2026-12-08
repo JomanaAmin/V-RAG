@@ -1,0 +1,14 @@
+{
+  "url": "https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/communicating-someone-who-has-alzheimers",
+  "final_url": "https://www.nia.nih.gov/health/alzheimers-changes-behavior-and-communication/communicating-someone-who-has-alzheimers",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "etag": "\"1795649066-gzip\"",
+  "last_modified": "Wed, 25 Nov 2026 23:24:26 GMT",
+  "size": 65363,
+  "sha256": "aa043a998e72cfefd54292af544b40a9beac1b3cc6ce48029ae4a634f2edf47c",
+  "raw_file_path": "rag_cache/raw_files/ADRD-105.html",
+  "kind": "html",
+  "fetched_at": "2026-11-28T19:09:20+00:00",
+  "checked_at": "2026-11-28T19:09:20+00:00"
+}

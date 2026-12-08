@@ -1,0 +1,14 @@
+{
+  "url": "https://www.cdc.gov/alzheimers-dementia/about/index.html",
+  "final_url": "https://www.cdc.gov/alzheimers-dementia/about/index.html",
+  "http_status": 200,
+  "content_type": "text/html",
+  "etag": "",
+  "last_modified": "",
+  "size": 59798,
+  "sha256": "fb465bfad202bfbc89894fc459685f9751e91a0069c9b4ff2ea49112bd8ea831",
+  "raw_file_path": "rag_cache/raw_files/ADRD-132.html",
+  "kind": "html",
+  "fetched_at": "2026-11-28T19:09:55+00:00",
+  "checked_at": "2026-11-28T19:09:55+00:00"
+}

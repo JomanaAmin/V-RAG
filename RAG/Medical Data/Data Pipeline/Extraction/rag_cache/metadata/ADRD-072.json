@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0",
+  "source_id": "ADRD-072",
+  "rag_metadata": {
+    "source_id": "ADRD-072",
+    "title": "Cognitive Impairment in Older Adults: Screening (USPSTF Final Recommendation Statement)",
+    "url": "file:///Y:/Grad/GRAD1/Methodology/medical%20data%20collection/Data%20Collection/Data%20Inventory/PDF/include/cognitive-impairment-screening-final-rec-statement.pdf",
+    "organization": "US Preventive Services Task Force",
+    "document_type": "Guideline (screening recommendation)",
+    "publication_date": "2020-02-25",
+    "last_updated": "2020-02-25 (update in progress per site banner)",
+    "categories": "2. Diagnosis & Care Planning",
+    "audience": "Clinician",
+    "kb_categories": "C2 Diagnosis & Care Planning",
+    "specific_topics": "Screening for cognitive impairment in asymptomatic older adults",
+    "conditions_covered": "MCI/dementia",
+    "source_type": "Clinical guideline"
+  },
+  "source_management": {
+    "credibility_notes": "T1. Grade I: evidence insufficient for screening asymptomatic adults ≥65. Site shows an update in progress, so re-check, since this could change soon. Does not cover evaluating people who already have symptoms.",
+    "credibility_notes_reassessed": "USPSTF 2020: insufficient evidence (I); update in progress.",
+    "decision": "Include",
+    "local_file": null,
+    "extraction_status": "Pending",
+    "user_note": null,
+    "academic_decision": "INCLUDE",
+    "academic_reason": "Screening evidence statement.",
+    "rag_decision": "REVIEW",
+    "rag_reason": "Not about symptomatic patients; update pending.",
+    "screening_notes": null,
+    "verification_status": "PARTIAL – not re-fetched in this pass; page title/excerpt was returned by live search on 2026-11-23. Accessibility not directly confirmed.",
+    "categories_previous": "Screening; MCI; Diagnosis & Assessment",
+    "_original_column_names": {
+      "user_note": "user_note (unnamed in original)"
+    }
+  },
+  "extraction": {
+    "final_url": null,
+    "extraction_status": "EXTRACTED",
+    "extraction_method": "docling-pdf",
+    "extraction_date": "2026-11-29T00:20:19+00:00",
+    "raw_file_path": "rag_cache/raw_files/ADRD-072.pdf",
+    "markdown_path": "rag_cache/docling_md/ADRD-072.md",
+    "structured_json_path": "rag_cache/docling_json/ADRD-072.json",
+    "content_hash": "6dbf66af915f847d889ae8b9e89e5ae67b1f90d7b0f3db5fc08ab6dce4c70694",
+    "extracted_characters": 48351,
+    "duplicate_of": null,
+    "quality_review_status": "OK",
+    "quality_flags": [],
+    "extraction_notes": "No quality flags.",
+    "page_count": 7,
+    "docling_version": "2.145.0",
+    "pipeline_version": "1.1",
+    "reused_from_previous_run": true,
+    "fingerprint": "5592e3785d073b7182b2e5fe81c31b3f8bcd5722c7d63b1415a8322aa4d0ed89",
+    "quality_details": {
+      "expected_pages": 7,
+      "processed_pages": 7,
+      "low_text_pages": []
+    },
+    "raw_sha256": "9b7a962b95378c56bee7a25b62744b939c74b1e0b60abea259a3b1ac76d39abb"
+  },
+  "access_check": {
+    "check_date": "2026-12-06T21:34:30+00:00",
+    "source_kind": "local (file:// value in url column)",
+    "access_status": "OK_PDF",
+    "access_note": "Valid PDF signature (446,807 bytes). Source: Y:\\Grad\\GRAD1\\Methodology\\medical data collection\\Data Collection\\Data Inventory\\PDF\\include\\cognitive-impairment-screening-final-rec-statement.pdf (file:// value in url column).",
+    "needs_manual_retrieval": false,
+    "ready_for_extraction": true,
+    "http_status": null,
+    "content_type": "",
+    "file_size_bytes": 446807,
+    "detected_type": "pdf",
+    "pdf_signature_valid": true,
+    "final_url": "",
+    "redirected": null,
+    "cache_status": "local",
+    "raw_file_path": "rag_cache/raw_files/ADRD-072.pdf",
+    "content_sha256": "9b7a962b95378c56bee7a25b62744b939c74b1e0b60abea259a3b1ac76d39abb",
+    "flags": []
+  },
+  "extracted_candidates": {
+    "extracted_title": "JAMA | USPreventiveServices TaskForce | RECOMMENDATIONSTATEMENT",
+    "extracted_last_updated": null,
+    "extracted_publication_date": null
+  },
+  "chunking_hints": {
+    "inherit_to_chunks": [
+      "source_id",
+      "title",
+      "url",
+      "organization",
+      "document_type",
+      "publication_date",
+      "last_updated",
+      "categories",
+      "audience",
+      "kb_categories",
+      "specific_topics",
+      "conditions_covered",
+      "source_type"
+    ],
+    "chunk_level_fields": [
+      "chunk_index",
+      "section_path",
+      "page_numbers"
+    ],
+    "page_numbers_available": true,
+    "section_headings_available": true,
+    "structured_json_path": "rag_cache/docling_json/ADRD-072.json",
+    "note": "Derive section/page from the Docling JSON at chunking time; leave null when not available. source_management fields are intentionally not inherited by chunks."
+  }
+}

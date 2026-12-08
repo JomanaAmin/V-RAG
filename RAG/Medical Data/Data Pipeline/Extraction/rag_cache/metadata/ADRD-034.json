@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "source_id": "ADRD-034",
+  "rag_metadata": {
+    "source_id": "ADRD-034",
+    "title": "What Causes Alzheimer's Disease? (NIA)",
+    "url": "https://www.nia.nih.gov/health/alzheimers-causes-and-risk-factors/what-causes-alzheimers-disease",
+    "organization": "NIA (NIH)",
+    "document_type": "Patient education web page",
+    "publication_date": "unverified",
+    "last_updated": "unverified",
+    "categories": "1. Condition Overview & Progression",
+    "audience": "Patient; Caregiver",
+    "kb_categories": "C1 Condition Overview & Progression",
+    "specific_topics": "Causes, risk factors, genetics (APOE ε4)",
+    "conditions_covered": "Alzheimer's disease",
+    "source_type": "Official educational resource (web page)"
+  },
+  "source_management": {
+    "credibility_notes": "T3. Covers APOE ε4 and causal variants (three genes). Good for genetics questions at lay level.",
+    "credibility_notes_reassessed": "NIA/NIH (US federal research agency). Plain-language consumer page; no methods or reference list reviewed. US-centric; pages are revised in place, so capture 'last reviewed' date at download. Topics inferred from title/URL until full text is read.",
+    "decision": "Include",
+    "local_file": null,
+    "extraction_status": "Pending",
+    "user_note": null,
+    "academic_decision": "EXCLUDE",
+    "academic_reason": "Educational resource.",
+    "rag_decision": "INCLUDE",
+    "rag_reason": "Lay-level causes/risk explanation.",
+    "screening_notes": null,
+    "verification_status": "PARTIAL – not re-fetched in this pass; page title/excerpt was returned by live search on 2026-11-23. Accessibility not directly confirmed.",
+    "categories_previous": "Genetics & Pathophysiology; Prevention & Risk Reduction; Patient Education",
+    "_original_column_names": {
+      "user_note": "user_note (unnamed in original)"
+    }
+  },
+  "extraction": {
+    "final_url": "https://www.nia.nih.gov/health/alzheimers-causes-and-risk-factors/what-causes-alzheimers-disease",
+    "extraction_status": "EXTRACTED",
+    "extraction_method": "bs4-main-content+docling-html",
+    "extraction_date": "2026-12-06T21:34:23+00:00",
+    "raw_file_path": "rag_cache/raw_files/ADRD-034.html",
+    "markdown_path": "rag_cache/docling_md/ADRD-034.md",
+    "structured_json_path": "rag_cache/docling_json/ADRD-034.json",
+    "content_hash": "09ccde47ba254171fa816566440be0a6689669534a30beeb474364c80f653577",
+    "extracted_characters": 9152,
+    "duplicate_of": null,
+    "quality_review_status": "OK",
+    "quality_flags": [],
+    "extraction_notes": "No quality flags.",
+    "page_count": null,
+    "docling_version": "2.145.0",
+    "pipeline_version": "1.1",
+    "reused_from_previous_run": false,
+    "fingerprint": "f7c484bc0164c00b0dd520a19dbb9899c6a9c4a49671674b1036079f37584c95",
+    "quality_details": {
+      "main_container": "main",
+      "link_text_ratio": 0.063,
+      "cleaned_html_chars": 7574,
+      "layout_tables_unwrapped": 0,
+      "data_tables_kept": 0
+    },
+    "raw_sha256": "6cfd7ee3f0cfdc824dec37d4f9abefc32604aa2e544614cb1e47dfa28a8061b3"
+  },
+  "access_check": {
+    "check_date": "2026-12-06T21:34:23+00:00",
+    "source_kind": "url",
+    "access_status": "OK_HTML",
+    "access_note": "HTML page. 7,574 chars of main text (container: main). From cache; last live check 2026-11-28T19:08:17+00:00.",
+    "needs_manual_retrieval": false,
+    "ready_for_extraction": true,
+    "http_status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "file_size_bytes": 67281,
+    "detected_type": "html",
+    "pdf_signature_valid": null,
+    "final_url": "https://www.nia.nih.gov/health/alzheimers-causes-and-risk-factors/what-causes-alzheimers-disease",
+    "redirected": false,
+    "cache_status": "cache_fresh",
+    "raw_file_path": "rag_cache/raw_files/ADRD-034.html",
+    "content_sha256": "6cfd7ee3f0cfdc824dec37d4f9abefc32604aa2e544614cb1e47dfa28a8061b3",
+    "flags": []
+  },
+  "extracted_candidates": {
+    "extracted_title": "What Causes Alzheimer's Disease?",
+    "extracted_last_updated": null,
+    "extracted_publication_date": null
+  },
+  "chunking_hints": {
+    "inherit_to_chunks": [
+      "source_id",
+      "title",
+      "url",
+      "organization",
+      "document_type",
+      "publication_date",
+      "last_updated",
+      "categories",
+      "audience",
+      "kb_categories",
+      "specific_topics",
+      "conditions_covered",
+      "source_type"
+    ],
+    "chunk_level_fields": [
+      "chunk_index",
+      "section_path",
+      "page_numbers"
+    ],
+    "page_numbers_available": false,
+    "section_headings_available": true,
+    "structured_json_path": "rag_cache/docling_json/ADRD-034.json",
+    "note": "Derive section/page from the Docling JSON at chunking time; leave null when not available. source_management fields are intentionally not inherited by chunks."
+  }
+}

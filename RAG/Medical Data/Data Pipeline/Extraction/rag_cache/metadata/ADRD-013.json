@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0",
+  "source_id": "ADRD-013",
+  "rag_metadata": {
+    "source_id": "ADRD-013",
+    "title": "Early Detection and Diagnosis of Dementia: A Practical Checklist for Primary Care Clinicians (DETeCD-ADRD tool)",
+    "url": "https://www.alz.org/getmedia/b8fc333d-889f-4852-9e60-fa6a4e03864d/8F541F11-3086-4866-B828-0E42312AE868.pdf",
+    "organization": "Alzheimer's Association",
+    "document_type": "Clinical tool / checklist",
+    "publication_date": "2025",
+    "last_updated": "unverified",
+    "categories": "2. Diagnosis & Care Planning",
+    "audience": "Clinician",
+    "kb_categories": "C2 Diagnosis & Care Planning",
+    "specific_topics": "Primary-care checklist for early detection/diagnosis",
+    "conditions_covered": "Dementia, MCI",
+    "source_type": "Clinical tool / checklist"
+  },
+  "source_management": {
+    "credibility_notes": "T2. Official derivative of the DETeCD-ADRD CPG; good for workflow-style questions. Defer to the CPG for evidence and rationale.",
+    "credibility_notes_reassessed": "Association derivative of DETeCD-ADRD.",
+    "decision": "Include",
+    "local_file": null,
+    "extraction_status": "Pending",
+    "user_note": null,
+    "academic_decision": "EXCLUDE",
+    "academic_reason": "Tool, not research.",
+    "rag_decision": "REVIEW",
+    "rag_reason": "Workflow checklist; clinician-facing.",
+    "screening_notes": "PDF not opened.",
+    "verification_status": "PARTIAL – not re-fetched in this pass; page title/excerpt was returned by live search on 2026-11-23. Accessibility not directly confirmed.",
+    "categories_previous": "Diagnosis & Assessment; Screening",
+    "_original_column_names": {
+      "user_note": "user_note (unnamed in original)"
+    }
+  },
+  "extraction": {
+    "final_url": "https://www.alz.org/getmedia/b8fc333d-889f-4852-9e60-fa6a4e03864d/8f541f11-3086-4866-b828-0e42312ae868.pdf",
+    "extraction_status": "EXTRACTED",
+    "extraction_method": "docling-pdf",
+    "extraction_date": "2026-11-28T23:36:01+00:00",
+    "raw_file_path": "rag_cache/raw_files/ADRD-013.pdf",
+    "markdown_path": "rag_cache/docling_md/ADRD-013.md",
+    "structured_json_path": "rag_cache/docling_json/ADRD-013.json",
+    "content_hash": "45f8cff19751f6f63cb1d027cde778b194c903bab2f70e192d9f7fb9b58c738d",
+    "extracted_characters": 10416,
+    "duplicate_of": null,
+    "quality_review_status": "OK",
+    "quality_flags": [],
+    "extraction_notes": "No quality flags.",
+    "page_count": 3,
+    "docling_version": "2.145.0",
+    "pipeline_version": "1.1",
+    "reused_from_previous_run": true,
+    "fingerprint": "3e203fde25053cdcf973a12c2ef9de92a67b99813338e76a7acd1004e54ea89b",
+    "quality_details": {
+      "expected_pages": 3,
+      "processed_pages": 3,
+      "low_text_pages": []
+    },
+    "raw_sha256": "ebbb6e87f5e52629af9d603c296607d73802353d5840aa1903ad6320c873975a"
+  },
+  "access_check": {
+    "check_date": "2026-12-06T21:34:11+00:00",
+    "source_kind": "url",
+    "access_status": "OK_PDF",
+    "access_note": "Valid PDF signature (4,584,922 bytes). From cache; last live check 2026-11-28T19:08:13+00:00.",
+    "needs_manual_retrieval": false,
+    "ready_for_extraction": true,
+    "http_status": 200,
+    "content_type": "application/pdf",
+    "file_size_bytes": 4584922,
+    "detected_type": "pdf",
+    "pdf_signature_valid": true,
+    "final_url": "https://www.alz.org/getmedia/b8fc333d-889f-4852-9e60-fa6a4e03864d/8f541f11-3086-4866-b828-0e42312ae868.pdf",
+    "redirected": true,
+    "cache_status": "cache_fresh",
+    "raw_file_path": "rag_cache/raw_files/ADRD-013.pdf",
+    "content_sha256": "ebbb6e87f5e52629af9d603c296607d73802353d5840aa1903ad6320c873975a",
+    "flags": []
+  },
+  "extracted_candidates": {
+    "extracted_title": "How to Use",
+    "extracted_last_updated": null,
+    "extracted_publication_date": null
+  },
+  "chunking_hints": {
+    "inherit_to_chunks": [
+      "source_id",
+      "title",
+      "url",
+      "organization",
+      "document_type",
+      "publication_date",
+      "last_updated",
+      "categories",
+      "audience",
+      "kb_categories",
+      "specific_topics",
+      "conditions_covered",
+      "source_type"
+    ],
+    "chunk_level_fields": [
+      "chunk_index",
+      "section_path",
+      "page_numbers"
+    ],
+    "page_numbers_available": true,
+    "section_headings_available": true,
+    "structured_json_path": "rag_cache/docling_json/ADRD-013.json",
+    "note": "Derive section/page from the Docling JSON at chunking time; leave null when not available. source_management fields are intentionally not inherited by chunks."
+  }
+}

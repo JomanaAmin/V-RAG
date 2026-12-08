@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "source_id": "ADRD-132",
+  "rag_metadata": {
+    "source_id": "ADRD-132",
+    "title": "About Dementia",
+    "url": "https://www.cdc.gov/alzheimers-dementia/about/index.html",
+    "organization": "CDC",
+    "document_type": "Patient education web page",
+    "publication_date": "2024-09-16",
+    "last_updated": "2024-08-17",
+    "categories": "1. Condition Overview & Progression; 2. Diagnosis & Care Planning; 3. Medications;  6. Physical Health & Comorbidities",
+    "audience": "Patient; Caregiver",
+    "kb_categories": "C1 Condition Overview & Progression",
+    "specific_topics": null,
+    "conditions_covered": null,
+    "source_type": null
+  },
+  "source_management": {
+    "credibility_notes": "T3. US federal agency (CDC) plain-language overview of dementia types, symptoms, risk, testing and treatment. CDC page metadata: first published 16 Sep 2024, last reviewed 17 Aug 2024. Prevalence figures come from the Alzheimer's Association 2024 Facts & Figures (superseded by the 2026 edition), so check numbers before ingesting.",
+    "credibility_notes_reassessed": null,
+    "decision": "Include",
+    "local_file": null,
+    "extraction_status": "Pending",
+    "user_note": null,
+    "academic_decision": null,
+    "academic_reason": null,
+    "rag_decision": null,
+    "rag_reason": null,
+    "screening_notes": null,
+    "verification_status": "VERIFIED – fetched directly 2026-11-25; URL accessible and title matches. Dates read from CDC page metadata (first_published / last_reviewed).",
+    "categories_previous": null,
+    "_original_column_names": {
+      "user_note": "user_note (unnamed in original)"
+    }
+  },
+  "extraction": {
+    "final_url": "https://www.cdc.gov/alzheimers-dementia/about/index.html",
+    "extraction_status": "EXTRACTED",
+    "extraction_method": "bs4-main-content+docling-html",
+    "extraction_date": "2026-12-06T21:34:46+00:00",
+    "raw_file_path": "rag_cache/raw_files/ADRD-132.html",
+    "markdown_path": "rag_cache/docling_md/ADRD-132.md",
+    "structured_json_path": "rag_cache/docling_json/ADRD-132.json",
+    "content_hash": "a6c2e87d4969566b158f6f00fc825cc206f53e075b32f84f0c97f70405927ac7",
+    "extracted_characters": 7895,
+    "duplicate_of": null,
+    "quality_review_status": "OK",
+    "quality_flags": [],
+    "extraction_notes": "No quality flags.",
+    "page_count": null,
+    "docling_version": "2.145.0",
+    "pipeline_version": "1.1",
+    "reused_from_previous_run": false,
+    "fingerprint": "b3290acbae6f0099692d00af7e0566ce1949174236d9b8384438221ab622b26f",
+    "quality_details": {
+      "main_container": "main",
+      "link_text_ratio": 0.062,
+      "cleaned_html_chars": 6883,
+      "layout_tables_unwrapped": 0,
+      "data_tables_kept": 0
+    },
+    "raw_sha256": "fb465bfad202bfbc89894fc459685f9751e91a0069c9b4ff2ea49112bd8ea831"
+  },
+  "access_check": {
+    "check_date": "2026-12-06T21:34:46+00:00",
+    "source_kind": "url",
+    "access_status": "OK_HTML",
+    "access_note": "HTML page. 6,883 chars of main text (container: main). From cache; last live check 2026-11-28T19:09:55+00:00.",
+    "needs_manual_retrieval": false,
+    "ready_for_extraction": true,
+    "http_status": 200,
+    "content_type": "text/html",
+    "file_size_bytes": 59798,
+    "detected_type": "html",
+    "pdf_signature_valid": null,
+    "final_url": "https://www.cdc.gov/alzheimers-dementia/about/index.html",
+    "redirected": false,
+    "cache_status": "cache_fresh",
+    "raw_file_path": "rag_cache/raw_files/ADRD-132.html",
+    "content_sha256": "fb465bfad202bfbc89894fc459685f9751e91a0069c9b4ff2ea49112bd8ea831",
+    "flags": []
+  },
+  "extracted_candidates": {
+    "extracted_title": "About Dementia",
+    "extracted_last_updated": "2025-02-03T15:36:05-05:00",
+    "extracted_publication_date": null
+  },
+  "chunking_hints": {
+    "inherit_to_chunks": [
+      "source_id",
+      "title",
+      "url",
+      "organization",
+      "document_type",
+      "publication_date",
+      "last_updated",
+      "categories",
+      "audience",
+      "kb_categories",
+      "specific_topics",
+      "conditions_covered",
+      "source_type"
+    ],
+    "chunk_level_fields": [
+      "chunk_index",
+      "section_path",
+      "page_numbers"
+    ],
+    "page_numbers_available": false,
+    "section_headings_available": true,
+    "structured_json_path": "rag_cache/docling_json/ADRD-132.json",
+    "note": "Derive section/page from the Docling JSON at chunking time; leave null when not available. source_management fields are intentionally not inherited by chunks."
+  }
+}

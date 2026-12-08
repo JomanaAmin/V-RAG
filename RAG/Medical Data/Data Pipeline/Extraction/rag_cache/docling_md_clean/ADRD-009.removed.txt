@@ -1,0 +1,15 @@
+[image_placeholder] <!-- image -->
+[link_dense] [This resource complements, but does not replace, the full BBM CPG. HCPs should 
+[image_caption] Read more
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[image_placeholder] <!-- image -->
+[resource_blurb] Palmqvist S, Whitson HE, et al. Alzheimer's Association clinical practice guidel
+[image_placeholder] <!-- image -->
+[empty_heading] ## Recommendations
+[empty_heading] ## Recommendations
+[empty_heading] ## Triage
+[empty_heading] ## Confirmatory
+[empty_heading] ## Considerations

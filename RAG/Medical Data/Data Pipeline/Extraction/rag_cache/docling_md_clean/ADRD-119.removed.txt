@@ -1,0 +1,27 @@
+[note] HTML entities decoded (e.g. &amp; -> &)
+[promo_or_banner] #### Notice
+[promo_or_banner] Per [*Executive Order 14434*](https://www.whitehouse.gov/presidential-actions/20
+[image_caption] Woman with dementia and her daughter create a health plan
+[image_placeholder] <!-- image -->
+[promo_or_banner] Watch this video that describes four advance directives important to have as you
+[image_caption] Older woman discussing advance care planning options with a social worker
+[image_placeholder] <!-- image -->
+[redirect_sentence] Learn about finding local services.
+[section_dropped(14 blocks)] ## Find More Resources on Planning
+[  in_section] Explore the resources on this website and linked below to find more information 
+[  in_section] National Institute on Aging (NIA), National Institutes of Health [Advance Care P
+[  in_section] Learn about financial and health care planning, including advance directives. Al
+[  in_section] National Institute on Aging (NIA), National Institutes of Health [Alzheimer's Ca
+[  in_section] Found out about different types of long-term care facilities and what questions 
+[  in_section] Administration for Community Living (ACL) [Eldercare Locator](https://eldercare.
+[  in_section] Use this free public service by searching online or calling toll-free to get con
+[  in_section] Administration for Community Living (ACL) [Planning for Dementia](https://acl.go
+[  in_section] Read about long-term care, medical and legal documents, and specific challenges.
+[  in_section] ## Other Articles in This Section
+[  in_section] - [Life With Dementia](/life-with-dementia) - [Tips for People With Dementia](/l
+[  in_section] ### Questions? Contact the ADEAR Center
+[  in_section] The Alzheimer's & related Dementias Education & Referral (ADEAR) Center is a ser
+[footer] **Last updated:** January 21, 2026
+[footer] *This content is provided by the National Institute on Aging (NIA), part of the 
+[footer] [alzheimers.gov](https://www.alzheimers.gov/)
+[footer] *An official website of the U.S. government, managed by the* [National Institute

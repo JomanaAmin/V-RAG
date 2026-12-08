@@ -1,0 +1,14 @@
+[image_placeholder] <!-- image -->
+[image_caption] [www.nice.org.uk/guidance/ng97](https://www.nice.org.uk/guidance/ng97)
+[image_placeholder] <!-- image -->
+[redirect_sentence] inside: Some recommendations are made with more certainty than other
+[link_dense] [This recommendation is from NICE technology appraisal guidance on donepezil, ga
+[link_dense] [This recommendation is from NICE technology appraisal guidance on donepezil, ga
+[link_dense] [Follow the 2012 Medicines and Healthcare products Regulatory Agency (MHRA) advi
+[link_dense] [NICE has produced tools and resources to help you put this guideline into pract
+[link_dense] [Also see Leng G, Moore V, Abraham S, editors (2014) Achieving high quality care
+[empty_heading] ## 1.1 Involving people living with dementia in decisions about their care
+[empty_heading] ## 1.2 Diagnosis
+[empty_heading] ## 1.5 Pharmacological interventions for dementia
+[empty_heading] ## 1.7 Managing non-cognitive symptoms
+[empty_heading] ## Terms used in this guideline

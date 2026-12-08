@@ -1,0 +1,15 @@
+[note] HTML entities decoded (e.g. &amp; -> &)
+[language_switch] [Español](/health/obtener-ayuda-para-cuidar-la-persona-con-alzheimer)
+[image_caption] Share this infographic and help spread the word about caring for yourself while caring for others.
+[image_placeholder] <!-- image -->
+[section_dropped(2 blocks)] ### You may also be interested in
+[  in_section] - Learning about home-based [long-term care](/health/long-term-care/what-long-te
+[resource_blurb] **National Institute on Aging Information Center** 800-222-2225 [niaic@nia.nih.g
+[resource_blurb] **NIA Alzheimer's and related Dementias Education and Referral (ADEAR) Center** 
+[resource_blurb] **Alzheimers.gov** [www.alzheimers.gov](http://www.alzheimers.gov/) Explore the 
+[resource_blurb] **Eldercare Locator** 800-677-1116 [eldercarelocator@USAging.org](mailto:elderca
+[resource_blurb] **Alzheimer's Association** 800-272-3900   866-403-3073 (TTY) [info@alz.org](mai
+[resource_blurb] **Alzheimer's Foundation of America** 866-232-8484 [info@alzfdn.org](mailto:info
+[footer] This content is provided by the NIH National Institute on Aging (NIA). NIA scien
+[footer] Content reviewed: June 28, 2024
+[empty_heading] ### For more information
