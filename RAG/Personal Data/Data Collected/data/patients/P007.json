@@ -1,0 +1,355 @@
+{
+  "patient_id": "P007",
+  "user_profile": {
+    "name": "Nawal El-Badawy (نوال البدوي)",
+    "nickname": "Om Hisham (أم هشام)",
+    "gender": "Female",
+    "age": 66,
+    "birthday": "1960-04-24",
+    "birthplace": "Alexandria, Egypt",
+    "ethnicity": "Egyptian",
+    "religion": "Muslim",
+    "first_language": "Arabic (Egyptian)",
+    "location": "6th of October City",
+    "living_situation": "Lives in a bright family apartment in 6th of October City with her husband Adel Mansour (عادل منصور) and their youngest son Youssef Mansour (يوسف منصور), while her other three children live in nearby districts of Greater Cairo and gather at her home every Friday."
+  },
+  "life_history_and_preferences": {
+    "former_career": "Chef and owner of a small traditional Egyptian restaurant in Alexandria for more than thirty years before retiring and relocating to 6th of October City.",
+    "daily_habits": [
+      "Wakes early for Fajr prayer and listens softly to Quran recitation on the radio before breakfast",
+      "Enjoys a traditional Egyptian morning meal of foul medames or falafel alongside shay b-laban with Adel Mansour (عادل منصور)",
+      "Solves daily newspaper crosswords at the dining table after Dhuhr prayer",
+      "Rests in the early afternoon and drinks warm yansoon or chilled karkadeh while listening to classic radio dramas",
+      "Observes Asr, Maghrib, and Isha prayers with quiet encouragement from Adel Mansour (عادل منصور)"
+    ],
+    "hobbies_and_skills": [
+      "Traditional Alexandrian and Cairene home cooking and spice blending",
+      "Solving Arabic crosswords in daily newspapers",
+      "Watching classic Ismail Yassine (إسماعيل ياسين) films",
+      "Listening to classic radio dramas",
+      "Dictating family recipes and stories for her heritage cookbook",
+      "Tending potted mint and basil on the apartment balcony"
+    ],
+    "favorites": [
+      "Foul medames and crispy falafel for breakfast",
+      "Koshari, mahshi, and grilled fish shared at Friday family lunches",
+      "Warm yansoon, shay b-laban, and cold karkadeh",
+      "Ismail Yassine (إسماعيل ياسين) films",
+      "Classic radio dramas"
+    ],
+    "future_aspirations": "Nawal El-Badawy (نوال البدوي) hopes to finish a heritage cookbook filled with her traditional recipes, family stories, and old restaurant photographs, collaborating with Doaa Mansour (دعاء منصور) on the writing and Hisham Mansour (هشام منصور) on coastal seafood details, and later filming a few simple cooking sessions at home with her children."
+  },
+  "medical_profile": {
+    "diagnosis": "Alzheimer's Disease (Mild)",
+    "comorbidities": [
+      "Type 2 Diabetes",
+      "Dyslipidemia"
+    ],
+    "allergies": [
+      "Penicillin",
+      "Aspirin"
+    ],
+    "medications": [
+      {
+        "name": "Rivastigmine (Exelon)",
+        "dosage": "1.5mg",
+        "schedule": "Twice daily at 08:00 and 20:00",
+        "purpose": "Cognitive support"
+      },
+      {
+        "name": "Metformin (Glucophage)",
+        "dosage": "500mg",
+        "schedule": "Twice daily at 08:00 and 20:00",
+        "purpose": "Blood sugar control"
+      },
+      {
+        "name": "Atorvastatin (Lipitor)",
+        "dosage": "20mg",
+        "schedule": "Once daily at 20:00",
+        "purpose": "Cholesterol"
+      }
+    ],
+    "treatments": [
+      "Weekly cognitive reminiscence sessions led by Doaa Mansour (دعاء منصور) and Adel Mansour (عادل منصور) using old Alexandria restaurant photographs and labeled spice jars",
+      "Large-print step-by-step recipe cards and clearly labeled kitchen drawers to support safe cooking",
+      "Structured daily prayer, meal, and crossword routines tracked on a visible wall calendar",
+      "Gentle late-morning walks in the residential garden with Adel Mansour (عادل منصور)"
+    ],
+    "behavioral_and_memory_challenges": [
+      "Forgets steps in lifelong family recipes or mistakes similar spices such as cumin and coriander while preparing dishes",
+      "Repeats questions about when Yasmin Mansour (ياسمين منصور) or Hisham Mansour (هشام منصور) will next visit or call",
+      "Misplaces reading glasses, crossword pencils, or kitchen spoons around the apartment",
+      "Occasionally loses track of the morning hour and sleeps past scheduled breakfast if not gently woken",
+      "Feels quiet embarrassment when corrected abruptly in front of family about a forgotten ingredient"
+    ]
+  },
+  "care_and_safety": {
+    "comfort_preferences": [
+      "Warm yansoon or shay b-laban served in her favorite patterned mug",
+      "Relaxing in the living room with Ismail Yassine (إسماعيل ياسين) films or classic radio dramas",
+      "Gentle, unhurried cues from Adel Mansour (عادل منصور) that preserve her dignity in the kitchen",
+      "Soft Quran recitation on the radio before prayer times",
+      "Sitting on the sunlit balcony beside her herbs with a glass of karkadeh"
+    ],
+    "emotional_triggers": [
+      "Any suggestion of moving to a nursing home or leaving her family apartment",
+      "Being hurried out of the kitchen or told she is no longer able to cook",
+      "Loud overlapping conversations when she is trying to recall a recipe",
+      "Realizing she forgot a key ingredient in a dish prepared for Friday guests"
+    ],
+    "support_networks": [
+      "Adel Mansour (عادل منصور) and Youssef Mansour (يوسف منصور) at home, who maintain calm daily meals and routines",
+      "Yasmin Mansour (ياسمين منصور), Hisham Mansour (هشام منصور), and Doaa Mansour (دعاء منصور), who visit every Friday and share medical, culinary, and literary support",
+      "Longtime neighbors and loyal patrons from her former Alexandria restaurant who still call with warm greetings",
+      "Women from a local mosque gathering in 6th of October City who occasionally visit for afternoon tea"
+    ],
+    "emergency_contact": {
+      "name": "Adel Mansour (عادل منصور)",
+      "relation": "Husband",
+      "phone": "+20-100-000-0007"
+    }
+  },
+  "people": [
+    {
+      "name": "Adel Mansour (عادل منصور)",
+      "relation": "Husband",
+      "role": "Primary caregiver at home",
+      "age": 70,
+      "occupation": "Retired public library director",
+      "location": "6th of October City",
+      "typical_schedule": "Lives full-time with Nawal El-Badawy (نوال البدوي), prepares morning tea and breakfast, walks to the nearby mosque for Friday prayers, joins Saturday cognitive reminiscence sessions, and shares daily crosswords and afternoon films at home.",
+      "current_whereabouts": "At home with Nawal El-Badawy (نوال البدوي) in the living room preparing for Dhuhr prayer after a morning errand to the bakery, and he will stay with her all afternoon to watch an Ismail Yassine (إسماعيل ياسين) film together at 16:00.",
+      "image_path": "images/people/P007_adel_mansour.jpg"
+    },
+    {
+      "name": "Yasmin Mansour (ياسمين منصور)",
+      "relation": "Eldest daughter",
+      "role": "Medical coordinator and weekly visitor",
+      "age": 41,
+      "occupation": "Internal medicine physician",
+      "location": "Sheikh Zayed City",
+      "typical_schedule": "Works Sunday through Thursday daytime shifts at a hospital in Sheikh Zayed City, visits every Friday afternoon for the family lunch, and calls every evening to check on her parents.",
+      "current_whereabouts": "At the hospital in Sheikh Zayed City seeing Sunday morning clinic patients, and she will telephone Nawal El-Badawy (نوال البدوي) tonight around 20:00.",
+      "image_path": "images/people/P007_yasmin_mansour.jpg"
+    },
+    {
+      "name": "Hisham Mansour (هشام منصور)",
+      "relation": "Eldest son",
+      "role": "Family support and seafood consultant for cookbook",
+      "age": 38,
+      "occupation": "Marine biologist",
+      "location": "Dokki, Giza",
+      "typical_schedule": "Works Sunday through Thursday at a marine and coastal research office in Dokki with occasional trips to Alexandria, visits 6th of October City every Friday afternoon for family lunch, and calls mid-week.",
+      "current_whereabouts": "At his research office in Dokki reviewing coastal survey notes for his Sunday workday, and he will call Nawal El-Badawy (نوال البدوي) on Tuesday evening and visit on Friday afternoon.",
+      "image_path": "images/people/P007_hisham_mansour.jpg"
+    },
+    {
+      "name": "Doaa Mansour (دعاء منصور)",
+      "relation": "Younger daughter",
+      "role": "Cookbook co-author and reminiscence session organizer",
+      "age": 34,
+      "occupation": "Arabic literature editor and poet",
+      "location": "Mohandessin, Giza",
+      "typical_schedule": "Works Sunday through Thursday at a publishing house in Mohandessin, attends Friday family lunch in 6th of October City, and spends every Saturday afternoon guiding Nawal El-Badawy (نوال البدوي) through cognitive reminiscence and cookbook notes.",
+      "current_whereabouts": "At her publishing office in Mohandessin editing manuscripts for her Sunday workday, and she will call Nawal El-Badawy (نوال البدوي) around 17:30 after her afternoon quiet time.",
+      "image_path": "images/people/P007_doaa_mansour.jpg"
+    },
+    {
+      "name": "Youssef Mansour (يوسف منصور)",
+      "relation": "Youngest son",
+      "role": "Household companion and evening helper",
+      "age": 30,
+      "occupation": "Youth football coach",
+      "location": "6th of October City",
+      "typical_schedule": "Lives at home with Nawal El-Badawy (نوال البدوي) and Adel Mansour (عادل منصور), coaches youth teams Saturday through Thursday from morning until early evening, joins the Friday family lunch, and eats dinner at home most nights.",
+      "current_whereabouts": "At the sports club in 6th of October City running Sunday midday football drills, and he will return home around 18:30 for dinner with Nawal El-Badawy (نوال البدوي) and Adel Mansour (عادل منصور).",
+      "image_path": "images/people/P007_youssef_mansour.jpg"
+    }
+  ],
+  "daily_logs_and_events": [
+    {
+      "event_name": "Morning Medication",
+      "date": "2026-12-11",
+      "time_slot": "08:00-08:15",
+      "category": "medication",
+      "location": "Home",
+      "description": "Took morning medication: Rivastigmine (Exelon) 1.5mg, Metformin (Glucophage) 500mg.",
+      "entities": [
+        "Rivastigmine (Exelon)",
+        "Metformin (Glucophage)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Friday Morning Egyptian Breakfast",
+      "date": "2026-12-11",
+      "time_slot": "08:30-09:00",
+      "category": "meal",
+      "location": "Home dining room in 6th of October City",
+      "description": "Nawal El-Badawy (نوال البدوي) ate a warm Friday breakfast of foul medames and falafel with shay b-laban alongside Adel Mansour (عادل منصور) and Youssef Mansour (يوسف منصور) before Friday prayer preparations.",
+      "entities": [
+        "Nawal El-Badawy (نوال البدوي)",
+        "Adel Mansour (عادل منصور)",
+        "Youssef Mansour (يوسف منصور)",
+        "foul medames",
+        "falafel",
+        "shay b-laban"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Friday Family Lunch Gathering",
+      "date": "2026-12-11",
+      "time_slot": "14:00-16:00",
+      "category": "social",
+      "location": "Home dining room in 6th of October City",
+      "description": "After Friday prayers, Adel Mansour (عادل منصور), Yasmin Mansour (ياسمين منصور), Hisham Mansour (هشام منصور), Doaa Mansour (دعاء منصور), and Youssef Mansour (يوسف منصور) gathered at home with Nawal El-Badawy (نوال البدوي) for a lively lunch of mahshi, grilled fish, and koshari, followed by chilled karkadeh and stories about Alexandria.",
+      "entities": [
+        "Nawal El-Badawy (نوال البدوي)",
+        "Adel Mansour (عادل منصور)",
+        "Yasmin Mansour (ياسمين منصور)",
+        "Hisham Mansour (هشام منصور)",
+        "Doaa Mansour (دعاء منصور)",
+        "Youssef Mansour (يوسف منصور)",
+        "mahshi",
+        "grilled fish",
+        "koshari",
+        "karkadeh"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Evening Medication",
+      "date": "2026-12-11",
+      "time_slot": "20:00-20:15",
+      "category": "medication",
+      "location": "Home",
+      "description": "Took evening medication: Rivastigmine (Exelon) 1.5mg, Metformin (Glucophage) 500mg, Atorvastatin (Lipitor) 20mg.",
+      "entities": [
+        "Rivastigmine (Exelon)",
+        "Metformin (Glucophage)",
+        "Atorvastatin (Lipitor)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Morning Medication",
+      "date": "2026-12-12",
+      "time_slot": "08:00-08:15",
+      "category": "medication",
+      "location": "Home",
+      "description": "Took morning medication: Rivastigmine (Exelon) 1.5mg, Metformin (Glucophage) 500mg.",
+      "entities": [
+        "Rivastigmine (Exelon)",
+        "Metformin (Glucophage)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Saturday Morning Egyptian Breakfast",
+      "date": "2026-12-12",
+      "time_slot": "08:30-09:00",
+      "category": "meal",
+      "location": "Home dining room in 6th of October City",
+      "description": "This scheduled Saturday breakfast did not take place because Nawal El-Badawy (نوال البدوي) slept past the morning hour and missed the foul medames and falafel that Adel Mansour (عادل منصور) had set on the table, taking only a cup of yansoon later in the morning.",
+      "entities": [
+        "Nawal El-Badawy (نوال البدوي)",
+        "Adel Mansour (عادل منصور)",
+        "foul medames",
+        "falafel",
+        "yansoon"
+      ],
+      "status": "missed"
+    },
+    {
+      "event_name": "Saturday Cognitive Reminiscence Session",
+      "date": "2026-12-12",
+      "time_slot": "16:00-17:00",
+      "category": "therapy",
+      "location": "Home living room in 6th of October City",
+      "description": "Nawal El-Badawy (نوال البدوي) completed an afternoon reminiscence session with Doaa Mansour (دعاء منصور) and Adel Mansour (عادل منصور), sorting old photographs from her Alexandria restaurant, identifying spice jars for her cookbook notes, and enjoying classic radio dramas.",
+      "entities": [
+        "Nawal El-Badawy (نوال البدوي)",
+        "Doaa Mansour (دعاء منصور)",
+        "Adel Mansour (عادل منصور)",
+        "classic radio dramas"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Evening Medication",
+      "date": "2026-12-12",
+      "time_slot": "20:00-20:15",
+      "category": "medication",
+      "location": "Home",
+      "description": "Took evening medication: Rivastigmine (Exelon) 1.5mg, Metformin (Glucophage) 500mg, Atorvastatin (Lipitor) 20mg.",
+      "entities": [
+        "Rivastigmine (Exelon)",
+        "Metformin (Glucophage)",
+        "Atorvastatin (Lipitor)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Morning Medication",
+      "date": "2026-12-13",
+      "time_slot": "08:00-08:15",
+      "category": "medication",
+      "location": "Home",
+      "description": "Took morning medication: Rivastigmine (Exelon) 1.5mg, Metformin (Glucophage) 500mg.",
+      "entities": [
+        "Rivastigmine (Exelon)",
+        "Metformin (Glucophage)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Sunday Morning Egyptian Breakfast",
+      "date": "2026-12-13",
+      "time_slot": "08:30-09:00",
+      "category": "meal",
+      "location": "Home dining room in 6th of October City",
+      "description": "Earlier this morning, Nawal El-Badawy (نوال البدوي) shared foul medames, falafel, and shay b-laban with Adel Mansour (عادل منصور) after Youssef Mansour (يوسف منصور) headed to the sports club, and she started a newspaper crossword at the table.",
+      "entities": [
+        "Nawal El-Badawy (نوال البدوي)",
+        "Adel Mansour (عادل منصور)",
+        "Youssef Mansour (يوسف منصور)",
+        "foul medames",
+        "falafel",
+        "shay b-laban",
+        "crosswords"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Sunday Afternoon Quiet Time and Classic Film",
+      "date": "2026-12-13",
+      "time_slot": "16:00-17:00",
+      "category": "activity",
+      "location": "Home living room in 6th of October City",
+      "description": "Later this afternoon, Nawal El-Badawy (نوال البدوي) is scheduled to relax at home with Adel Mansour (عادل منصور) watching one of her favorite Ismail Yassine (إسماعيل ياسين) films while drinking warm yansoon before Doaa Mansour (دعاء منصور) calls in the early evening.",
+      "entities": [
+        "Nawal El-Badawy (نوال البدوي)",
+        "Adel Mansour (عادل منصور)",
+        "Doaa Mansour (دعاء منصور)",
+        "Ismail Yassine (إسماعيل ياسين) films",
+        "yansoon"
+      ],
+      "status": "scheduled"
+    },
+    {
+      "event_name": "Evening Medication",
+      "date": "2026-12-13",
+      "time_slot": "20:00-20:15",
+      "category": "medication",
+      "location": "Home",
+      "description": "Evening medication due: Rivastigmine (Exelon) 1.5mg, Metformin (Glucophage) 500mg, Atorvastatin (Lipitor) 20mg.",
+      "entities": [
+        "Rivastigmine (Exelon)",
+        "Metformin (Glucophage)",
+        "Atorvastatin (Lipitor)"
+      ],
+      "status": "scheduled"
+    }
+  ]
+}

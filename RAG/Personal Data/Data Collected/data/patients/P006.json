@@ -1,0 +1,326 @@
+{
+  "patient_id": "P006",
+  "user_profile": {
+    "name": "Nabila Tadros (نبيلة تادرس)",
+    "nickname": "Beba (بيبا)",
+    "gender": "Female",
+    "age": 71,
+    "birthday": "1955-04-10",
+    "birthplace": "Shubra, Cairo",
+    "ethnicity": "Egyptian",
+    "religion": "Coptic Christian",
+    "first_language": "Arabic (Egyptian)",
+    "location": "Zamalek, Cairo",
+    "living_situation": "Lives in a sunlit apartment in Zamalek, Cairo with her husband Fawzy Mansour (فوزي منصور), while their son Girgis Mansour (جرجس منصور) lives in Alexandria for his postgraduate architecture studies."
+  },
+  "life_history_and_preferences": {
+    "former_career": "Retired secondary school principal",
+    "daily_habits": [
+      "Wakes early for morning Coptic Agpeya prayers before breakfast",
+      "Drinks Turkish coffee or shay b-laban on the balcony with Fawzy Mansour (فوزي منصور)",
+      "Solves daily newspaper crosswords at the dining table",
+      "Takes late afternoon walks along the Nile Corniche in Zamalek with Fawzy Mansour (فوزي منصور)",
+      "Drinks a warm cup of yansoon before bedtime"
+    ],
+    "hobbies_and_skills": [
+      "Solving crosswords",
+      "Mentoring young educators",
+      "Organizing school yearbooks and family photo albums",
+      "Listening to Mohamed Mounir (محمد منير) songs and Omar Khairat (عمر خيرت) music",
+      "Cooking traditional Egyptian dishes like hawawshi and grilled fish"
+    ],
+    "favorites": [
+      "falafel",
+      "belila",
+      "koshari",
+      "hawawshi",
+      "grilled fish",
+      "Turkish coffee",
+      "yansoon",
+      "shay b-laban",
+      "Mohamed Mounir (محمد منير) songs",
+      "Omar Khairat (عمر خيرت) music",
+      "crosswords",
+      "Coptic hymns"
+    ],
+    "future_aspirations": "Nabila Tadros (نبيلة تادرس) hopes to travel to Alexandria with Fawzy Mansour (فوزي منصور) to attend Girgis Mansour's (جرجس منصور) architecture master's graduation and celebrate with Aida Tadros (عايدة تادرس) and the rest of the family."
+  },
+  "medical_profile": {
+    "diagnosis": "Alzheimer's Disease (Mild)",
+    "comorbidities": [
+      "Hypertension"
+    ],
+    "allergies": [
+      "Iodinated contrast"
+    ],
+    "medications": [
+      {
+        "name": "Rivastigmine (Exelon)",
+        "dosage": "1.5mg",
+        "schedule": "Twice daily at 08:00 and 20:00",
+        "purpose": "Cognitive support"
+      },
+      {
+        "name": "Lisinopril (Zestril)",
+        "dosage": "10mg",
+        "schedule": "Once daily at 08:00",
+        "purpose": "Blood pressure"
+      }
+    ],
+    "treatments": [
+      "Weekly home cognitive reminiscence therapy sessions with Marina Adel (مارينا عادل)",
+      "Daily crossword puzzles for cognitive stimulation",
+      "Structured morning and evening daily routines",
+      "Music reminiscence with Omar Khairat (عمر خيرت) music and Coptic hymns",
+      "Gentle afternoon walks along the Nile Corniche"
+    ],
+    "behavioral_and_memory_challenges": [
+      "Occasionally confuses the names of former students and teachers",
+      "Forgets recent school alumni events or details of recent phone calls",
+      "Misplaces her reading glasses and crossword pen around the apartment",
+      "Feels flustered when her familiar daily routine is disrupted"
+    ]
+  },
+  "care_and_safety": {
+    "comfort_preferences": [
+      "Listening to Omar Khairat (عمر خيرت) music or Mohamed Mounir (محمد منير) songs",
+      "Sipping warm yansoon or shay b-laban in a quiet room",
+      "Gentle reassurance from Fawzy Mansour (فوزي منصور)",
+      "Singing familiar Coptic hymns from the Kiahk season",
+      "Looking through old school and family photo albums"
+    ],
+    "emotional_triggers": [
+      "Being rushed or corrected sharply when she forgets a name",
+      "Missing Sunday liturgy at church",
+      "Sudden changes to planned visits with Girgis Mansour (جرجس منصور)",
+      "Any mention of leaving her Zamalek apartment for a nursing home"
+    ],
+    "support_networks": [
+      "Fawzy Mansour (فوزي منصور)",
+      "Girgis Mansour (جرجس منصور)",
+      "Aida Tadros (عايدة تادرس)",
+      "Marina Adel (مارينا عادل)",
+      "The congregation at the Church of the Virgin Mary in Zamalek",
+      "Retired teachers from her former secondary school"
+    ],
+    "emergency_contact": {
+      "name": "Fawzy Mansour (فوزي منصور)",
+      "relation": "Husband",
+      "phone": "+20-100-000-0006"
+    }
+  },
+  "people": [
+    {
+      "name": "Fawzy Mansour (فوزي منصور)",
+      "relation": "Husband",
+      "role": "Primary caregiver and daily companion",
+      "age": 74,
+      "occupation": "Retired spice and coffee merchant",
+      "location": "Zamalek, Cairo",
+      "typical_schedule": "Lives with Nabila Tadros (نبيلة تادرس) in Zamalek, handles morning errands in the neighborhood, walks with her along the Nile Corniche in the afternoon, and accompanies her to Sunday liturgy.",
+      "current_whereabouts": "At home in Zamalek with Nabila Tadros (نبيلة تادرس) after returning from Sunday liturgy, preparing lunch and spending the afternoon together.",
+      "image_path": "images/people/P006_fawzy_mansour.jpg"
+    },
+    {
+      "name": "Girgis Mansour (جرجس منصور)",
+      "relation": "Son",
+      "role": "Family support and regular visitor",
+      "age": 32,
+      "occupation": "Postgraduate architecture student and teaching assistant",
+      "location": "Alexandria",
+      "typical_schedule": "Works at his architecture studio in Alexandria from Sunday to Thursday, calls Nabila Tadros (نبيلة تادرس) most evenings, and takes the train to Cairo on Fridays for family lunch.",
+      "current_whereabouts": "In Alexandria working on his master's graduation project in his studio; he will call Nabila Tadros (نبيلة تادرس) at 19:00 tonight and plans to visit Zamalek next Friday.",
+      "image_path": "images/people/P006_girgis_mansour.jpg"
+    },
+    {
+      "name": "Aida Tadros (عايدة تادرس)",
+      "relation": "Sister",
+      "role": "Emotional support and frequent visitor",
+      "age": 66,
+      "occupation": "Retired French teacher",
+      "location": "Heliopolis, Cairo",
+      "typical_schedule": "Spends weekday mornings in Heliopolis helping with her grandchildren, calls Nabila Tadros (نبيلة تادرس) several times a week, and visits Zamalek on Fridays for family lunch.",
+      "current_whereabouts": "At her home in Heliopolis resting after attending Sunday morning liturgy at her parish; she plans to call Nabila Tadros (نبيلة تادرس) this afternoon and visit next Friday.",
+      "image_path": "images/people/P006_aida_tadros.jpg"
+    },
+    {
+      "name": "Marina Adel (مارينا عادل)",
+      "relation": "Cognitive therapist",
+      "role": "Occupational and cognitive reminiscence therapist",
+      "age": 34,
+      "occupation": "Occupational and cognitive therapist",
+      "location": "Maadi, Cairo",
+      "typical_schedule": "Works with clinic clients across Cairo from Sunday to Thursday and visits Nabila Tadros (نبيلة تادرس) at home in Zamalek every Saturday afternoon at 16:00 for a cognitive reminiscence session.",
+      "current_whereabouts": "At her home in Maadi spending Sunday with her family; her next scheduled session with Nabila Tadros (نبيلة تادرس) in Zamalek is next Saturday at 16:00.",
+      "image_path": "images/people/P006_marina_adel.jpg"
+    }
+  ],
+  "daily_logs_and_events": [
+    {
+      "event_name": "Morning Medication",
+      "date": "2026-12-11",
+      "time_slot": "08:00-08:15",
+      "category": "medication",
+      "location": "Home",
+      "description": "Took morning medication: Rivastigmine (Exelon) 1.5mg, Lisinopril (Zestril) 10mg.",
+      "entities": [
+        "Rivastigmine (Exelon)",
+        "Lisinopril (Zestril)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Friday Egyptian Breakfast",
+      "date": "2026-12-11",
+      "time_slot": "08:30-09:00",
+      "category": "meal",
+      "location": "Home in Zamalek, Cairo",
+      "description": "Nabila Tadros (نبيلة تادرس) enjoyed a Friday breakfast of crisp falafel with baladi bread and a warm cup of shay b-laban on the balcony with Fawzy Mansour (فوزي منصور) while working on a crossword.",
+      "entities": [
+        "Nabila Tadros (نبيلة تادرس)",
+        "Fawzy Mansour (فوزي منصور)",
+        "falafel",
+        "shay b-laban"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Friday Family Lunch",
+      "date": "2026-12-11",
+      "time_slot": "14:00-16:00",
+      "category": "social",
+      "location": "Home in Zamalek, Cairo",
+      "description": "Nabila Tadros (نبيلة تادرس) hosted a lively Friday family lunch of grilled fish and koshari with Fawzy Mansour (فوزي منصور), Girgis Mansour (جرجس منصور), who came from Alexandria for the day, and Aida Tadros (عايدة تادرس) while listening to Mohamed Mounir (محمد منير) songs.",
+      "entities": [
+        "Nabila Tadros (نبيلة تادرس)",
+        "Fawzy Mansour (فوزي منصور)",
+        "Girgis Mansour (جرجس منصور)",
+        "Aida Tadros (عايدة تادرس)",
+        "grilled fish",
+        "koshari",
+        "Mohamed Mounir (محمد منير)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Evening Medication",
+      "date": "2026-12-11",
+      "time_slot": "20:00-20:15",
+      "category": "medication",
+      "location": "Home",
+      "description": "Took evening medication: Rivastigmine (Exelon) 1.5mg.",
+      "entities": [
+        "Rivastigmine (Exelon)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Morning Medication",
+      "date": "2026-12-12",
+      "time_slot": "08:00-08:15",
+      "category": "medication",
+      "location": "Home",
+      "description": "Took morning medication: Rivastigmine (Exelon) 1.5mg, Lisinopril (Zestril) 10mg.",
+      "entities": [
+        "Rivastigmine (Exelon)",
+        "Lisinopril (Zestril)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Saturday Belila Breakfast",
+      "date": "2026-12-12",
+      "time_slot": "08:30-09:00",
+      "category": "meal",
+      "location": "Home in Zamalek, Cairo",
+      "description": "Nabila Tadros (نبيلة تادرس) had a comforting Saturday breakfast of warm belila with cinnamon alongside a cup of Turkish coffee with Fawzy Mansour (فوزي منصور).",
+      "entities": [
+        "Nabila Tadros (نبيلة تادرس)",
+        "Fawzy Mansour (فوزي منصور)",
+        "belila",
+        "Turkish coffee"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Cognitive Reminiscence Session",
+      "date": "2026-12-12",
+      "time_slot": "16:00-17:00",
+      "category": "therapy",
+      "location": "Home in Zamalek, Cairo",
+      "description": "Nabila Tadros (نبيلة تادرس) completed her Saturday cognitive reminiscence session with Marina Adel (مارينا عادل), looking through old school principal albums and recalling favorite student stories while Omar Khairat (عمر خيرت) music played softly.",
+      "entities": [
+        "Nabila Tadros (نبيلة تادرس)",
+        "Marina Adel (مارينا عادل)",
+        "Omar Khairat (عمر خيرت)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Evening Medication",
+      "date": "2026-12-12",
+      "time_slot": "20:00-20:15",
+      "category": "medication",
+      "location": "Home",
+      "description": "Missed evening medication: Rivastigmine (Exelon) 1.5mg.",
+      "entities": [
+        "Rivastigmine (Exelon)"
+      ],
+      "status": "missed"
+    },
+    {
+      "event_name": "Morning Medication",
+      "date": "2026-12-13",
+      "time_slot": "08:00-08:15",
+      "category": "medication",
+      "location": "Home",
+      "description": "Took morning medication: Rivastigmine (Exelon) 1.5mg, Lisinopril (Zestril) 10mg.",
+      "entities": [
+        "Rivastigmine (Exelon)",
+        "Lisinopril (Zestril)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Sunday Light Breakfast",
+      "date": "2026-12-13",
+      "time_slot": "08:30-09:00",
+      "category": "meal",
+      "location": "Home in Zamalek, Cairo",
+      "description": "Nabila Tadros (نبيلة تادرس) ate a light Sunday breakfast of fresh falafel and a soothing cup of yansoon with Fawzy Mansour (فوزي منصور) before heading to church.",
+      "entities": [
+        "Nabila Tadros (نبيلة تادرس)",
+        "Fawzy Mansour (فوزي منصور)",
+        "falafel",
+        "yansoon"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Sunday Liturgy at Church",
+      "date": "2026-12-13",
+      "time_slot": "10:00-11:30",
+      "category": "religious",
+      "location": "Church of the Virgin Mary, Zamalek, Cairo",
+      "description": "Nabila Tadros (نبيلة تادرس) attended Sunday morning liturgy at the Church of the Virgin Mary in Zamalek with Fawzy Mansour (فوزي منصور), sang familiar Coptic hymns during the Kiahk season, and greeted friends before returning home before noon.",
+      "entities": [
+        "Nabila Tadros (نبيلة تادرس)",
+        "Fawzy Mansour (فوزي منصور)",
+        "Church of the Virgin Mary"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Evening Medication",
+      "date": "2026-12-13",
+      "time_slot": "20:00-20:15",
+      "category": "medication",
+      "location": "Home",
+      "description": "Evening medication due: Rivastigmine (Exelon) 1.5mg.",
+      "entities": [
+        "Rivastigmine (Exelon)"
+      ],
+      "status": "scheduled"
+    }
+  ]
+}

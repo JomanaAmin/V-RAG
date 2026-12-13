@@ -1,0 +1,324 @@
+{
+  "patient_id": "P010",
+  "user_profile": {
+    "name": "Galal El-Banna (جلال البنا)",
+    "nickname": "Abu Ashraf (أبو أشرف)",
+    "gender": "Male",
+    "age": 65,
+    "birthday": "1961-01-11",
+    "birthplace": "Tanta, Gharbia Governorate, Egypt",
+    "ethnicity": "Egyptian",
+    "religion": "Muslim",
+    "first_language": "Arabic (Egyptian)",
+    "location": "Tanta",
+    "living_situation": "Lives in a family apartment near El-Geish Street in Tanta with his wife Sawsan Abdel-Rahman (سوسن عبد الرحمن) and their 12-year-old grandson Yassin El-Banna (ياسين البنا), who stays with them during the school week."
+  },
+  "life_history_and_preferences": {
+    "former_career": "Retired national chess master and youth chess coach at Tanta Sporting Club",
+    "daily_habits": [
+      "Wakes up early for Fajr prayer and listens to Quran recitation on the radio",
+      "Drinks Turkish coffee or shay b-laban in the morning while sitting on the balcony",
+      "Sets up his wooden chess board after Dhuhr prayer to review classic openings",
+      "Enjoys a short afternoon nap before Asr prayer and spends evenings with Yassin El-Banna (ياسين البنا)"
+    ],
+    "hobbies_and_skills": [
+      "Playing chess and teaching tactics to Yassin El-Banna (ياسين البنا)",
+      "Playing backgammon on his inlaid wooden board",
+      "Listening to Omar Khairat (عمر خيرت) music and Mohamed Mounir (محمد منير) songs",
+      "Reading old chess tournament notebooks and newspaper puzzles"
+    ],
+    "favorites": [
+      "Shakshuka with warm baladi bread",
+      "Belila topped with warm milk and nuts",
+      "Mahshi, hawawshi, and macaronah bechamel",
+      "Turkish coffee, shay b-laban, and chilled karkadeh",
+      "Mohamed Mounir (محمد منير) songs and Omar Khairat (عمر خيرت) music",
+      "Playing backgammon and chess"
+    ],
+    "future_aspirations": "Hopes to compete in one last friendly local chess tournament in Tanta with Yassin El-Banna (ياسين البنا) sitting by his side, an event that Sawsan Abdel-Rahman (سوسن عبد الرحمن) and Yassin El-Banna (ياسين البنا) are quietly organizing in his honor."
+  },
+  "medical_profile": {
+    "diagnosis": "Alzheimer's Disease (Mild-to-Moderate)",
+    "comorbidities": [
+      "Type 2 Diabetes"
+    ],
+    "allergies": [
+      "Sulfa drugs"
+    ],
+    "medications": [
+      {
+        "name": "Rivastigmine (Exelon)",
+        "dosage": "3mg",
+        "schedule": "Twice daily at 08:00 and 20:00",
+        "purpose": "Cognitive support"
+      },
+      {
+        "name": "Metformin (Glucophage)",
+        "dosage": "500mg",
+        "schedule": "Twice daily at 08:00 and 20:00",
+        "purpose": "Blood sugar control"
+      }
+    ],
+    "treatments": [
+      "Structured weekly cognitive reminiscence sessions using old tournament photos and music",
+      "Gentle cognitive stimulation through guided chess puzzles and backgammon games",
+      "Consistent daily routine boards and verbal time-of-day orientation cues from family",
+      "Calming music therapy featuring Omar Khairat (عمر خيرت) compositions"
+    ],
+    "behavioral_and_memory_challenges": [
+      "Sometimes confuses classic chess openings and forgets favorite mid-game strategies he once knew effortlessly",
+      "Feels visible frustration when he loses track of his moves during a game",
+      "Occasionally forgets whether he has already eaten breakfast or mixes up the days of the week",
+      "Needs gentle reminders regarding the sequence of daily prayers and upcoming afternoon plans"
+    ]
+  },
+  "care_and_safety": {
+    "comfort_preferences": [
+      "Quiet, uncluttered living room with his chess set kept in the same corner",
+      "Listening to Omar Khairat (عمر خيرت) music or Mohamed Mounir (محمد منير) songs while sipping shay b-laban",
+      "Patient, respectful encouragement from Sawsan Abdel-Rahman (سوسن عبد الرحمن) and Yassin El-Banna (ياسين البنا) without rushing him",
+      "Predictable mealtimes featuring familiar Egyptian dishes"
+    ],
+    "emotional_triggers": [
+      "Being corrected harshly when he forgets a chess move or strategy",
+      "Any mention of leaving his Tanta home or moving to a nursing home",
+      "Sudden loud noises or crowded rooms when he is trying to concentrate",
+      "Missing family visits or feeling left out of conversations"
+    ],
+    "support_networks": [
+      "Immediate family in Tanta and Cairo led by Sawsan Abdel-Rahman (سوسن عبد الرحمن), Yassin El-Banna (ياسين البنا), Ashraf El-Banna (أشرف البنا), and Amira El-Banna (أميرة البنا)",
+      "Supportive circle of veteran chess players from Tanta Sporting Club who visit periodically",
+      "Friendly neighbors in the apartment building and regular congregants at the nearby mosque"
+    ],
+    "emergency_contact": {
+      "name": "Sawsan Abdel-Rahman (سوسن عبد الرحمن)",
+      "relation": "Wife",
+      "phone": "+20-100-000-0010"
+    }
+  },
+  "people": [
+    {
+      "name": "Sawsan Abdel-Rahman (سوسن عبد الرحمن)",
+      "relation": "Wife",
+      "role": "Primary caregiver",
+      "age": 63,
+      "occupation": "Retired school librarian and part-time library volunteer",
+      "location": "Tanta, Egypt",
+      "typical_schedule": "Lives with Galal El-Banna (جلال البنا) in their Tanta apartment, manages daily meals and routines, attends a Tuesday morning Quran study circle, and volunteers at a local school library on Monday and Wednesday mornings.",
+      "current_whereabouts": "At home in the Tanta apartment right now preparing lunch and keeping Galal El-Banna (جلال البنا) company, and will remain with him all afternoon and evening.",
+      "image_path": "images/people/P010_sawsan_abdel_rahman.jpg"
+    },
+    {
+      "name": "Yassin El-Banna (ياسين البنا)",
+      "relation": "Grandson",
+      "role": "Daily companion and chess apprentice",
+      "age": 12,
+      "occupation": "Preparatory school student",
+      "location": "Tanta, Egypt",
+      "typical_schedule": "Attends preparatory school in Tanta from Sunday through Thursday between 08:00 and 14:00, lives with his grandparents during the school week, and spends afternoons practicing chess and playing backgammon with Galal El-Banna (جلال البنا).",
+      "current_whereabouts": "At his preparatory school in Tanta right now attending midday classes, and will return home around 14:30 in time for their scheduled 16:00 chess and backgammon session.",
+      "image_path": "images/people/P010_yassin_el_banna.jpg"
+    },
+    {
+      "name": "Ashraf El-Banna (أشرف البنا)",
+      "relation": "Son",
+      "role": "Family support and weekend visitor",
+      "age": 37,
+      "occupation": "Civil engineer",
+      "location": "Cairo, Egypt",
+      "typical_schedule": "Works Sunday through Thursday at an engineering firm in Cairo, calls Galal El-Banna (جلال البنا) every evening around 20:00, and travels to Tanta every Friday morning for Jumu'ah prayer and Friday family lunch.",
+      "current_whereabouts": "At his engineering office in Cairo right now during the Sunday workday, and will call Galal El-Banna (جلال البنا) tonight at 20:00 before visiting Tanta again this coming Friday.",
+      "image_path": "images/people/P010_ashraf_el_banna.jpg"
+    },
+    {
+      "name": "Amira El-Banna (أميرة البنا)",
+      "relation": "Daughter",
+      "role": "Local family support and caregiver",
+      "age": 34,
+      "occupation": "Community pharmacist",
+      "location": "Tanta, Egypt",
+      "typical_schedule": "Works shifts at her pharmacy in Tanta from Saturday through Thursday, visits Galal El-Banna (جلال البنا) three evenings a week plus Friday lunch, and helps lead his Saturday cognitive reminiscence sessions.",
+      "current_whereabouts": "At her pharmacy in Tanta right now working her Sunday shift, and will call Galal El-Banna (جلال البنا) at 15:00 before stopping by the apartment at 19:30 after work.",
+      "image_path": "images/people/P010_amira_el_banna.jpg"
+    }
+  ],
+  "daily_logs_and_events": [
+    {
+      "event_name": "Morning Medication",
+      "date": "2026-12-11",
+      "time_slot": "08:00-08:15",
+      "category": "medication",
+      "location": "Home",
+      "description": "Took morning medication: Rivastigmine (Exelon) 3mg, Metformin (Glucophage) 500mg.",
+      "entities": [
+        "Rivastigmine (Exelon)",
+        "Metformin (Glucophage)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Friday Morning Breakfast",
+      "date": "2026-12-11",
+      "time_slot": "08:30-09:00",
+      "category": "meal",
+      "location": "Dining area at home in Tanta",
+      "description": "Galal El-Banna (جلال البنا) enjoyed a completed breakfast of warm shakshuka with baladi bread and a mug of shay b-laban alongside Sawsan Abdel-Rahman (سوسن عبد الرحمن) and Yassin El-Banna (ياسين البنا) before getting ready for Jumu'ah prayer.",
+      "entities": [
+        "Galal El-Banna (جلال البنا)",
+        "Sawsan Abdel-Rahman (سوسن عبد الرحمن)",
+        "Yassin El-Banna (ياسين البنا)",
+        "shakshuka",
+        "shay b-laban"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Friday Family Lunch",
+      "date": "2026-12-11",
+      "time_slot": "14:00-16:00",
+      "category": "social",
+      "location": "Living and dining room at home in Tanta",
+      "description": "After Friday prayer, Ashraf El-Banna (أشرف البنا) arrived from Cairo and Amira El-Banna (أميرة البنا) joined the household for a lively family lunch of mahshi, macaronah bechamel, and chilled karkadeh, followed by friendly rounds of backgammon.",
+      "entities": [
+        "Galal El-Banna (جلال البنا)",
+        "Sawsan Abdel-Rahman (سوسن عبد الرحمن)",
+        "Yassin El-Banna (ياسين البنا)",
+        "Ashraf El-Banna (أشرف البنا)",
+        "Amira El-Banna (أميرة البنا)",
+        "mahshi",
+        "macaronah bechamel",
+        "karkadeh",
+        "backgammon"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Evening Medication",
+      "date": "2026-12-11",
+      "time_slot": "20:00-20:15",
+      "category": "medication",
+      "location": "Home",
+      "description": "Took evening medication: Rivastigmine (Exelon) 3mg, Metformin (Glucophage) 500mg.",
+      "entities": [
+        "Rivastigmine (Exelon)",
+        "Metformin (Glucophage)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Morning Medication",
+      "date": "2026-12-12",
+      "time_slot": "08:00-08:15",
+      "category": "medication",
+      "location": "Home",
+      "description": "Took morning medication: Rivastigmine (Exelon) 3mg, Metformin (Glucophage) 500mg.",
+      "entities": [
+        "Rivastigmine (Exelon)",
+        "Metformin (Glucophage)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Saturday Morning Breakfast",
+      "date": "2026-12-12",
+      "time_slot": "08:30-09:00",
+      "category": "meal",
+      "location": "Dining area at home in Tanta",
+      "description": "This breakfast did not happen because Galal El-Banna (جلال البنا) woke up feeling disoriented and frustrated after a restless night, and he refused the belila and Turkish coffee that Sawsan Abdel-Rahman (سوسن عبد الرحمن) had prepared.",
+      "entities": [
+        "Galal El-Banna (جلال البنا)",
+        "Sawsan Abdel-Rahman (سوسن عبد الرحمن)",
+        "belila",
+        "Turkish coffee"
+      ],
+      "status": "missed"
+    },
+    {
+      "event_name": "Cognitive Reminiscence Session",
+      "date": "2026-12-12",
+      "time_slot": "16:00-17:00",
+      "category": "therapy",
+      "location": "Living room at home in Tanta",
+      "description": "Amira El-Banna (أميرة البنا) and Sawsan Abdel-Rahman (سوسن عبد الرحمن) sat with Galal El-Banna (جلال البنا) for a calming cognitive reminiscence session, browsing old Tanta chess club photographs while listening to Omar Khairat (عمر خيرت) music and drinking karkadeh.",
+      "entities": [
+        "Galal El-Banna (جلال البنا)",
+        "Amira El-Banna (أميرة البنا)",
+        "Sawsan Abdel-Rahman (سوسن عبد الرحمن)",
+        "Omar Khairat (عمر خيرت) music",
+        "karkadeh"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Evening Medication",
+      "date": "2026-12-12",
+      "time_slot": "20:00-20:15",
+      "category": "medication",
+      "location": "Home",
+      "description": "Took evening medication: Rivastigmine (Exelon) 3mg, Metformin (Glucophage) 500mg.",
+      "entities": [
+        "Rivastigmine (Exelon)",
+        "Metformin (Glucophage)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Morning Medication",
+      "date": "2026-12-13",
+      "time_slot": "08:00-08:15",
+      "category": "medication",
+      "location": "Home",
+      "description": "Took morning medication: Rivastigmine (Exelon) 3mg, Metformin (Glucophage) 500mg.",
+      "entities": [
+        "Rivastigmine (Exelon)",
+        "Metformin (Glucophage)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Sunday Morning Breakfast",
+      "date": "2026-12-13",
+      "time_slot": "08:30-09:00",
+      "category": "meal",
+      "location": "Kitchen table at home in Tanta",
+      "description": "Earlier this morning, Galal El-Banna (جلال البنا) finished a warm bowl of belila and a small cup of Turkish coffee with Sawsan Abdel-Rahman (سوسن عبد الرحمن) after Yassin El-Banna (ياسين البنا) headed out for school.",
+      "entities": [
+        "Galal El-Banna (جلال البنا)",
+        "Sawsan Abdel-Rahman (سوسن عبد الرحمن)",
+        "Yassin El-Banna (ياسين البنا)",
+        "belila",
+        "Turkish coffee"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Afternoon Chess, Backgammon, and Music",
+      "date": "2026-12-13",
+      "time_slot": "16:00-17:00",
+      "category": "activity",
+      "location": "Balcony and living room at home in Tanta",
+      "description": "Later this afternoon, Galal El-Banna (جلال البنا) is scheduled to sit with Yassin El-Banna (ياسين البنا) after school to practice simple chess openings, play a relaxed game of backgammon, and listen to Mohamed Mounir (محمد منير) songs over shay b-laban.",
+      "entities": [
+        "Galal El-Banna (جلال البنا)",
+        "Yassin El-Banna (ياسين البنا)",
+        "backgammon",
+        "Mohamed Mounir (محمد منير) songs",
+        "shay b-laban"
+      ],
+      "status": "scheduled"
+    },
+    {
+      "event_name": "Evening Medication",
+      "date": "2026-12-13",
+      "time_slot": "20:00-20:15",
+      "category": "medication",
+      "location": "Home",
+      "description": "Evening medication due: Rivastigmine (Exelon) 3mg, Metformin (Glucophage) 500mg.",
+      "entities": [
+        "Rivastigmine (Exelon)",
+        "Metformin (Glucophage)"
+      ],
+      "status": "scheduled"
+    }
+  ]
+}

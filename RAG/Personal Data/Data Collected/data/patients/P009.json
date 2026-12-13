@@ -1,0 +1,336 @@
+{
+  "patient_id": "P009",
+  "user_profile": {
+    "name": "Ferial Azer (فيريال عازر)",
+    "nickname": "Mama Ferial (ماما فيريال)",
+    "gender": "Female",
+    "age": 80,
+    "birthday": "1946-11-14",
+    "birthplace": "Attarin, Alexandria",
+    "ethnicity": "Egyptian",
+    "religion": "Coptic Christian",
+    "first_language": "Arabic (Egyptian)",
+    "location": "Sporting, Alexandria",
+    "living_situation": "Lives in a bright apartment in Sporting, Alexandria with her youngest son Ramy Sidhom (رامي سيدهم) and his wife Mervat Tawfik (مرفت توفيق), surrounded by potted herbs and framed family photos."
+  },
+  "life_history_and_preferences": {
+    "former_career": "Spice and herb merchant who ran a well-known traditional attara shop in Attarin, Alexandria for over forty years.",
+    "daily_habits": [
+      "Begins the morning with Coptic Agpeya prayers while drinking a warm mug of sahlab",
+      "Waters the mint, basil, and geranium pots on her sunny balcony",
+      "Works on small floral embroidery pieces in the late morning",
+      "Helps in the kitchen by smelling and sorting spices while listening to Omar Khairat (عمر خيرت) music",
+      "Enjoys a glass of lemon mint or karkadeh in the afternoon while resting in the living room"
+    ],
+    "hobbies_and_skills": [
+      "Cooking classic Egyptian dishes from memory of aromas and flavors",
+      "Blending traditional spices and identifying herbs by scent",
+      "Hand embroidery on table linens",
+      "Balcony gardening",
+      "Listening to Omar Khairat (عمر خيرت) music and Coptic hymns"
+    ],
+    "favorites": [
+      "Feteer with mesh",
+      "Eggs with basterma",
+      "Mahshi",
+      "Macaronah bechamel",
+      "Molokhia",
+      "Sahlab",
+      "Lemon mint",
+      "Karkadeh",
+      "Omar Khairat (عمر خيرت) music",
+      "Coptic hymns"
+    ],
+    "future_aspirations": "Hopes to pass down her culinary secrets and spice blends to her granddaughters, especially Christine Sidhom (كريستين سيدهم), by completing the family recipe book with Emad Sidhom (عماد سيدهم)."
+  },
+  "medical_profile": {
+    "diagnosis": "Alzheimer's Disease (Mild-to-Moderate)",
+    "comorbidities": [
+      "Hypertension",
+      "Dyslipidemia"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Rivastigmine (Exelon)",
+        "dosage": "3mg",
+        "schedule": "Twice daily at 08:00 and 20:00",
+        "purpose": "Cognitive support"
+      },
+      {
+        "name": "Lisinopril (Zestril)",
+        "dosage": "10mg",
+        "schedule": "Once daily at 08:00",
+        "purpose": "Blood pressure"
+      },
+      {
+        "name": "Atorvastatin (Lipitor)",
+        "dosage": "20mg",
+        "schedule": "Once daily at 20:00",
+        "purpose": "Cholesterol"
+      }
+    ],
+    "treatments": [
+      "Structured cognitive reminiscence sessions using old photographs and spice jars",
+      "Sensory engagement through balcony gardening and aromatic herbs",
+      "Gentle hand coordination through simple embroidery projects",
+      "Daily musical stimulation with Omar Khairat (عمر خيرت) compositions and familiar church hymns",
+      "Consistent daily routine supported by visual cues in the kitchen"
+    ],
+    "behavioral_and_memory_challenges": [
+      "Forgets specific ingredients or measurements in family recipes she once prepared effortlessly, though she still recognizes every taste and aroma",
+      "Feels disheartened and tearful when she realizes she cannot recall a recipe step",
+      "Repeats questions about when her sons are coming to visit",
+      "Misplaces her embroidery hoop, glasses, or kitchen spoons around the apartment",
+      "Occasionally loses track of the day of the week unless reminded by church or family lunch schedules"
+    ]
+  },
+  "care_and_safety": {
+    "comfort_preferences": [
+      "Smelling familiar spices such as cardamom, cumin, and coriander when feeling unsettled",
+      "Listening to soft Omar Khairat (عمر خيرت) music or Coptic hymns in the living room",
+      "Sipping warm sahlab in winter or chilled karkadeh in the afternoon",
+      "Sitting on the balcony beside her potted herbs with Ramy Sidhom (رامي سيدهم) or Mervat Tawfik (مرفت توفيق)",
+      "Gentle reassurance that Emad Sidhom (عماد سيدهم) and Christine Sidhom (كريستين سيدهم) are writing down all her recipes safely"
+    ],
+    "emotional_triggers": [
+      "Any suggestion of moving out of her Sporting apartment into a nursing home",
+      "Feeling rushed or corrected sharply while trying to cook or name ingredients",
+      "Losing her train of thought mid-sentence when explaining a traditional dish",
+      "Loud or chaotic background noise from television or traffic"
+    ],
+    "support_networks": [
+      "Her three devoted sons Nabil Sidhom (نبيل سيدهم), Emad Sidhom (عماد سيدهم), and Ramy Sidhom (رامي سيدهم)",
+      "Daughter-in-law Mervat Tawfik (مرفت توفيق)",
+      "Granddaughter Christine Sidhom (كريستين سيدهم)",
+      "The congregation and parish community at St. George Church in Sporting"
+    ],
+    "emergency_contact": {
+      "name": "Ramy Sidhom (رامي سيدهم)",
+      "relation": "Youngest son",
+      "phone": "+20-100-000-0009"
+    }
+  },
+  "people": [
+    {
+      "name": "Nabil Sidhom (نبيل سيدهم)",
+      "relation": "Eldest son",
+      "role": "Family provider and regular visitor",
+      "age": 56,
+      "occupation": "Carpet and kilim merchant",
+      "location": "Kafr Abdo, Alexandria",
+      "typical_schedule": "Manages his rug showroom in Attarin from Saturday to Thursday, takes Fridays and Sundays off, attends Friday family lunches at Ferial Azer's (فيريال عازر) home, and visits or calls on Sunday evenings.",
+      "current_whereabouts": "At his home in Kafr Abdo, Alexandria resting on his Sunday day off; he plans to visit Ferial Azer (فيريال عازر) this evening at 18:30 for tea and sahlab.",
+      "image_path": "images/people/P009_nabil_sidhom.jpg"
+    },
+    {
+      "name": "Emad Sidhom (عماد سيدهم)",
+      "relation": "Second son",
+      "role": "Culinary partner and recipe book organizer",
+      "age": 53,
+      "occupation": "Restaurant owner and executive chef",
+      "location": "Smouha, Alexandria",
+      "typical_schedule": "Oversees his restaurant in Stanley daily from late morning until evening, brings dishes for Friday family lunch, and visits every Saturday afternoon to compile the family recipe book with Ferial Azer (فيريال عازر).",
+      "current_whereabouts": "At his restaurant in Stanley, Alexandria overseeing the Sunday lunch service; he will call Ferial Azer (فيريال عازر) this evening around 19:00 and visit again on Friday.",
+      "image_path": "images/people/P009_emad_sidhom.jpg"
+    },
+    {
+      "name": "Ramy Sidhom (رامي سيدهم)",
+      "relation": "Youngest son",
+      "role": "Primary caregiver and household head",
+      "age": 49,
+      "occupation": "Secondary school history teacher",
+      "location": "Sporting, Alexandria",
+      "typical_schedule": "Teaches history at a private school in Alexandria from Monday to Thursday and on Saturdays, has Fridays and Sundays off, accompanies Ferial Azer (فيريال عازر) to Sunday morning liturgy, and stays home evenings to care for her.",
+      "current_whereabouts": "At home in the Sporting apartment with Ferial Azer (فيريال عازر), having just returned from Sunday liturgy at St. George Church, and is helping prepare lunch.",
+      "image_path": "images/people/P009_ramy_sidhom.jpg"
+    },
+    {
+      "name": "Mervat Tawfik (مرفت توفيق)",
+      "relation": "Daughter-in-law",
+      "role": "Daily caregiver and meal preparer",
+      "age": 44,
+      "occupation": "Pharmacist",
+      "location": "Sporting, Alexandria",
+      "typical_schedule": "Lives with Ramy Sidhom (رامي سيدهم) and Ferial Azer (فيريال عازر), works afternoon and evening shifts at a Sporting pharmacy from Saturday to Thursday, prepares breakfast and morning routines, and attends Sunday morning liturgy with the family.",
+      "current_whereabouts": "At home in the Sporting apartment after returning from Sunday liturgy with Ferial Azer (فيريال عازر) and Ramy Sidhom (رامي سيدهم), getting ready to leave for her afternoon pharmacy shift at 13:00.",
+      "image_path": "images/people/P009_mervat_tawfik.jpg"
+    },
+    {
+      "name": "Christine Sidhom (كريستين سيدهم)",
+      "relation": "Granddaughter",
+      "role": "Recipe book photographer and companion",
+      "age": 24,
+      "occupation": "Graphic designer and food photographer",
+      "location": "Smouha, Alexandria",
+      "typical_schedule": "Works freelance from her home in Smouha on weekdays, joins Friday family lunches at Ferial Azer's (فيريال عازر) home, and visits every Saturday afternoon with Emad Sidhom (عماد سيدهم) to photograph dishes and record Ferial Azer's (فيريال عازر) cooking tips.",
+      "current_whereabouts": "At her home in Smouha, Alexandria editing yesterday's recipe book photos; she will call Ferial Azer (فيريال عازر) this afternoon around 16:00 and visit next Friday.",
+      "image_path": "images/people/P009_christine_sidhom.jpg"
+    }
+  ],
+  "daily_logs_and_events": [
+    {
+      "event_name": "Morning Medication",
+      "date": "2026-12-11",
+      "time_slot": "08:00-08:15",
+      "category": "medication",
+      "location": "Home",
+      "description": "Took morning medication: Rivastigmine (Exelon) 3mg, Lisinopril (Zestril) 10mg.",
+      "entities": [
+        "Rivastigmine (Exelon)",
+        "Lisinopril (Zestril)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Friday Morning Breakfast",
+      "date": "2026-12-11",
+      "time_slot": "08:30-09:00",
+      "category": "meal",
+      "location": "Home in Sporting, Alexandria",
+      "description": "Ferial Azer (فيريال عازر) enjoyed a warm Friday breakfast of eggs with basterma, fresh baladi bread, and a mug of hot sahlab prepared by Mervat Tawfik (مرفت توفيق) in the dining room.",
+      "entities": [
+        "Ferial Azer (فيريال عازر)",
+        "Mervat Tawfik (مرفت توفيق)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Friday Family Lunch",
+      "date": "2026-12-11",
+      "time_slot": "14:00-16:00",
+      "category": "social",
+      "location": "Home in Sporting, Alexandria",
+      "description": "The whole family gathered at Ferial Azer's (فيريال عازر) apartment for a joyful Friday lunch featuring mahshi, molokhia, and macaronah bechamel, followed by chilled karkadeh while Omar Khairat (عمر خيرت) music played in the living room.",
+      "entities": [
+        "Ferial Azer (فيريال عازر)",
+        "Nabil Sidhom (نبيل سيدهم)",
+        "Emad Sidhom (عماد سيدهم)",
+        "Ramy Sidhom (رامي سيدهم)",
+        "Mervat Tawfik (مرفت توفيق)",
+        "Christine Sidhom (كريستين سيدهم)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Evening Medication",
+      "date": "2026-12-11",
+      "time_slot": "20:00-20:15",
+      "category": "medication",
+      "location": "Home",
+      "description": "Took evening medication: Rivastigmine (Exelon) 3mg, Atorvastatin (Lipitor) 20mg.",
+      "entities": [
+        "Rivastigmine (Exelon)",
+        "Atorvastatin (Lipitor)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Morning Medication",
+      "date": "2026-12-12",
+      "time_slot": "08:00-08:15",
+      "category": "medication",
+      "location": "Home",
+      "description": "Took morning medication: Rivastigmine (Exelon) 3mg, Lisinopril (Zestril) 10mg.",
+      "entities": [
+        "Rivastigmine (Exelon)",
+        "Lisinopril (Zestril)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Saturday Morning Breakfast",
+      "date": "2026-12-12",
+      "time_slot": "08:30-09:00",
+      "category": "meal",
+      "location": "Home in Sporting, Alexandria",
+      "description": "Ferial Azer (فيريال عازر) ate feteer with mesh alongside a glass of fresh lemon mint with Ramy Sidhom (رامي سيدهم) before he headed to school.",
+      "entities": [
+        "Ferial Azer (فيريال عازر)",
+        "Ramy Sidhom (رامي سيدهم)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Spice Reminiscence and Recipe Book Session",
+      "date": "2026-12-12",
+      "time_slot": "16:00-17:00",
+      "category": "therapy",
+      "location": "Home in Sporting, Alexandria",
+      "description": "Ferial Azer (فيريال عازر) spent an hour smelling jars of cardamom, cumin, and cinnamon while sharing Attarin spice shop memories and culinary secrets with Emad Sidhom (عماد سيدهم) and Christine Sidhom (كريستين سيدهم) for the family recipe book, accompanied by Omar Khairat (عمر خيرت) music.",
+      "entities": [
+        "Ferial Azer (فيريال عازر)",
+        "Emad Sidhom (عماد سيدهم)",
+        "Christine Sidhom (كريستين سيدهم)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Evening Medication",
+      "date": "2026-12-12",
+      "time_slot": "20:00-20:15",
+      "category": "medication",
+      "location": "Home",
+      "description": "Missed evening medication: Rivastigmine (Exelon) 3mg, Atorvastatin (Lipitor) 20mg.",
+      "entities": [
+        "Rivastigmine (Exelon)",
+        "Atorvastatin (Lipitor)"
+      ],
+      "status": "missed"
+    },
+    {
+      "event_name": "Morning Medication",
+      "date": "2026-12-13",
+      "time_slot": "08:00-08:15",
+      "category": "medication",
+      "location": "Home",
+      "description": "Took morning medication: Rivastigmine (Exelon) 3mg, Lisinopril (Zestril) 10mg.",
+      "entities": [
+        "Rivastigmine (Exelon)",
+        "Lisinopril (Zestril)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Sunday Morning Breakfast",
+      "date": "2026-12-13",
+      "time_slot": "08:30-09:00",
+      "category": "meal",
+      "location": "Home in Sporting, Alexandria",
+      "description": "Ferial Azer (فيريال عازر) had a cozy Sunday breakfast of eggs with basterma and warm sahlab with Ramy Sidhom (رامي سيدهم) and Mervat Tawfik (مرفت توفيق) before getting dressed for church.",
+      "entities": [
+        "Ferial Azer (فيريال عازر)",
+        "Ramy Sidhom (رامي سيدهم)",
+        "Mervat Tawfik (مرفت توفيق)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Sunday Morning Liturgy",
+      "date": "2026-12-13",
+      "time_slot": "10:00-11:30",
+      "category": "religious",
+      "location": "St. George Church, Sporting, Alexandria",
+      "description": "Ferial Azer (فيريال عازر) attended Sunday morning liturgy at St. George Church in Sporting with Ramy Sidhom (رامي سيدهم) and Mervat Tawfik (مرفت توفيق), singing along softly to the Coptic hymns and greeting neighbors before returning home just before noon.",
+      "entities": [
+        "Ferial Azer (فيريال عازر)",
+        "Ramy Sidhom (رامي سيدهم)",
+        "Mervat Tawfik (مرفت توفيق)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Evening Medication",
+      "date": "2026-12-13",
+      "time_slot": "20:00-20:15",
+      "category": "medication",
+      "location": "Home",
+      "description": "Evening medication due: Rivastigmine (Exelon) 3mg, Atorvastatin (Lipitor) 20mg.",
+      "entities": [
+        "Rivastigmine (Exelon)",
+        "Atorvastatin (Lipitor)"
+      ],
+      "status": "scheduled"
+    }
+  ]
+}

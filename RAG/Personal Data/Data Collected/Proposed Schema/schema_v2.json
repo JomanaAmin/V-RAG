@@ -1,0 +1,77 @@
+{
+  "patient_id": "P001",
+
+  "static_profile": {
+    "name": "Linda Williams",
+    "age": 73,
+    "gender": "Female",
+    "first_language": "English",
+    "living_situation": "Lives alone in an apartment in Urban Atlanta",
+    "biography_summary": "Former librarian; active in her church choir; enjoys baking.",
+    "preferences_and_6ms": {
+      "what_matters": "Independence, choir practices, sharing librarian stories",
+      "meaningful_activities": ["Baking", "Singing in church choir"],
+      "comfort_strategies": "Listening to choir music when frustrated"
+    }
+  },
+
+  "medical_profile": {
+    "diagnosis": "Alzheimer's Disease (Mild-to-Moderate)",
+    "comorbidities": ["Hypertension"],
+    "allergies": ["Penicillin"],
+    "medications": [
+      {
+        "name": "Donepezil",
+        "dosage": "10mg",
+        "schedule": "Daily at 20:00",
+        "purpose": "Cognitive support"
+      }
+    ],
+    "safety_notes": ["Left oven on after baking; needs stove reminders."]
+  },
+
+  "safety_guardrails": {
+    "distressing_topics": ["losing independence", "moving to a nursing home", "forgetting lyrics"],
+    "emergency_contact": {
+      "name": "Terrence Williams",
+      "relation": "Son",
+      "phone": "+1-555-0192"
+    }
+  },
+
+  "social_network": [
+    {
+      "name": "Terrence",
+      "relation": "Son",
+      "role": "Primary Caregiver",
+      "location": "San Francisco",
+      "current_whereabouts": "At work until 17:00; scheduled to call tonight at 19:00."
+    },
+    {
+      "name": "James",
+      "relation": "Brother",
+      "role": "Family",
+      "location": "Florida",
+      "current_whereabouts": "At home in Florida."
+    }
+  ],
+
+  "dynamic_logs": [
+    {
+      "timestamp": "2026-12-12T08:15:00",
+      "category": "medication",
+      "entities": ["Lisinopril"],
+      "location": "Kitchen",
+      "summary": "Took morning Lisinopril 10mg.",
+      "status": "completed"
+    },
+    {
+      "timestamp": "2026-12-12T08:30:00",
+      "category": "meal",
+      "entities": ["oatmeal", "blueberries"],
+      "location": "Kitchen",
+      "summary": "Ate oatmeal with blueberries for breakfast.",
+      "status": "completed"
+    }
+  ]
+}

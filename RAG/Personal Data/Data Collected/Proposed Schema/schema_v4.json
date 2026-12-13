@@ -1,0 +1,124 @@
+{
+  "patient_id": "P001",
+
+  "user_profile": {
+    "name": "Linda Williams",
+    "nickname": "Lin",
+    "gender": "Female",
+    "age": 73,
+    "birthday": "1953-04-12",
+    "birthplace": "Savannah, Georgia",
+    "ethnicity": "African American",
+    "religion": "Baptist",
+    "first_language": "English",
+    "location": "Urban Atlanta",
+    "living_situation": "Lives alone in an apartment complex"
+  },
+
+  "life_history_and_preferences": {
+    "former_career": "Librarian",
+    "daily_habits": [ "Morning tea on the balcony", "Afternoon reading" ],
+    "hobbies_and_skills": [ "Baking", "Singing in church choir", "Gardening" ],
+    "favorites": [ "Gospel music (Aretha Franklin)", "The Sound of Music", "Peach cobbler", "Chamomile tea" ],
+    "future_aspirations": "Remain active in her community and maintain her current routines"
+  },
+
+  "medical_profile": {
+    "diagnosis": "Alzheimer's Disease (Mild-to-Moderate)",
+    "comorbidities": [ "Hypertension" ],
+    "allergies": [ "Penicillin" ],
+    "medications": [
+      {
+        "name": "Donepezil",
+        "dosage": "10mg",
+        "schedule": "Once daily at 20:00",
+        "purpose": "Cognitive support"
+      },
+      {
+        "name": "Lisinopril",
+        "dosage": "10mg",
+        "schedule": "Once daily at 08:00",
+        "purpose": "Blood pressure"
+      }
+    ],
+    "treatments": [ "Weekly cognitive reminiscence therapy" ],
+    "behavioral_and_memory_challenges": [
+      "Forgetting song lyrics during choir practice",
+      "Repeating stories already told",
+      "Once left the oven on after baking"
+    ]
+  },
+
+  "care_and_safety": {
+    "comfort_preferences": [
+      "Listening to choir music when frustrated",
+      "Sharing stories from her time as a librarian"
+    ],
+    "emotional_triggers": [
+      "Feeling embarrassed when forgetting lyrics",
+      "Discussions about losing independence or moving to a nursing home"
+    ],
+    "support_networks": [ "Church choir community", "Son calls regularly and visits quarterly" ],
+    "emergency_contact": {
+      "name": "Terrence Williams",
+      "relation": "Son",
+      "phone": "+1-555-0192"
+    }
+  },
+
+  "people": [
+    {
+      "name": "Terrence Williams",
+      "relation": "Son",
+      "role": "Primary Caregiver (Remote)",
+      "age": 49,
+      "occupation": "Software Engineer",
+      "location": "San Francisco",
+      "current_whereabouts": "At work until 17:00; scheduled to call tonight at 19:00.",
+      "image_path": "images/people/terrence.jpg"
+    },
+    {
+      "name": "James Williams",
+      "relation": "Brother",
+      "role": "Family",
+      "age": 75,
+      "occupation": "Retired Banker",
+      "location": "Florida",
+      "current_whereabouts": "At home in Florida.",
+      "image_path": "images/people/james.jpg"
+    }
+  ],
+
+  "daily_logs_and_events": [
+    {
+      "event_name": "Morning Medication",
+      "date": "2026-12-12",
+      "time_slot": "08:00-08:15",
+      "category": "medication",
+      "location": "Kitchen",
+      "description": "Took morning Lisinopril 10mg.",
+      "entities": [ "Lisinopril" ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Breakfast",
+      "date": "2026-12-12",
+      "time_slot": "08:30-09:00",
+      "category": "meal",
+      "location": "Kitchen",
+      "description": "Ate oatmeal with blueberries and chamomile tea.",
+      "entities": [ "oatmeal", "blueberries", "chamomile tea" ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Choir Practice",
+      "date": "2026-12-12",
+      "time_slot": "16:00-17:30",
+      "category": "social",
+      "location": "Community Church",
+      "description": "Weekly choir rehearsal with church friends.",
+      "entities": [ "church choir" ],
+      "status": "scheduled"
+    }
+  ]
+}

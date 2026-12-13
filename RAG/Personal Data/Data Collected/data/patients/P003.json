@@ -1,0 +1,344 @@
+{
+  "patient_id": "P003",
+  "user_profile": {
+    "name": "Wagdy Mikhail (وجدي ميخائيل)",
+    "nickname": "Ammo Wagdy (عمو وجدي)",
+    "gender": "Male",
+    "age": 81,
+    "birthday": "1945-03-23",
+    "birthplace": "Minya, Egypt",
+    "ethnicity": "Egyptian",
+    "religion": "Coptic Christian",
+    "first_language": "Arabic (Egyptian)",
+    "location": "Shubra, Cairo",
+    "living_situation": "Lives in his longtime family apartment in Shubra, Cairo, supported Monday through Saturday by daytime caregiver Samira Guirguis (سميرة جرجس) and visited daily by his younger son Bishoy Wagdy (بيشوي وجدي), who lives nearby."
+  },
+  "life_history_and_preferences": {
+    "former_career": "Retired field geologist who spent over thirty-five years surveying mineral deposits across the Eastern Desert and Sinai.",
+    "daily_habits": [
+      "Wakes early to recite morning Coptic prayers and sit by the balcony with a warm cup of yansoon",
+      "Eats an Egyptian breakfast at 08:30 while listening to classic radio dramas on the radio",
+      "Takes a supervised late-morning stroll along the Nile Corniche in Rod El-Farag or nearby Shubra streets",
+      "Listens to Nagat El-Saghira (نجاة الصغيرة) songs in the afternoon while organizing his wooden mineral cabinet",
+      "Drinks chilled karkadeh or lemon mint in the early evening before dinner"
+    ],
+    "hobbies_and_skills": [
+      "Collecting, polishing, and identifying rocks, quartz crystals, and desert mineral specimens",
+      "Telling detailed stories about recreational diving trips in the Red Sea and marine wildlife",
+      "Visiting aquariums and marine museums whenever visiting Alexandria",
+      "Listening to classic Egyptian radio dramas and golden-era music"
+    ],
+    "favorites": [
+      "Foul medames with olive oil and cumin",
+      "Feteer with mesh",
+      "Warm belila",
+      "Molokhia with rice and hawawshi",
+      "Yansoon, lemon mint, and chilled karkadeh",
+      "Nagat El-Saghira (نجاة الصغيرة) songs and classic radio dramas",
+      "His Eastern Desert quartz and Red Sea coral specimen collection"
+    ],
+    "future_aspirations": "Wishes to finish documenting the origin and story behind every specimen in his rock collection and record his Red Sea diving adventures for his grandchildren during an upcoming family gathering."
+  },
+  "medical_profile": {
+    "diagnosis": "Alzheimer's Disease (Moderate)",
+    "comorbidities": [
+      "Hypertension",
+      "Type 2 Diabetes"
+    ],
+    "allergies": [
+      "Sulfa drugs"
+    ],
+    "medications": [
+      {
+        "name": "Memantine (Ebixa)",
+        "dosage": "20mg",
+        "schedule": "Once daily at 08:00",
+        "purpose": "Cognitive support"
+      },
+      {
+        "name": "Lisinopril (Zestril)",
+        "dosage": "10mg",
+        "schedule": "Once daily at 08:00",
+        "purpose": "Blood pressure"
+      },
+      {
+        "name": "Metformin (Glucophage)",
+        "dosage": "500mg",
+        "schedule": "Twice daily at 08:00 and 20:00",
+        "purpose": "Blood sugar control"
+      }
+    ],
+    "treatments": [
+      "Weekly cognitive reminiscence sessions centered on his rock collection and old diving photographs",
+      "Structured daily routine with labeled storage boxes and a large wall calendar for orientation",
+      "Supervised daytime neighborhood walks to maintain mobility and prevent wandering",
+      "Regular social and spiritual engagement through Sunday liturgy and weekly family lunches"
+    ],
+    "behavioral_and_memory_challenges": [
+      "Frequently forgets recent events, including what he ate for breakfast or lunch earlier the same day",
+      "Vividly remembers field expeditions and Red Sea diving trips from decades ago while struggling with short-term recall",
+      "Occasionally forgets the names of Mina Wagdy (مينا وجدي) and Bishoy Wagdy (بيشوي وجدي) and calls them by his late wife's name",
+      "Sometimes wanders toward the Nile Corniche in Rod El-Farag on his own and appears lost until neighbors guide him home",
+      "Becomes frustrated when corrected about forgotten details and worries deeply about losing memories of his late wife"
+    ]
+  },
+  "care_and_safety": {
+    "comfort_preferences": [
+      "Playing Nagat El-Saghira (نجاة الصغيرة) songs softly in the living room during moments of restlessness",
+      "Holding smooth stones from his geology display box while speaking with Kerolos Bishoy (كيرلس بيشوي) or Samira Guirguis (سميرة جرجس)",
+      "Drinking warm yansoon in the morning or cool lemon mint in the afternoon",
+      "Calm, unhurried reassurance when he confuses recent events or family names",
+      "Listening to familiar Coptic hymns and attending Sunday liturgy with Bishoy Wagdy (بيشوي وجدي)"
+    ],
+    "emotional_triggers": [
+      "Being quizzed or corrected harshly when he cannot recall his last meal",
+      "Unfamiliar crowded streets without a trusted relative or Magdy Farag (مجدي فرج) beside him",
+      "Conversations that make him fear his memories of his late wife are fading",
+      "Any suggestion of leaving his apartment for a nursing home"
+    ],
+    "support_networks": [
+      "Close, devoted bond with his two sons Mina Wagdy (مينا وجدي) and Bishoy Wagdy (بيشوي وجدي)",
+      "Hands-on family care from Mariam Mansour (مريم منصور) and grandson Kerolos Bishoy (كيرلس بيشوي)",
+      "Watchful neighbor Magdy Farag (مجدي فرج) across the hall who notices if he wanders out",
+      "Daytime assistance from caregiver Samira Guirguis (سميرة جرجس)",
+      "Fellowship and familiar support from St. Mark's Church in Shubra"
+    ],
+    "emergency_contact": {
+      "name": "Bishoy Wagdy (بيشوي وجدي)",
+      "relation": "Son",
+      "phone": "+20-100-000-0003"
+    }
+  },
+  "people": [
+    {
+      "name": "Bishoy Wagdy (بيشوي وجدي)",
+      "relation": "Son",
+      "role": "Primary family caregiver and emergency contact",
+      "age": 51,
+      "occupation": "Bookstore owner in El-Faggala",
+      "location": "Shubra, Cairo",
+      "typical_schedule": "Runs his bookstore in El-Faggala Monday through Saturday from 10:00 to 20:00, checks on Wagdy Mikhail (وجدي ميخائيل) every morning and evening, and spends Sunday mornings taking him to liturgy and sharing family lunch.",
+      "current_whereabouts": "Currently with Wagdy Mikhail (وجدي ميخائيل) in his Shubra apartment after bringing him home from Sunday liturgy at 11:30; he will stay for Sunday lunch before returning to his own home in the evening.",
+      "image_path": "images/people/P003_bishoy_wagdy.jpg"
+    },
+    {
+      "name": "Mina Wagdy (مينا وجدي)",
+      "relation": "Son",
+      "role": "Long-distance son and family organizer",
+      "age": 54,
+      "occupation": "Marine biologist at a coastal research institute",
+      "location": "Alexandria, Egypt",
+      "typical_schedule": "Works weekdays at the marine research institute in Alexandria, calls Wagdy Mikhail (وجدي ميخائيل) every Wednesday and Sunday evening, and travels to Cairo every other Friday for family lunch.",
+      "current_whereabouts": "Currently at his apartment in Alexandria after driving back Saturday evening from Friday's family visit in Cairo; he will call Wagdy Mikhail (وجدي ميخائيل) tonight at 19:00.",
+      "image_path": "images/people/P003_mina_wagdy.jpg"
+    },
+    {
+      "name": "Mariam Mansour (مريم منصور)",
+      "relation": "Daughter-in-law",
+      "role": "Family caregiver and meal planner",
+      "age": 46,
+      "occupation": "High school French teacher",
+      "location": "Shubra, Cairo",
+      "typical_schedule": "Teaches at a private language school in Shubra Monday through Thursday and on Saturday, takes Fridays and Sundays off, and prepares family lunches for Wagdy Mikhail (وجدي ميخائيل) on weekends.",
+      "current_whereabouts": "Currently at her home in Shubra finishing Sunday lunch preparations and will arrive at Wagdy Mikhail's (وجدي ميخائيل) apartment at 13:00 with Kerolos Bishoy (كيرلس بيشوي).",
+      "image_path": "images/people/P003_mariam_mansour.jpg"
+    },
+    {
+      "name": "Kerolos Bishoy (كيرلس بيشوي)",
+      "relation": "Grandson",
+      "role": "Reminiscence companion and family archivist",
+      "age": 21,
+      "occupation": "University geology student",
+      "location": "Shubra, Cairo",
+      "typical_schedule": "Attends university classes Monday through Thursday, joins Friday and Sunday family lunches, and visits Saturday afternoons to help catalog Wagdy Mikhail's (وجدي ميخائيل) mineral collection and record his stories.",
+      "current_whereabouts": "Currently at his parents' home in Shubra reviewing university notes and helping Mariam Mansour (مريم منصور) pack lunch; he will arrive at Wagdy Mikhail's (وجدي ميخائيل) apartment at 13:00.",
+      "image_path": "images/people/P003_kerolos_bishoy.jpg"
+    },
+    {
+      "name": "Magdy Farag (مجدي فرج)",
+      "relation": "Neighbor",
+      "role": "Trusted neighbor and walking companion",
+      "age": 62,
+      "occupation": "Retired post office clerk",
+      "location": "Shubra, Cairo",
+      "typical_schedule": "Lives across the hall, runs morning errands in the neighborhood, attends Sunday liturgy at St. Mark's Church, and visits Wagdy Mikhail (وجدي ميخائيل) several afternoons a week to drink karkadeh and listen to classic radio dramas.",
+      "current_whereabouts": "Currently resting at his apartment across the hall in Shubra after returning from St. Mark's Church; he plans to drop by at 17:00 for afternoon drinks and radio dramas.",
+      "image_path": "images/people/P003_magdy_farag.jpg"
+    },
+    {
+      "name": "Samira Guirguis (سميرة جرجس)",
+      "relation": "Caregiver",
+      "role": "Daytime home caregiver",
+      "age": 48,
+      "occupation": "Elderly care assistant",
+      "location": "Rod El-Farag, Shubra",
+      "typical_schedule": "Works at Wagdy Mikhail's (وجدي ميخائيل) apartment Monday through Saturday from 08:00 to 17:30, preparing morning meals, guiding afternoon reminiscence activities, and accompanying him on neighborhood walks; takes Sundays off.",
+      "current_whereabouts": "Currently at her home in Rod El-Farag, Shubra on her regular Sunday day off; she will return tomorrow morning at 08:00.",
+      "image_path": "images/people/P003_samira_guirguis.jpg"
+    }
+  ],
+  "daily_logs_and_events": [
+    {
+      "event_name": "Morning Medication",
+      "date": "2026-12-11",
+      "time_slot": "08:00-08:15",
+      "category": "medication",
+      "location": "Home",
+      "description": "Took morning medication: Memantine (Ebixa) 20mg, Lisinopril (Zestril) 10mg, Metformin (Glucophage) 500mg.",
+      "entities": [
+        "Memantine (Ebixa)",
+        "Lisinopril (Zestril)",
+        "Metformin (Glucophage)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Friday Foul Medames Breakfast",
+      "date": "2026-12-11",
+      "time_slot": "08:30-09:00",
+      "category": "meal",
+      "location": "Wagdy Mikhail's (وجدي ميخائيل) apartment in Shubra",
+      "description": "Samira Guirguis (سميرة جرجس) prepared warm foul medames drizzled with olive oil and cumin alongside fresh baladi bread and a steaming cup of yansoon, which Wagdy Mikhail (وجدي ميخائيل) enjoyed calmly before Mina Wagdy (مينا وجدي) arrived.",
+      "entities": [
+        "Wagdy Mikhail (وجدي ميخائيل)",
+        "Samira Guirguis (سميرة جرجس)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Friday Family Lunch",
+      "date": "2026-12-11",
+      "time_slot": "14:00-16:00",
+      "category": "social",
+      "location": "Wagdy Mikhail's (وجدي ميخائيل) apartment in Shubra",
+      "description": "Mina Wagdy (مينا وجدي) traveled from Alexandria and joined Bishoy Wagdy (بيشوي وجدي), Mariam Mansour (مريم منصور), and Kerolos Bishoy (كيرلس بيشوي) for a lively Friday lunch of molokhia with rice and hot hawawshi, followed by chilled karkadeh while Nagat El-Saghira (نجاة الصغيرة) songs played in the background.",
+      "entities": [
+        "Wagdy Mikhail (وجدي ميخائيل)",
+        "Mina Wagdy (مينا وجدي)",
+        "Bishoy Wagdy (بيشوي وجدي)",
+        "Mariam Mansour (مريم منصور)",
+        "Kerolos Bishoy (كيرلس بيشوي)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Evening Medication",
+      "date": "2026-12-11",
+      "time_slot": "20:00-20:15",
+      "category": "medication",
+      "location": "Home",
+      "description": "Took evening medication: Metformin (Glucophage) 500mg.",
+      "entities": [
+        "Metformin (Glucophage)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Morning Medication",
+      "date": "2026-12-12",
+      "time_slot": "08:00-08:15",
+      "category": "medication",
+      "location": "Home",
+      "description": "Took morning medication: Memantine (Ebixa) 20mg, Lisinopril (Zestril) 10mg, Metformin (Glucophage) 500mg.",
+      "entities": [
+        "Memantine (Ebixa)",
+        "Lisinopril (Zestril)",
+        "Metformin (Glucophage)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Saturday Feteer Breakfast",
+      "date": "2026-12-12",
+      "time_slot": "08:30-09:00",
+      "category": "meal",
+      "location": "Wagdy Mikhail's (وجدي ميخائيل) apartment in Shubra",
+      "description": "Bishoy Wagdy (بيشوي وجدي) stopped by early with fresh feteer with mesh from a local Shubra bakery, and Wagdy Mikhail (وجدي ميخائيل) ate breakfast together with Samira Guirguis (سميرة جرجس) and a glass of lemon mint while listening to a classic radio drama.",
+      "entities": [
+        "Wagdy Mikhail (وجدي ميخائيل)",
+        "Bishoy Wagdy (بيشوي وجدي)",
+        "Samira Guirguis (سميرة جرجس)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Geology Reminiscence Session",
+      "date": "2026-12-12",
+      "time_slot": "16:00-17:00",
+      "category": "therapy",
+      "location": "Wagdy Mikhail's (وجدي ميخائيل) apartment in Shubra",
+      "description": "Samira Guirguis (سميرة جرجس) and Kerolos Bishoy (كيرلس بيشوي) sat with Wagdy Mikhail (وجدي ميخائيل) to examine and label specimens in his wooden mineral box over karkadeh, sparking vivid stories about his Eastern Desert surveys and old Red Sea diving trips.",
+      "entities": [
+        "Wagdy Mikhail (وجدي ميخائيل)",
+        "Samira Guirguis (سميرة جرجس)",
+        "Kerolos Bishoy (كيرلس بيشوي)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Evening Medication",
+      "date": "2026-12-12",
+      "time_slot": "20:00-20:15",
+      "category": "medication",
+      "location": "Home",
+      "description": "Missed evening medication: Metformin (Glucophage) 500mg.",
+      "entities": [
+        "Metformin (Glucophage)"
+      ],
+      "status": "missed"
+    },
+    {
+      "event_name": "Morning Medication",
+      "date": "2026-12-13",
+      "time_slot": "08:00-08:15",
+      "category": "medication",
+      "location": "Home",
+      "description": "Took morning medication: Memantine (Ebixa) 20mg, Lisinopril (Zestril) 10mg, Metformin (Glucophage) 500mg.",
+      "entities": [
+        "Memantine (Ebixa)",
+        "Lisinopril (Zestril)",
+        "Metformin (Glucophage)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Sunday Belila Breakfast",
+      "date": "2026-12-13",
+      "time_slot": "08:30-09:00",
+      "category": "meal",
+      "location": "Wagdy Mikhail's (وجدي ميخائيل) apartment in Shubra",
+      "description": "Bishoy Wagdy (بيشوي وجدي) came over early and served Wagdy Mikhail (وجدي ميخائيل) a warm bowl of belila and a hot cup of yansoon to help him get ready comfortably before leaving for morning church services.",
+      "entities": [
+        "Wagdy Mikhail (وجدي ميخائيل)",
+        "Bishoy Wagdy (بيشوي وجدي)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Sunday Liturgy at St. Mark's Church",
+      "date": "2026-12-13",
+      "time_slot": "10:00-11:30",
+      "category": "religious",
+      "location": "St. Mark's Church in Shubra",
+      "description": "Bishoy Wagdy (بيشوي وجدي) accompanied Wagdy Mikhail (وجدي ميخائيل) to the Sunday liturgy, where he peacefully followed the Coptic hymns during the Nativity fast season and greeted Magdy Farag (مجدي فرج) outside the church courtyard before heading home.",
+      "entities": [
+        "Wagdy Mikhail (وجدي ميخائيل)",
+        "Bishoy Wagdy (بيشوي وجدي)",
+        "Magdy Farag (مجدي فرج)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Evening Medication",
+      "date": "2026-12-13",
+      "time_slot": "20:00-20:15",
+      "category": "medication",
+      "location": "Home",
+      "description": "Evening medication due: Metformin (Glucophage) 500mg.",
+      "entities": [
+        "Metformin (Glucophage)"
+      ],
+      "status": "scheduled"
+    }
+  ]
+}

@@ -1,0 +1,333 @@
+{
+  "patient_id": "P001",
+  "user_profile": {
+    "name": "Madiha El-Gamal (مديحة الجمل)",
+    "nickname": "Teta Madiha (تيتا مديحة)",
+    "gender": "Female",
+    "age": 68,
+    "birthday": "1958-05-22",
+    "birthplace": "El-Sayeda Zeinab, Cairo, Egypt",
+    "ethnicity": "Egyptian",
+    "religion": "Muslim",
+    "first_language": "Arabic (Egyptian)",
+    "location": "Maadi, Cairo",
+    "living_situation": "Lives with her husband Sayed El-Banna (سيد البنا) in an apartment in Maadi, Cairo, while her daughter Hanan El-Banna (حنان البنا) and three grandchildren live nearby in Degla, Maadi and visit regularly."
+  },
+  "life_history_and_preferences": {
+    "former_career": "Retired Egyptian folkloric dance and rhythm instructor who taught traditional group dances to young couples and youth at a community cultural center in Cairo",
+    "daily_habits": [
+      "Wakes early for Fajr prayer and listens to Quran recitation on the radio",
+      "Shares an Egyptian breakfast of eggs with basterma or falafel and Turkish coffee with Sayed El-Banna (سيد البنا)",
+      "Prays Dhuhr, Asr, Maghrib, and Isha at home on her prayer rug",
+      "Listens to classic radio dramas in the afternoon while drinking lemon mint or karkadeh",
+      "Hosts Friday family lunches after Jummah prayer with grilled fish and molokhia"
+    ],
+    "hobbies_and_skills": [
+      "Traditional Egyptian folkloric dancing and rhythm coaching",
+      "Cooking classic Egyptian dishes such as molokhia and grilled fish",
+      "Listening to Mohamed Mounir (محمد منير) songs and humming familiar melodies",
+      "Watching classic Ismail Yassine (إسماعيل ياسين) comedy films",
+      "Following classic Egyptian radio dramas"
+    ],
+    "favorites": [
+      "Eggs with basterma and warm falafel for breakfast",
+      "Grilled fish and molokhia for Friday family lunch",
+      "Turkish coffee in the morning, and lemon mint or karkadeh in the afternoon",
+      "Mohamed Mounir (محمد منير) songs",
+      "Ismail Yassine (إسماعيل ياسين) films and classic radio dramas"
+    ],
+    "future_aspirations": "Madiha El-Gamal (مديحة الجمل) wants to record and pass down all her family recipes to her youngest granddaughter Jana El-Khouly (جنى الخولي) and see Salma El-Khouly (سلمى الخولي), Omar El-Khouly (عمر الخولي), and Jana El-Khouly (جنى الخولي) graduate from university."
+  },
+  "medical_profile": {
+    "diagnosis": "Alzheimer's Disease (Mild)",
+    "comorbidities": [
+      "Hypertension"
+    ],
+    "allergies": [
+      "Penicillin"
+    ],
+    "medications": [
+      {
+        "name": "Donepezil (Aricept)",
+        "dosage": "5mg",
+        "schedule": "Once daily at 20:00",
+        "purpose": "Cognitive support"
+      },
+      {
+        "name": "Lisinopril (Zestril)",
+        "dosage": "10mg",
+        "schedule": "Once daily at 08:00",
+        "purpose": "Blood pressure"
+      }
+    ],
+    "treatments": [
+      "Weekly home cognitive reminiscence sessions using old dance photographs and familiar music",
+      "Voice-recording family recipes with Jana El-Khouly (جنى الخولي) to preserve cherished memories",
+      "Gentle rhythm and movement exercises at home to support coordination and mood",
+      "Structured daily routine with a clear wall calendar in the Maadi apartment"
+    ],
+    "behavioral_and_memory_challenges": [
+      "Struggles with daily tasks such as managing household bills and keeping track of expenses",
+      "Occasionally forgets familiar steps in folkloric dance routines and becomes frustrated",
+      "Sometimes momentarily fails to recognize or name her grandchildren before recovering with gentle cues",
+      "Misplaces kitchen utensils or keys around the apartment",
+      "Needs verbal reminders about scheduled meals and afternoon activities"
+    ]
+  },
+  "care_and_safety": {
+    "comfort_preferences": [
+      "Listening to Mohamed Mounir (محمد منير) songs or calm Quran recitation when feeling anxious",
+      "Sitting with Sayed El-Banna (سيد البنا) over a cup of Turkish coffee or chilled karkadeh",
+      "Looking through old dance circle photo albums and watching Ismail Yassine (إسماعيل ياسين) films",
+      "Quiet, unhurried conversations in her living room in Maadi"
+    ],
+    "emotional_triggers": [
+      "Feeling lost and distressed when she briefly forgets a family member",
+      "Any suggestion of moving to a nursing home or leaving her Maadi apartment",
+      "Being rushed through a recipe, dance step, or household bill calculation",
+      "Sudden disruptions to Friday family lunch gatherings"
+    ],
+    "support_networks": [
+      "Loving husband Sayed El-Banna (سيد البنا) who lives with her and coordinates daily life",
+      "Supportive daughter Hanan El-Banna (حنان البنا) and three grandchildren who visit and call regularly",
+      "Tight-knit community of former colleagues and couples from her Egyptian folkloric dance circle",
+      "Warm neighbors in her Maadi apartment building and the local mosque community"
+    ],
+    "emergency_contact": {
+      "name": "Hanan El-Banna (حنان البنا)",
+      "relation": "Daughter",
+      "phone": "+20-100-000-0001"
+    }
+  },
+  "people": [
+    {
+      "name": "Sayed El-Banna (سيد البنا)",
+      "relation": "Husband",
+      "role": "Primary caregiver and spouse",
+      "age": 70,
+      "occupation": "Retired construction site supervisor",
+      "location": "Maadi, Cairo",
+      "typical_schedule": "Lives full-time with Madiha El-Gamal (مديحة الجمل), shops at the Maadi market on weekday mornings, helps prepare breakfast and Friday lunches, and stays at home with her every afternoon and evening.",
+      "current_whereabouts": "At home in the Maadi apartment right now preparing midday tea after returning from the local market; he will remain with Madiha El-Gamal (مديحة الجمل) throughout the afternoon and evening.",
+      "image_path": "images/people/P001_sayed_el_banna.jpg"
+    },
+    {
+      "name": "Hanan El-Banna (حنان البنا)",
+      "relation": "Daughter",
+      "role": "Family coordinator and emergency contact",
+      "age": 41,
+      "occupation": "Secondary school Arabic teacher",
+      "location": "Degla, Maadi, Cairo",
+      "typical_schedule": "Teaches Sunday through Thursday from 08:00 to 14:30, calls Madiha El-Gamal (مديحة الجمل) every evening, visits on Tuesday evenings, and brings her three children every Friday afternoon for family lunch.",
+      "current_whereabouts": "At her secondary school in Maadi teaching midday Sunday classes; she will call Madiha El-Gamal (مديحة الجمل) at 18:00 this evening and visit in person on Tuesday evening.",
+      "image_path": "images/people/P001_hanan_el_banna.jpg"
+    },
+    {
+      "name": "Salma El-Khouly (سلمى الخولي)",
+      "relation": "Granddaughter",
+      "role": "Granddaughter",
+      "age": 14,
+      "occupation": "Preparatory school student",
+      "location": "Degla, Maadi, Cairo",
+      "typical_schedule": "Attends preparatory school Sunday through Thursday from 08:00 to 14:00, studies at home on weekday afternoons, and visits Madiha El-Gamal (مديحة الجمل) every Friday for family lunch.",
+      "current_whereabouts": "At her preparatory school in Maadi attending Sunday classes; she will call Madiha El-Gamal (مديحة الجمل) this evening around 19:00 and visit next on Friday afternoon.",
+      "image_path": "images/people/P001_salma_el_khouly.jpg"
+    },
+    {
+      "name": "Omar El-Khouly (عمر الخولي)",
+      "relation": "Grandson",
+      "role": "Grandson",
+      "age": 12,
+      "occupation": "Preparatory school student",
+      "location": "Degla, Maadi, Cairo",
+      "typical_schedule": "Attends preparatory school Sunday through Thursday until 14:00, practices football on Monday and Wednesday evenings, and visits Madiha El-Gamal (مديحة الجمل) every Friday for family lunch.",
+      "current_whereabouts": "At his preparatory school in Maadi for midday lessons; he will send a voice message tonight and visit next on Friday afternoon.",
+      "image_path": "images/people/P001_omar_el_khouly.jpg"
+    },
+    {
+      "name": "Jana El-Khouly (جنى الخولي)",
+      "relation": "Granddaughter",
+      "role": "Granddaughter and recipe companion",
+      "age": 10,
+      "occupation": "Primary school student",
+      "location": "Degla, Maadi, Cairo",
+      "typical_schedule": "Attends primary school Sunday through Thursday until 14:30, visits Madiha El-Gamal (مديحة الجمل) on Sunday and Wednesday afternoons at 16:00 to record family recipes and listen to music, and joins Friday family lunches.",
+      "current_whereabouts": "At her primary school in Maadi right now; she will arrive at Madiha El-Gamal's (مديحة الجمل) apartment today at 16:00 for their scheduled afternoon recipe and music time.",
+      "image_path": "images/people/P001_jana_el_khouly.jpg"
+    }
+  ],
+  "daily_logs_and_events": [
+    {
+      "event_name": "Morning Medication",
+      "date": "2026-12-11",
+      "time_slot": "08:00-08:15",
+      "category": "medication",
+      "location": "Home",
+      "description": "Took morning medication: Lisinopril (Zestril) 10mg.",
+      "entities": [
+        "Lisinopril (Zestril)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Friday Morning Egyptian Breakfast",
+      "date": "2026-12-11",
+      "time_slot": "08:30-09:00",
+      "category": "meal",
+      "location": "Maadi apartment kitchen",
+      "description": "Madiha El-Gamal (مديحة الجمل) and Sayed El-Banna (سيد البنا) shared a quiet Friday breakfast of warm falafel, eggs with basterma, and Turkish coffee while listening to Quran recitation on the radio.",
+      "entities": [
+        "Madiha El-Gamal (مديحة الجمل)",
+        "Sayed El-Banna (سيد البنا)",
+        "falafel",
+        "eggs with basterma",
+        "Turkish coffee"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Friday Family Lunch",
+      "date": "2026-12-11",
+      "time_slot": "14:00-16:00",
+      "category": "social",
+      "location": "Maadi apartment dining and living room",
+      "description": "Hanan El-Banna (حنان البنا), Salma El-Khouly (سلمى الخولي), Omar El-Khouly (عمر الخولي), and Jana El-Khouly (جنى الخولي) joined Madiha El-Gamal (مديحة الجمل) and Sayed El-Banna (سيد البنا) after Jummah prayer for grilled fish, molokhia, and chilled karkadeh, followed by watching an Ismail Yassine (إسماعيل ياسين) film together.",
+      "entities": [
+        "Madiha El-Gamal (مديحة الجمل)",
+        "Sayed El-Banna (سيد البنا)",
+        "Hanan El-Banna (حنان البنا)",
+        "Salma El-Khouly (سلمى الخولي)",
+        "Omar El-Khouly (عمر الخولي)",
+        "Jana El-Khouly (جنى الخولي)",
+        "grilled fish",
+        "molokhia",
+        "karkadeh",
+        "Ismail Yassine (إسماعيل ياسين)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Evening Medication",
+      "date": "2026-12-11",
+      "time_slot": "20:00-20:15",
+      "category": "medication",
+      "location": "Home",
+      "description": "Took evening medication: Donepezil (Aricept) 5mg.",
+      "entities": [
+        "Donepezil (Aricept)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Morning Medication",
+      "date": "2026-12-12",
+      "time_slot": "08:00-08:15",
+      "category": "medication",
+      "location": "Home",
+      "description": "Took morning medication: Lisinopril (Zestril) 10mg.",
+      "entities": [
+        "Lisinopril (Zestril)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Saturday Morning Egyptian Breakfast",
+      "date": "2026-12-12",
+      "time_slot": "08:30-09:00",
+      "category": "meal",
+      "location": "Maadi apartment kitchen",
+      "description": "This scheduled morning breakfast did not take place because Madiha El-Gamal (مديحة الجمل) overslept after a restless night and skipped eating eggs with basterma and falafel at 08:30.",
+      "entities": [
+        "Madiha El-Gamal (مديحة الجمل)",
+        "eggs with basterma",
+        "falafel"
+      ],
+      "status": "missed"
+    },
+    {
+      "event_name": "Cognitive Reminiscence Session",
+      "date": "2026-12-12",
+      "time_slot": "16:00-17:00",
+      "category": "therapy",
+      "location": "Maadi apartment living room",
+      "description": "Madiha El-Gamal (مديحة الجمل) completed a guided reminiscence session at home with a memory therapist and Sayed El-Banna (سيد البنا), looking through photographs from her folkloric dance teaching years and listening to Mohamed Mounir (محمد منير) songs over lemon mint.",
+      "entities": [
+        "Madiha El-Gamal (مديحة الجمل)",
+        "Sayed El-Banna (سيد البنا)",
+        "Mohamed Mounir (محمد منير)",
+        "lemon mint"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Evening Medication",
+      "date": "2026-12-12",
+      "time_slot": "20:00-20:15",
+      "category": "medication",
+      "location": "Home",
+      "description": "Took evening medication: Donepezil (Aricept) 5mg.",
+      "entities": [
+        "Donepezil (Aricept)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Morning Medication",
+      "date": "2026-12-13",
+      "time_slot": "08:00-08:15",
+      "category": "medication",
+      "location": "Home",
+      "description": "Took morning medication: Lisinopril (Zestril) 10mg.",
+      "entities": [
+        "Lisinopril (Zestril)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Sunday Morning Egyptian Breakfast",
+      "date": "2026-12-13",
+      "time_slot": "08:30-09:00",
+      "category": "meal",
+      "location": "Maadi apartment kitchen",
+      "description": "Earlier this morning, Madiha El-Gamal (مديحة الجمل) ate eggs with basterma and falafel alongside Turkish coffee with Sayed El-Banna (سيد البنا) while listening to classic radio dramas.",
+      "entities": [
+        "Madiha El-Gamal (مديحة الجمل)",
+        "Sayed El-Banna (سيد البنا)",
+        "eggs with basterma",
+        "falafel",
+        "Turkish coffee"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Afternoon Music and Recipe Time",
+      "date": "2026-12-13",
+      "time_slot": "16:00-17:00",
+      "category": "activity",
+      "location": "Maadi apartment living room",
+      "description": "Madiha El-Gamal (مديحة الجمل) is scheduled to spend a quiet afternoon at home with Jana El-Khouly (جنى الخولي) and Sayed El-Banna (سيد البنا) listening to Mohamed Mounir (محمد منير) songs and classic radio dramas, sipping karkadeh or lemon mint, and recording her molokhia recipe.",
+      "entities": [
+        "Madiha El-Gamal (مديحة الجمل)",
+        "Jana El-Khouly (جنى الخولي)",
+        "Sayed El-Banna (سيد البنا)",
+        "Mohamed Mounir (محمد منير)",
+        "karkadeh",
+        "lemon mint",
+        "molokhia"
+      ],
+      "status": "scheduled"
+    },
+    {
+      "event_name": "Evening Medication",
+      "date": "2026-12-13",
+      "time_slot": "20:00-20:15",
+      "category": "medication",
+      "location": "Home",
+      "description": "Evening medication due: Donepezil (Aricept) 5mg.",
+      "entities": [
+        "Donepezil (Aricept)"
+      ],
+      "status": "scheduled"
+    }
+  ]
+}

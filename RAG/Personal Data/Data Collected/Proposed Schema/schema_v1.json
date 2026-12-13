@@ -1,0 +1,75 @@
+{
+  "patient_id": "P001",
+
+  "static_profile": {
+    "name": "Linda Williams",
+    "age": 73,
+    "gender": "Female",
+    "location": "Urban Atlanta",
+    "first_language": "English",
+    "background_summary": "Former librarian who lives in an apartment complex. Close-knit group of friends from her church choir. Enjoys baking and sharing treats with neighbors.",
+    "emotional_context": {
+      "values": "Independence, choir practices, sharing stories from her time as a librarian.",
+      "triggers_or_sensitivities": "Feels embarrassed when she forgets song lyrics or repeats stories."
+    }
+  },
+
+  "medical_profile": {
+    "primary_diagnosis": "Alzheimer's Disease (Mild-to-Moderate)",
+    "comorbidities": ["Hypertension"],
+    "allergies": ["Penicillin"],
+    "medications": [
+      {
+        "name": "Donepezil",
+        "dosage": "10mg",
+        "schedule": "Once daily at 8:00 PM",
+        "purpose": "Memory and cognitive support"
+      },
+      {
+        "name": "Lisinopril",
+        "dosage": "10mg",
+        "schedule": "Once daily at 8:00 AM",
+        "purpose": "Blood pressure"
+      }
+    ],
+    "safety_notes": ["Once left the oven on after baking; needs stove/oven reminders."]
+  },
+
+  "caregivers_and_family": [
+    {
+      "name": "Terrence",
+      "relation": "Son",
+      "role": "Primary Caregiver (Remote)",
+      "city": "San Francisco",
+      "occupation": "Software Engineer",
+      "contact_frequency": "Calls regularly, visits quarterly",
+      "current_whereabouts": "At work in San Francisco; scheduled to call tonight at 7:00 PM."
+    },
+    {
+      "name": "James",
+      "relation": "Brother",
+      "role": "Family",
+      "city": "Florida",
+      "occupation": "Retired Banker",
+      "current_whereabouts": "At home in Florida."
+    }
+  ],
+
+  "daily_logs": [
+    {
+      "timestamp": "2026-12-12T08:15:00",
+      "category": "medication",
+      "details": "Took Lisinopril 10mg."
+    },
+    {
+      "timestamp": "2026-12-12T08:30:00",
+      "category": "meal",
+      "details": "Ate oatmeal with blueberries and tea for breakfast."
+    },
+    {
+      "timestamp": "2026-12-12T13:00:00",
+      "category": "mood",
+      "details": "Felt frustrated after forgetting a recipe step, calmed down after listening to choir music."
+    }
+  ]
+}

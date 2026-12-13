@@ -1,0 +1,304 @@
+{
+  "patient_id": "P005",
+  "user_profile": {
+    "name": "Fatma El-Kholy (فاطمة الخولي)",
+    "nickname": "Abbla Fatma (أبلة فاطمة)",
+    "gender": "Female",
+    "age": 84,
+    "birthday": "1942-01-28",
+    "birthplace": "Talkha, Dakahlia",
+    "ethnicity": "Egyptian",
+    "religion": "Muslim",
+    "first_language": "Arabic (Egyptian)",
+    "location": "Mansoura",
+    "living_situation": "Lives in her longtime family apartment in Toriel, Mansoura with her older daughter Mona El-Attar (منى العطار), who manages her daily care and household routines."
+  },
+  "life_history_and_preferences": {
+    "former_career": "Retired primary school Arabic language and literature teacher in Mansoura",
+    "daily_habits": [
+      "Wakes up early to listen to Quran recitation on the radio and perform Fajr prayer with gentle prompting from Mona El-Attar (منى العطار)",
+      "Eats a warm Egyptian breakfast at 08:30 followed by a cup of yansoon",
+      "Enjoys a mid-morning visit from neighbor Soad Abdelaziz (سعاد عبدالعزيز) for tea and neighborhood news",
+      "Listens to classic radio dramas in the afternoon and rests before Maghrib prayer",
+      "Keeps her favorite novels by Naguib Mahfouz (نجيب محفوظ) and Taha Hussein (طه حسين) neatly stacked on her bedside table"
+    ],
+    "hobbies_and_skills": [
+      "Reading classic Arabic stories and poetry aloud with expressive classroom-style intonation",
+      "Playing backgammon on a wooden inlaid board with family and neighbors",
+      "Listening to classic radio dramas from Egyptian Radio",
+      "Watching classic Ismail Yassine (إسماعيل ياسين) films and reciting famous comic lines",
+      "Recording short moral fables and childhood stories onto audio files with Azza El-Attar (عزة العطار)"
+    ],
+    "favorites": [
+      "Shakshuka, feteer with mesh, and white cheese and halawa for breakfast",
+      "Molokhia, fatta, and koshari for family lunches",
+      "Warm sahlab in winter, yansoon, and chilled tamarind juice",
+      "Classic radio dramas and Ismail Yassine (إسماعيل ياسين) films",
+      "The novels of Naguib Mahfouz (نجيب محفوظ) and Taha Hussein (طه حسين)"
+    ],
+    "future_aspirations": "Hopes to finish recording her favorite Arabic folk tales and classic stories so her great-grandchildren can hear her voice telling them for years to come."
+  },
+  "medical_profile": {
+    "diagnosis": "Alzheimer's Disease (Moderate)",
+    "comorbidities": [
+      "Type 2 Diabetes"
+    ],
+    "allergies": [
+      "Aspirin"
+    ],
+    "medications": [
+      {
+        "name": "Memantine (Ebixa)",
+        "dosage": "20mg",
+        "schedule": "Once daily at 08:00",
+        "purpose": "Cognitive support"
+      },
+      {
+        "name": "Metformin (Glucophage)",
+        "dosage": "500mg",
+        "schedule": "Twice daily at 08:00 and 20:00",
+        "purpose": "Blood sugar control"
+      }
+    ],
+    "treatments": [
+      "Weekly cognitive reminiscence sessions using old school photographs and literary excerpts",
+      "Structured daily schedule with visual prayer-time and mealtime reminders",
+      "Voice recording and storytelling sessions led by Azza El-Attar (عزة العطار) to preserve memory and confidence"
+    ],
+    "behavioral_and_memory_challenges": [
+      "Occasionally confuses characters and plotlines from different Arabic novels and classic radio dramas",
+      "Becomes disoriented and anxious when she misplaces her favorite books or reading glasses",
+      "Forgets whether she has already eaten breakfast or prayed Dhuhr and needs gentle verbal reassurance",
+      "Needs supervision with kitchen appliances and selecting weather-appropriate clothing"
+    ]
+  },
+  "care_and_safety": {
+    "comfort_preferences": [
+      "Warm yansoon or sahlab served in her favorite glass cup while sitting in the sunlit living room",
+      "Hearing familiar Quran recitations or calm classic radio dramas at low volume",
+      "Having her favorite books placed in a consistent spot on the living room side table",
+      "Gentle conversation about her former students and teaching days in Mansoura"
+    ],
+    "emotional_triggers": [
+      "Being unable to find her favorite books or suspecting someone moved them without telling her",
+      "Any mention of leaving her Mansoura apartment or moving to a nursing home",
+      "Loud, rushed corrections when she mixes up story characters or recent dates",
+      "Sudden changes to her afternoon routine or missed visits from her daughters"
+    ],
+    "support_networks": [
+      "Her two daughters Mona El-Attar (منى العطار) and Azza El-Attar (عزة العطار) coordinate daily care, meals, and reading sessions",
+      "Her granddaughter Noha El-Masry (نهى المصري) visits on Fridays with the great-grandchildren and calls regularly",
+      "Her longtime neighbor Soad Abdelaziz (سعاد عبدالعزيز) drops by for morning tea and backgammon games",
+      "Former colleagues and neighbors in Toriel greet her warmly whenever she sits on the balcony"
+    ],
+    "emergency_contact": {
+      "name": "Mona El-Attar (منى العطار)",
+      "relation": "Older daughter",
+      "phone": "+20-100-000-0005"
+    }
+  },
+  "people": [
+    {
+      "name": "Mona El-Attar (منى العطار)",
+      "relation": "Older daughter",
+      "role": "Primary live-in caregiver",
+      "age": 60,
+      "occupation": "Retired nurse",
+      "location": "Toriel, Mansoura",
+      "typical_schedule": "Lives in the apartment with Fatma El-Kholy (فاطمة الخولي), prepares breakfast and lunch daily, assists with prayer reminders and household safety, and accompanies her to Saturday cognitive reminiscence sessions.",
+      "current_whereabouts": "At home in the apartment kitchen in Toriel, Mansoura preparing Sunday lunch and staying with Fatma El-Kholy (فاطمة الخولي) through the afternoon.",
+      "image_path": "images/people/P005_mona_el_attar.jpg"
+    },
+    {
+      "name": "Azza El-Attar (عزة العطار)",
+      "relation": "Younger daughter",
+      "role": "Secondary caregiver and storytelling organizer",
+      "age": 57,
+      "occupation": "Bookshop owner",
+      "location": "El-Mashaya, Mansoura",
+      "typical_schedule": "Runs her bookshop in El-Mashaya Saturday through Thursday from 10:00 to 20:00, leaves her assistant in charge on Sunday afternoons from 15:30 to 18:00 to record stories with Fatma El-Kholy (فاطمة الخولي), attends Friday family lunch, and calls every evening at 19:00.",
+      "current_whereabouts": "At her bookshop in El-Mashaya, Mansoura organizing new stock, and she will arrive at Fatma El-Kholy's (فاطمة الخولي) apartment at 16:00 today for their Sunday reading and recording session.",
+      "image_path": "images/people/P005_azza_el_attar.jpg"
+    },
+    {
+      "name": "Noha El-Masry (نهى المصري)",
+      "relation": "Granddaughter",
+      "role": "Family visitor",
+      "age": 33,
+      "occupation": "Secondary school teacher",
+      "location": "Talkha, Dakahlia",
+      "typical_schedule": "Teaches at a school in Talkha Sunday through Thursday mornings, visits Mansoura every Friday afternoon with her young children for family lunch, and calls on Sunday and Tuesday evenings.",
+      "current_whereabouts": "At her school in Talkha teaching Sunday classes, and she will call Fatma El-Kholy (فاطمة الخولي) around 18:30 this evening and visit next Friday for lunch.",
+      "image_path": "images/people/P005_noha_el_masry.jpg"
+    },
+    {
+      "name": "Soad Abdelaziz (سعاد عبدالعزيز)",
+      "relation": "Neighbor across the hall",
+      "role": "Close companion",
+      "age": 66,
+      "occupation": "Retired bank clerk",
+      "location": "Toriel, Mansoura",
+      "typical_schedule": "Drops by most mornings around 10:30 for yansoon and conversation, joins Tuesday and Thursday afternoons for backgammon or classic radio dramas, and occasionally shares desserts on Fridays.",
+      "current_whereabouts": "In her own apartment across the hall in Toriel, Mansoura resting after her morning visit, and she plans to stop by tomorrow morning at 10:30.",
+      "image_path": "images/people/P005_soad_abdelaziz.jpg"
+    }
+  ],
+  "daily_logs_and_events": [
+    {
+      "event_name": "Morning Medication",
+      "date": "2026-12-11",
+      "time_slot": "08:00-08:15",
+      "category": "medication",
+      "location": "Home",
+      "description": "Took morning medication: Memantine (Ebixa) 20mg, Metformin (Glucophage) 500mg.",
+      "entities": [
+        "Memantine (Ebixa)",
+        "Metformin (Glucophage)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Friday Morning Shakshuka Breakfast",
+      "date": "2026-12-11",
+      "time_slot": "08:30-09:00",
+      "category": "meal",
+      "location": "Home dining table in Toriel, Mansoura",
+      "description": "Fatma El-Kholy (فاطمة الخولي) ate warm shakshuka with baladi bread prepared by Mona El-Attar (منى العطار) and drank a cup of yansoon while listening to Friday morning Quran recitation on the radio.",
+      "entities": [
+        "Fatma El-Kholy (فاطمة الخولي)",
+        "Mona El-Attar (منى العطار)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Friday Family Lunch with Daughters and Granddaughter",
+      "date": "2026-12-11",
+      "time_slot": "14:00-16:00",
+      "category": "social",
+      "location": "Home living and dining room in Toriel, Mansoura",
+      "description": "Mona El-Attar (منى العطار), Azza El-Attar (عزة العطار), and Noha El-Masry (نهى المصري) gathered at the apartment for a Friday lunch of molokhia and fatta with chilled tamarind juice, followed by an Ismail Yassine (إسماعيل ياسين) film and lively family conversation.",
+      "entities": [
+        "Fatma El-Kholy (فاطمة الخولي)",
+        "Mona El-Attar (منى العطار)",
+        "Azza El-Attar (عزة العطار)",
+        "Noha El-Masry (نهى المصري)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Evening Medication",
+      "date": "2026-12-11",
+      "time_slot": "20:00-20:15",
+      "category": "medication",
+      "location": "Home",
+      "description": "Took evening medication: Metformin (Glucophage) 500mg.",
+      "entities": [
+        "Metformin (Glucophage)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Morning Medication",
+      "date": "2026-12-12",
+      "time_slot": "08:00-08:15",
+      "category": "medication",
+      "location": "Home",
+      "description": "Took morning medication: Memantine (Ebixa) 20mg, Metformin (Glucophage) 500mg.",
+      "entities": [
+        "Memantine (Ebixa)",
+        "Metformin (Glucophage)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Saturday Breakfast of Feteer with Mesh",
+      "date": "2026-12-12",
+      "time_slot": "08:30-09:00",
+      "category": "meal",
+      "location": "Home dining table in Toriel, Mansoura",
+      "description": "Fatma El-Kholy (فاطمة الخولي) enjoyed warm feteer with mesh alongside Mona El-Attar (منى العطار) and sipped a mug of hot sahlab before looking through her poetry anthology.",
+      "entities": [
+        "Fatma El-Kholy (فاطمة الخولي)",
+        "Mona El-Attar (منى العطار)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Cognitive Reminiscence Session",
+      "date": "2026-12-12",
+      "time_slot": "16:00-17:00",
+      "category": "therapy",
+      "location": "Memory care clinic in El-Gomhouria Street, Mansoura",
+      "description": "Mona El-Attar (منى العطار) accompanied Fatma El-Kholy (فاطمة الخولي) to her weekly cognitive reminiscence session, where she happily identified old Mansoura school photographs and recalled stories from her teaching career.",
+      "entities": [
+        "Fatma El-Kholy (فاطمة الخولي)",
+        "Mona El-Attar (منى العطار)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Evening Medication",
+      "date": "2026-12-12",
+      "time_slot": "20:00-20:15",
+      "category": "medication",
+      "location": "Home",
+      "description": "Missed evening medication: Metformin (Glucophage) 500mg.",
+      "entities": [
+        "Metformin (Glucophage)"
+      ],
+      "status": "missed"
+    },
+    {
+      "event_name": "Morning Medication",
+      "date": "2026-12-13",
+      "time_slot": "08:00-08:15",
+      "category": "medication",
+      "location": "Home",
+      "description": "Took morning medication: Memantine (Ebixa) 20mg, Metformin (Glucophage) 500mg.",
+      "entities": [
+        "Memantine (Ebixa)",
+        "Metformin (Glucophage)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Sunday Breakfast of White Cheese and Halawa",
+      "date": "2026-12-13",
+      "time_slot": "08:30-09:00",
+      "category": "meal",
+      "location": "Home dining table in Toriel, Mansoura",
+      "description": "Fatma El-Kholy (فاطمة الخولي) had white cheese and halawa with fresh bread and a warm glass of yansoon prepared by Mona El-Attar (منى العطار) before Soad Abdelaziz (سعاد عبدالعزيز) stopped by for a short morning chat.",
+      "entities": [
+        "Fatma El-Kholy (فاطمة الخولي)",
+        "Mona El-Attar (منى العطار)",
+        "Soad Abdelaziz (سعاد عبدالعزيز)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Afternoon Story Recording and Quiet Reading Time",
+      "date": "2026-12-13",
+      "time_slot": "16:00-17:00",
+      "category": "activity",
+      "location": "Home living room in Toriel, Mansoura",
+      "description": "Azza El-Attar (عزة العطار) will visit from her bookshop to share a cup of sahlab, help Fatma El-Kholy (فاطمة الخولي) read aloud from a classic Arabic story collection, and record her narration for her great-grandchildren.",
+      "entities": [
+        "Fatma El-Kholy (فاطمة الخولي)",
+        "Azza El-Attar (عزة العطار)"
+      ],
+      "status": "scheduled"
+    },
+    {
+      "event_name": "Evening Medication",
+      "date": "2026-12-13",
+      "time_slot": "20:00-20:15",
+      "category": "medication",
+      "location": "Home",
+      "description": "Evening medication due: Metformin (Glucophage) 500mg.",
+      "entities": [
+        "Metformin (Glucophage)"
+      ],
+      "status": "scheduled"
+    }
+  ]
+}

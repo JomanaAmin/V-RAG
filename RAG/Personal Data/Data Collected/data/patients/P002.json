@@ -1,0 +1,329 @@
+{
+  "patient_id": "P002",
+  "user_profile": {
+    "name": "Mahmoud El-Shazly (محمود الشاذلي)",
+    "nickname": "Abu Tarek (أبو طارق)",
+    "gender": "Male",
+    "age": 74,
+    "birthday": "1952-02-15",
+    "birthplace": "Abbasiya, Cairo, Egypt",
+    "ethnicity": "Egyptian",
+    "religion": "Muslim",
+    "first_language": "Arabic (Egyptian)",
+    "location": "Heliopolis, Cairo",
+    "living_situation": "Lives in a sunlit apartment near Korba in Heliopolis, Cairo, with his wife Nadia Abdel-Rahman (نادية عبد الرحمن), with frequent visits from his daughter Dina El-Shazly (دينا الشاذلي) and his son Tarek El-Shazly (طارق الشاذلي)."
+  },
+  "life_history_and_preferences": {
+    "former_career": "Renowned architect known for blending traditional Egyptian and Islamic architectural motifs with modern urban designs.",
+    "daily_habits": [
+      "Wakes early for Fajr prayer and listens to Quran recitation on the radio",
+      "Drinks a small cup of Turkish coffee on the balcony after breakfast",
+      "Skims architectural magazines and sits near his drafting table in the late morning",
+      "Takes a brief afternoon rest after Dhuhr prayer before evening family calls",
+      "Sips warm yansoon before bedtime"
+    ],
+    "hobbies_and_skills": [
+      "Freehand architectural sketching and geometric pattern drawing",
+      "Playing backgammon",
+      "Advising Dina El-Shazly (دينا الشاذلي) on traditional mashrabiya-inspired textile patterns",
+      "Sorting through decades of building photographs and blueprints"
+    ],
+    "favorites": [
+      "Foul medames and falafel",
+      "White cheese and halawa",
+      "Mahshi, molokhia, and koshari",
+      "Turkish coffee, yansoon, and karkadeh",
+      "Sayed Darwish (سيد درويش) songs and Nagat El-Saghira (نجاة الصغيرة) songs",
+      "Backgammon"
+    ],
+    "future_aspirations": "Hopes to see his children continue thriving in their creative paths and to finish one final tribute architectural concept with Dina El-Shazly (دينا الشاذلي) while Tarek El-Shazly (طارق الشاذلي) completes a digital portfolio of his life's work."
+  },
+  "medical_profile": {
+    "diagnosis": "Alzheimer's Disease (Mild-to-Moderate)",
+    "comorbidities": [
+      "Type 2 Diabetes",
+      "Dyslipidemia"
+    ],
+    "allergies": [],
+    "medications": [
+      {
+        "name": "Donepezil (Aricept)",
+        "dosage": "10mg",
+        "schedule": "Once daily at 20:00",
+        "purpose": "Cognitive support"
+      },
+      {
+        "name": "Metformin (Glucophage)",
+        "dosage": "500mg",
+        "schedule": "Twice daily at 08:00 and 20:00",
+        "purpose": "Blood sugar control"
+      },
+      {
+        "name": "Atorvastatin (Lipitor)",
+        "dosage": "20mg",
+        "schedule": "Once daily at 20:00",
+        "purpose": "Cholesterol"
+      }
+    ],
+    "treatments": [
+      "Weekly home cognitive reminiscence therapy sessions",
+      "Structured daily routine with labeled folders for sketches and tools",
+      "Supervised light memory games and backgammon for cognitive stimulation",
+      "Gentle morning walks along quiet shaded streets in Heliopolis"
+    ],
+    "behavioral_and_memory_challenges": [
+      "Forgets specialized architectural terms he once used effortlessly",
+      "Frequently misplaces his drafting pencils, glasses, and recent sketches",
+      "Forgets scheduled appointments and asks repeatedly about the day of the week",
+      "Becomes frustrated when unable to recall details of recent conversations or current projects",
+      "Shows mild late-afternoon restlessness around sunset"
+    ]
+  },
+  "care_and_safety": {
+    "comfort_preferences": [
+      "Listening to Nagat El-Saghira (نجاة الصغيرة) songs or Sayed Darwish (سيد درويش) songs in a calm room",
+      "Holding familiar wooden drafting rulers and looking through his old building albums",
+      "Drinking warm yansoon or chilled karkadeh while sitting with Nadia Abdel-Rahman (نادية عبد الرحمن)",
+      "Gentle reassurance without pointing out memory mistakes"
+    ],
+    "emotional_triggers": [
+      "Any suggestion of moving out of his Heliopolis apartment into a nursing home",
+      "Feeling rushed or corrected sharply when he forgets an architectural term",
+      "Sudden loud noises or cluttered rooms where his sketches cannot be found",
+      "Realizing he is less efficient at drawing than he was earlier in his career"
+    ],
+    "support_networks": [
+      "Close-knit family circle led by Nadia Abdel-Rahman (نادية عبد الرحمن), Dina El-Shazly (دينا الشاذلي), and Tarek El-Shazly (طارق الشاذلي)",
+      "Former university architecture students and colleagues who check in by phone",
+      "Local Heliopolis mosque community for Friday Jumu'ah prayers",
+      "Weekly cognitive care support from Sherif Mansour (شريف منصور)"
+    ],
+    "emergency_contact": {
+      "name": "Nadia Abdel-Rahman (نادية عبد الرحمن)",
+      "relation": "Wife",
+      "phone": "+20-100-000-0002"
+    }
+  },
+  "people": [
+    {
+      "name": "Nadia Abdel-Rahman (نادية عبد الرحمن)",
+      "relation": "Wife",
+      "role": "Primary caregiver",
+      "age": 68,
+      "occupation": "Retired school principal",
+      "location": "Heliopolis, Cairo",
+      "typical_schedule": "Lives at home with Mahmoud El-Shazly (محمود الشاذلي), prepares his daily meals, manages his home routine, hosts Friday family lunches, and attends a neighborhood Quran study circle on Sunday and Wednesday mornings.",
+      "current_whereabouts": "At home in Heliopolis preparing lunch after returning from her Sunday morning Quran circle; she will have lunch with Mahmoud El-Shazly (محمود الشاذلي) shortly and stay with him through the afternoon.",
+      "image_path": "images/people/P002_nadia_abdel_rahman.jpg"
+    },
+    {
+      "name": "Dina El-Shazly (دينا الشاذلي)",
+      "relation": "Daughter",
+      "role": "Family support and creative collaborator",
+      "age": 42,
+      "occupation": "Fashion and heritage textile designer",
+      "location": "Nasr City, Cairo",
+      "typical_schedule": "Works at her design studio in Zamalek Sunday through Thursday, attends Friday family lunch in Heliopolis, and visits Tuesday evenings to collaborate with Mahmoud El-Shazly (محمود الشاذلي) on traditional geometric patterns.",
+      "current_whereabouts": "At her design studio in Zamalek reviewing winter fabric samples; she will call Mahmoud El-Shazly (محمود الشاذلي) tonight at 19:00 and visit on Tuesday evening.",
+      "image_path": "images/people/P002_dina_el_shazly.jpg"
+    },
+    {
+      "name": "Tarek El-Shazly (طارق الشاذلي)",
+      "relation": "Son",
+      "role": "Family support and portfolio archivist",
+      "age": 37,
+      "occupation": "Civil engineer",
+      "location": "Heliopolis, Cairo",
+      "typical_schedule": "Works at his engineering firm in New Cairo Sunday through Thursday, joins Mahmoud El-Shazly (محمود الشاذلي) for Friday prayers and family lunch, and visits Sunday afternoons to digitize blueprints and play backgammon.",
+      "current_whereabouts": "At his engineering office in New Cairo wrapping up morning paperwork; he will arrive at his parents' Heliopolis apartment at 16:00 today for afternoon quiet time and backgammon.",
+      "image_path": "images/people/P002_tarek_el_shazly.jpg"
+    },
+    {
+      "name": "Sherif Mansour (شريف منصور)",
+      "relation": "Healthcare specialist",
+      "role": "Geriatric cognitive therapist",
+      "age": 39,
+      "occupation": "Cognitive therapist",
+      "location": "Mohandessin, Giza",
+      "typical_schedule": "Conducts home memory stimulation visits across Cairo during the week and visits Mahmoud El-Shazly (محمود الشاذلي) every Saturday from 16:00 to 17:00 for cognitive reminiscence sessions.",
+      "current_whereabouts": "At home in Mohandessin on his Sunday day off; he will next visit Mahmoud El-Shazly (محمود الشاذلي) on Saturday at 16:00.",
+      "image_path": "images/people/P002_sherif_mansour.jpg"
+    }
+  ],
+  "daily_logs_and_events": [
+    {
+      "event_name": "Morning Medication",
+      "date": "2026-12-11",
+      "time_slot": "08:00-08:15",
+      "category": "medication",
+      "location": "Home",
+      "description": "Took morning medication: Metformin (Glucophage) 500mg.",
+      "entities": [
+        "Metformin (Glucophage)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Friday Morning Breakfast",
+      "date": "2026-12-11",
+      "time_slot": "08:30-09:00",
+      "category": "meal",
+      "location": "Heliopolis apartment dining room",
+      "description": "Mahmoud El-Shazly (محمود الشاذلي) ate a traditional breakfast of foul medames and crispy falafel with warm bread, followed by Turkish coffee with Nadia Abdel-Rahman (نادية عبد الرحمن) before getting ready for Friday prayers.",
+      "entities": [
+        "Mahmoud El-Shazly (محمود الشاذلي)",
+        "Nadia Abdel-Rahman (نادية عبد الرحمن)",
+        "foul medames",
+        "falafel",
+        "Turkish coffee"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Friday Family Lunch",
+      "date": "2026-12-11",
+      "time_slot": "14:00-16:00",
+      "category": "social",
+      "location": "Heliopolis apartment living and dining area",
+      "description": "After Friday prayers, Mahmoud El-Shazly (محمود الشاذلي) hosted Dina El-Shazly (دينا الشاذلي), Tarek El-Shazly (طارق الشاذلي), and Nadia Abdel-Rahman (نادية عبد الرحمن) for a lively lunch of mahshi and molokhia, then relaxed with glasses of karkadeh while listening to Nagat El-Saghira (نجاة الصغيرة) songs.",
+      "entities": [
+        "Mahmoud El-Shazly (محمود الشاذلي)",
+        "Nadia Abdel-Rahman (نادية عبد الرحمن)",
+        "Dina El-Shazly (دينا الشاذلي)",
+        "Tarek El-Shazly (طارق الشاذلي)",
+        "mahshi",
+        "molokhia",
+        "karkadeh",
+        "Nagat El-Saghira (نجاة الصغيرة)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Evening Medication",
+      "date": "2026-12-11",
+      "time_slot": "20:00-20:15",
+      "category": "medication",
+      "location": "Home",
+      "description": "Took evening medication: Donepezil (Aricept) 10mg, Metformin (Glucophage) 500mg, Atorvastatin (Lipitor) 20mg.",
+      "entities": [
+        "Donepezil (Aricept)",
+        "Metformin (Glucophage)",
+        "Atorvastatin (Lipitor)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Morning Medication",
+      "date": "2026-12-12",
+      "time_slot": "08:00-08:15",
+      "category": "medication",
+      "location": "Home",
+      "description": "Took morning medication: Metformin (Glucophage) 500mg.",
+      "entities": [
+        "Metformin (Glucophage)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Saturday Morning Breakfast",
+      "date": "2026-12-12",
+      "time_slot": "08:30-09:00",
+      "category": "meal",
+      "location": "Heliopolis apartment kitchen",
+      "description": "Mahmoud El-Shazly (محمود الشاذلي) had a quiet breakfast of white cheese and halawa with fresh bread and a warm cup of yansoon prepared by Nadia Abdel-Rahman (نادية عبد الرحمن).",
+      "entities": [
+        "Mahmoud El-Shazly (محمود الشاذلي)",
+        "Nadia Abdel-Rahman (نادية عبد الرحمن)",
+        "white cheese and halawa",
+        "yansoon"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Cognitive Reminiscence Session",
+      "date": "2026-12-12",
+      "time_slot": "16:00-17:00",
+      "category": "therapy",
+      "location": "Heliopolis apartment study",
+      "description": "Sherif Mansour (شريف منصور) led a calm cognitive reminiscence session with Mahmoud El-Shazly (محمود الشاذلي) and Nadia Abdel-Rahman (نادية عبد الرحمن), using archival Cairo building photographs and early architectural sketches to prompt warm memories.",
+      "entities": [
+        "Mahmoud El-Shazly (محمود الشاذلي)",
+        "Sherif Mansour (شريف منصور)",
+        "Nadia Abdel-Rahman (نادية عبد الرحمن)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Evening Medication",
+      "date": "2026-12-12",
+      "time_slot": "20:00-20:15",
+      "category": "medication",
+      "location": "Home",
+      "description": "Missed evening medication: Donepezil (Aricept) 10mg, Metformin (Glucophage) 500mg, Atorvastatin (Lipitor) 20mg.",
+      "entities": [
+        "Donepezil (Aricept)",
+        "Metformin (Glucophage)",
+        "Atorvastatin (Lipitor)"
+      ],
+      "status": "missed"
+    },
+    {
+      "event_name": "Morning Medication",
+      "date": "2026-12-13",
+      "time_slot": "08:00-08:15",
+      "category": "medication",
+      "location": "Home",
+      "description": "Took morning medication: Metformin (Glucophage) 500mg.",
+      "entities": [
+        "Metformin (Glucophage)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Sunday Morning Breakfast",
+      "date": "2026-12-13",
+      "time_slot": "08:30-09:00",
+      "category": "meal",
+      "location": "Heliopolis apartment dining room",
+      "description": "Mahmoud El-Shazly (محمود الشاذلي) enjoyed foul medames, white cheese and halawa, and Turkish coffee with Nadia Abdel-Rahman (نادية عبد الرحمن) before she left for her morning Quran study circle.",
+      "entities": [
+        "Mahmoud El-Shazly (محمود الشاذلي)",
+        "Nadia Abdel-Rahman (نادية عبد الرحمن)",
+        "foul medames",
+        "white cheese and halawa",
+        "Turkish coffee"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Afternoon Backgammon and Sketch Sorting",
+      "date": "2026-12-13",
+      "time_slot": "16:00-17:00",
+      "category": "activity",
+      "location": "Heliopolis apartment living room",
+      "description": "Tarek El-Shazly (طارق الشاذلي) will visit the apartment for quiet afternoon time with Mahmoud El-Shazly (محمود الشاذلي), playing backgammon over glasses of karkadeh and organizing scanned blueprints while Sayed Darwish (سيد درويش) songs play softly.",
+      "entities": [
+        "Mahmoud El-Shazly (محمود الشاذلي)",
+        "Tarek El-Shazly (طارق الشاذلي)",
+        "backgammon",
+        "karkadeh",
+        "Sayed Darwish (سيد درويش)"
+      ],
+      "status": "scheduled"
+    },
+    {
+      "event_name": "Evening Medication",
+      "date": "2026-12-13",
+      "time_slot": "20:00-20:15",
+      "category": "medication",
+      "location": "Home",
+      "description": "Evening medication due: Donepezil (Aricept) 10mg, Metformin (Glucophage) 500mg, Atorvastatin (Lipitor) 20mg.",
+      "entities": [
+        "Donepezil (Aricept)",
+        "Metformin (Glucophage)",
+        "Atorvastatin (Lipitor)"
+      ],
+      "status": "scheduled"
+    }
+  ]
+}

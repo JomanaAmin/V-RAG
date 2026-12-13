@@ -1,0 +1,316 @@
+{
+  "patient_id": "P008",
+  "user_profile": {
+    "name": "Mostafa El-Mansoury (مصطفى المنصوري)",
+    "nickname": "Abu Hazem (أبو حازم)",
+    "gender": "Male",
+    "age": 81,
+    "birthday": "1945-03-13",
+    "birthplace": "Mansoura, Dakahlia",
+    "ethnicity": "Egyptian",
+    "religion": "Muslim",
+    "first_language": "Arabic (Egyptian)",
+    "location": "Dokki, Giza",
+    "living_situation": "Lives in a sunny fourth-floor apartment in Dokki, Giza with his daughter Laila El-Mansoury (ليلى المنصوري), supported on weekdays by his daytime companion Ibrahim Saleh (إبراهيم صالح)."
+  },
+  "life_history_and_preferences": {
+    "former_career": "Retired Egyptian diplomat with the Ministry of Foreign Affairs who served abroad and traveled to over fifty countries during his career.",
+    "daily_habits": [
+      "Wakes up early for Fajr prayer and listens to Quran radio while sitting in his armchair",
+      "Eats breakfast at 08:30 with Laila El-Mansoury (ليلى المنصوري) before she heads to work",
+      "Prays Dhuhr and Asr at home with gentle guidance on prayer sequence",
+      "Drinks warm yansoon in the morning and sahlab in the late afternoon",
+      "Reviews his framed photographs and keeps a small pocket notebook near the living room table"
+    ],
+    "hobbies_and_skills": [
+      "35mm film and travel photography",
+      "Sorting and cataloging vintage photo prints from international postings",
+      "Recalling polite phrases in French and English from his diplomatic years",
+      "Watching classic Egyptian comedies and discussing old Cairo neighborhoods"
+    ],
+    "favorites": [
+      "Feteer with mesh, eggs with basterma, and crisp falafel for breakfast",
+      "Koshari, fatta, and hawawshi for family lunches",
+      "Warm sahlab, yansoon, and fresh lemon mint",
+      "Mohamed Mounir (محمد منير) songs and Sayed Darwish (سيد درويش) songs",
+      "Classic Ismail Yassine (إسماعيل ياسين) films"
+    ],
+    "future_aspirations": "Hopes to compile his large collection of diplomatic and travel photographs into a dedicated memory book for his grandchildren, with Laila El-Mansoury (ليلى المنصوري) planning to hire a professional photographer to assist with the layout."
+  },
+  "medical_profile": {
+    "diagnosis": "Alzheimer's Disease (Moderate)",
+    "comorbidities": [
+      "Hypertension",
+      "Type 2 Diabetes"
+    ],
+    "allergies": [
+      "Penicillin"
+    ],
+    "medications": [
+      {
+        "name": "Memantine (Ebixa)",
+        "dosage": "20mg",
+        "schedule": "Once daily at 08:00",
+        "purpose": "Cognitive support"
+      },
+      {
+        "name": "Lisinopril (Zestril)",
+        "dosage": "10mg",
+        "schedule": "Once daily at 08:00",
+        "purpose": "Blood pressure"
+      },
+      {
+        "name": "Metformin (Glucophage)",
+        "dosage": "500mg",
+        "schedule": "Twice daily at 08:00 and 20:00",
+        "purpose": "Blood sugar control"
+      }
+    ],
+    "treatments": [
+      "Structured cognitive reminiscence sessions using labeled family and diplomatic photo albums",
+      "Consistent daily routine with clear meal and prayer cues",
+      "Gentle indoor mobility walks around the apartment and balcony",
+      "Music therapy featuring familiar Egyptian songs to support mood and recall"
+    ],
+    "behavioral_and_memory_challenges": [
+      "Often forgets the names and dates of the countries where he was posted, though he still remembers scattered foreign greetings",
+      "Becomes melancholic when he cannot recall details of his past diplomatic assignments",
+      "Frequently asks what time Laila El-Mansoury (ليلى المنصوري) will return from her office",
+      "Misplaces his reading glasses and small photo albums around the apartment",
+      "Needs gentle verbal reminders to complete multi-step tasks and afternoon prayers"
+    ]
+  },
+  "care_and_safety": {
+    "comfort_preferences": [
+      "Browsing his well-organized photo albums and talking about how he captured specific shots",
+      "Listening to Mohamed Mounir (محمد منير) songs or Sayed Darwish (سيد درويش) songs in a calm, quiet living room",
+      "Drinking warm sahlab or yansoon while sitting by the sunlit balcony",
+      "Watching lighthearted Ismail Yassine (إسماعيل ياسين) films in the evening with family"
+    ],
+    "emotional_triggers": [
+      "Being quizzed or corrected harshly about countries and dates he once knew well",
+      "Any suggestion of moving to a nursing home away from his Dokki apartment and family",
+      "Loud street noise or sudden changes to his afternoon schedule",
+      "Finding his photo albums moved or stacked out of order"
+    ],
+    "support_networks": [
+      "Strong daily caregiving from his daughter Laila El-Mansoury (ليلى المنصوري)",
+      "Regular visits and calls from his sons Hazem El-Mansoury (حازم المنصوري) and Khaled El-Mansoury (خالد المنصوري)",
+      "Consistent weekday companionship from Ibrahim Saleh (إبراهيم صالح)",
+      "Warm respect from longtime neighbors and the local Dokki mosque community"
+    ],
+    "emergency_contact": {
+      "name": "Laila El-Mansoury (ليلى المنصوري)",
+      "relation": "Daughter",
+      "phone": "+20-100-000-0008"
+    }
+  },
+  "people": [
+    {
+      "name": "Hazem El-Mansoury (حازم المنصوري)",
+      "relation": "Eldest son",
+      "role": "Family support and regular caller",
+      "age": 54,
+      "occupation": "University professor of political science",
+      "location": "Smouha, Alexandria",
+      "typical_schedule": "Teaches at Alexandria University Sunday through Thursday, calls Mostafa El-Mansoury (مصطفى المنصوري) on Sunday and Wednesday evenings, and travels to Dokki every other Friday for family lunch.",
+      "current_whereabouts": "Currently in Alexandria at the university preparing his afternoon lecture; he will call Mostafa El-Mansoury (مصطفى المنصوري) tonight at 20:00 and plans to visit again in two weeks on Friday.",
+      "image_path": "images/people/P008_hazem_el_mansoury.jpg"
+    },
+    {
+      "name": "Khaled El-Mansoury (خالد المنصوري)",
+      "relation": "Second son",
+      "role": "Family support and logistics helper",
+      "age": 50,
+      "occupation": "Civil engineer",
+      "location": "Sheikh Zayed, Giza",
+      "typical_schedule": "Works at his engineering office in Mohandessin Sunday through Thursday from 09:00 to 17:00, visits Dokki every Tuesday evening, and attends Friday family lunches.",
+      "current_whereabouts": "Currently at his engineering office in Mohandessin, Giza; he will call to check on Mostafa El-Mansoury (مصطفى المنصوري) tonight at 19:30 and visit in person on Tuesday evening.",
+      "image_path": "images/people/P008_khaled_el_mansoury.jpg"
+    },
+    {
+      "name": "Laila El-Mansoury (ليلى المنصوري)",
+      "relation": "Daughter",
+      "role": "Primary caregiver and emergency contact",
+      "age": 48,
+      "occupation": "Director of a non-profit organization for women's education",
+      "location": "Dokki, Giza",
+      "typical_schedule": "Lives with Mostafa El-Mansoury (مصطفى المنصوري) in Dokki, shares breakfast with him daily, works at her non-profit office in Garden City Sunday through Thursday from 09:30 to 16:30, and leads his weekend family lunches and reminiscence activities.",
+      "current_whereabouts": "Currently at her non-profit office in Garden City, Cairo; she will return home to the Dokki apartment today around 17:00.",
+      "image_path": "images/people/P008_laila_el_mansoury.jpg"
+    },
+    {
+      "name": "Ibrahim Saleh (إبراهيم صالح)",
+      "relation": "Caregiver",
+      "role": "Weekday daytime companion",
+      "age": 46,
+      "occupation": "Home elder-care companion",
+      "location": "Faisal, Giza",
+      "typical_schedule": "Works in the Dokki apartment Sunday through Thursday from 08:45 to 17:15, supporting Mostafa El-Mansoury (مصطفى المنصوري) with daytime meals, prayer routines, gentle walks, and afternoon hobbies.",
+      "current_whereabouts": "Currently with Mostafa El-Mansoury (مصطفى المنصوري) in the Dokki apartment helping him settle in for Dhuhr prayer and lunch; he will stay through the 16:00 activity until Laila El-Mansoury (ليلى المنصوري) returns at 17:00.",
+      "image_path": "images/people/P008_ibrahim_saleh.jpg"
+    }
+  ],
+  "daily_logs_and_events": [
+    {
+      "event_name": "Morning Medication",
+      "date": "2026-12-11",
+      "time_slot": "08:00-08:15",
+      "category": "medication",
+      "location": "Home",
+      "description": "Took morning medication: Memantine (Ebixa) 20mg, Lisinopril (Zestril) 10mg, Metformin (Glucophage) 500mg.",
+      "entities": [
+        "Memantine (Ebixa)",
+        "Lisinopril (Zestril)",
+        "Metformin (Glucophage)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Friday Morning Egyptian Breakfast",
+      "date": "2026-12-11",
+      "time_slot": "08:30-09:00",
+      "category": "meal",
+      "location": "Dokki apartment dining room",
+      "description": "Mostafa El-Mansoury (مصطفى المنصوري) enjoyed eggs with basterma, warm baladi bread, and a cup of yansoon alongside Laila El-Mansoury (ليلى المنصوري) before preparing for Friday prayers.",
+      "entities": [
+        "Mostafa El-Mansoury (مصطفى المنصوري)",
+        "Laila El-Mansoury (ليلى المنصوري)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Friday Family Lunch",
+      "date": "2026-12-11",
+      "time_slot": "14:00-16:00",
+      "category": "social",
+      "location": "Dokki apartment living and dining room",
+      "description": "Laila El-Mansoury (ليلى المنصوري), Khaled El-Mansoury (خالد المنصوري), and Hazem El-Mansoury (حازم المنصوري) gathered at the Dokki apartment for a warm Friday lunch of fatta and hawawshi with lemon mint, listening to Sayed Darwish (سيد درويش) songs while Mostafa El-Mansoury (مصطفى المنصوري) happily showed them his favorite travel prints.",
+      "entities": [
+        "Mostafa El-Mansoury (مصطفى المنصوري)",
+        "Laila El-Mansoury (ليلى المنصوري)",
+        "Khaled El-Mansoury (خالد المنصوري)",
+        "Hazem El-Mansoury (حازم المنصوري)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Evening Medication",
+      "date": "2026-12-11",
+      "time_slot": "20:00-20:15",
+      "category": "medication",
+      "location": "Home",
+      "description": "Took evening medication: Metformin (Glucophage) 500mg.",
+      "entities": [
+        "Metformin (Glucophage)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Morning Medication",
+      "date": "2026-12-12",
+      "time_slot": "08:00-08:15",
+      "category": "medication",
+      "location": "Home",
+      "description": "Took morning medication: Memantine (Ebixa) 20mg, Lisinopril (Zestril) 10mg, Metformin (Glucophage) 500mg.",
+      "entities": [
+        "Memantine (Ebixa)",
+        "Lisinopril (Zestril)",
+        "Metformin (Glucophage)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Saturday Morning Egyptian Breakfast",
+      "date": "2026-12-12",
+      "time_slot": "08:30-09:00",
+      "category": "meal",
+      "location": "Dokki apartment dining room",
+      "description": "Mostafa El-Mansoury (مصطفى المنصوري) had crisp falafel with salad and warm sahlab for breakfast with Laila El-Mansoury (ليلى المنصوري) during a relaxed Saturday morning.",
+      "entities": [
+        "Mostafa El-Mansoury (مصطفى المنصوري)",
+        "Laila El-Mansoury (ليلى المنصوري)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Photo Album Reminiscence Session",
+      "date": "2026-12-12",
+      "time_slot": "16:00-17:00",
+      "category": "therapy",
+      "location": "Dokki apartment living room",
+      "description": "Laila El-Mansoury (ليلى المنصوري) guided a calm cognitive reminiscence session with Mostafa El-Mansoury (مصطفى المنصوري), reviewing labeled photographs from his diplomatic postings and discussing which images to include in his future photo book for his grandchildren.",
+      "entities": [
+        "Mostafa El-Mansoury (مصطفى المنصوري)",
+        "Laila El-Mansoury (ليلى المنصوري)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Evening Medication",
+      "date": "2026-12-12",
+      "time_slot": "20:00-20:15",
+      "category": "medication",
+      "location": "Home",
+      "description": "Missed evening medication: Metformin (Glucophage) 500mg.",
+      "entities": [
+        "Metformin (Glucophage)"
+      ],
+      "status": "missed"
+    },
+    {
+      "event_name": "Morning Medication",
+      "date": "2026-12-13",
+      "time_slot": "08:00-08:15",
+      "category": "medication",
+      "location": "Home",
+      "description": "Took morning medication: Memantine (Ebixa) 20mg, Lisinopril (Zestril) 10mg, Metformin (Glucophage) 500mg.",
+      "entities": [
+        "Memantine (Ebixa)",
+        "Lisinopril (Zestril)",
+        "Metformin (Glucophage)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Sunday Morning Egyptian Breakfast",
+      "date": "2026-12-13",
+      "time_slot": "08:30-09:00",
+      "category": "meal",
+      "location": "Dokki apartment dining room",
+      "description": "Earlier this morning, Mostafa El-Mansoury (مصطفى المنصوري) ate feteer with mesh and drank warm yansoon with Laila El-Mansoury (ليلى المنصوري) before she left for her office and Ibrahim Saleh (إبراهيم صالح) arrived.",
+      "entities": [
+        "Mostafa El-Mansoury (مصطفى المنصوري)",
+        "Laila El-Mansoury (ليلى المنصوري)",
+        "Ibrahim Saleh (إبراهيم صالح)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Afternoon Photo Sorting and Music",
+      "date": "2026-12-13",
+      "time_slot": "16:00-17:00",
+      "category": "activity",
+      "location": "Dokki apartment living room",
+      "description": "Scheduled quiet afternoon hobby session with Ibrahim Saleh (إبراهيم صالح), during which Mostafa El-Mansoury (مصطفى المنصوري) will sort vintage photographic prints in his albums, sip warm sahlab, and listen to Mohamed Mounir (محمد منير) songs before Laila El-Mansoury (ليلى المنصوري) returns home.",
+      "entities": [
+        "Mostafa El-Mansoury (مصطفى المنصوري)",
+        "Ibrahim Saleh (إبراهيم صالح)",
+        "Laila El-Mansoury (ليلى المنصوري)"
+      ],
+      "status": "scheduled"
+    },
+    {
+      "event_name": "Evening Medication",
+      "date": "2026-12-13",
+      "time_slot": "20:00-20:15",
+      "category": "medication",
+      "location": "Home",
+      "description": "Evening medication due: Metformin (Glucophage) 500mg.",
+      "entities": [
+        "Metformin (Glucophage)"
+      ],
+      "status": "scheduled"
+    }
+  ]
+}

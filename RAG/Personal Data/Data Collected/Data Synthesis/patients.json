@@ -1,0 +1,224 @@
+{
+  "patients": [
+    {
+      "case_number": 3,
+      "name": "Rosa Martinez",
+      "gender": "Female",
+      "age": 68,
+      "ethnicity": "Hispanic",
+      "religion": "Catholic",
+      "medical_condition": "Early-onset Alzheimer’s",
+      "first_language": "Spanish",
+      "location": "San Antonio, Texas",
+      "family": "Husband, three grandchildren",
+      "family_details": "Husband - Miguel, 70, retired construction worker. Grandchildren - Maria, 14, Carlos, 12, Sofia, 10.",
+      "background": "Rosa was diagnosed with early-onset Alzheimer's a few years ago. She and Miguel live in a small house near the city center. They both love dancing and used to teach salsa to young couples. Rosa occasionally forgets the steps and gets frustrated. She has a close bond with her grandchildren, especially Sofia, who reminds her of herself at that age.",
+      "assessment": {
+        "whats_important": "Her family, dancing, and preparing family meals on Sundays.",
+        "whats_happening_currently": "Rosa struggles with daily tasks like managing finances and sometimes doesn’t recognize her own grandchildren.",
+        "impact": "She feels lost and distressed when she forgets family members.",
+        "future_goals": "Rosa wants to pass down her family recipes to Sofia and see her grandchildren graduate.",
+        "how_to_achieve": "Miguel is gathering the family more often to create memories. They're also recording Rosa sharing her recipes.",
+        "strengths_and_support_networks": "A loving husband, supportive grandchildren, and a tight-knit community in their dance circle."
+      }
+    },
+    {
+      "case_number": 22,
+      "name": "Omar Al-Saad",
+      "gender": "Male",
+      "age": 53,
+      "ethnicity": "Arabic",
+      "religion": "Islam",
+      "medical_condition": "Alzheimer’s",
+      "first_language": "Arabic",
+      "location": "Cairo, Egypt",
+      "family": "Wife, one daughter, one son",
+      "family_details": "Wife - Laila, 50, school principal. Children - Yasmeen, 24, fashion designer; Sami, 21, college student.",
+      "background": "Omar was a renowned architect, known for blending traditional designs with modern concepts.",
+      "assessment": {
+        "whats_important": "Omar takes pride in the skylines he's contributed to. Family gatherings during Ramadan and Eid, with all the laughter and shared meals, are something he cherishes.",
+        "whats_happening_currently": "Lately, Omar has found it challenging to remember certain architectural terms. He also forgets appointments and misplaces sketches frequently.",
+        "impact": "His inability to remember details affects ongoing projects. Omar finds it difficult to cope with the fact that he's not as efficient as he once was.",
+        "future_goals": "He hopes to see his children settled and to complete one last architectural marvel, a tribute to his journey.",
+        "how_to_achieve": "Yasmeen, with her design knowledge, is collaborating with him on this new project. Sami is digitizing his father's works to create a digital portfolio.",
+        "strengths_and_support_networks": "Omar's decades of experience in architecture still guide many. His colleagues and former students are always around, providing both professional and emotional support."
+      }
+    },
+    {
+      "case_number": 4,
+      "name": "Alan Smith",
+      "gender": "Male",
+      "age": 85,
+      "ethnicity": "White Australian",
+      "religion": "Anglican",
+      "medical_condition": "Alzheimer’s disease",
+      "first_language": "English",
+      "location": "Perth, Western Australia",
+      "family": "Deceased wife, two sons",
+      "family_details": "Sons - David, 55, marine biologist, lives in Brisbane. Son - Steven, 53, owns a bookstore in Sydney.",
+      "background": "Alan was a geologist and has an extensive collection of rocks and minerals. He enjoys beach walks and has a passion for marine life, often visiting aquariums. Alan's neighbors have noticed him wandering around the beach looking lost. He sometimes forgets the names of his sons and calls them by his late wife's name.",
+      "assessment": {
+        "whats_important": "Alan loves his rock collection and the memories associated with each specimen. He has fond memories of diving with his sons.",
+        "whats_happening_currently": "Alan often forgets recent events, like the last meal he had, but vividly remembers his diving trips from decades ago.",
+        "impact": "He becomes frustrated when he can't remember recent events and is fearful of losing his memories of his wife.",
+        "future_goals": "Alan wishes to document his rock collection and share his diving stories with his grandchildren.",
+        "how_to_achieve": "David and Steven are planning a family reunion and are considering hiring a professional to document Alan's stories.",
+        "strengths_and_support_networks": "Alan's neighbors keep an eye on him and he has a close bond with both his sons."
+      }
+    },
+    {
+      "case_number": 5,
+      "name": "Priti Desai",
+      "gender": "Female",
+      "age": 78,
+      "ethnicity": "Indian",
+      "religion": "Hindu",
+      "medical_condition": "Alzheimer’s",
+      "first_language": "Gujarati",
+      "location": "Mumbai, India",
+      "family": "Three daughters, one son",
+      "family_details": "Daughter - Neha, 50, textile designer, lives in Delhi. Daughter - Rina, 47, doctor in Mumbai. Daughter - Aisha, 44, entrepreneur, lives in Bangalore. Son - Rahul, 40, musician, travels frequently.",
+      "background": "Priti was a schoolteacher and is respected in her community. She loves gardening and has a balcony full of plants. She also enjoys traditional Indian music. Priti often forgets to water her plants and has difficulty recognizing some of her long-time neighbors.",
+      "assessment": {
+        "whats_important": "Priti cherishes her teaching days and the respect she receives from former students. She loves her garden and the peace it brings her.",
+        "whats_happening_currently": "She sometimes forgets the names of plants she's been growing for years and gets upset about it.",
+        "impact": "Priti becomes very emotional when she can't remember things, especially related to her garden and teaching.",
+        "future_goals": "She wants to see all her children settled and wishes to spend more time with her grandkids.",
+        "how_to_achieve": "Rina, being in Mumbai, is considering moving Priti in with her to offer better care. They are also considering hiring a gardener to maintain her plants.",
+        "strengths_and_support_networks": "Priti is active in her community group and has a close bond with her children, especially Rina."
+      }
+    },
+    {
+      "case_number": 12,
+      "name": "Naomi Thompson",
+      "gender": "Female",
+      "age": 90,
+      "ethnicity": "British",
+      "religion": "Protestant",
+      "medical_condition": "Alzheimer’s",
+      "first_language": "English",
+      "location": "Brighton, UK",
+      "family": "Two daughters",
+      "family_details": "Daughters - Fiona, 65, retired nurse; Elaine, 62, bookshop owner.",
+      "background": "Naomi was a primary school teacher. She has a fondness for classic English literature.",
+      "assessment": {
+        "whats_important": "Recalling the joy of teaching and reading stories to her students.",
+        "whats_happening_currently": "She occasionally confuses characters from different novels.",
+        "impact": "Naomi becomes disoriented when she misplaces her favorite books.",
+        "future_goals": "Hopes to narrate her favorite tales to her great-grandchildren.",
+        "how_to_achieve": "Elaine is recording Naomi's readings for posterity.",
+        "strengths_and_support_networks": "Naomi's neighbors and daughters ensure she's engaged with regular reading sessions."
+      }
+    },
+    {
+      "case_number": 15,
+      "name": "Ana Sofia Ramos",
+      "gender": "Female",
+      "age": 55,
+      "ethnicity": "Portuguese",
+      "religion": "Catholic",
+      "medical_condition": "Alzheimer’s",
+      "first_language": "Portuguese",
+      "location": "Porto, Portugal",
+      "family": "Husband and a son",
+      "family_details": "Husband - Manuel, 56, wine merchant. Son - Pedro, 25, studying architecture in Lisbon.",
+      "background": "Ana was a school principal. She adores fado music and seaside walks.",
+      "assessment": {
+        "whats_important": "Educating children, family traditions, and listening to fado.",
+        "whats_happening_currently": "Ana sometimes confuses her students' names but finds solace in her daily routines.",
+        "impact": "She is distressed when she can't remember recent school events.",
+        "future_goals": "Ana hopes to attend Pedro's graduation and celebrate with family.",
+        "how_to_achieve": "Manuel and Pedro are organizing a trip to Lisbon for the graduation.",
+        "strengths_and_support_networks": "Ana is respected in her school community, and her husband and son are her pillars of support."
+      }
+    },
+    {
+      "case_number": 34,
+      "name": "Imani Naser",
+      "gender": "Female",
+      "age": 56,
+      "ethnicity": "Arab",
+      "religion": "Muslim",
+      "medical_condition": "Alzheimer’s",
+      "first_language": "Arabic",
+      "location": "Alexandria, Egypt",
+      "family": "Married, four children",
+      "family_details": "Husband - Sayid, 60, librarian. Children - Amira, 33, physician; Hani, 30, marine biologist; Layla, 27, poet; and Kareem, 24, footballer.",
+      "background": "Imani was a chef, specializing in traditional Egyptian cuisine, running a small but famous eatery in Alexandria.",
+      "assessment": {
+        "whats_important": "For Imani, food is a bridge to memories, relationships, and heritage. Every dish she makes is steeped in history and love.",
+        "whats_happening_currently": "She often finds herself forgetting recipes she’s known her whole life, sometimes even mistaking one ingredient for another.",
+        "impact": "The kitchen was her realm, her sanctuary. The forgetfulness disrupts her connection to her ancestors, traditions, and even to her own identity.",
+        "future_goals": "Imani desires to create a cookbook, a blend of recipes, stories, and photographs, capturing the essence of Egyptian culinary heritage.",
+        "how_to_achieve": "With Layla's poetic touch and Hani's knowledge of local ingredients, they aim to co-author this cookbook. They're also considering online cooking sessions, allowing Imani to connect with a broader audience.",
+        "strengths_and_support_networks": "Imani's family is her backbone, each member playing a unique role in keeping her grounded. Her eatery's loyal customers and the local community provide an extended network of love and appreciation."
+      }
+    },
+    {
+      "case_number": 6,
+      "name": "Chike Okonkwo",
+      "gender": "Male",
+      "age": 81,
+      "ethnicity": "Nigerian",
+      "religion": "Christian",
+      "medical_condition": "Alzheimer’s disease",
+      "first_language": "Igbo",
+      "location": "Lagos, Nigeria",
+      "family": "Two sons, one daughter",
+      "family_details": "Son - Uzo, 54, university professor in Abuja. Son - Obi, 50, engineer in Lagos. Daughter - Nneka, 48, runs a non-profit for women's education in Lagos.",
+      "background": "Chike was a diplomat and has traveled to over 50 countries. He has a passion for photography and has a large collection of photos.",
+      "assessment": {
+        "whats_important": "Chike cherishes his diplomatic days and the friendships he made worldwide. He loves revisiting his photo albums.",
+        "whats_happening_currently": "He often forgets the countries he has visited but still recalls some foreign phrases.",
+        "impact": "Chike becomes melancholic when he fails to recall his diplomatic assignments but lights up when discussing photography.",
+        "future_goals": "He wishes to compile his photos into a book for his grandchildren.",
+        "how_to_achieve": "Nneka is considering hiring a professional photographer to assist with the book project.",
+        "strengths_and_support_networks": "Chike is respected in his community and has a close bond with his children, particularly Nneka."
+      }
+    },
+    {
+      "case_number": 10,
+      "name": "Amina Said",
+      "gender": "Female",
+      "age": 80,
+      "ethnicity": "Moroccan",
+      "religion": "Islam",
+      "medical_condition": "Alzheimer’s",
+      "first_language": "Arabic",
+      "location": "Marrakech, Morocco",
+      "family": "Three sons",
+      "family_details": "Sons - Youssef, 56, carpet trader; Idris, 53, chef; Samir, 49, history teacher.",
+      "background": "Amina was a spice merchant. She enjoys cooking traditional Moroccan dishes and has a keen sense of smell.",
+      "assessment": {
+        "whats_important": "Family gatherings and preparing meals for special occasions.",
+        "whats_happening_currently": "Amina sometimes forgets ingredients but recalls the tastes distinctly.",
+        "impact": "She feels disheartened when she can't remember family recipes.",
+        "future_goals": "She hopes to pass down her culinary secrets to her granddaughters.",
+        "how_to_achieve": "Idris is compiling a family recipe book with Amina's guidance.",
+        "strengths_and_support_networks": "Amina is revered in her community for her culinary skills, and her sons are always by her side."
+      }
+    },
+    {
+      "case_number": 11,
+      "name": "Ivan Petrov",
+      "gender": "Male",
+      "age": 65,
+      "ethnicity": "Russian",
+      "religion": "Orthodox Christian",
+      "medical_condition": "Alzheimer’s",
+      "first_language": "Russian",
+      "location": "Moscow, Russia",
+      "family": "Wife and a grandson",
+      "family_details": "Wife - Nadia, 63, librarian. Grandson - Alexei, 12, middle school student.",
+      "background": "Ivan is a retired chess grandmaster. He still enjoys playing chess at the local park.",
+      "assessment": {
+        "whats_important": "Maintaining his sharpness in chess and teaching his grandson the intricacies of the game.",
+        "whats_happening_currently": "Ivan sometimes confuses chess strategies, but his love for the game remains.",
+        "impact": "He gets frustrated when he cannot remember his favorite chess moves.",
+        "future_goals": "To compete in one last local tournament with his grandson by his side.",
+        "how_to_achieve": "Nadia and Alexei are organizing a special tournament in his honor.",
+        "strengths_and_support_networks": "Ivan has a supportive circle of fellow chess players, and his family provides unwavering support."
+      }
+    }
+  ]
+}
