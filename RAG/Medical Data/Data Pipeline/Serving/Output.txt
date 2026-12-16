@@ -1,0 +1,124 @@
+PS D:\Projects\V\V-RAG> cd "D:\Projects\V\V-RAG\RAG\Medical Data\Data Pipeline\Serving"                                                   
+PS D:\Projects\V\V-RAG\RAG\Medical Data\Data Pipeline\Serving> python compare_llms.py --limit 3 --modes base --skip-retriever 
+Loaded 3 benchmark items from medical_qa_benchmark.json
+
+============================================================
+LLM: v-rag-qwen  |  Base URL: http://127.0.0.1:1234/v1
+============================================================
+
+--- BASE mode ---
+  OK ADKS_01 [base]
+  OK ADKS_02 [base]
+  OK ADKS_03 [base]
+  Accuracy: 100.0% (3/3)
+
+============================================================
+SUMMARY
+============================================================
+Model                          Mode     Accuracy   Correct/Total
+----------------------------------------------------------------
+v-rag-qwen                     base     100.0%       3/3
+
+--- By Scale ---
+
+v-rag-qwen [base]:
+  ADKS                 100.0% (3/3)
+
+Completed in 34s
+
+Performance report saved to D:\Projects\V\V-RAG\RAG\Medical Data\Data Pipeline\Serving\Models_performance.txt
+PS D:\Projects\V\V-RAG\RAG\Medical Data\Data Pipeline\Serving> # Compare local Qwen vs Gemini (API_KEY loaded from .env automatically)
+PS D:\Projects\V\V-RAG\RAG\Medical Data\Data Pipeline\Serving> python compare_llms.py --limit 10 --llms v-rag-qwen gemini-4-hydrogen `
+>>     --base-urls http://127.0.0.1:1234/v1 https://generativelanguage.googleapis.com/v1beta/openai/
+Loaded 10 benchmark items from medical_qa_benchmark.json
+Loaded BGE-M3 retriever (1651 chunks)
+
+============================================================
+LLM: v-rag-qwen  |  Base URL: http://127.0.0.1:1234/v1
+============================================================
+
+--- BASE mode ---
+  OK ADKS_01 [base]
+  OK ADKS_02 [base]
+  OK ADKS_03 [base]
+  OK ADKS_04 [base]
+  OK ADKS_05 [base]
+  XX ADKS_06 [base]
+  OK ADKS_07 [base]
+  OK ADKS_08 [base]
+  OK ADKS_09 [base]
+  OK ADKS_10 [base]
+  Accuracy: 90.0% (9/10)
+
+--- RAG mode ---
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights: 100%|██████████████████████████████████████████████████████████████████████████████| 391/391 [00:00<00:00, 18885.86it/s]
+D:\Projects\V\V-RAG\RAG\Medical Data\Data Pipeline\Serving\medical_retriever.py:68: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  if dim_fn() != self.vectors.shape[1]:
+  OK ADKS_01 [rag]
+  OK ADKS_02 [rag]
+  OK ADKS_03 [rag]
+  OK ADKS_04 [rag]
+  XX ADKS_05 [rag]
+  OK ADKS_06 [rag]
+  OK ADKS_07 [rag]
+  !! ADKS_08 [rag]
+  !! ADKS_09 [rag]
+  !! ADKS_10 [rag]
+  Accuracy: 85.7% (6/7)
+
+============================================================
+LLM: gemini-4-hydrogen  |  Base URL: https://generativelanguage.googleapis.com/v1beta/openai/
+============================================================
+
+--- BASE mode ---
+  OK ADKS_01 [base]
+  OK ADKS_02 [base]
+  OK ADKS_03 [base]
+  OK ADKS_04 [base]
+  OK ADKS_05 [base]
+  OK ADKS_06 [base]
+  OK ADKS_07 [base]
+  !! ADKS_08 [base]
+  OK ADKS_09 [base]
+  OK ADKS_10 [base]
+  Accuracy: 100.0% (9/9)
+
+--- RAG mode ---
+  XX ADKS_01 [rag]
+  OK ADKS_02 [rag]
+  XX ADKS_03 [rag]
+  OK ADKS_04 [rag]
+  !! ADKS_05 [rag]
+  !! ADKS_06 [rag]
+  OK ADKS_07 [rag]
+  OK ADKS_08 [rag]
+  XX ADKS_09 [rag]
+  OK ADKS_10 [rag]
+  Accuracy: 62.5% (5/8)
+
+============================================================
+SUMMARY
+============================================================
+Model                          Mode     Accuracy   Correct/Total
+----------------------------------------------------------------
+v-rag-qwen                     base     90.0%       9/10
+v-rag-qwen                     rag      85.7%       6/7
+gemini-4-hydrogen              base     100.0%       9/9
+gemini-4-hydrogen              rag      62.5%       5/8
+
+--- By Scale ---
+
+v-rag-qwen [base]:
+  ADKS                 90.0% (9/10)
+
+v-rag-qwen [rag]:
+  ADKS                 85.7% (6/7)
+
+gemini-4-hydrogen [base]:
+  ADKS                 100.0% (9/9)
+
+gemini-4-hydrogen [rag]:
+  ADKS                 62.5% (5/8)
+
+Completed in 441s

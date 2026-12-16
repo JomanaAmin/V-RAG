@@ -6,8 +6,8 @@ Flow: router -> RetrievalPlan -> dispatch by route -> (optional) grounded answer
 Examples:
   python rag_orchestrator.py --patient P001 --query "عندي حساسية من إيه؟" --ask-time 2026-12-13T12:00:00 \
       --chunks-path "<pipeline>/Chunking/rag_dataset/chunks.jsonl" \
-      --embeddings-path "<pipeline>/Evaluation/embeddings/BAAI__bge-m3/embeddings.npy" \
-      --chunk-ids-path "<pipeline>/Evaluation/embeddings/BAAI__bge-m3/chunk_ids.json" \
+      --embeddings-path "<pipeline>/Evaluation/Retrieval/embeddings/BAAI__bge-m3/embeddings.npy" \
+      --chunk-ids-path "<pipeline>/Evaluation/Retrieval/embeddings/BAAI__bge-m3/chunk_ids.json" \
       --base-url http://127.0.0.1:1234/v1 --model <lm-studio-model-id> --retrieve-only
   (or set RAG_PIPELINE_DIR to the `Data Pipeline` folder and omit the three asset paths)
 """

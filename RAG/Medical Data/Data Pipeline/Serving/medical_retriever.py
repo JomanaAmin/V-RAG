@@ -23,7 +23,7 @@ import numpy as np
 
 PIPELINE_DIR = Path(os.getenv("RAG_PIPELINE_DIR", "."))
 DEFAULT_CHUNKS_PATH = PIPELINE_DIR / "Chunking" / "rag_dataset" / "chunks.jsonl"
-DEFAULT_EMBEDDINGS_DIR = PIPELINE_DIR / "Evaluation" / "embeddings" / "BAAI__bge-m3"
+DEFAULT_EMBEDDINGS_DIR = PIPELINE_DIR / "Evaluation" / "Retrieval" / "embeddings" / "BAAI__bge-m3"
 DEFAULT_EMBEDDINGS_PATH = DEFAULT_EMBEDDINGS_DIR / "embeddings.npy"
 DEFAULT_CHUNK_IDS_PATH = DEFAULT_EMBEDDINGS_DIR / "chunk_ids.json"
 DEFAULT_MODEL_NAME = os.getenv("RAG_EMBEDDING_MODEL", "BAAI/bge-m3")
@@ -64,7 +64,8 @@ class MedicalRetriever:
             self._set_embedder(embedder)
 
     def _set_embedder(self, embedder: Any) -> None:
-        if embedder.get_sentence_embedding_dimension() != self.vectors.shape[1]:
+        dim_fn = getattr(embedder, "get_sentence_embedding_dimension", None) or embedder.get_embedding_dimension
+        if dim_fn() != self.vectors.shape[1]:
             raise ValueError("Query embedding dimension does not match the saved vectors")
         self._embedder = embedder
 

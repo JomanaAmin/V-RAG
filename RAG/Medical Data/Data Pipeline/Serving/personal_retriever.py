@@ -32,6 +32,13 @@ from typing import Any, Literal
 from openai import APIConnectionError, NotFoundError, OpenAI
 from pydantic import BaseModel, ConfigDict, ValidationError, field_validator, model_validator
 
+# Load .env if present (supports both API_KEY and OPENAI_API_KEY)
+try:
+    from dotenv import load_dotenv
+    load_dotenv(Path(__file__).resolve().parent / ".env")
+except ImportError:
+    pass
+
 DEFAULT_MODEL = "gemini-4-hydrogen"
 MAX_RETRIES = 2  # re-asks after an invalid plan
 
@@ -325,9 +332,9 @@ def _user_prompt(query_ar: str, ask_time: str) -> str:
 
 
 def make_client(base_url: str | None) -> OpenAI:
-    key = os.getenv("OPENAI_API_KEY") or ("not-needed" if base_url else None)
+    key = os.getenv("API_KEY") or os.getenv("OPENAI_API_KEY") or ("not-needed" if base_url else None)
     if not key:
-        raise SystemExit("Set OPENAI_API_KEY, or pass --base-url for a local server.")
+        raise SystemExit("Set API_KEY or OPENAI_API_KEY, or pass --base-url for a local server.")
     return OpenAI(api_key=key, base_url=base_url, timeout=120, max_retries=3)
 
 

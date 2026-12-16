@@ -1,0 +1,92 @@
+======================================================================
+V-RAG LLM Comparison Report
+======================================================================
+Date:       2026-12-16 11:00:35
+Benchmark:  medical_qa_benchmark.json (7 items)
+Duration:   459s
+
+----------------------------------------------------------------------
+Model:      v-rag-qwen
+Base URL:   http://127.0.0.1:1234/v1
+
+  Mode     Accuracy   Correct  Evaluated  Errors  
+  -------- ---------- -------- ---------- --------
+  base     85.7%       6        7          0       
+  rag      85.7%       6        7          0       
+
+  By Scale:
+    [base]
+      ADKS                      85.7% (6/7)
+    [rag]
+      ADKS                      85.7% (6/7)
+
+  By Domain:
+    [base]
+      assessment_and_diagnosis       100.0% (1/1)
+      caregiving                     66.7% (2/3)
+      course                         100.0% (1/1)
+      life_impact                    100.0% (1/1)
+      risk_factors                   100.0% (1/1)
+    [rag]
+      assessment_and_diagnosis       100.0% (1/1)
+      caregiving                     66.7% (2/3)
+      course                         100.0% (1/1)
+      life_impact                    100.0% (1/1)
+      risk_factors                   100.0% (1/1)
+
+  Per-Item Results:
+    [base]
+      OK ADKS_01      expected=true   predicted=true      Depression is the most common neuropsychiatric symptom in Alzheimer's disease, a
+      OK ADKS_02      expected=false  predicted=false     Mental exercise may build cognitive reserve and delay symptoms, but no intervent
+      OK ADKS_03      expected=true   predicted=true      This timeframe accurately reflects the average survival period after clinical di
+      OK ADKS_04      expected=true   predicted=true      Agitation in Alzheimer's patients is frequently caused by delirium from undiagno
+      OK ADKS_05      expected=true   predicted=true      This is a well-established communication strategy for people with dementia due t
+      XX ADKS_06      expected=false  predicted=true      Caregivers should immediately take over self-care tasks when the person with Alz
+      OK ADKS_07      expected=true   predicted=true      Increasing daytime physical activity is an evidence-based strategy to manage sun
+    [rag]
+      OK ADKS_01      expected=true   predicted=true      The NIA fact sheet explicitly states that people with Alzheimer's may experience
+      OK ADKS_02      expected=false  predicted=false     The source excerpts state that there is not enough evidence from clinical trials
+      OK ADKS_03      expected=true   predicted=true      The source explicitly states that after diagnosis, people may live as few as thr
+      OK ADKS_04      expected=true   predicted=true      Source excerpt ADRD-123 explicitly states doctors give medical exams to find phy
+      XX ADKS_05      expected=true   predicted=unknown   The provided excerpts discuss general caregiving strategies like offering one fo
+      OK ADKS_06      expected=false  predicted=false     Medical guidelines recommend finding a balance between allowing independence and
+      OK ADKS_07      expected=true   predicted=true      Source excerpts explicitly state that helping people with Alzheimer's get exerci
+
+----------------------------------------------------------------------
+Model:      gemini-4-hydrogen
+Base URL:   https://generativelanguage.googleapis.com/v1beta/openai/
+
+  Mode     Accuracy   Correct  Evaluated  Errors  
+  -------- ---------- -------- ---------- --------
+  base     0.0%       0        0          7       
+  rag      0.0%       0        0          7       
+
+  By Scale:
+    [base]
+    [rag]
+
+  By Domain:
+    [base]
+    [rag]
+
+  Per-Item Results:
+    [base]
+      ADKS_01      ERROR: Error code: 429
+      ADKS_02      ERROR: Error code: 429
+      ADKS_03      ERROR: Error code: 429
+      ADKS_04      ERROR: Error code: 429
+      ADKS_05      ERROR: Error code: 429
+      ADKS_06      ERROR: Error code: 429
+      ADKS_07      ERROR: Error code: 429
+    [rag]
+      ADKS_01      ERROR: Error code: 429
+      ADKS_02      ERROR: Error code: 429
+      ADKS_03      ERROR: Error code: 429
+      ADKS_04      ERROR: Error code: 429
+      ADKS_05      ERROR: Error code: 429
+      ADKS_06      ERROR: Error code: 429
+      ADKS_07      ERROR: Error code: 429
+
+======================================================================
+End of Report
+======================================================================

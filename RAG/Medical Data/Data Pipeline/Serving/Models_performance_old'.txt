@@ -1,0 +1,119 @@
+======================================================================
+V-RAG LLM Comparison Report
+======================================================================
+Date:       2026-12-16 10:22:44
+Benchmark:  medical_qa_benchmark.json (10 items)
+Duration:   441s
+
+----------------------------------------------------------------------
+Model:      v-rag-qwen
+Base URL:   http://127.0.0.1:1234/v1
+
+  Mode     Accuracy   Correct  Evaluated  Errors  
+  -------- ---------- -------- ---------- --------
+  base     90.0%       9        10         0       
+  rag      85.7%       6        7          3       
+
+  By Scale:
+    [base]
+      ADKS                      90.0% (9/10)
+    [rag]
+      ADKS                      85.7% (6/7)
+
+  By Domain:
+    [base]
+      assessment_and_diagnosis       100.0% (2/2)
+      caregiving                     66.7% (2/3)
+      course                         100.0% (2/2)
+      life_impact                    100.0% (1/1)
+      risk_factors                   100.0% (1/1)
+      treatment_and_management       100.0% (1/1)
+    [rag]
+      assessment_and_diagnosis       100.0% (1/1)
+      caregiving                     66.7% (2/3)
+      course                         100.0% (1/1)
+      life_impact                    100.0% (1/1)
+      risk_factors                   100.0% (1/1)
+
+  Per-Item Results:
+    [base]
+      OK ADKS_01      expected=true   predicted=true      Depression is very common in Alzheimer's disease, occurring in up to 50% of pati
+      OK ADKS_02      expected=false  predicted=false     Mental exercise may build cognitive reserve and delay symptoms, but no intervent
+      OK ADKS_03      expected=true   predicted=true      This timeframe accurately reflects the average survival period after clinical di
+      OK ADKS_04      expected=true   predicted=true      Agitation in Alzheimer's patients is frequently caused by delirium from undiagno
+      OK ADKS_05      expected=true   predicted=true      This is a well-established communication strategy for people with dementia due t
+      XX ADKS_06      expected=false  predicted=true      Caregivers should immediately take over self-care tasks when the person with Alz
+      OK ADKS_07      expected=true   predicted=true      Increasing daytime physical activity is an evidence-based strategy to manage sun
+      OK ADKS_08      expected=false  predicted=false     Alzheimer's disease is a progressive neurodegenerative disorder with no known cu
+      OK ADKS_09      expected=true   predicted=true      Early-stage Alzheimer's patients frequently have comorbid depression or anxiety,
+      OK ADKS_10      expected=false  predicted=false     Alzheimer's disease typically develops gradually over years rather than appearin
+    [rag]
+      OK ADKS_01      expected=true   predicted=true      The source explicitly states that depression is one of the behavioral and psycho
+      OK ADKS_02      expected=false  predicted=false     The sources indicate that while physical activity and cognitive training may hel
+      OK ADKS_03      expected=true   predicted=true      The source explicitly states that after diagnosis, people may live as few as thr
+      OK ADKS_04      expected=true   predicted=true      Source excerpt ADRD-123 explicitly states doctors give medical exams to find phy
+      XX ADKS_05      expected=true   predicted=unknown   The provided excerpts discuss general caregiving strategies like offering one fo
+      OK ADKS_06      expected=false  predicted=false     The sources recommend finding a balance between allowing independence and provid
+      OK ADKS_07      expected=true   predicted=true      The source excerpts explicitly recommend physical activity during the day as a s
+      ADKS_08      ERROR: Error code: 400 - No models loaded. Please load a model in the developer page or
+      ADKS_09      ERROR: Error code: 400 - No models loaded. Please load a model in the developer page or
+      ADKS_10      ERROR: Error code: 400 - No models loaded. Please load a model in the developer page or
+
+----------------------------------------------------------------------
+Model:      gemini-4-hydrogen
+Base URL:   https://generativelanguage.googleapis.com/v1beta/openai/
+
+  Mode     Accuracy   Correct  Evaluated  Errors  
+  -------- ---------- -------- ---------- --------
+  base     100.0%       9        9          1       
+  rag      62.5%       5        8          2       
+
+  By Scale:
+    [base]
+      ADKS                      100.0% (9/9)
+    [rag]
+      ADKS                      62.5% (5/8)
+
+  By Domain:
+    [base]
+      assessment_and_diagnosis       100.0% (2/2)
+      caregiving                     100.0% (3/3)
+      course                         100.0% (1/1)
+      life_impact                    100.0% (1/1)
+      risk_factors                   100.0% (1/1)
+      treatment_and_management       100.0% (1/1)
+    [rag]
+      assessment_and_diagnosis       100.0% (2/2)
+      caregiving                     100.0% (1/1)
+      course                         50.0% (1/2)
+      life_impact                    0.0% (0/1)
+      risk_factors                   100.0% (1/1)
+      treatment_and_management       0.0% (0/1)
+
+  Per-Item Results:
+    [base]
+      OK ADKS_01      expected=true   predicted=true      Depression is a very common comorbidity in Alzheimer's disease, affecting a subs
+      OK ADKS_02      expected=false  predicted=false     While cognitive stimulation may help build cognitive reserve and reduce the risk
+      OK ADKS_03      expected=true   predicted=true      Average survival from the onset of Alzheimer's disease symptoms is generally aro
+      OK ADKS_04      expected=true   predicted=true      Agitation in people with Alzheimer's disease is often triggered by underlying me
+      OK ADKS_05      expected=true   predicted=true      Giving simple, one-step instructions is a widely recommended caregiving strategy
+      OK ADKS_06      expected=false  predicted=false     Caregivers should encourage people with Alzheimer's disease to remain as indepen
+      OK ADKS_07      expected=true   predicted=true      Encouraging regular physical activity during the day helps regulate the sleep-wa
+      ADKS_08      ERROR: Error code: 429
+      OK ADKS_09      expected=true   predicted=true      Clinical guidelines and systematic reviews indicate that psychological therapies
+      OK ADKS_10      expected=false  predicted=false     Alzheimer's disease typically develops gradually over months or years, whereas s
+    [rag]
+      XX ADKS_01      expected=true   predicted=unknown   The provided excerpt notes that people with Alzheimer's disease may experience d
+      OK ADKS_02      expected=false  predicted=false     The source excerpts state that nothing has yet been proven to prevent Alzheimer'
+      XX ADKS_03      expected=true   predicted=unknown   The provided excerpts state that survival after an Alzheimer's diagnosis varies 
+      OK ADKS_04      expected=true   predicted=true      The source excerpts state that a doctor can give a person with Alzheimer's disea
+      ADKS_05      ERROR: Error code: 429
+      ADKS_06      ERROR: Error code: 429
+      OK ADKS_07      expected=true   predicted=true      The source excerpts recommend helping people with Alzheimer's get daily exercise
+      OK ADKS_08      expected=false  predicted=false     The provided excerpts state that Alzheimer's disease has no cure and slowly wors
+      XX ADKS_09      expected=true   predicted=unknown   While one excerpt reports that cognitive behavioural therapy-based treatments ha
+      OK ADKS_10      expected=false  predicted=false     The provided excerpts state that Alzheimer's disease slowly and gradually destro
+
+======================================================================
+End of Report
+======================================================================

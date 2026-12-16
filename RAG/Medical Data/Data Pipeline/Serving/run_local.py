@@ -359,6 +359,7 @@ def main() -> int:
     os.environ["RAG_LLM_BASE_URL"] = f"http://{LM_STUDIO_HOST}:{LM_STUDIO_PORT}/v1"
     os.environ["RAG_LLM_MODEL"] = model_id
     os.environ.setdefault("RAG_EMBEDDING_DEVICE", "cpu")
+    os.environ.setdefault("RAG_PIPELINE_DIR", str(SERVING_DIR.parent))
     sys.path.insert(0, str(SERVING_DIR))
     os.chdir(SERVING_DIR)
 
