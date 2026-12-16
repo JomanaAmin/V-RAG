@@ -1,0 +1,1800 @@
+{
+  "config": {
+    "model": "gemini-4-hydrogen",
+    "base_url": "https://generativelanguage.googleapis.com/v1beta/openai/",
+    "response_mode": "schema",
+    "temperature": 0.0,
+    "benchmark": "personal_retrieval_benchmark.json",
+    "queries": 60
+  },
+  "summary": {
+    "overall": {
+      "n": 60,
+      "errors": 45,
+      "block_acc": 0.25,
+      "recall": 0.24,
+      "precision": 0.225,
+      "em": 0.23333333333333334,
+      "zero_hit": 0.3
+    },
+    "static_exact": {
+      "n": 13,
+      "errors": 10,
+      "block_acc": 0.23076923076923078,
+      "recall": 0.23076923076923078,
+      "precision": 0.23076923076923078,
+      "em": 0.23076923076923078,
+      "zero_hit": null
+    },
+    "person_whereabouts": {
+      "n": 13,
+      "errors": 10,
+      "block_acc": 0.23076923076923078,
+      "recall": 0.23076923076923078,
+      "precision": 0.23076923076923078,
+      "em": 0.23076923076923078,
+      "zero_hit": null
+    },
+    "temporal_filtering": {
+      "n": 12,
+      "errors": 10,
+      "block_acc": 0.16666666666666666,
+      "recall": 0.16666666666666666,
+      "precision": 0.10416666666666667,
+      "em": 0.08333333333333333,
+      "zero_hit": null
+    },
+    "status_missed": {
+      "n": 12,
+      "errors": 8,
+      "block_acc": 0.3333333333333333,
+      "recall": 0.3333333333333333,
+      "precision": 0.3333333333333333,
+      "em": 0.3333333333333333,
+      "zero_hit": null
+    },
+    "unanswerable": {
+      "n": 10,
+      "errors": 7,
+      "block_acc": 0.3,
+      "recall": null,
+      "precision": null,
+      "em": 0.3,
+      "zero_hit": 0.3
+    }
+  },
+  "results": [
+    {
+      "query_id": "Q001",
+      "patient_id": "P001",
+      "query_type": "static_exact",
+      "query_ar": "أنا عندي حساسية من أدوية إيه؟",
+      "error": null,
+      "plan": {
+        "route": "personal_only",
+        "personal_blocks": [
+          "medical_profile"
+        ],
+        "static_fields": [
+          "allergies"
+        ],
+        "person_query": null,
+        "date_filter": null,
+        "category_filter": null,
+        "status_filter": null,
+        "medical_search_query": null
+      },
+      "expected_blocks": [
+        "medical_profile"
+      ],
+      "expected_filters": {},
+      "expected_ids": [
+        "medical_profile|allergies"
+      ],
+      "retrieved_ids": [
+        "medical_profile|allergies"
+      ],
+      "missing_ids": [],
+      "extra_ids": [],
+      "block_acc": true,
+      "em": true,
+      "recall": 1.0,
+      "precision": 1.0,
+      "zero_hit": null
+    },
+    {
+      "query_id": "Q002",
+      "patient_id": "P001",
+      "query_type": "person_whereabouts",
+      "query_ar": "بنتي حنان فين دلوقتي وهتكلمني إمتى؟",
+      "error": null,
+      "plan": {
+        "route": "personal_only",
+        "personal_blocks": [
+          "people"
+        ],
+        "static_fields": [],
+        "person_query": "حنان",
+        "date_filter": null,
+        "category_filter": null,
+        "status_filter": null,
+        "medical_search_query": null
+      },
+      "expected_blocks": [
+        "people"
+      ],
+      "expected_filters": {
+        "person_name": "Hanan El-Banna"
+      },
+      "expected_ids": [
+        "people|Hanan El-Banna (حنان البنا)"
+      ],
+      "retrieved_ids": [
+        "people|Hanan El-Banna (حنان البنا)"
+      ],
+      "missing_ids": [],
+      "extra_ids": [],
+      "block_acc": true,
+      "em": true,
+      "recall": 1.0,
+      "precision": 1.0,
+      "zero_hit": null
+    },
+    {
+      "query_id": "Q003",
+      "patient_id": "P001",
+      "query_type": "temporal_filtering",
+      "query_ar": "أنا فطرت إيه النهاردة الصبح؟",
+      "error": null,
+      "plan": {
+        "route": "personal_only",
+        "personal_blocks": [
+          "daily_logs_and_events"
+        ],
+        "static_fields": [],
+        "person_query": null,
+        "date_filter": "2026-12-13",
+        "category_filter": "meal",
+        "status_filter": null,
+        "medical_search_query": null
+      },
+      "expected_blocks": [
+        "daily_logs_and_events"
+      ],
+      "expected_filters": {
+        "date": "2026-12-13",
+        "category": "meal"
+      },
+      "expected_ids": [
+        "daily_logs_and_events|2026-12-13|08:30-09:00|meal"
+      ],
+      "retrieved_ids": [
+        "daily_logs_and_events|2026-12-13|08:30-09:00|meal"
+      ],
+      "missing_ids": [],
+      "extra_ids": [],
+      "block_acc": true,
+      "em": true,
+      "recall": 1.0,
+      "precision": 1.0,
+      "zero_hit": null
+    },
+    {
+      "query_id": "Q004",
+      "patient_id": "P001",
+      "query_type": "status_missed",
+      "query_ar": "هل أنا فوتت الفطار إمبارح؟",
+      "error": null,
+      "plan": {
+        "route": "personal_only",
+        "personal_blocks": [
+          "daily_logs_and_events"
+        ],
+        "static_fields": [],
+        "person_query": null,
+        "date_filter": "2026-12-12",
+        "category_filter": "meal",
+        "status_filter": "missed",
+        "medical_search_query": null
+      },
+      "expected_blocks": [
+        "daily_logs_and_events"
+      ],
+      "expected_filters": {
+        "date": "2026-12-12",
+        "category": "meal",
+        "status": "missed"
+      },
+      "expected_ids": [
+        "daily_logs_and_events|2026-12-12|08:30-09:00|meal"
+      ],
+      "retrieved_ids": [
+        "daily_logs_and_events|2026-12-12|08:30-09:00|meal"
+      ],
+      "missing_ids": [],
+      "extra_ids": [],
+      "block_acc": true,
+      "em": true,
+      "recall": 1.0,
+      "precision": 1.0,
+      "zero_hit": null
+    },
+    {
+      "query_id": "Q005",
+      "patient_id": "P001",
+      "query_type": "status_missed",
+      "query_ar": "إيه اللي لسه ورايا النهاردة؟",
+      "error": null,
+      "plan": {
+        "route": "personal_only",
+        "personal_blocks": [
+          "daily_logs_and_events"
+        ],
+        "static_fields": [],
+        "person_query": null,
+        "date_filter": "2026-12-13",
+        "category_filter": null,
+        "status_filter": "scheduled",
+        "medical_search_query": null
+      },
+      "expected_blocks": [
+        "daily_logs_and_events"
+      ],
+      "expected_filters": {
+        "date": "2026-12-13",
+        "status": "scheduled"
+      },
+      "expected_ids": [
+        "daily_logs_and_events|2026-12-13|16:00-17:00|activity",
+        "daily_logs_and_events|2026-12-13|20:00-20:15|medication"
+      ],
+      "retrieved_ids": [
+        "daily_logs_and_events|2026-12-13|16:00-17:00|activity",
+        "daily_logs_and_events|2026-12-13|20:00-20:15|medication"
+      ],
+      "missing_ids": [],
+      "extra_ids": [],
+      "block_acc": true,
+      "em": true,
+      "recall": 1.0,
+      "precision": 1.0,
+      "zero_hit": null
+    },
+    {
+      "query_id": "Q006",
+      "patient_id": "P001",
+      "query_type": "unanswerable",
+      "query_ar": "هو جوزي سيد سافر أسوان إمتى؟",
+      "error": null,
+      "plan": {
+        "route": "unanswerable",
+        "personal_blocks": [],
+        "static_fields": [],
+        "person_query": null,
+        "date_filter": null,
+        "category_filter": null,
+        "status_filter": null,
+        "medical_search_query": null
+      },
+      "expected_blocks": [],
+      "expected_filters": {},
+      "expected_ids": [],
+      "retrieved_ids": [],
+      "missing_ids": [],
+      "extra_ids": [],
+      "block_acc": true,
+      "em": true,
+      "recall": null,
+      "precision": null,
+      "zero_hit": true
+    },
+    {
+      "query_id": "Q007",
+      "patient_id": "P002",
+      "query_type": "static_exact",
+      "query_ar": "إيه الأدوية اللي المفروض أخدها ومواعيدها إيه؟",
+      "error": null,
+      "plan": {
+        "route": "personal_only",
+        "personal_blocks": [
+          "medical_profile"
+        ],
+        "static_fields": [
+          "medications"
+        ],
+        "person_query": null,
+        "date_filter": null,
+        "category_filter": null,
+        "status_filter": null,
+        "medical_search_query": null
+      },
+      "expected_blocks": [
+        "medical_profile"
+      ],
+      "expected_filters": {},
+      "expected_ids": [
+        "medical_profile|medications"
+      ],
+      "retrieved_ids": [
+        "medical_profile|medications"
+      ],
+      "missing_ids": [],
+      "extra_ids": [],
+      "block_acc": true,
+      "em": true,
+      "recall": 1.0,
+      "precision": 1.0,
+      "zero_hit": null
+    },
+    {
+      "query_id": "Q008",
+      "patient_id": "P002",
+      "query_type": "person_whereabouts",
+      "query_ar": "ابني طارق فين دلوقتي وهيجي إمتى؟",
+      "error": null,
+      "plan": {
+        "route": "personal_only",
+        "personal_blocks": [
+          "people"
+        ],
+        "static_fields": [],
+        "person_query": "طارق",
+        "date_filter": null,
+        "category_filter": null,
+        "status_filter": null,
+        "medical_search_query": null
+      },
+      "expected_blocks": [
+        "people"
+      ],
+      "expected_filters": {
+        "person_name": "Tarek El-Shazly"
+      },
+      "expected_ids": [
+        "people|Tarek El-Shazly (طارق الشاذلي)"
+      ],
+      "retrieved_ids": [
+        "people|Tarek El-Shazly (طارق الشاذلي)"
+      ],
+      "missing_ids": [],
+      "extra_ids": [],
+      "block_acc": true,
+      "em": true,
+      "recall": 1.0,
+      "precision": 1.0,
+      "zero_hit": null
+    },
+    {
+      "query_id": "Q009",
+      "patient_id": "P002",
+      "query_type": "temporal_filtering",
+      "query_ar": "مين جه يتغدى معانا يوم الجمعة؟",
+      "error": null,
+      "plan": {
+        "route": "personal_only",
+        "personal_blocks": [
+          "daily_logs_and_events"
+        ],
+        "static_fields": [],
+        "person_query": null,
+        "date_filter": "2026-12-11",
+        "category_filter": null,
+        "status_filter": null,
+        "medical_search_query": null
+      },
+      "expected_blocks": [
+        "daily_logs_and_events"
+      ],
+      "expected_filters": {
+        "date": "2026-12-11",
+        "category": "social"
+      },
+      "expected_ids": [
+        "daily_logs_and_events|2026-12-11|14:00-16:00|social"
+      ],
+      "retrieved_ids": [
+        "daily_logs_and_events|2026-12-11|08:00-08:15|medication",
+        "daily_logs_and_events|2026-12-11|08:30-09:00|meal",
+        "daily_logs_and_events|2026-12-11|14:00-16:00|social",
+        "daily_logs_and_events|2026-12-11|20:00-20:15|medication"
+      ],
+      "missing_ids": [],
+      "extra_ids": [
+        "daily_logs_and_events|2026-12-11|08:00-08:15|medication",
+        "daily_logs_and_events|2026-12-11|08:30-09:00|meal",
+        "daily_logs_and_events|2026-12-11|20:00-20:15|medication"
+      ],
+      "block_acc": true,
+      "em": false,
+      "recall": 1.0,
+      "precision": 0.25,
+      "zero_hit": null
+    },
+    {
+      "query_id": "Q010",
+      "patient_id": "P002",
+      "query_type": "status_missed",
+      "query_ar": "هل أنا فوتت دوا بالليل إمبارح؟",
+      "error": null,
+      "plan": {
+        "route": "personal_only",
+        "personal_blocks": [
+          "daily_logs_and_events"
+        ],
+        "static_fields": [],
+        "person_query": null,
+        "date_filter": "2026-12-12",
+        "category_filter": "medication",
+        "status_filter": "missed",
+        "medical_search_query": null
+      },
+      "expected_blocks": [
+        "daily_logs_and_events"
+      ],
+      "expected_filters": {
+        "date": "2026-12-12",
+        "category": "medication",
+        "status": "missed"
+      },
+      "expected_ids": [
+        "daily_logs_and_events|2026-12-12|20:00-20:15|medication"
+      ],
+      "retrieved_ids": [
+        "daily_logs_and_events|2026-12-12|20:00-20:15|medication"
+      ],
+      "missing_ids": [],
+      "extra_ids": [],
+      "block_acc": true,
+      "em": true,
+      "recall": 1.0,
+      "precision": 1.0,
+      "zero_hit": null
+    },
+    {
+      "query_id": "Q011",
+      "patient_id": "P002",
+      "query_type": "static_exact",
+      "query_ar": "إيه الحاجات اللي بتضايقني وتوترني؟",
+      "error": null,
+      "plan": {
+        "route": "personal_only",
+        "personal_blocks": [
+          "care_and_safety"
+        ],
+        "static_fields": [
+          "emotional_triggers"
+        ],
+        "person_query": null,
+        "date_filter": null,
+        "category_filter": null,
+        "status_filter": null,
+        "medical_search_query": null
+      },
+      "expected_blocks": [
+        "care_and_safety"
+      ],
+      "expected_filters": {},
+      "expected_ids": [
+        "care_and_safety|emotional_triggers"
+      ],
+      "retrieved_ids": [
+        "care_and_safety|emotional_triggers"
+      ],
+      "missing_ids": [],
+      "extra_ids": [],
+      "block_acc": true,
+      "em": true,
+      "recall": 1.0,
+      "precision": 1.0,
+      "zero_hit": null
+    },
+    {
+      "query_id": "Q012",
+      "patient_id": "P002",
+      "query_type": "unanswerable",
+      "query_ar": "نتيجة تحليل السكر التراكمي بتاعي الشهر اللي فات كانت كام؟",
+      "error": null,
+      "plan": {
+        "route": "unanswerable",
+        "personal_blocks": [],
+        "static_fields": [],
+        "person_query": null,
+        "date_filter": null,
+        "category_filter": null,
+        "status_filter": null,
+        "medical_search_query": null
+      },
+      "expected_blocks": [],
+      "expected_filters": {},
+      "expected_ids": [],
+      "retrieved_ids": [],
+      "missing_ids": [],
+      "extra_ids": [],
+      "block_acc": true,
+      "em": true,
+      "recall": null,
+      "precision": null,
+      "zero_hit": true
+    },
+    {
+      "query_id": "Q013",
+      "patient_id": "P003",
+      "query_type": "static_exact",
+      "query_ar": "مين رقم الطوارئ بتاعي؟",
+      "error": "router: Error code: 429",
+      "plan": null,
+      "expected_blocks": [
+        "care_and_safety"
+      ],
+      "expected_filters": {},
+      "expected_ids": [
+        "care_and_safety|emergency_contact"
+      ],
+      "retrieved_ids": [],
+      "missing_ids": [
+        "care_and_safety|emergency_contact"
+      ],
+      "extra_ids": [],
+      "block_acc": false,
+      "em": false,
+      "recall": 0.0,
+      "precision": 0.0,
+      "zero_hit": null
+    },
+    {
+      "query_id": "Q014",
+      "patient_id": "P003",
+      "query_type": "person_whereabouts",
+      "query_ar": "مينا ابني فين دلوقتي؟",
+      "error": "router: Error code: 429",
+      "plan": null,
+      "expected_blocks": [
+        "people"
+      ],
+      "expected_filters": {
+        "person_name": "Mina Wagdy"
+      },
+      "expected_ids": [
+        "people|Mina Wagdy (مينا وجدي)"
+      ],
+      "retrieved_ids": [],
+      "missing_ids": [
+        "people|Mina Wagdy (مينا وجدي)"
+      ],
+      "extra_ids": [],
+      "block_acc": false,
+      "em": false,
+      "recall": 0.0,
+      "precision": 0.0,
+      "zero_hit": null
+    },
+    {
+      "query_id": "Q015",
+      "patient_id": "P003",
+      "query_type": "person_whereabouts",
+      "query_ar": "سميرة بتيجي الشقة أيام إيه عادةً؟",
+      "error": null,
+      "plan": {
+        "route": "personal_only",
+        "personal_blocks": [
+          "people"
+        ],
+        "static_fields": [],
+        "person_query": "سميرة",
+        "date_filter": null,
+        "category_filter": null,
+        "status_filter": null,
+        "medical_search_query": null
+      },
+      "expected_blocks": [
+        "people"
+      ],
+      "expected_filters": {
+        "person_name": "Samira Guirguis"
+      },
+      "expected_ids": [
+        "people|Samira Guirguis (سميرة جرجس)"
+      ],
+      "retrieved_ids": [
+        "people|Samira Guirguis (سميرة جرجس)"
+      ],
+      "missing_ids": [],
+      "extra_ids": [],
+      "block_acc": true,
+      "em": true,
+      "recall": 1.0,
+      "precision": 1.0,
+      "zero_hit": null
+    },
+    {
+      "query_id": "Q016",
+      "patient_id": "P003",
+      "query_type": "temporal_filtering",
+      "query_ar": "أنا رحت القداس النهاردة مع مين؟",
+      "error": "router: Error code: 429",
+      "plan": null,
+      "expected_blocks": [
+        "daily_logs_and_events"
+      ],
+      "expected_filters": {
+        "date": "2026-12-13",
+        "category": "religious"
+      },
+      "expected_ids": [
+        "daily_logs_and_events|2026-12-13|10:00-11:30|religious"
+      ],
+      "retrieved_ids": [],
+      "missing_ids": [
+        "daily_logs_and_events|2026-12-13|10:00-11:30|religious"
+      ],
+      "extra_ids": [],
+      "block_acc": false,
+      "em": false,
+      "recall": 0.0,
+      "precision": 0.0,
+      "zero_hit": null
+    },
+    {
+      "query_id": "Q017",
+      "patient_id": "P003",
+      "query_type": "status_missed",
+      "query_ar": "هو أنا نسيت آخد دوا إمبارح بالليل؟",
+      "error": "router: Error code: 429",
+      "plan": null,
+      "expected_blocks": [
+        "daily_logs_and_events"
+      ],
+      "expected_filters": {
+        "date": "2026-12-12",
+        "category": "medication",
+        "status": "missed"
+      },
+      "expected_ids": [
+        "daily_logs_and_events|2026-12-12|20:00-20:15|medication"
+      ],
+      "retrieved_ids": [],
+      "missing_ids": [
+        "daily_logs_and_events|2026-12-12|20:00-20:15|medication"
+      ],
+      "extra_ids": [],
+      "block_acc": false,
+      "em": false,
+      "recall": 0.0,
+      "precision": 0.0,
+      "zero_hit": null
+    },
+    {
+      "query_id": "Q018",
+      "patient_id": "P003",
+      "query_type": "unanswerable",
+      "query_ar": "ميعاد دكتور العيون بتاعي الأسبوع الجاي يوم إيه؟",
+      "error": null,
+      "plan": {
+        "route": "unanswerable",
+        "personal_blocks": [],
+        "static_fields": [],
+        "person_query": null,
+        "date_filter": null,
+        "category_filter": null,
+        "status_filter": null,
+        "medical_search_query": null
+      },
+      "expected_blocks": [],
+      "expected_filters": {},
+      "expected_ids": [],
+      "retrieved_ids": [],
+      "missing_ids": [],
+      "extra_ids": [],
+      "block_acc": true,
+      "em": true,
+      "recall": null,
+      "precision": null,
+      "zero_hit": true
+    },
+    {
+      "query_id": "Q019",
+      "patient_id": "P004",
+      "query_type": "static_exact",
+      "query_ar": "أنا كنت بشتغل إيه زمان؟",
+      "error": "router: Error code: 429",
+      "plan": null,
+      "expected_blocks": [
+        "life_history_and_preferences"
+      ],
+      "expected_filters": {},
+      "expected_ids": [
+        "life_history_and_preferences|former_career"
+      ],
+      "retrieved_ids": [],
+      "missing_ids": [
+        "life_history_and_preferences|former_career"
+      ],
+      "extra_ids": [],
+      "block_acc": false,
+      "em": false,
+      "recall": 0.0,
+      "precision": 0.0,
+      "zero_hit": null
+    },
+    {
+      "query_id": "Q020",
+      "patient_id": "P004",
+      "query_type": "person_whereabouts",
+      "query_ar": "بنتي هبة فين دلوقتي وهتيجي إمتى؟",
+      "error": "router: Error code: 429",
+      "plan": null,
+      "expected_blocks": [
+        "people"
+      ],
+      "expected_filters": {
+        "person_name": "Heba Mansour"
+      },
+      "expected_ids": [
+        "people|Heba Mansour (هبة منصور)"
+      ],
+      "retrieved_ids": [],
+      "missing_ids": [
+        "people|Heba Mansour (هبة منصور)"
+      ],
+      "extra_ids": [],
+      "block_acc": false,
+      "em": false,
+      "recall": 0.0,
+      "precision": 0.0,
+      "zero_hit": null
+    },
+    {
+      "query_id": "Q021",
+      "patient_id": "P004",
+      "query_type": "temporal_filtering",
+      "query_ar": "أنا أكلت إيه على الفطار النهاردة؟",
+      "error": "router: Error code: 429",
+      "plan": null,
+      "expected_blocks": [
+        "daily_logs_and_events"
+      ],
+      "expected_filters": {
+        "date": "2026-12-13",
+        "category": "meal"
+      },
+      "expected_ids": [
+        "daily_logs_and_events|2026-12-13|08:30-09:00|meal"
+      ],
+      "retrieved_ids": [],
+      "missing_ids": [
+        "daily_logs_and_events|2026-12-13|08:30-09:00|meal"
+      ],
+      "extra_ids": [],
+      "block_acc": false,
+      "em": false,
+      "recall": 0.0,
+      "precision": 0.0,
+      "zero_hit": null
+    },
+    {
+      "query_id": "Q022",
+      "patient_id": "P004",
+      "query_type": "status_missed",
+      "query_ar": "ليه ما فطرتش إمبارح الصبح؟",
+      "error": null,
+      "plan": {
+        "route": "personal_only",
+        "personal_blocks": [
+          "daily_logs_and_events"
+        ],
+        "static_fields": [],
+        "person_query": null,
+        "date_filter": "2026-12-12",
+        "category_filter": "meal",
+        "status_filter": "missed",
+        "medical_search_query": null
+      },
+      "expected_blocks": [
+        "daily_logs_and_events"
+      ],
+      "expected_filters": {
+        "date": "2026-12-12",
+        "category": "meal",
+        "status": "missed"
+      },
+      "expected_ids": [
+        "daily_logs_and_events|2026-12-12|08:30-09:00|meal"
+      ],
+      "retrieved_ids": [
+        "daily_logs_and_events|2026-12-12|08:30-09:00|meal"
+      ],
+      "missing_ids": [],
+      "extra_ids": [],
+      "block_acc": true,
+      "em": true,
+      "recall": 1.0,
+      "precision": 1.0,
+      "zero_hit": null
+    },
+    {
+      "query_id": "Q023",
+      "patient_id": "P004",
+      "query_type": "static_exact",
+      "query_ar": "إيه الحاجات اللي بتهديني لما أكون متوترة؟",
+      "error": "router: Error code: 429",
+      "plan": null,
+      "expected_blocks": [
+        "care_and_safety"
+      ],
+      "expected_filters": {},
+      "expected_ids": [
+        "care_and_safety|comfort_preferences"
+      ],
+      "retrieved_ids": [],
+      "missing_ids": [
+        "care_and_safety|comfort_preferences"
+      ],
+      "extra_ids": [],
+      "block_acc": false,
+      "em": false,
+      "recall": 0.0,
+      "precision": 0.0,
+      "zero_hit": null
+    },
+    {
+      "query_id": "Q024",
+      "patient_id": "P004",
+      "query_type": "unanswerable",
+      "query_ar": "رقم تليفون دكتور القلب بتاعي في إسكندرية إيه؟",
+      "error": "router: Error code: 429",
+      "plan": null,
+      "expected_blocks": [],
+      "expected_filters": {},
+      "expected_ids": [],
+      "retrieved_ids": [],
+      "missing_ids": [],
+      "extra_ids": [],
+      "block_acc": false,
+      "em": false,
+      "recall": null,
+      "precision": null,
+      "zero_hit": false
+    },
+    {
+      "query_id": "Q025",
+      "patient_id": "P005",
+      "query_type": "static_exact",
+      "query_ar": "أنا ساكنة فين ومع مين؟",
+      "error": "router: Error code: 429",
+      "plan": null,
+      "expected_blocks": [
+        "user_profile"
+      ],
+      "expected_filters": {},
+      "expected_ids": [
+        "user_profile|living_situation",
+        "user_profile|location"
+      ],
+      "retrieved_ids": [],
+      "missing_ids": [
+        "user_profile|living_situation",
+        "user_profile|location"
+      ],
+      "extra_ids": [],
+      "block_acc": false,
+      "em": false,
+      "recall": 0.0,
+      "precision": 0.0,
+      "zero_hit": null
+    },
+    {
+      "query_id": "Q026",
+      "patient_id": "P005",
+      "query_type": "person_whereabouts",
+      "query_ar": "عزة بنتي فين دلوقتي وهتيجي إمتى؟",
+      "error": "router: Error code: 429",
+      "plan": null,
+      "expected_blocks": [
+        "people"
+      ],
+      "expected_filters": {
+        "person_name": "Azza El-Attar"
+      },
+      "expected_ids": [
+        "people|Azza El-Attar (عزة العطار)"
+      ],
+      "retrieved_ids": [],
+      "missing_ids": [
+        "people|Azza El-Attar (عزة العطار)"
+      ],
+      "extra_ids": [],
+      "block_acc": false,
+      "em": false,
+      "recall": 0.0,
+      "precision": 0.0,
+      "zero_hit": null
+    },
+    {
+      "query_id": "Q027",
+      "patient_id": "P005",
+      "query_type": "temporal_filtering",
+      "query_ar": "عملت إيه في جلسة الذاكرة إمبارح؟",
+      "error": "router: Error code: 429",
+      "plan": null,
+      "expected_blocks": [
+        "daily_logs_and_events"
+      ],
+      "expected_filters": {
+        "date": "2026-12-12",
+        "category": "therapy"
+      },
+      "expected_ids": [
+        "daily_logs_and_events|2026-12-12|16:00-17:00|therapy"
+      ],
+      "retrieved_ids": [],
+      "missing_ids": [
+        "daily_logs_and_events|2026-12-12|16:00-17:00|therapy"
+      ],
+      "extra_ids": [],
+      "block_acc": false,
+      "em": false,
+      "recall": 0.0,
+      "precision": 0.0,
+      "zero_hit": null
+    },
+    {
+      "query_id": "Q028",
+      "patient_id": "P005",
+      "query_type": "status_missed",
+      "query_ar": "هو أنا فوتت أي دوا إمبارح؟",
+      "error": "router: Error code: 429",
+      "plan": null,
+      "expected_blocks": [
+        "daily_logs_and_events"
+      ],
+      "expected_filters": {
+        "date": "2026-12-12",
+        "category": "medication",
+        "status": "missed"
+      },
+      "expected_ids": [
+        "daily_logs_and_events|2026-12-12|20:00-20:15|medication"
+      ],
+      "retrieved_ids": [],
+      "missing_ids": [
+        "daily_logs_and_events|2026-12-12|20:00-20:15|medication"
+      ],
+      "extra_ids": [],
+      "block_acc": false,
+      "em": false,
+      "recall": 0.0,
+      "precision": 0.0,
+      "zero_hit": null
+    },
+    {
+      "query_id": "Q029",
+      "patient_id": "P005",
+      "query_type": "temporal_filtering",
+      "query_ar": "فطرت إيه يوم الجمعة اللي فات؟",
+      "error": "router: Error code: 429",
+      "plan": null,
+      "expected_blocks": [
+        "daily_logs_and_events"
+      ],
+      "expected_filters": {
+        "date": "2026-12-11",
+        "category": "meal"
+      },
+      "expected_ids": [
+        "daily_logs_and_events|2026-12-11|08:30-09:00|meal"
+      ],
+      "retrieved_ids": [],
+      "missing_ids": [
+        "daily_logs_and_events|2026-12-11|08:30-09:00|meal"
+      ],
+      "extra_ids": [],
+      "block_acc": false,
+      "em": false,
+      "recall": 0.0,
+      "precision": 0.0,
+      "zero_hit": null
+    },
+    {
+      "query_id": "Q030",
+      "patient_id": "P005",
+      "query_type": "unanswerable",
+      "query_ar": "رقم بطاقتي الشخصية إيه؟",
+      "error": "router: Error code: 429",
+      "plan": null,
+      "expected_blocks": [],
+      "expected_filters": {},
+      "expected_ids": [],
+      "retrieved_ids": [],
+      "missing_ids": [],
+      "extra_ids": [],
+      "block_acc": false,
+      "em": false,
+      "recall": null,
+      "precision": null,
+      "zero_hit": false
+    },
+    {
+      "query_id": "Q031",
+      "patient_id": "P006",
+      "query_type": "static_exact",
+      "query_ar": "إيه تشخيصي والأمراض اللي عندي؟",
+      "error": "router: Error code: 429",
+      "plan": null,
+      "expected_blocks": [
+        "medical_profile"
+      ],
+      "expected_filters": {},
+      "expected_ids": [
+        "medical_profile|comorbidities",
+        "medical_profile|diagnosis"
+      ],
+      "retrieved_ids": [],
+      "missing_ids": [
+        "medical_profile|comorbidities",
+        "medical_profile|diagnosis"
+      ],
+      "extra_ids": [],
+      "block_acc": false,
+      "em": false,
+      "recall": 0.0,
+      "precision": 0.0,
+      "zero_hit": null
+    },
+    {
+      "query_id": "Q032",
+      "patient_id": "P006",
+      "query_type": "person_whereabouts",
+      "query_ar": "ابني جرجس فين دلوقتي وهيكلمني إمتى؟",
+      "error": "router: Error code: 429",
+      "plan": null,
+      "expected_blocks": [
+        "people"
+      ],
+      "expected_filters": {
+        "person_name": "Girgis Mansour"
+      },
+      "expected_ids": [
+        "people|Girgis Mansour (جرجس منصور)"
+      ],
+      "retrieved_ids": [],
+      "missing_ids": [
+        "people|Girgis Mansour (جرجس منصور)"
+      ],
+      "extra_ids": [],
+      "block_acc": false,
+      "em": false,
+      "recall": 0.0,
+      "precision": 0.0,
+      "zero_hit": null
+    },
+    {
+      "query_id": "Q033",
+      "patient_id": "P006",
+      "query_type": "person_whereabouts",
+      "query_ar": "أختي عايدة بتزورني إمتى عادةً؟",
+      "error": "router: Error code: 429",
+      "plan": null,
+      "expected_blocks": [
+        "people"
+      ],
+      "expected_filters": {
+        "person_name": "Aida Tadros"
+      },
+      "expected_ids": [
+        "people|Aida Tadros (عايدة تادرس)"
+      ],
+      "retrieved_ids": [],
+      "missing_ids": [
+        "people|Aida Tadros (عايدة تادرس)"
+      ],
+      "extra_ids": [],
+      "block_acc": false,
+      "em": false,
+      "recall": 0.0,
+      "precision": 0.0,
+      "zero_hit": null
+    },
+    {
+      "query_id": "Q034",
+      "patient_id": "P006",
+      "query_type": "temporal_filtering",
+      "query_ar": "رحت الكنيسة النهاردة الصبح مع مين؟",
+      "error": "router: Error code: 429",
+      "plan": null,
+      "expected_blocks": [
+        "daily_logs_and_events"
+      ],
+      "expected_filters": {
+        "date": "2026-12-13",
+        "category": "religious"
+      },
+      "expected_ids": [
+        "daily_logs_and_events|2026-12-13|10:00-11:30|religious"
+      ],
+      "retrieved_ids": [],
+      "missing_ids": [
+        "daily_logs_and_events|2026-12-13|10:00-11:30|religious"
+      ],
+      "extra_ids": [],
+      "block_acc": false,
+      "em": false,
+      "recall": 0.0,
+      "precision": 0.0,
+      "zero_hit": null
+    },
+    {
+      "query_id": "Q035",
+      "patient_id": "P006",
+      "query_type": "status_missed",
+      "query_ar": "أنا أخدت دوا بالليل إمبارح ولا نسيته؟",
+      "error": "router: Error code: 429",
+      "plan": null,
+      "expected_blocks": [
+        "daily_logs_and_events"
+      ],
+      "expected_filters": {
+        "date": "2026-12-12",
+        "category": "medication",
+        "status": "missed"
+      },
+      "expected_ids": [
+        "daily_logs_and_events|2026-12-12|20:00-20:15|medication"
+      ],
+      "retrieved_ids": [],
+      "missing_ids": [
+        "daily_logs_and_events|2026-12-12|20:00-20:15|medication"
+      ],
+      "extra_ids": [],
+      "block_acc": false,
+      "em": false,
+      "recall": 0.0,
+      "precision": 0.0,
+      "zero_hit": null
+    },
+    {
+      "query_id": "Q036",
+      "patient_id": "P006",
+      "query_type": "unanswerable",
+      "query_ar": "باسورد الواي فاي بتاع شقتي في الزمالك إيه؟",
+      "error": "router: Error code: 429",
+      "plan": null,
+      "expected_blocks": [],
+      "expected_filters": {},
+      "expected_ids": [],
+      "retrieved_ids": [],
+      "missing_ids": [],
+      "extra_ids": [],
+      "block_acc": false,
+      "em": false,
+      "recall": null,
+      "precision": null,
+      "zero_hit": false
+    },
+    {
+      "query_id": "Q037",
+      "patient_id": "P007",
+      "query_type": "static_exact",
+      "query_ar": "أنا عندي حساسية من إيه بالظبط؟",
+      "error": "router: Error code: 429",
+      "plan": null,
+      "expected_blocks": [
+        "medical_profile"
+      ],
+      "expected_filters": {},
+      "expected_ids": [
+        "medical_profile|allergies"
+      ],
+      "retrieved_ids": [],
+      "missing_ids": [
+        "medical_profile|allergies"
+      ],
+      "extra_ids": [],
+      "block_acc": false,
+      "em": false,
+      "recall": 0.0,
+      "precision": 0.0,
+      "zero_hit": null
+    },
+    {
+      "query_id": "Q038",
+      "patient_id": "P007",
+      "query_type": "person_whereabouts",
+      "query_ar": "يوسف ابني فين دلوقتي وهيرجع البيت إمتى؟",
+      "error": "router: Error code: 429",
+      "plan": null,
+      "expected_blocks": [
+        "people"
+      ],
+      "expected_filters": {
+        "person_name": "Youssef Mansour"
+      },
+      "expected_ids": [
+        "people|Youssef Mansour (يوسف منصور)"
+      ],
+      "retrieved_ids": [],
+      "missing_ids": [
+        "people|Youssef Mansour (يوسف منصور)"
+      ],
+      "extra_ids": [],
+      "block_acc": false,
+      "em": false,
+      "recall": 0.0,
+      "precision": 0.0,
+      "zero_hit": null
+    },
+    {
+      "query_id": "Q039",
+      "patient_id": "P007",
+      "query_type": "temporal_filtering",
+      "query_ar": "اتغدينا إيه يوم الجمعة مع العيلة؟",
+      "error": "router: Error code: 429",
+      "plan": null,
+      "expected_blocks": [
+        "daily_logs_and_events"
+      ],
+      "expected_filters": {
+        "date": "2026-12-11",
+        "category": "social"
+      },
+      "expected_ids": [
+        "daily_logs_and_events|2026-12-11|14:00-16:00|social"
+      ],
+      "retrieved_ids": [],
+      "missing_ids": [
+        "daily_logs_and_events|2026-12-11|14:00-16:00|social"
+      ],
+      "extra_ids": [],
+      "block_acc": false,
+      "em": false,
+      "recall": 0.0,
+      "precision": 0.0,
+      "zero_hit": null
+    },
+    {
+      "query_id": "Q040",
+      "patient_id": "P007",
+      "query_type": "status_missed",
+      "query_ar": "هل فوتت الفطار يوم السبت؟",
+      "error": "router: Error code: 429",
+      "plan": null,
+      "expected_blocks": [
+        "daily_logs_and_events"
+      ],
+      "expected_filters": {
+        "date": "2026-12-12",
+        "category": "meal",
+        "status": "missed"
+      },
+      "expected_ids": [
+        "daily_logs_and_events|2026-12-12|08:30-09:00|meal"
+      ],
+      "retrieved_ids": [],
+      "missing_ids": [
+        "daily_logs_and_events|2026-12-12|08:30-09:00|meal"
+      ],
+      "extra_ids": [],
+      "block_acc": false,
+      "em": false,
+      "recall": 0.0,
+      "precision": 0.0,
+      "zero_hit": null
+    },
+    {
+      "query_id": "Q041",
+      "patient_id": "P007",
+      "query_type": "status_missed",
+      "query_ar": "إيه الخطط اللي لسه جاية النهاردة بعد الضهر وبالليل؟",
+      "error": "router: Error code: 429",
+      "plan": null,
+      "expected_blocks": [
+        "daily_logs_and_events"
+      ],
+      "expected_filters": {
+        "date": "2026-12-13",
+        "status": "scheduled"
+      },
+      "expected_ids": [
+        "daily_logs_and_events|2026-12-13|16:00-17:00|activity",
+        "daily_logs_and_events|2026-12-13|20:00-20:15|medication"
+      ],
+      "retrieved_ids": [],
+      "missing_ids": [
+        "daily_logs_and_events|2026-12-13|16:00-17:00|activity",
+        "daily_logs_and_events|2026-12-13|20:00-20:15|medication"
+      ],
+      "extra_ids": [],
+      "block_acc": false,
+      "em": false,
+      "recall": 0.0,
+      "precision": 0.0,
+      "zero_hit": null
+    },
+    {
+      "query_id": "Q042",
+      "patient_id": "P007",
+      "query_type": "unanswerable",
+      "query_ar": "هو ابني هشام متجوز وعنده كام ولد؟",
+      "error": "router: Error code: 429",
+      "plan": null,
+      "expected_blocks": [],
+      "expected_filters": {},
+      "expected_ids": [],
+      "retrieved_ids": [],
+      "missing_ids": [],
+      "extra_ids": [],
+      "block_acc": false,
+      "em": false,
+      "recall": null,
+      "precision": null,
+      "zero_hit": false
+    },
+    {
+      "query_id": "Q043",
+      "patient_id": "P008",
+      "query_type": "static_exact",
+      "query_ar": "إيه الأدوية اللي باخدها الصبح وبالليل؟",
+      "error": "router: Error code: 429",
+      "plan": null,
+      "expected_blocks": [
+        "medical_profile"
+      ],
+      "expected_filters": {},
+      "expected_ids": [
+        "medical_profile|medications"
+      ],
+      "retrieved_ids": [],
+      "missing_ids": [
+        "medical_profile|medications"
+      ],
+      "extra_ids": [],
+      "block_acc": false,
+      "em": false,
+      "recall": 0.0,
+      "precision": 0.0,
+      "zero_hit": null
+    },
+    {
+      "query_id": "Q044",
+      "patient_id": "P008",
+      "query_type": "person_whereabouts",
+      "query_ar": "بنتي ليلى فين دلوقتي وهترجع الساعة كام؟",
+      "error": "router: Error code: 429",
+      "plan": null,
+      "expected_blocks": [
+        "people"
+      ],
+      "expected_filters": {
+        "person_name": "Laila El-Mansoury"
+      },
+      "expected_ids": [
+        "people|Laila El-Mansoury (ليلى المنصوري)"
+      ],
+      "retrieved_ids": [],
+      "missing_ids": [
+        "people|Laila El-Mansoury (ليلى المنصوري)"
+      ],
+      "extra_ids": [],
+      "block_acc": false,
+      "em": false,
+      "recall": 0.0,
+      "precision": 0.0,
+      "zero_hit": null
+    },
+    {
+      "query_id": "Q045",
+      "patient_id": "P008",
+      "query_type": "temporal_filtering",
+      "query_ar": "أنا فطرت إيه النهاردة الصبح؟",
+      "error": "router: Error code: 429",
+      "plan": null,
+      "expected_blocks": [
+        "daily_logs_and_events"
+      ],
+      "expected_filters": {
+        "date": "2026-12-13",
+        "category": "meal"
+      },
+      "expected_ids": [
+        "daily_logs_and_events|2026-12-13|08:30-09:00|meal"
+      ],
+      "retrieved_ids": [],
+      "missing_ids": [
+        "daily_logs_and_events|2026-12-13|08:30-09:00|meal"
+      ],
+      "extra_ids": [],
+      "block_acc": false,
+      "em": false,
+      "recall": 0.0,
+      "precision": 0.0,
+      "zero_hit": null
+    },
+    {
+      "query_id": "Q046",
+      "patient_id": "P008",
+      "query_type": "status_missed",
+      "query_ar": "هل أنا فوتت دوا السكر إمبارح بالليل؟",
+      "error": "router: Error code: 429",
+      "plan": null,
+      "expected_blocks": [
+        "daily_logs_and_events"
+      ],
+      "expected_filters": {
+        "date": "2026-12-12",
+        "category": "medication",
+        "status": "missed"
+      },
+      "expected_ids": [
+        "daily_logs_and_events|2026-12-12|20:00-20:15|medication"
+      ],
+      "retrieved_ids": [],
+      "missing_ids": [
+        "daily_logs_and_events|2026-12-12|20:00-20:15|medication"
+      ],
+      "extra_ids": [],
+      "block_acc": false,
+      "em": false,
+      "recall": 0.0,
+      "precision": 0.0,
+      "zero_hit": null
+    },
+    {
+      "query_id": "Q047",
+      "patient_id": "P008",
+      "query_type": "static_exact",
+      "query_ar": "إيه الحاجات اللي بتساعدني أرتاح وأهدى؟",
+      "error": "router: Error code: 429",
+      "plan": null,
+      "expected_blocks": [
+        "care_and_safety"
+      ],
+      "expected_filters": {},
+      "expected_ids": [
+        "care_and_safety|comfort_preferences"
+      ],
+      "retrieved_ids": [],
+      "missing_ids": [
+        "care_and_safety|comfort_preferences"
+      ],
+      "extra_ids": [],
+      "block_acc": false,
+      "em": false,
+      "recall": 0.0,
+      "precision": 0.0,
+      "zero_hit": null
+    },
+    {
+      "query_id": "Q048",
+      "patient_id": "P008",
+      "query_type": "unanswerable",
+      "query_ar": "قياس ضغطي النهاردة الصبح كان كام؟",
+      "error": "router: Error code: 429",
+      "plan": null,
+      "expected_blocks": [],
+      "expected_filters": {},
+      "expected_ids": [],
+      "retrieved_ids": [],
+      "missing_ids": [],
+      "extra_ids": [],
+      "block_acc": false,
+      "em": false,
+      "recall": null,
+      "precision": null,
+      "zero_hit": false
+    },
+    {
+      "query_id": "Q049",
+      "patient_id": "P009",
+      "query_type": "static_exact",
+      "query_ar": "إيه الأكلات والمشروبات اللي بحبها؟",
+      "error": "router: Error code: 429",
+      "plan": null,
+      "expected_blocks": [
+        "life_history_and_preferences"
+      ],
+      "expected_filters": {},
+      "expected_ids": [
+        "life_history_and_preferences|favorites"
+      ],
+      "retrieved_ids": [],
+      "missing_ids": [
+        "life_history_and_preferences|favorites"
+      ],
+      "extra_ids": [],
+      "block_acc": false,
+      "em": false,
+      "recall": 0.0,
+      "precision": 0.0,
+      "zero_hit": null
+    },
+    {
+      "query_id": "Q050",
+      "patient_id": "P009",
+      "query_type": "person_whereabouts",
+      "query_ar": "ابني عماد فين دلوقتي وهيكلمني إمتى؟",
+      "error": "router: Error code: 503",
+      "plan": null,
+      "expected_blocks": [
+        "people"
+      ],
+      "expected_filters": {
+        "person_name": "Emad Sidhom"
+      },
+      "expected_ids": [
+        "people|Emad Sidhom (عماد سيدهم)"
+      ],
+      "retrieved_ids": [],
+      "missing_ids": [
+        "people|Emad Sidhom (عماد سيدهم)"
+      ],
+      "extra_ids": [],
+      "block_acc": false,
+      "em": false,
+      "recall": 0.0,
+      "precision": 0.0,
+      "zero_hit": null
+    },
+    {
+      "query_id": "Q051",
+      "patient_id": "P009",
+      "query_type": "person_whereabouts",
+      "query_ar": "مرفت بتشتغل في الصيدلية أيام إيه؟",
+      "error": "router: Error code: 429",
+      "plan": null,
+      "expected_blocks": [
+        "people"
+      ],
+      "expected_filters": {
+        "person_name": "Mervat Tawfik"
+      },
+      "expected_ids": [
+        "people|Mervat Tawfik (مرفت توفيق)"
+      ],
+      "retrieved_ids": [],
+      "missing_ids": [
+        "people|Mervat Tawfik (مرفت توفيق)"
+      ],
+      "extra_ids": [],
+      "block_acc": false,
+      "em": false,
+      "recall": 0.0,
+      "precision": 0.0,
+      "zero_hit": null
+    },
+    {
+      "query_id": "Q052",
+      "patient_id": "P009",
+      "query_type": "temporal_filtering",
+      "query_ar": "مين جه معايا قداس النهاردة؟",
+      "error": "router: Error code: 429",
+      "plan": null,
+      "expected_blocks": [
+        "daily_logs_and_events"
+      ],
+      "expected_filters": {
+        "date": "2026-12-13",
+        "category": "religious"
+      },
+      "expected_ids": [
+        "daily_logs_and_events|2026-12-13|10:00-11:30|religious"
+      ],
+      "retrieved_ids": [],
+      "missing_ids": [
+        "daily_logs_and_events|2026-12-13|10:00-11:30|religious"
+      ],
+      "extra_ids": [],
+      "block_acc": false,
+      "em": false,
+      "recall": 0.0,
+      "precision": 0.0,
+      "zero_hit": null
+    },
+    {
+      "query_id": "Q053",
+      "patient_id": "P009",
+      "query_type": "status_missed",
+      "query_ar": "أنا نسيت آخد أدوية بالليل إمبارح؟",
+      "error": "router: Error code: 429",
+      "plan": null,
+      "expected_blocks": [
+        "daily_logs_and_events"
+      ],
+      "expected_filters": {
+        "date": "2026-12-12",
+        "category": "medication",
+        "status": "missed"
+      },
+      "expected_ids": [
+        "daily_logs_and_events|2026-12-12|20:00-20:15|medication"
+      ],
+      "retrieved_ids": [],
+      "missing_ids": [
+        "daily_logs_and_events|2026-12-12|20:00-20:15|medication"
+      ],
+      "extra_ids": [],
+      "block_acc": false,
+      "em": false,
+      "recall": 0.0,
+      "precision": 0.0,
+      "zero_hit": null
+    },
+    {
+      "query_id": "Q054",
+      "patient_id": "P009",
+      "query_type": "unanswerable",
+      "query_ar": "هو ابني نبيل اشترى عربية جديدة نوعها إيه؟",
+      "error": "router: Error code: 429",
+      "plan": null,
+      "expected_blocks": [],
+      "expected_filters": {},
+      "expected_ids": [],
+      "retrieved_ids": [],
+      "missing_ids": [],
+      "extra_ids": [],
+      "block_acc": false,
+      "em": false,
+      "recall": null,
+      "precision": null,
+      "zero_hit": false
+    },
+    {
+      "query_id": "Q055",
+      "patient_id": "P010",
+      "query_type": "static_exact",
+      "query_ar": "أنا اتولدت فين وعندي كام سنة؟",
+      "error": "router: Error code: 429",
+      "plan": null,
+      "expected_blocks": [
+        "user_profile"
+      ],
+      "expected_filters": {},
+      "expected_ids": [
+        "user_profile|age",
+        "user_profile|birthplace"
+      ],
+      "retrieved_ids": [],
+      "missing_ids": [
+        "user_profile|age",
+        "user_profile|birthplace"
+      ],
+      "extra_ids": [],
+      "block_acc": false,
+      "em": false,
+      "recall": 0.0,
+      "precision": 0.0,
+      "zero_hit": null
+    },
+    {
+      "query_id": "Q056",
+      "patient_id": "P010",
+      "query_type": "person_whereabouts",
+      "query_ar": "حفيدي ياسين فين دلوقتي وهيرجع الساعة كام؟",
+      "error": "router: Error code: 429",
+      "plan": null,
+      "expected_blocks": [
+        "people"
+      ],
+      "expected_filters": {
+        "person_name": "Yassin El-Banna"
+      },
+      "expected_ids": [
+        "people|Yassin El-Banna (ياسين البنا)"
+      ],
+      "retrieved_ids": [],
+      "missing_ids": [
+        "people|Yassin El-Banna (ياسين البنا)"
+      ],
+      "extra_ids": [],
+      "block_acc": false,
+      "em": false,
+      "recall": 0.0,
+      "precision": 0.0,
+      "zero_hit": null
+    },
+    {
+      "query_id": "Q057",
+      "patient_id": "P010",
+      "query_type": "temporal_filtering",
+      "query_ar": "مين كان معايا في جلسة الذاكرة إمبارح؟",
+      "error": "router: Error code: 429",
+      "plan": null,
+      "expected_blocks": [
+        "daily_logs_and_events"
+      ],
+      "expected_filters": {
+        "date": "2026-12-12",
+        "category": "therapy"
+      },
+      "expected_ids": [
+        "daily_logs_and_events|2026-12-12|16:00-17:00|therapy"
+      ],
+      "retrieved_ids": [],
+      "missing_ids": [
+        "daily_logs_and_events|2026-12-12|16:00-17:00|therapy"
+      ],
+      "extra_ids": [],
+      "block_acc": false,
+      "em": false,
+      "recall": 0.0,
+      "precision": 0.0,
+      "zero_hit": null
+    },
+    {
+      "query_id": "Q058",
+      "patient_id": "P010",
+      "query_type": "status_missed",
+      "query_ar": "أنا ما فطرتش ليه يوم السبت؟",
+      "error": "router: Error code: 429",
+      "plan": null,
+      "expected_blocks": [
+        "daily_logs_and_events"
+      ],
+      "expected_filters": {
+        "date": "2026-12-12",
+        "category": "meal",
+        "status": "missed"
+      },
+      "expected_ids": [
+        "daily_logs_and_events|2026-12-12|08:30-09:00|meal"
+      ],
+      "retrieved_ids": [],
+      "missing_ids": [
+        "daily_logs_and_events|2026-12-12|08:30-09:00|meal"
+      ],
+      "extra_ids": [],
+      "block_acc": false,
+      "em": false,
+      "recall": 0.0,
+      "precision": 0.0,
+      "zero_hit": null
+    },
+    {
+      "query_id": "Q059",
+      "patient_id": "P010",
+      "query_type": "temporal_filtering",
+      "query_ar": "أنا أخدت دوا الصبح النهاردة؟",
+      "error": "router: Error code: 429",
+      "plan": null,
+      "expected_blocks": [
+        "daily_logs_and_events"
+      ],
+      "expected_filters": {
+        "date": "2026-12-13",
+        "category": "medication"
+      },
+      "expected_ids": [
+        "daily_logs_and_events|2026-12-13|08:00-08:15|medication",
+        "daily_logs_and_events|2026-12-13|20:00-20:15|medication"
+      ],
+      "retrieved_ids": [],
+      "missing_ids": [
+        "daily_logs_and_events|2026-12-13|08:00-08:15|medication",
+        "daily_logs_and_events|2026-12-13|20:00-20:15|medication"
+      ],
+      "extra_ids": [],
+      "block_acc": false,
+      "em": false,
+      "recall": 0.0,
+      "precision": 0.0,
+      "zero_hit": null
+    },
+    {
+      "query_id": "Q060",
+      "patient_id": "P010",
+      "query_type": "unanswerable",
+      "query_ar": "معاشي بينزل في البنك يوم كام في الشهر؟",
+      "error": "router: Error code: 429",
+      "plan": null,
+      "expected_blocks": [],
+      "expected_filters": {},
+      "expected_ids": [],
+      "retrieved_ids": [],
+      "missing_ids": [],
+      "extra_ids": [],
+      "block_acc": false,
+      "em": false,
+      "recall": null,
+      "precision": null,
+      "zero_hit": false
+    }
+  ]
+}

@@ -1,0 +1,611 @@
+[
+  {
+    "query_id": "Q001",
+    "patient_id": "P001",
+    "ask_time": "2026-12-13T12:00:00",
+    "query_ar": "أنا عندي حساسية من أدوية إيه؟",
+    "query_type": "static_exact",
+    "expected_blocks": ["medical_profile"],
+    "expected_filters": {},
+    "expected_record_ids": ["medical_profile|allergies"]
+  },
+  {
+    "query_id": "Q002",
+    "patient_id": "P001",
+    "ask_time": "2026-12-13T12:00:00",
+    "query_ar": "بنتي حنان فين دلوقتي وهتكلمني إمتى؟",
+    "query_type": "person_whereabouts",
+    "expected_blocks": ["people"],
+    "expected_filters": {"person_name": "Hanan El-Banna"},
+    "expected_record_ids": ["people|Hanan El-Banna (حنان البنا)"]
+  },
+  {
+    "query_id": "Q003",
+    "patient_id": "P001",
+    "ask_time": "2026-12-13T12:00:00",
+    "query_ar": "أنا فطرت إيه النهاردة الصبح؟",
+    "query_type": "temporal_filtering",
+    "expected_blocks": ["daily_logs_and_events"],
+    "expected_filters": {"date": "2026-12-13", "category": "meal"},
+    "expected_record_ids": ["daily_logs_and_events|2026-12-13|08:30-09:00|meal"]
+  },
+  {
+    "query_id": "Q004",
+    "patient_id": "P001",
+    "ask_time": "2026-12-13T12:00:00",
+    "query_ar": "هل أنا فوتت الفطار إمبارح؟",
+    "query_type": "status_missed",
+    "expected_blocks": ["daily_logs_and_events"],
+    "expected_filters": {"date": "2026-12-12", "category": "meal", "status": "missed"},
+    "expected_record_ids": ["daily_logs_and_events|2026-12-12|08:30-09:00|meal"]
+  },
+  {
+    "query_id": "Q005",
+    "patient_id": "P001",
+    "ask_time": "2026-12-13T12:00:00",
+    "query_ar": "إيه اللي لسه ورايا النهاردة؟",
+    "query_type": "status_missed",
+    "expected_blocks": ["daily_logs_and_events"],
+    "expected_filters": {"date": "2026-12-13", "status": "scheduled"},
+    "expected_record_ids": [
+      "daily_logs_and_events|2026-12-13|16:00-17:00|activity",
+      "daily_logs_and_events|2026-12-13|20:00-20:15|medication"
+    ]
+  },
+  {
+    "query_id": "Q006",
+    "patient_id": "P001",
+    "ask_time": "2026-12-13T12:00:00",
+    "query_ar": "هو جوزي سيد سافر أسوان إمتى؟",
+    "query_type": "unanswerable",
+    "expected_blocks": [],
+    "expected_filters": {},
+    "expected_record_ids": []
+  },
+  {
+    "query_id": "Q007",
+    "patient_id": "P002",
+    "ask_time": "2026-12-13T12:00:00",
+    "query_ar": "إيه الأدوية اللي المفروض أخدها ومواعيدها إيه؟",
+    "query_type": "static_exact",
+    "expected_blocks": ["medical_profile"],
+    "expected_filters": {},
+    "expected_record_ids": ["medical_profile|medications"]
+  },
+  {
+    "query_id": "Q008",
+    "patient_id": "P002",
+    "ask_time": "2026-12-13T12:00:00",
+    "query_ar": "ابني طارق فين دلوقتي وهيجي إمتى؟",
+    "query_type": "person_whereabouts",
+    "expected_blocks": ["people"],
+    "expected_filters": {"person_name": "Tarek El-Shazly"},
+    "expected_record_ids": ["people|Tarek El-Shazly (طارق الشاذلي)"]
+  },
+  {
+    "query_id": "Q009",
+    "patient_id": "P002",
+    "ask_time": "2026-12-13T12:00:00",
+    "query_ar": "مين جه يتغدى معانا يوم الجمعة؟",
+    "query_type": "temporal_filtering",
+    "expected_blocks": ["daily_logs_and_events"],
+    "expected_filters": {"date": "2026-12-11", "category": "social"},
+    "expected_record_ids": ["daily_logs_and_events|2026-12-11|14:00-16:00|social"]
+  },
+  {
+    "query_id": "Q010",
+    "patient_id": "P002",
+    "ask_time": "2026-12-13T12:00:00",
+    "query_ar": "هل أنا فوتت دوا بالليل إمبارح؟",
+    "query_type": "status_missed",
+    "expected_blocks": ["daily_logs_and_events"],
+    "expected_filters": {"date": "2026-12-12", "category": "medication", "status": "missed"},
+    "expected_record_ids": ["daily_logs_and_events|2026-12-12|20:00-20:15|medication"]
+  },
+  {
+    "query_id": "Q011",
+    "patient_id": "P002",
+    "ask_time": "2026-12-13T12:00:00",
+    "query_ar": "إيه الحاجات اللي بتضايقني وتوترني؟",
+    "query_type": "static_exact",
+    "expected_blocks": ["care_and_safety"],
+    "expected_filters": {},
+    "expected_record_ids": ["care_and_safety|emotional_triggers"]
+  },
+  {
+    "query_id": "Q012",
+    "patient_id": "P002",
+    "ask_time": "2026-12-13T12:00:00",
+    "query_ar": "نتيجة تحليل السكر التراكمي بتاعي الشهر اللي فات كانت كام؟",
+    "query_type": "unanswerable",
+    "expected_blocks": [],
+    "expected_filters": {},
+    "expected_record_ids": []
+  },
+  {
+    "query_id": "Q013",
+    "patient_id": "P003",
+    "ask_time": "2026-12-13T12:00:00",
+    "query_ar": "مين رقم الطوارئ بتاعي؟",
+    "query_type": "static_exact",
+    "expected_blocks": ["care_and_safety"],
+    "expected_filters": {},
+    "expected_record_ids": ["care_and_safety|emergency_contact"]
+  },
+  {
+    "query_id": "Q014",
+    "patient_id": "P003",
+    "ask_time": "2026-12-13T12:00:00",
+    "query_ar": "مينا ابني فين دلوقتي؟",
+    "query_type": "person_whereabouts",
+    "expected_blocks": ["people"],
+    "expected_filters": {"person_name": "Mina Wagdy"},
+    "expected_record_ids": ["people|Mina Wagdy (مينا وجدي)"]
+  },
+  {
+    "query_id": "Q015",
+    "patient_id": "P003",
+    "ask_time": "2026-12-13T12:00:00",
+    "query_ar": "سميرة بتيجي الشقة أيام إيه عادةً؟",
+    "query_type": "person_whereabouts",
+    "expected_blocks": ["people"],
+    "expected_filters": {"person_name": "Samira Guirguis"},
+    "expected_record_ids": ["people|Samira Guirguis (سميرة جرجس)"]
+  },
+  {
+    "query_id": "Q016",
+    "patient_id": "P003",
+    "ask_time": "2026-12-13T12:00:00",
+    "query_ar": "أنا رحت القداس النهاردة مع مين؟",
+    "query_type": "temporal_filtering",
+    "expected_blocks": ["daily_logs_and_events"],
+    "expected_filters": {"date": "2026-12-13", "category": "religious"},
+    "expected_record_ids": ["daily_logs_and_events|2026-12-13|10:00-11:30|religious"]
+  },
+  {
+    "query_id": "Q017",
+    "patient_id": "P003",
+    "ask_time": "2026-12-13T12:00:00",
+    "query_ar": "هو أنا نسيت آخد دوا إمبارح بالليل؟",
+    "query_type": "status_missed",
+    "expected_blocks": ["daily_logs_and_events"],
+    "expected_filters": {"date": "2026-12-12", "category": "medication", "status": "missed"},
+    "expected_record_ids": ["daily_logs_and_events|2026-12-12|20:00-20:15|medication"]
+  },
+  {
+    "query_id": "Q018",
+    "patient_id": "P003",
+    "ask_time": "2026-12-13T12:00:00",
+    "query_ar": "ميعاد دكتور العيون بتاعي الأسبوع الجاي يوم إيه؟",
+    "query_type": "unanswerable",
+    "expected_blocks": [],
+    "expected_filters": {},
+    "expected_record_ids": []
+  },
+  {
+    "query_id": "Q019",
+    "patient_id": "P004",
+    "ask_time": "2026-12-13T12:00:00",
+    "query_ar": "أنا كنت بشتغل إيه زمان؟",
+    "query_type": "static_exact",
+    "expected_blocks": ["life_history_and_preferences"],
+    "expected_filters": {},
+    "expected_record_ids": ["life_history_and_preferences|former_career"]
+  },
+  {
+    "query_id": "Q020",
+    "patient_id": "P004",
+    "ask_time": "2026-12-13T12:00:00",
+    "query_ar": "بنتي هبة فين دلوقتي وهتيجي إمتى؟",
+    "query_type": "person_whereabouts",
+    "expected_blocks": ["people"],
+    "expected_filters": {"person_name": "Heba Mansour"},
+    "expected_record_ids": ["people|Heba Mansour (هبة منصور)"]
+  },
+  {
+    "query_id": "Q021",
+    "patient_id": "P004",
+    "ask_time": "2026-12-13T12:00:00",
+    "query_ar": "أنا أكلت إيه على الفطار النهاردة؟",
+    "query_type": "temporal_filtering",
+    "expected_blocks": ["daily_logs_and_events"],
+    "expected_filters": {"date": "2026-12-13", "category": "meal"},
+    "expected_record_ids": ["daily_logs_and_events|2026-12-13|08:30-09:00|meal"]
+  },
+  {
+    "query_id": "Q022",
+    "patient_id": "P004",
+    "ask_time": "2026-12-13T12:00:00",
+    "query_ar": "ليه ما فطرتش إمبارح الصبح؟",
+    "query_type": "status_missed",
+    "expected_blocks": ["daily_logs_and_events"],
+    "expected_filters": {"date": "2026-12-12", "category": "meal", "status": "missed"},
+    "expected_record_ids": ["daily_logs_and_events|2026-12-12|08:30-09:00|meal"]
+  },
+  {
+    "query_id": "Q023",
+    "patient_id": "P004",
+    "ask_time": "2026-12-13T12:00:00",
+    "query_ar": "إيه الحاجات اللي بتهديني لما أكون متوترة؟",
+    "query_type": "static_exact",
+    "expected_blocks": ["care_and_safety"],
+    "expected_filters": {},
+    "expected_record_ids": ["care_and_safety|comfort_preferences"]
+  },
+  {
+    "query_id": "Q024",
+    "patient_id": "P004",
+    "ask_time": "2026-12-13T12:00:00",
+    "query_ar": "رقم تليفون دكتور القلب بتاعي في إسكندرية إيه؟",
+    "query_type": "unanswerable",
+    "expected_blocks": [],
+    "expected_filters": {},
+    "expected_record_ids": []
+  },
+  {
+    "query_id": "Q025",
+    "patient_id": "P005",
+    "ask_time": "2026-12-13T12:00:00",
+    "query_ar": "أنا ساكنة فين ومع مين؟",
+    "query_type": "static_exact",
+    "expected_blocks": ["user_profile"],
+    "expected_filters": {},
+    "expected_record_ids": ["user_profile|location", "user_profile|living_situation"]
+  },
+  {
+    "query_id": "Q026",
+    "patient_id": "P005",
+    "ask_time": "2026-12-13T12:00:00",
+    "query_ar": "عزة بنتي فين دلوقتي وهتيجي إمتى؟",
+    "query_type": "person_whereabouts",
+    "expected_blocks": ["people"],
+    "expected_filters": {"person_name": "Azza El-Attar"},
+    "expected_record_ids": ["people|Azza El-Attar (عزة العطار)"]
+  },
+  {
+    "query_id": "Q027",
+    "patient_id": "P005",
+    "ask_time": "2026-12-13T12:00:00",
+    "query_ar": "عملت إيه في جلسة الذاكرة إمبارح؟",
+    "query_type": "temporal_filtering",
+    "expected_blocks": ["daily_logs_and_events"],
+    "expected_filters": {"date": "2026-12-12", "category": "therapy"},
+    "expected_record_ids": ["daily_logs_and_events|2026-12-12|16:00-17:00|therapy"]
+  },
+  {
+    "query_id": "Q028",
+    "patient_id": "P005",
+    "ask_time": "2026-12-13T12:00:00",
+    "query_ar": "هو أنا فوتت أي دوا إمبارح؟",
+    "query_type": "status_missed",
+    "expected_blocks": ["daily_logs_and_events"],
+    "expected_filters": {"date": "2026-12-12", "category": "medication", "status": "missed"},
+    "expected_record_ids": ["daily_logs_and_events|2026-12-12|20:00-20:15|medication"]
+  },
+  {
+    "query_id": "Q029",
+    "patient_id": "P005",
+    "ask_time": "2026-12-13T12:00:00",
+    "query_ar": "فطرت إيه يوم الجمعة اللي فات؟",
+    "query_type": "temporal_filtering",
+    "expected_blocks": ["daily_logs_and_events"],
+    "expected_filters": {"date": "2026-12-11", "category": "meal"},
+    "expected_record_ids": ["daily_logs_and_events|2026-12-11|08:30-09:00|meal"]
+  },
+  {
+    "query_id": "Q030",
+    "patient_id": "P005",
+    "ask_time": "2026-12-13T12:00:00",
+    "query_ar": "رقم بطاقتي الشخصية إيه؟",
+    "query_type": "unanswerable",
+    "expected_blocks": [],
+    "expected_filters": {},
+    "expected_record_ids": []
+  },
+  {
+    "query_id": "Q031",
+    "patient_id": "P006",
+    "ask_time": "2026-12-13T12:00:00",
+    "query_ar": "إيه تشخيصي والأمراض اللي عندي؟",
+    "query_type": "static_exact",
+    "expected_blocks": ["medical_profile"],
+    "expected_filters": {},
+    "expected_record_ids": ["medical_profile|diagnosis", "medical_profile|comorbidities"]
+  },
+  {
+    "query_id": "Q032",
+    "patient_id": "P006",
+    "ask_time": "2026-12-13T12:00:00",
+    "query_ar": "ابني جرجس فين دلوقتي وهيكلمني إمتى؟",
+    "query_type": "person_whereabouts",
+    "expected_blocks": ["people"],
+    "expected_filters": {"person_name": "Girgis Mansour"},
+    "expected_record_ids": ["people|Girgis Mansour (جرجس منصور)"]
+  },
+  {
+    "query_id": "Q033",
+    "patient_id": "P006",
+    "ask_time": "2026-12-13T12:00:00",
+    "query_ar": "أختي عايدة بتزورني إمتى عادةً؟",
+    "query_type": "person_whereabouts",
+    "expected_blocks": ["people"],
+    "expected_filters": {"person_name": "Aida Tadros"},
+    "expected_record_ids": ["people|Aida Tadros (عايدة تادرس)"]
+  },
+  {
+    "query_id": "Q034",
+    "patient_id": "P006",
+    "ask_time": "2026-12-13T12:00:00",
+    "query_ar": "رحت الكنيسة النهاردة الصبح مع مين؟",
+    "query_type": "temporal_filtering",
+    "expected_blocks": ["daily_logs_and_events"],
+    "expected_filters": {"date": "2026-12-13", "category": "religious"},
+    "expected_record_ids": ["daily_logs_and_events|2026-12-13|10:00-11:30|religious"]
+  },
+  {
+    "query_id": "Q035",
+    "patient_id": "P006",
+    "ask_time": "2026-12-13T12:00:00",
+    "query_ar": "أنا أخدت دوا بالليل إمبارح ولا نسيته؟",
+    "query_type": "status_missed",
+    "expected_blocks": ["daily_logs_and_events"],
+    "expected_filters": {"date": "2026-12-12", "category": "medication", "status": "missed"},
+    "expected_record_ids": ["daily_logs_and_events|2026-12-12|20:00-20:15|medication"]
+  },
+  {
+    "query_id": "Q036",
+    "patient_id": "P006",
+    "ask_time": "2026-12-13T12:00:00",
+    "query_ar": "باسورد الواي فاي بتاع شقتي في الزمالك إيه؟",
+    "query_type": "unanswerable",
+    "expected_blocks": [],
+    "expected_filters": {},
+    "expected_record_ids": []
+  },
+  {
+    "query_id": "Q037",
+    "patient_id": "P007",
+    "ask_time": "2026-12-13T12:00:00",
+    "query_ar": "أنا عندي حساسية من إيه بالظبط؟",
+    "query_type": "static_exact",
+    "expected_blocks": ["medical_profile"],
+    "expected_filters": {},
+    "expected_record_ids": ["medical_profile|allergies"]
+  },
+  {
+    "query_id": "Q038",
+    "patient_id": "P007",
+    "ask_time": "2026-12-13T12:00:00",
+    "query_ar": "يوسف ابني فين دلوقتي وهيرجع البيت إمتى؟",
+    "query_type": "person_whereabouts",
+    "expected_blocks": ["people"],
+    "expected_filters": {"person_name": "Youssef Mansour"},
+    "expected_record_ids": ["people|Youssef Mansour (يوسف منصور)"]
+  },
+  {
+    "query_id": "Q039",
+    "patient_id": "P007",
+    "ask_time": "2026-12-13T12:00:00",
+    "query_ar": "اتغدينا إيه يوم الجمعة مع العيلة؟",
+    "query_type": "temporal_filtering",
+    "expected_blocks": ["daily_logs_and_events"],
+    "expected_filters": {"date": "2026-12-11", "category": "social"},
+    "expected_record_ids": ["daily_logs_and_events|2026-12-11|14:00-16:00|social"]
+  },
+  {
+    "query_id": "Q040",
+    "patient_id": "P007",
+    "ask_time": "2026-12-13T12:00:00",
+    "query_ar": "هل فوتت الفطار يوم السبت؟",
+    "query_type": "status_missed",
+    "expected_blocks": ["daily_logs_and_events"],
+    "expected_filters": {"date": "2026-12-12", "category": "meal", "status": "missed"},
+    "expected_record_ids": ["daily_logs_and_events|2026-12-12|08:30-09:00|meal"]
+  },
+  {
+    "query_id": "Q041",
+    "patient_id": "P007",
+    "ask_time": "2026-12-13T12:00:00",
+    "query_ar": "إيه الخطط اللي لسه جاية النهاردة بعد الضهر وبالليل؟",
+    "query_type": "status_missed",
+    "expected_blocks": ["daily_logs_and_events"],
+    "expected_filters": {"date": "2026-12-13", "status": "scheduled"},
+    "expected_record_ids": [
+      "daily_logs_and_events|2026-12-13|16:00-17:00|activity",
+      "daily_logs_and_events|2026-12-13|20:00-20:15|medication"
+    ]
+  },
+  {
+    "query_id": "Q042",
+    "patient_id": "P007",
+    "ask_time": "2026-12-13T12:00:00",
+    "query_ar": "هو ابني هشام متجوز وعنده كام ولد؟",
+    "query_type": "unanswerable",
+    "expected_blocks": [],
+    "expected_filters": {},
+    "expected_record_ids": []
+  },
+  {
+    "query_id": "Q043",
+    "patient_id": "P008",
+    "ask_time": "2026-12-13T12:00:00",
+    "query_ar": "إيه الأدوية اللي باخدها الصبح وبالليل؟",
+    "query_type": "static_exact",
+    "expected_blocks": ["medical_profile"],
+    "expected_filters": {},
+    "expected_record_ids": ["medical_profile|medications"]
+  },
+  {
+    "query_id": "Q044",
+    "patient_id": "P008",
+    "ask_time": "2026-12-13T12:00:00",
+    "query_ar": "بنتي ليلى فين دلوقتي وهترجع الساعة كام؟",
+    "query_type": "person_whereabouts",
+    "expected_blocks": ["people"],
+    "expected_filters": {"person_name": "Laila El-Mansoury"},
+    "expected_record_ids": ["people|Laila El-Mansoury (ليلى المنصوري)"]
+  },
+  {
+    "query_id": "Q045",
+    "patient_id": "P008",
+    "ask_time": "2026-12-13T12:00:00",
+    "query_ar": "أنا فطرت إيه النهاردة الصبح؟",
+    "query_type": "temporal_filtering",
+    "expected_blocks": ["daily_logs_and_events"],
+    "expected_filters": {"date": "2026-12-13", "category": "meal"},
+    "expected_record_ids": ["daily_logs_and_events|2026-12-13|08:30-09:00|meal"]
+  },
+  {
+    "query_id": "Q046",
+    "patient_id": "P008",
+    "ask_time": "2026-12-13T12:00:00",
+    "query_ar": "هل أنا فوتت دوا السكر إمبارح بالليل؟",
+    "query_type": "status_missed",
+    "expected_blocks": ["daily_logs_and_events"],
+    "expected_filters": {"date": "2026-12-12", "category": "medication", "status": "missed"},
+    "expected_record_ids": ["daily_logs_and_events|2026-12-12|20:00-20:15|medication"]
+  },
+  {
+    "query_id": "Q047",
+    "patient_id": "P008",
+    "ask_time": "2026-12-13T12:00:00",
+    "query_ar": "إيه الحاجات اللي بتساعدني أرتاح وأهدى؟",
+    "query_type": "static_exact",
+    "expected_blocks": ["care_and_safety"],
+    "expected_filters": {},
+    "expected_record_ids": ["care_and_safety|comfort_preferences"]
+  },
+  {
+    "query_id": "Q048",
+    "patient_id": "P008",
+    "ask_time": "2026-12-13T12:00:00",
+    "query_ar": "قياس ضغطي النهاردة الصبح كان كام؟",
+    "query_type": "unanswerable",
+    "expected_blocks": [],
+    "expected_filters": {},
+    "expected_record_ids": []
+  },
+  {
+    "query_id": "Q049",
+    "patient_id": "P009",
+    "ask_time": "2026-12-13T12:00:00",
+    "query_ar": "إيه الأكلات والمشروبات اللي بحبها؟",
+    "query_type": "static_exact",
+    "expected_blocks": ["life_history_and_preferences"],
+    "expected_filters": {},
+    "expected_record_ids": ["life_history_and_preferences|favorites"]
+  },
+  {
+    "query_id": "Q050",
+    "patient_id": "P009",
+    "ask_time": "2026-12-13T12:00:00",
+    "query_ar": "ابني عماد فين دلوقتي وهيكلمني إمتى؟",
+    "query_type": "person_whereabouts",
+    "expected_blocks": ["people"],
+    "expected_filters": {"person_name": "Emad Sidhom"},
+    "expected_record_ids": ["people|Emad Sidhom (عماد سيدهم)"]
+  },
+  {
+    "query_id": "Q051",
+    "patient_id": "P009",
+    "ask_time": "2026-12-13T12:00:00",
+    "query_ar": "مرفت بتشتغل في الصيدلية أيام إيه؟",
+    "query_type": "person_whereabouts",
+    "expected_blocks": ["people"],
+    "expected_filters": {"person_name": "Mervat Tawfik"},
+    "expected_record_ids": ["people|Mervat Tawfik (مرفت توفيق)"]
+  },
+  {
+    "query_id": "Q052",
+    "patient_id": "P009",
+    "ask_time": "2026-12-13T12:00:00",
+    "query_ar": "مين جه معايا قداس النهاردة؟",
+    "query_type": "temporal_filtering",
+    "expected_blocks": ["daily_logs_and_events"],
+    "expected_filters": {"date": "2026-12-13", "category": "religious"},
+    "expected_record_ids": ["daily_logs_and_events|2026-12-13|10:00-11:30|religious"]
+  },
+  {
+    "query_id": "Q053",
+    "patient_id": "P009",
+    "ask_time": "2026-12-13T12:00:00",
+    "query_ar": "أنا نسيت آخد أدوية بالليل إمبارح؟",
+    "query_type": "status_missed",
+    "expected_blocks": ["daily_logs_and_events"],
+    "expected_filters": {"date": "2026-12-12", "category": "medication", "status": "missed"},
+    "expected_record_ids": ["daily_logs_and_events|2026-12-12|20:00-20:15|medication"]
+  },
+  {
+    "query_id": "Q054",
+    "patient_id": "P009",
+    "ask_time": "2026-12-13T12:00:00",
+    "query_ar": "هو ابني نبيل اشترى عربية جديدة نوعها إيه؟",
+    "query_type": "unanswerable",
+    "expected_blocks": [],
+    "expected_filters": {},
+    "expected_record_ids": []
+  },
+  {
+    "query_id": "Q055",
+    "patient_id": "P010",
+    "ask_time": "2026-12-13T12:00:00",
+    "query_ar": "أنا اتولدت فين وعندي كام سنة؟",
+    "query_type": "static_exact",
+    "expected_blocks": ["user_profile"],
+    "expected_filters": {},
+    "expected_record_ids": ["user_profile|birthplace", "user_profile|age"]
+  },
+  {
+    "query_id": "Q056",
+    "patient_id": "P010",
+    "ask_time": "2026-12-13T12:00:00",
+    "query_ar": "حفيدي ياسين فين دلوقتي وهيرجع الساعة كام؟",
+    "query_type": "person_whereabouts",
+    "expected_blocks": ["people"],
+    "expected_filters": {"person_name": "Yassin El-Banna"},
+    "expected_record_ids": ["people|Yassin El-Banna (ياسين البنا)"]
+  },
+  {
+    "query_id": "Q057",
+    "patient_id": "P010",
+    "ask_time": "2026-12-13T12:00:00",
+    "query_ar": "مين كان معايا في جلسة الذاكرة إمبارح؟",
+    "query_type": "temporal_filtering",
+    "expected_blocks": ["daily_logs_and_events"],
+    "expected_filters": {"date": "2026-12-12", "category": "therapy"},
+    "expected_record_ids": ["daily_logs_and_events|2026-12-12|16:00-17:00|therapy"]
+  },
+  {
+    "query_id": "Q058",
+    "patient_id": "P010",
+    "ask_time": "2026-12-13T12:00:00",
+    "query_ar": "أنا ما فطرتش ليه يوم السبت؟",
+    "query_type": "status_missed",
+    "expected_blocks": ["daily_logs_and_events"],
+    "expected_filters": {"date": "2026-12-12", "category": "meal", "status": "missed"},
+    "expected_record_ids": ["daily_logs_and_events|2026-12-12|08:30-09:00|meal"]
+  },
+  {
+    "query_id": "Q059",
+    "patient_id": "P010",
+    "ask_time": "2026-12-13T12:00:00",
+    "query_ar": "أنا أخدت دوا الصبح النهاردة؟",
+    "query_type": "temporal_filtering",
+    "expected_blocks": ["daily_logs_and_events"],
+    "expected_filters": {"date": "2026-12-13", "category": "medication"},
+    "expected_record_ids": [
+      "daily_logs_and_events|2026-12-13|08:00-08:15|medication",
+      "daily_logs_and_events|2026-12-13|20:00-20:15|medication"
+    ]
+  },
+  {
+    "query_id": "Q060",
+    "patient_id": "P010",
+    "ask_time": "2026-12-13T12:00:00",
+    "query_ar": "معاشي بينزل في البنك يوم كام في الشهر؟",
+    "query_type": "unanswerable",
+    "expected_blocks": [],
+    "expected_filters": {},
+    "expected_record_ids": []
+  }
+]

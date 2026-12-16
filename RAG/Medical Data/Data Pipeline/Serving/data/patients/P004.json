@@ -1,0 +1,337 @@
+{
+  "patient_id": "P004",
+  "user_profile": {
+    "name": "Kawthar El-Shenawy (كوثر الشناوي)",
+    "nickname": "Abla Kawthar (أبلة كوثر)",
+    "gender": "Female",
+    "age": 78,
+    "birthday": "1948-03-28",
+    "birthplace": "Moharam Bek, Alexandria",
+    "ethnicity": "Egyptian",
+    "religion": "Muslim",
+    "first_language": "Arabic (Egyptian)",
+    "location": "Smouha, Alexandria",
+    "living_situation": "Widowed former schoolteacher living in her longtime apartment with a sunny balcony in Smouha, Alexandria, supported daily by daytime caregiver Soheir Abdel-Aziz (سهير عبد العزيز) and close oversight from her daughter Heba Mansour (هبة منصور)."
+  },
+  "life_history_and_preferences": {
+    "former_career": "Primary school Arabic language teacher in Alexandria for thirty-five years",
+    "daily_habits": [
+      "Wakes early for Fajr prayer and listens to Quran recitation on the radio",
+      "Eats breakfast around 08:30 with warm yansoon or karkadeh",
+      "Checks her balcony pots of jasmine, basil, and mint in the morning",
+      "Prays Dhuhr and Asr at home and rests briefly in the early afternoon",
+      "Enjoys warm sahlab and classic Sayed Darwish (سيد درويش) or Mohamed Mounir (محمد منير) songs in the late afternoon"
+    ],
+    "hobbies_and_skills": [
+      "Balcony gardening with flowering plants and culinary herbs",
+      "Playing backgammon with visiting family members",
+      "Listening to Mohamed Mounir (محمد منير) songs and Sayed Darwish (سيد درويش) songs",
+      "Reciting classic Arabic poetry from her teaching years",
+      "Supervising family recipes such as mahshi and macaronah bechamel"
+    ],
+    "favorites": [
+      "Shakshuka and fresh falafel for breakfast",
+      "Mahshi, grilled fish, and macaronah bechamel for Friday lunch",
+      "Warm sahlab, yansoon, and chilled karkadeh",
+      "Mohamed Mounir (محمد منير) songs and Sayed Darwish (سيد درويش) songs",
+      "Friendly games of backgammon on her Smouha balcony"
+    ],
+    "future_aspirations": "Hopes to see all four of her children settled in their careers and personal lives, spend more joyful weekends with her grandchildren, and keep tending her beloved balcony plants."
+  },
+  "medical_profile": {
+    "diagnosis": "Alzheimer's Disease (Mild-to-Moderate)",
+    "comorbidities": [
+      "Hypertension",
+      "Dyslipidemia"
+    ],
+    "allergies": [
+      "ACE inhibitors"
+    ],
+    "medications": [
+      {
+        "name": "Donepezil (Aricept)",
+        "dosage": "10mg",
+        "schedule": "Once daily at 20:00",
+        "purpose": "Cognitive support"
+      },
+      {
+        "name": "Amlodipine (Norvasc)",
+        "dosage": "5mg",
+        "schedule": "Once daily at 08:00",
+        "purpose": "Blood pressure"
+      },
+      {
+        "name": "Atorvastatin (Lipitor)",
+        "dosage": "20mg",
+        "schedule": "Once daily at 20:00",
+        "purpose": "Cholesterol"
+      }
+    ],
+    "treatments": [
+      "Weekly structured cognitive reminiscence sessions using teaching photos and Egyptian music",
+      "Consistent daily routine supported by visual cues on her balcony and kitchen",
+      "Guided sensory plant-care activities to support orientation and calm mood",
+      "Regular social engagement through Friday family lunches and phone calls"
+    ],
+    "behavioral_and_memory_challenges": [
+      "Forgets the names of plants she has cared for on her balcony for many years",
+      "Sometimes forgets to water her plants without gentle reminders",
+      "Has difficulty recognizing some longtime neighbors in her Smouha building",
+      "Becomes tearful or frustrated when she cannot recall details from her teaching career",
+      "Occasionally loses track of morning meal routines when alone on weekends"
+    ]
+  },
+  "care_and_safety": {
+    "comfort_preferences": [
+      "Warm cup of sahlab or yansoon during moments of anxiety",
+      "Listening to familiar Mohamed Mounir (محمد منير) songs or Sayed Darwish (سيد درويش) songs",
+      "Sitting quietly among her balcony plants in the afternoon sun",
+      "Gentle, respectful reassurance from Heba Mansour (هبة منصور) without being quizzed",
+      "Reminiscing proudly about her former students and schoolteaching years"
+    ],
+    "emotional_triggers": [
+      "Forgetting the names of her favorite balcony plants",
+      "Any mention of leaving her Smouha apartment for a nursing home",
+      "Feeling rushed or corrected abruptly when searching for a word",
+      "Not recognizing a longtime neighbor in the elevator or hallway",
+      "Sudden loud noises or unexpected changes to her afternoon schedule"
+    ],
+    "support_networks": [
+      "Close daily involvement from Heba Mansour (هبة منصور), who is considering moving Kawthar El-Shenawy (كوثر الشناوي) closer to her and hiring a part-time gardener",
+      "Regular calls and visits from Naglaa Mansour (نجلاء منصور), Rania Mansour (رانيا منصور), and Karim Mansour (كريم منصور)",
+      "Daytime home support from Soheir Abdel-Aziz (سهير عبد العزيز)",
+      "Women's Quran study circle and friendly community at her local Smouha mosque",
+      "Warm visits and greetings from former students in Alexandria"
+    ],
+    "emergency_contact": {
+      "name": "Heba Mansour (هبة منصور)",
+      "relation": "Daughter",
+      "phone": "+20-100-000-0004"
+    }
+  },
+  "people": [
+    {
+      "name": "Heba Mansour (هبة منصور)",
+      "relation": "Daughter",
+      "role": "Primary local caregiver and emergency contact",
+      "age": 47,
+      "occupation": "Physician at Alexandria University Hospital",
+      "location": "Roushdy, Alexandria",
+      "typical_schedule": "Works hospital shifts Sunday through Thursday mornings, visits Kawthar El-Shenawy (كوثر الشناوي) in Smouha almost every afternoon around 16:00, and attends Friday family lunch.",
+      "current_whereabouts": "Currently finishing her Sunday morning clinic shift at the hospital in Azarita; she will arrive at Kawthar El-Shenawy's (كوثر الشناوي) apartment at 16:00 today for afternoon backgammon and sahlab.",
+      "image_path": "images/people/P004_heba_mansour.jpg"
+    },
+    {
+      "name": "Naglaa Mansour (نجلاء منصور)",
+      "relation": "Daughter",
+      "role": "Supportive eldest daughter",
+      "age": 50,
+      "occupation": "Textile designer",
+      "location": "Zamalek, Cairo",
+      "typical_schedule": "Works at her Cairo textile studio Sunday through Thursday, calls Kawthar El-Shenawy (كوثر الشناوي) every Tuesday and Sunday evening, and travels to Alexandria once a month.",
+      "current_whereabouts": "Currently at home in Zamalek, Cairo preparing for her studio week; she will call Kawthar El-Shenawy (كوثر الشناوي) tonight at 19:30.",
+      "image_path": "images/people/P004_naglaa_mansour.jpg"
+    },
+    {
+      "name": "Rania Mansour (رانيا منصور)",
+      "relation": "Daughter",
+      "role": "Family organizer and financial supporter",
+      "age": 44,
+      "occupation": "Retail boutique entrepreneur",
+      "location": "New Cairo, Cairo",
+      "typical_schedule": "Runs her boutique in New Cairo Saturday through Thursday, video-calls Kawthar El-Shenawy (كوثر الشناوي) on Sunday and Wednesday late afternoons, and visits during holidays.",
+      "current_whereabouts": "Currently at her boutique in New Cairo overseeing midday orders; she will video-call Kawthar El-Shenawy (كوثر الشناوي) today at 17:30.",
+      "image_path": "images/people/P004_rania_mansour.jpg"
+    },
+    {
+      "name": "Karim Mansour (كريم منصور)",
+      "relation": "Son",
+      "role": "Visiting son and music companion",
+      "age": 40,
+      "occupation": "Oud player and composer",
+      "location": "Maadi, Cairo",
+      "typical_schedule": "Travels frequently for performances across Egypt and abroad, calls Kawthar El-Shenawy (كوثر الشناوي) every morning around 10:00, and comes to Alexandria every other Friday for family lunch.",
+      "current_whereabouts": "Currently resting at his apartment in Maadi, Cairo after spending Friday in Alexandria; he already called Kawthar El-Shenawy (كوثر الشناوي) this morning and plans to visit again next Friday.",
+      "image_path": "images/people/P004_karim_mansour.jpg"
+    },
+    {
+      "name": "Soheir Abdel-Aziz (سهير عبد العزيز)",
+      "relation": "Caregiver",
+      "role": "Daytime home companion and housekeeper",
+      "age": 52,
+      "occupation": "Home caregiver",
+      "location": "Sidi Gaber, Alexandria",
+      "typical_schedule": "Works at Kawthar El-Shenawy's (كوثر الشناوي) Smouha apartment Sunday through Friday from 08:00 to 15:00 preparing meals and tending the home, with Saturdays off.",
+      "current_whereabouts": "Currently in the kitchen of Kawthar El-Shenawy's (كوثر الشناوي) Smouha apartment preparing midday lunch; she will stay until 15:00 before Heba Mansour (هبة منصور) arrives.",
+      "image_path": "images/people/P004_soheir_abdel_aziz.jpg"
+    }
+  ],
+  "daily_logs_and_events": [
+    {
+      "event_name": "Morning Medication",
+      "date": "2026-12-11",
+      "time_slot": "08:00-08:15",
+      "category": "medication",
+      "location": "Home",
+      "description": "Took morning medication: Amlodipine (Norvasc) 5mg.",
+      "entities": [
+        "Amlodipine (Norvasc)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Friday Morning Breakfast with Falafel and Yansoon",
+      "date": "2026-12-11",
+      "time_slot": "08:30-09:00",
+      "category": "meal",
+      "location": "Smouha apartment dining room",
+      "description": "Soheir Abdel-Aziz (سهير عبد العزيز) prepared warm falafel with baladi bread and fresh herbs, and Kawthar El-Shenawy (كوثر الشناوي) enjoyed her meal alongside a cup of warm yansoon before Friday Quran broadcasts.",
+      "entities": [
+        "Kawthar El-Shenawy (كوثر الشناوي)",
+        "Soheir Abdel-Aziz (سهير عبد العزيز)",
+        "falafel",
+        "yansoon"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Friday Family Lunch with Mahshi and Macaronah Bechamel",
+      "date": "2026-12-11",
+      "time_slot": "14:00-16:00",
+      "category": "social",
+      "location": "Smouha apartment dining room",
+      "description": "Kawthar El-Shenawy (كوثر الشناوي) hosted Heba Mansour (هبة منصور) and Karim Mansour (كريم منصور) for Friday lunch featuring mahshi, grilled fish, and macaronah bechamel, followed by sahlab and Sayed Darwish (سيد درويش) songs.",
+      "entities": [
+        "Kawthar El-Shenawy (كوثر الشناوي)",
+        "Heba Mansour (هبة منصور)",
+        "Karim Mansour (كريم منصور)",
+        "mahshi",
+        "grilled fish",
+        "macaronah bechamel",
+        "sahlab",
+        "Sayed Darwish (سيد درويش) songs"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Evening Medication",
+      "date": "2026-12-11",
+      "time_slot": "20:00-20:15",
+      "category": "medication",
+      "location": "Home",
+      "description": "Took evening medication: Donepezil (Aricept) 10mg, Atorvastatin (Lipitor) 20mg.",
+      "entities": [
+        "Donepezil (Aricept)",
+        "Atorvastatin (Lipitor)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Morning Medication",
+      "date": "2026-12-12",
+      "time_slot": "08:00-08:15",
+      "category": "medication",
+      "location": "Home",
+      "description": "Took morning medication: Amlodipine (Norvasc) 5mg.",
+      "entities": [
+        "Amlodipine (Norvasc)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Missed Saturday Morning Breakfast",
+      "date": "2026-12-12",
+      "time_slot": "08:30-09:00",
+      "category": "meal",
+      "location": "Smouha apartment",
+      "description": "Breakfast did not take place at 08:30 because Soheir Abdel-Aziz (سهير عبد العزيز) was off on Saturday and Kawthar El-Shenawy (كوثر الشناوي) slept late and forgot to eat before noon.",
+      "entities": [
+        "Kawthar El-Shenawy (كوثر الشناوي)"
+      ],
+      "status": "missed"
+    },
+    {
+      "event_name": "Afternoon Cognitive Reminiscence Session",
+      "date": "2026-12-12",
+      "time_slot": "16:00-17:00",
+      "category": "therapy",
+      "location": "Smouha apartment living room",
+      "description": "Kawthar El-Shenawy (كوثر الشناوي) completed a gentle reminiscence session with Heba Mansour (هبة منصور) looking through old school albums, naming balcony plants, and sipping chilled karkadeh.",
+      "entities": [
+        "Kawthar El-Shenawy (كوثر الشناوي)",
+        "Heba Mansour (هبة منصور)",
+        "karkadeh"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Evening Medication",
+      "date": "2026-12-12",
+      "time_slot": "20:00-20:15",
+      "category": "medication",
+      "location": "Home",
+      "description": "Took evening medication: Donepezil (Aricept) 10mg, Atorvastatin (Lipitor) 20mg.",
+      "entities": [
+        "Donepezil (Aricept)",
+        "Atorvastatin (Lipitor)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Morning Medication",
+      "date": "2026-12-13",
+      "time_slot": "08:00-08:15",
+      "category": "medication",
+      "location": "Home",
+      "description": "Took morning medication: Amlodipine (Norvasc) 5mg.",
+      "entities": [
+        "Amlodipine (Norvasc)"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Sunday Morning Shakshuka Breakfast",
+      "date": "2026-12-13",
+      "time_slot": "08:30-09:00",
+      "category": "meal",
+      "location": "Smouha apartment dining room",
+      "description": "Soheir Abdel-Aziz (سهير عبد العزيز) cooked fresh shakshuka with warm bread this morning, and Kawthar El-Shenawy (كوثر الشناوي) ate well while drinking warm yansoon.",
+      "entities": [
+        "Kawthar El-Shenawy (كوثر الشناوي)",
+        "Soheir Abdel-Aziz (سهير عبد العزيز)",
+        "shakshuka",
+        "yansoon"
+      ],
+      "status": "completed"
+    },
+    {
+      "event_name": "Afternoon Backgammon and Music on the Balcony",
+      "date": "2026-12-13",
+      "time_slot": "16:00-17:00",
+      "category": "activity",
+      "location": "Smouha apartment balcony",
+      "description": "Kawthar El-Shenawy (كوثر الشناوي) is scheduled to spend quiet afternoon time with Heba Mansour (هبة منصور) watering the jasmine pots, playing backgammon, drinking sahlab, and listening to Mohamed Mounir (محمد منير) songs.",
+      "entities": [
+        "Kawthar El-Shenawy (كوثر الشناوي)",
+        "Heba Mansour (هبة منصور)",
+        "backgammon",
+        "sahlab",
+        "Mohamed Mounir (محمد منير) songs"
+      ],
+      "status": "scheduled"
+    },
+    {
+      "event_name": "Evening Medication",
+      "date": "2026-12-13",
+      "time_slot": "20:00-20:15",
+      "category": "medication",
+      "location": "Home",
+      "description": "Evening medication due: Donepezil (Aricept) 10mg, Atorvastatin (Lipitor) 20mg.",
+      "entities": [
+        "Donepezil (Aricept)",
+        "Atorvastatin (Lipitor)"
+      ],
+      "status": "scheduled"
+    }
+  ]
+}
