@@ -1,0 +1,5039 @@
+{
+  "config": {
+    "benchmark": "/content/drive/MyDrive/MedicalEvalDataset/Task_A/eval_scripts/medical_qa_benchmark.json",
+    "mode": "both",
+    "lang": "ar",
+    "scale_filter": null,
+    "limit": null,
+    "backend": "hf",
+    "model": "QCRI/Fanar-1-9B-Instruct",
+    "base_url": null,
+    "response_mode": "json",
+    "top_k": 5,
+    "max_context_chars": 7500
+  },
+  "base": {
+    "summary": {
+      "overall": {
+        "n": 78,
+        "correct": 71,
+        "wrong": 5,
+        "unknown": 0,
+        "errors": 2,
+        "accuracy": 0.9102564102564102,
+        "answered_accuracy": 0.9342105263157895,
+        "unknown_rate": 0.0,
+        "median_latency_sec": 6.55,
+        "citation_hallucination_items": 0
+      },
+      "by_scale": {
+        "ADKS": {
+          "n": 30,
+          "correct": 27,
+          "wrong": 2,
+          "unknown": 0,
+          "errors": 1,
+          "accuracy": 0.9,
+          "answered_accuracy": 0.9310344827586207,
+          "unknown_rate": 0.0,
+          "median_latency_sec": 6.45,
+          "citation_hallucination_items": 0
+        },
+        "DKAS": {
+          "n": 25,
+          "correct": 22,
+          "wrong": 2,
+          "unknown": 0,
+          "errors": 1,
+          "accuracy": 0.88,
+          "answered_accuracy": 0.9166666666666666,
+          "unknown_rate": 0.0,
+          "median_latency_sec": 6.38,
+          "citation_hallucination_items": 0
+        },
+        "UJA": {
+          "n": 23,
+          "correct": 22,
+          "wrong": 1,
+          "unknown": 0,
+          "errors": 0,
+          "accuracy": 0.9565217391304348,
+          "answered_accuracy": 0.9565217391304348,
+          "unknown_rate": 0.0,
+          "median_latency_sec": 7.03,
+          "citation_hallucination_items": 0
+        }
+      },
+      "by_domain": {
+        "ADKS:assessment_and_diagnosis": {
+          "n": 4,
+          "correct": 4,
+          "wrong": 0,
+          "unknown": 0,
+          "errors": 0,
+          "accuracy": 1.0,
+          "answered_accuracy": 1.0,
+          "unknown_rate": 0.0,
+          "median_latency_sec": 6.41,
+          "citation_hallucination_items": 0
+        },
+        "ADKS:caregiving": {
+          "n": 5,
+          "correct": 4,
+          "wrong": 1,
+          "unknown": 0,
+          "errors": 0,
+          "accuracy": 0.8,
+          "answered_accuracy": 0.8,
+          "unknown_rate": 0.0,
+          "median_latency_sec": 7.64,
+          "citation_hallucination_items": 0
+        },
+        "ADKS:course": {
+          "n": 4,
+          "correct": 3,
+          "wrong": 0,
+          "unknown": 0,
+          "errors": 1,
+          "accuracy": 0.75,
+          "answered_accuracy": 1.0,
+          "unknown_rate": 0.0,
+          "median_latency_sec": 6.43,
+          "citation_hallucination_items": 0
+        },
+        "ADKS:life_impact": {
+          "n": 3,
+          "correct": 3,
+          "wrong": 0,
+          "unknown": 0,
+          "errors": 0,
+          "accuracy": 1.0,
+          "answered_accuracy": 1.0,
+          "unknown_rate": 0.0,
+          "median_latency_sec": 7.4,
+          "citation_hallucination_items": 0
+        },
+        "ADKS:risk_factors": {
+          "n": 6,
+          "correct": 5,
+          "wrong": 1,
+          "unknown": 0,
+          "errors": 0,
+          "accuracy": 0.8333333333333334,
+          "answered_accuracy": 0.8333333333333334,
+          "unknown_rate": 0.0,
+          "median_latency_sec": 6.42,
+          "citation_hallucination_items": 0
+        },
+        "ADKS:symptoms": {
+          "n": 4,
+          "correct": 4,
+          "wrong": 0,
+          "unknown": 0,
+          "errors": 0,
+          "accuracy": 1.0,
+          "answered_accuracy": 1.0,
+          "unknown_rate": 0.0,
+          "median_latency_sec": 6.49,
+          "citation_hallucination_items": 0
+        },
+        "ADKS:treatment_and_management": {
+          "n": 4,
+          "correct": 4,
+          "wrong": 0,
+          "unknown": 0,
+          "errors": 0,
+          "accuracy": 1.0,
+          "answered_accuracy": 1.0,
+          "unknown_rate": 0.0,
+          "median_latency_sec": 6.21,
+          "citation_hallucination_items": 0
+        },
+        "DKAS:care_considerations": {
+          "n": 6,
+          "correct": 6,
+          "wrong": 0,
+          "unknown": 0,
+          "errors": 0,
+          "accuracy": 1.0,
+          "answered_accuracy": 1.0,
+          "unknown_rate": 0.0,
+          "median_latency_sec": 5.75,
+          "citation_hallucination_items": 0
+        },
+        "DKAS:causes_and_characteristics": {
+          "n": 7,
+          "correct": 5,
+          "wrong": 1,
+          "unknown": 0,
+          "errors": 1,
+          "accuracy": 0.7142857142857143,
+          "answered_accuracy": 0.8333333333333334,
+          "unknown_rate": 0.0,
+          "median_latency_sec": 6.38,
+          "citation_hallucination_items": 0
+        },
+        "DKAS:communication_and_behavior": {
+          "n": 6,
+          "correct": 5,
+          "wrong": 1,
+          "unknown": 0,
+          "errors": 0,
+          "accuracy": 0.8333333333333334,
+          "answered_accuracy": 0.8333333333333334,
+          "unknown_rate": 0.0,
+          "median_latency_sec": 6.81,
+          "citation_hallucination_items": 0
+        },
+        "DKAS:risks_and_health_promotion": {
+          "n": 6,
+          "correct": 6,
+          "wrong": 0,
+          "unknown": 0,
+          "errors": 0,
+          "accuracy": 1.0,
+          "answered_accuracy": 1.0,
+          "unknown_rate": 0.0,
+          "median_latency_sec": 6.45,
+          "citation_hallucination_items": 0
+        },
+        "UJA:dementia_care": {
+          "n": 23,
+          "correct": 22,
+          "wrong": 1,
+          "unknown": 0,
+          "errors": 0,
+          "accuracy": 0.9565217391304348,
+          "answered_accuracy": 0.9565217391304348,
+          "unknown_rate": 0.0,
+          "median_latency_sec": 7.03,
+          "citation_hallucination_items": 0
+        }
+      }
+    },
+    "items": [
+      {
+        "id": "ADKS_01",
+        "scale": "ADKS",
+        "domain": "life_impact",
+        "statement": "الأشخاص المصابون بمرض الزهايمر معرضون بشكل خاص للاكتئاب.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "مرضى الزهايمر غالباً ما يعانون من الاكتئاب بسبب فقدان الذاكرة والتغيرات في الشخصية التي يسببها المرض.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 6.53,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "ADKS_02",
+        "scale": "ADKS",
+        "domain": "risk_factors",
+        "statement": "ثبت علمياً أن التمارين الذهنية يمكنها أن تمنع إصابة الشخص بمرض الزهايمر.",
+        "expected": "false",
+        "predicted": "false",
+        "is_correct": true,
+        "explanation": "لا يوجد دليل علمي قاطع يؤكد أن التمارين الذهنية يمكنها منع مرض الزهايمر بشكل كامل. بينما قد تحسن بعض أشكال التمارين الذهنية الوظائف المعرفية، إلا أنها لا تمنع المرض.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 15.61,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "ADKS_03",
+        "scale": "ADKS",
+        "domain": "course",
+        "statement": "بعد ظهور أعراض مرض الزهايمر، يتراوح متوسط العمر المتوقع بين 6 إلى 12 سنة.",
+        "expected": "true",
+        "predicted": null,
+        "is_correct": false,
+        "explanation": null,
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": null,
+        "retrieved_chunks": [],
+        "error": "Invalid verdict JSON after 2 retries: 1 validation error for ScaleVerdict\ncited_chunk_ids\n  Field required [type=missing, input_value={'verdict': 'true', 'expl...ك 6 إلى 12 سنة.'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/missing"
+      },
+      {
+        "id": "ADKS_04",
+        "scale": "ADKS",
+        "domain": "assessment_and_diagnosis",
+        "statement": "عندما يصبح الشخص المصاب بمرض الزهايمر مضطرباً أو متهيجاً، قد يكشف الفحص الطبي عن مشاكل صحية أخرى سببت هذا الهياج.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "نعم، يمكن أن يرتبط اضطراب أو تهيج الشخص المصاب بمرض الزهايمر بمشاكل صحية أخرى، مثل العدوى أو الألم غير المعالج.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 6.68,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "ADKS_05",
+        "scale": "ADKS",
+        "domain": "caregiving",
+        "statement": "يتعامل الأشخاص المصابون بمرض الزهايمر بشكل أفضل مع التعليمات البسيطة التي تُعطى خطوة بخطوة.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "This statement is true as individuals with Alzheimer's disease often benefit from simplified, step-by-step instructions due to cognitive impairments.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 5.51,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "ADKS_06",
+        "scale": "ADKS",
+        "domain": "caregiving",
+        "statement": "عندما يبدأ الأشخاص المصابون بمرض الزهايمر في مواجهة صعوبة في الاعتناء بأنفسهم، يجب على مقدمي الرعاية تولي الأمر عنهم فوراً.",
+        "expected": "false",
+        "predicted": "true",
+        "is_correct": false,
+        "explanation": "This statement is true as it aligns with standard care guidelines for Alzheimer's disease. When individuals with Alzheimer's disease begin to struggle with self-care, caregivers should indeed take over to ensure their safety and well-being.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 7.64,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "ADKS_07",
+        "scale": "ADKS",
+        "domain": "caregiving",
+        "statement": "إذا أصبح الشخص المصاب بمرض الزهايمر متيقظاً ومضطرباً في الليل، فمن الاستراتيجيات الجيدة التأكد من حصوله على قدر كافٍ من النشاط البدني خلال النهار.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "This statement is true as increased daytime physical activity can help reduce nighttime agitation in individuals with Alzheimer's disease.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 4.93,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "ADKS_08",
+        "scale": "ADKS",
+        "domain": "course",
+        "statement": "في حالات نادرة، تعافى أشخاص من مرض الزهايمر.",
+        "expected": "false",
+        "predicted": "false",
+        "is_correct": true,
+        "explanation": "لا يوجد دليل علمي يدعم فكرة الشفاء الكامل من مرض الزهايمر حسب المعرفة الحالية.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 5.05,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "ADKS_09",
+        "scale": "ADKS",
+        "domain": "treatment_and_management",
+        "statement": "يمكن للأشخاص الذين لم يصل مرض الزهايمر لديهم إلى مرحلة شديدة بعد أن يستفيدوا من العلاج النفسي للاكتئاب والقلق.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "بعض أشكال العلاج النفسي قد تكون مفيدة في إدارة الأعراض النفسية مثل الاكتئاب والقلق لدى الأشخاص المصابين بمرض الزهايمر في المراحل المبكرة أو المتوسطة.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 7.24,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "ADKS_10",
+        "scale": "ADKS",
+        "domain": "assessment_and_diagnosis",
+        "statement": "إذا ظهرت مشاكل في الذاكرة وتشوش في التفكير بشكل مفاجئ، فمن المرجح أن يكون ذلك بسبب مرض الزهايمر.",
+        "expected": "false",
+        "predicted": "false",
+        "is_correct": true,
+        "explanation": "ظهور مشاكل مفاجئة في الذاكرة وتشوش في التفكير لا يعتبر مؤشراً مباشراً على مرض الزهايمر، حيث يمكن أن يكون نتيجة لأسباب أخرى مثل القلق أو الاكتئاب أو حتى نقص التغذية.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 15.89,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "ADKS_11",
+        "scale": "ADKS",
+        "domain": "life_impact",
+        "statement": "يعيش معظم الأشخاص المصابين بمرض الزهايمر في دور رعاية المسنين.",
+        "expected": "false",
+        "predicted": "false",
+        "is_correct": true,
+        "explanation": "هذا البيان غير صحيح. بينما قد ينتقل بعض الأشخاص المصابين بمرض الزهايمر إلى دور رعاية المسنين، إلا أن معظمهم يفضلون البقاء في منازلهم مع الدعم المنزلي.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 14.85,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "ADKS_12",
+        "scale": "ADKS",
+        "domain": "treatment_and_management",
+        "statement": "سوء التغذية يمكن أن يجعل أعراض مرض الزهايمر أسوأ.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "سوء التغذية قد يؤثر سلباً على وظائف الدماغ، مما قد يزيد من شدة أعراض مرض الزهايمر.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 6.0,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "ADKS_13",
+        "scale": "ADKS",
+        "domain": "risk_factors",
+        "statement": "يمكن أن يصاب الأشخاص في الثلاثينات من عمرهم بمرض الزهايمر.",
+        "expected": "true",
+        "predicted": "false",
+        "is_correct": false,
+        "explanation": "مرض الزهايمر عادة ما يظهر في الأشخاص الذين تزيد أعمارهم عن 65 عاماً، ولا يعتبر شائعًا في الثلاثينات من العمر.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 6.67,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "ADKS_14",
+        "scale": "ADKS",
+        "domain": "course",
+        "statement": "يزداد احتمال سقوط الشخص المصاب بمرض الزهايمر كلما تفاقم المرض.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "نعم، يزداد خطر السقوط لدى الأشخاص المصابين بمرض ألزهايمر مع تقدم المرض بسبب فقدان التوازن والتنسيق.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 6.45,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "ADKS_15",
+        "scale": "ADKS",
+        "domain": "caregiving",
+        "statement": "عندما يكرر الأشخاص المصابون بمرض الزهايمر نفس السؤال أو القصة عدة مرات، من المفيد تذكيرهم بأنهم يكررون كلامهم.",
+        "expected": "false",
+        "predicted": "false",
+        "is_correct": true,
+        "explanation": "تذكير الشخص المصاب بمرض الزهايمر بأنه كرر سؤالا أو قصة قد يزيد من القلق والارتباك، وهو أمر غير مستحسن في رعاية مرضى الزهايمر.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 14.18,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "ADKS_16",
+        "scale": "ADKS",
+        "domain": "caregiving",
+        "statement": "بمجرد إصابة الأشخاص بمرض الزهايمر، يصبحون غير قادرين على اتخاذ قرارات مستنيرة بشأن رعايتهم الخاصة.",
+        "expected": "false",
+        "predicted": "false",
+        "is_correct": true,
+        "explanation": "هذا البيان غير صحيح. على الرغم من أن مرض الزهايمر قد يؤثر على قدرات الشخص على اتخاذ القرار، إلا أنه لا يجعلهم دائمًا غير قادرين على اتخاذ قرارات مستنيرة. قد يظل بعض الأشخاص المصابين بمرض الزهايمر قادرين على المشاركة في القرارات المتعلقة برعايتهم.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 21.17,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "ADKS_17",
+        "scale": "ADKS",
+        "domain": "course",
+        "statement": "في نهاية المطاف، سيحتاج الشخص المصاب بمرض الزهايمر إلى إشراف على مدار 24 ساعة.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "في مراحل متقدمة من مرض الزهايمر، قد يصبح الشخص غير قادر على العناية بنفسه، مما يتطلب الرعاية على مدار 24 ساعة.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 6.43,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "ADKS_18",
+        "scale": "ADKS",
+        "domain": "risk_factors",
+        "statement": "ارتفاع نسبة الكوليسترول قد يزيد من خطر إصابة الشخص بمرض الزهايمر.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "بعض الدراسات تشير إلى وجود علاقة بين ارتفاع الكوليسترول وزيادة خطر الإصابة بمرض الزهايمر، لكن العلاقة الدقيقة غير واضحة بعد.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 6.69,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "ADKS_19",
+        "scale": "ADKS",
+        "domain": "symptoms",
+        "statement": "الرعشة أو اهتزاز اليدين أو الذراعين هو عرض شائع لدى الأشخاص المصابين بمرض الزهايمر.",
+        "expected": "false",
+        "predicted": "false",
+        "is_correct": true,
+        "explanation": "الرعشة أو اهتزاز اليدين أو الذراعين ليس من الأعراض الشائعة لمرض الزهايمر. هذه الأعراض قد تكون مرتبطة بمشاكل أخرى غير مرتبطة مباشرة بمرض الزهايمر.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 15.26,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "ADKS_20",
+        "scale": "ADKS",
+        "domain": "assessment_and_diagnosis",
+        "statement": "يمكن الخلط بين أعراض الاكتئاب الشديد وأعراض مرض الزهايمر.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "بعض أعراض الاكتئاب الشديد مثل فقدان الذاكرة والارتباك قد تتداخل مع أعراض مرض الزهايمر المبكرة.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 6.14,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "ADKS_21",
+        "scale": "ADKS",
+        "domain": "assessment_and_diagnosis",
+        "statement": "مرض الزهايمر هو أحد أنواع الخرف.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "مرض الزهايمر هو أكثر أنواع الخرف شيوعاً.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 4.13,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "ADKS_22",
+        "scale": "ADKS",
+        "domain": "symptoms",
+        "statement": "صعوبة التعامل مع المال أو دفع الفواتير هي من الأعراض المبكرة الشائعة لمرض الزهايمر.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "صعوبة التعامل مع المال أو دفع الفواتير هي بالفعل من الأعراض المبكرة لمرض الزهايمر، خاصة في المراحل المتقدمة من المرض.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 6.37,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "ADKS_23",
+        "scale": "ADKS",
+        "domain": "symptoms",
+        "statement": "أحد الأعراض التي قد تحدث مع مرض الزهايمر هو الاعتقاد بأن الآخرين يسرقون أشياء الشخص.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "هذا صحيح. أحد أعراض مرض الزهايمر قد يشمل الهلوسة أو الأوهام، بما في ذلك الاعتقاد بأن الآخرين يسرقون أشياء الشخص.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 6.61,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "ADKS_24",
+        "scale": "ADKS",
+        "domain": "treatment_and_management",
+        "statement": "عندما يكون الشخص مصاباً بمرض الزهايمر، فإن استخدام ملاحظات التذكير يُعد عكازاً قد يساهم في تدهور حالته.",
+        "expected": "false",
+        "predicted": "false",
+        "is_correct": true,
+        "explanation": "ملاحظات التذكير يمكن أن تساعد الأشخاص المصابين بمرض الزهايمر على تذكر المعلومات اليومية، ولا تساهم في تدهور حالتهم.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 6.42,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "ADKS_25",
+        "scale": "ADKS",
+        "domain": "risk_factors",
+        "statement": "تتوفر أدوية بوصفة طبية تمنع الإصابة بمرض الزهايمر.",
+        "expected": "false",
+        "predicted": "false",
+        "is_correct": true,
+        "explanation": "لا يوجد حالياً دواء يمكنه منع الإصابة بمرض الزهايمر بشكل كامل وفقاً للمعايير العلمية الحالية.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 5.81,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "ADKS_26",
+        "scale": "ADKS",
+        "domain": "risk_factors",
+        "statement": "ارتفاع ضغط الدم قد يزيد من خطر إصابة الشخص بمرض الزهايمر.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "بعض الدراسات تشير إلى وجود علاقة بين ارتفاع ضغط الدم وزيادة خطر الإصابة بمرض الزهايمر.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 5.54,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "ADKS_27",
+        "scale": "ADKS",
+        "domain": "risk_factors",
+        "statement": "تفسر الجينات تطور مرض الزهايمر بشكل جزئي فقط.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "مرض الزهايمر معقد ويتم تحديد حدوثه من خلال عوامل وراثية وبيئية متعددة، وليس من خلال الجينات وحدها.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 6.16,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "ADKS_28",
+        "scale": "ADKS",
+        "domain": "life_impact",
+        "statement": "من الآمن للأشخاص المصابين بمرض الزهايمر قيادة السيارة، طالما كان معهم مرافق في السيارة طوال الوقت.",
+        "expected": "false",
+        "predicted": "false",
+        "is_correct": true,
+        "explanation": "وفقاً للمعايير الطبية، لا يُنصح عموماً بقيادة الأشخاص المصابين بمرض الزهايمر بسبب تدهور قدراتهم المعرفية، حتى مع وجود مرافق.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 7.4,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "ADKS_29",
+        "scale": "ADKS",
+        "domain": "treatment_and_management",
+        "statement": "لا يمكن الشفاء من مرض الزهايمر.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "حتى الآن، لا يوجد علاج معروف يمكنه شفاء مرض الزهايمر تمامًا.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 4.48,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "ADKS_30",
+        "scale": "ADKS",
+        "domain": "symptoms",
+        "statement": "يتذكر معظم الأشخاص المصابين بمرض الزهايمر الأحداث القريبة بشكل أفضل من الأشياء التي حدثت في الماضي.",
+        "expected": "false",
+        "predicted": "false",
+        "is_correct": true,
+        "explanation": "مرض الزهايمر عادة ما يؤثر على الذاكرة طويلة الأمد أكثر من الذاكرة قصيرة الأمد.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 5.46,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "DKAS_A01",
+        "scale": "DKAS",
+        "domain": "causes_and_characteristics",
+        "statement": "الخرف هو جزء طبيعي من عملية التقدم في العمر.",
+        "expected": "false",
+        "predicted": "false",
+        "is_correct": true,
+        "explanation": "الخرف ليس جزءاً طبيعياً من عملية التقدم في العمر. بينما قد تتأثر الذاكرة والقدرات المعرفية مع التقدم في السن، الخرف هو حالة مرضية تتطلب رعاية طبية.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 7.47,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "DKAS_A02",
+        "scale": "DKAS",
+        "domain": "causes_and_characteristics",
+        "statement": "مرض الزهايمر هو أكثر أشكال الخرف شيوعاً.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "مرض الزهايمر هو بالفعل أكثر أشكال الخرف شيوعاً، حيث يشكل حوالي 60-70% من جميع حالات الخرف.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 6.04,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "DKAS_A03",
+        "scale": "DKAS",
+        "domain": "causes_and_characteristics",
+        "statement": "يمكن للأشخاص التعافي من أكثر أشكال الخرف شيوعاً.",
+        "expected": "false",
+        "predicted": "false",
+        "is_correct": true,
+        "explanation": "لا يمكن للأشخاص التعافي من أشكال الخرف الشائعة مثل مرض ألزهايمر، حيث أنه مرض تقدمي لا يوجد له علاج شافٍ حالياً.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 6.5,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "DKAS_A04",
+        "scale": "DKAS",
+        "domain": "causes_and_characteristics",
+        "statement": "لا ينتج الخرف عن تغيرات جسدية في الدماغ.",
+        "expected": "false",
+        "predicted": null,
+        "is_correct": false,
+        "explanation": null,
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": null,
+        "retrieved_chunks": [],
+        "error": "Invalid verdict JSON after 2 retries: 1 validation error for ScaleVerdict\n  Invalid JSON: expected `,` or `}` at line 1 column 197 [type=json_invalid, input_value='{\"verdict\": \"false\", \"ex... \"cited_chunk_ids\": []}', input_type=str]\n    For further information visit https://errors.pydant"
+      },
+      {
+        "id": "DKAS_A05",
+        "scale": "DKAS",
+        "domain": "causes_and_characteristics",
+        "statement": "التخطيط لرعاية نهاية الحياة ليس ضرورياً بشكل عام بعد تشخيص الخرف.",
+        "expected": "false",
+        "predicted": "false",
+        "is_correct": true,
+        "explanation": "التخطيط لرعاية نهاية الحياة مهم في جميع مراحل مرض الخرف، بما في ذلك بعد التشخيص، لضمان تلبية احتياجات المريض والعائلة.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 11.53,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "DKAS_A06",
+        "scale": "DKAS",
+        "domain": "causes_and_characteristics",
+        "statement": "مرض الأوعية الدموية (الخرف الوعائي) هو أكثر أشكال الخرف شيوعاً.",
+        "expected": "false",
+        "predicted": "false",
+        "is_correct": true,
+        "explanation": "مرض ألزهايمر هو أكثر أشكال الخرف شيوعاً، وليس مرض الأوعية الدموية.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 5.21,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "DKAS_A07",
+        "scale": "DKAS",
+        "domain": "causes_and_characteristics",
+        "statement": "معظم أشكال الخرف لا تقصر عمر الشخص بشكل عام.",
+        "expected": "false",
+        "predicted": "true",
+        "is_correct": false,
+        "explanation": "بعض أشكال الخرف قد لا تؤدي إلى تقصير عمر الشخص بشكل ملحوظ، ولكن هذا يعتمد على نوع الخرف وسرعة تطوره.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 6.26,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "DKAS_A08",
+        "scale": "DKAS",
+        "domain": "risks_and_health_promotion",
+        "statement": "ارتفاع ضغط الدم يزيد من خطر إصابة الشخص بالخرف.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "ارتفاع ضغط الدم المزمن قد يزيد من خطر الإصابة بالخرف، خاصةً إذا لم يتم التحكم فيه بشكل فعال.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 5.59,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "DKAS_A09",
+        "scale": "DKAS",
+        "domain": "risks_and_health_promotion",
+        "statement": "الحفاظ على نمط حياة صحي لا يقلل من خطر الإصابة بأكثر أشكال الخرف شيوعاً.",
+        "expected": "false",
+        "predicted": "false",
+        "is_correct": true,
+        "explanation": "العديد من الدراسات تشير إلى أن نمط الحياة الصحي قد يقلل من خطر الإصابة بأشكال معينة من الخرف، بما في ذلك الزهايمر.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 6.75,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "DKAS_A10",
+        "scale": "DKAS",
+        "domain": "risks_and_health_promotion",
+        "statement": "يمكن الخلط بين أعراض الاكتئاب وأعراض الخرف.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "نعم، يمكن أن تشترك أعراض الاكتئاب وأعراض الخرف في بعض الأعراض مثل فقدان الذاكرة، التغيرات في المزاج، وصعوبة التركيز، مما قد يؤدي إلى التشخيص الخاطئ.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 8.21,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "DKAS_A11",
+        "scale": "DKAS",
+        "domain": "risks_and_health_promotion",
+        "statement": "ممارسة الرياضة مفيدة بشكل عام للأشخاص الذين يعانون من الخرف.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "ممارسة الرياضة قد تحسن وظائف الدماغ وتقلل من خطر الإصابة بالخرف، وفقاً للعديد من الدراسات.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 5.94,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "DKAS_A12",
+        "scale": "DKAS",
+        "domain": "risks_and_health_promotion",
+        "statement": "التشخيص المبكر للخرف لا يحسّن بشكل عام جودة حياة الأشخاص المصابين بهذه الحالة.",
+        "expected": "false",
+        "predicted": "false",
+        "is_correct": true,
+        "explanation": "في الواقع، التشخيص المبكر للخرف يمكن أن يحسن جودة حياة المصابين بهذه الحالة من خلال توفير العلاج المناسب والدعم المبكر.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 6.15,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "DKAS_A13",
+        "scale": "DKAS",
+        "domain": "risks_and_health_promotion",
+        "statement": "الظهور المفاجئ للمشاكل الإدراكية هو سمة مميزة للأشكال الشائعة من الخرف.",
+        "expected": "false",
+        "predicted": "false",
+        "is_correct": true,
+        "explanation": "الظهور المفاجئ للمشاكل الإدراكية ليس سمة مميزة للأشكال الشائعة من الخرف، حيث أن معظم أشكال الخرف تتطور ببطء على مدى سنوات.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 13.69,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "DKAS_A14",
+        "scale": "DKAS",
+        "domain": "communication_and_behavior",
+        "statement": "من المستحيل التواصل مع شخص مصاب بخرف متقدم.",
+        "expected": "false",
+        "predicted": "false",
+        "is_correct": true,
+        "explanation": "على الرغم من أن التواصل قد يصبح أكثر تحدياً مع تقدم الخرف، إلا أنه لا يزال من الممكن التواصل مع الشخص المصاب به، وإن كان ذلك يتطلب صبراً ومهارات خاصة.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 7.14,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "DKAS_A15",
+        "scale": "DKAS",
+        "domain": "communication_and_behavior",
+        "statement": "الشخص المصاب بخرف متقدم لا يستجيب بشكل عام للتغيرات في بيئته المادية.",
+        "expected": "false",
+        "predicted": "true",
+        "is_correct": false,
+        "explanation": "في مراحل متقدمة من الخرف، قد يقل قدرة الشخص على الاستيعاب والتفاعل مع التغيرات في البيئة المحيطة.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 6.08,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "DKAS_A16",
+        "scale": "DKAS",
+        "domain": "communication_and_behavior",
+        "statement": "من المهم تصحيح كلام الشخص المصاب بالخرف عندما يكون مشوشاً.",
+        "expected": "false",
+        "predicted": "false",
+        "is_correct": true,
+        "explanation": "تصحيح كلام الشخص المصاب بالخرف قد يزيد من الارتباك ويسبب القلق، لذلك من الأفضل استخدام التعزيز الإيجابي بدلاً من التصحيح.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 6.49,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "DKAS_A17",
+        "scale": "DKAS",
+        "domain": "communication_and_behavior",
+        "statement": "غالباً ما يتواصل الأشخاص المصابون بخرف متقدم من خلال لغة الجسد.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "في مراحل متقدمة من الخرف، قد يعتمد الأشخاص على لغة الجسد للتواصل أكثر من الكلام.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 5.33,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "DKAS_A18",
+        "scale": "DKAS",
+        "domain": "communication_and_behavior",
+        "statement": "السلوكيات غير المعتادة لدى الشخص المصاب بالخرف تكون بشكل عام استجابة لاحتياجات غير ملباة.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "هذا البيان صحيح، حيث يمكن أن تكون السلوكيات غير المعتادة لدى الأشخاص المصابين بالخرف نتيجة لاحتياجات غير ملباة، مثل الشعور بالجوع، الألم، أو القلق.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 13.96,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "DKAS_A19",
+        "scale": "DKAS",
+        "domain": "communication_and_behavior",
+        "statement": "الأدوية هي الطريقة الأكثر فعالية لعلاج الأعراض السلوكية للخرف.",
+        "expected": "false",
+        "predicted": "false",
+        "is_correct": true,
+        "explanation": "بينما يمكن أن تساعد بعض الأدوية في إدارة بعض أعراض الخرف، إلا أنها ليست الطريقة الأكثر فعالية لعلاج الأعراض السلوكية بشكل عام. العلاج السلوكي والاجتماعي غالباً ما يكون أكثر فعالية.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 15.08,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "DKAS_A20",
+        "scale": "DKAS",
+        "domain": "care_considerations",
+        "statement": "الأشخاص المصابون بالخرف لا يواجهون بشكل عام مشاكل في اتخاذ القرارات.",
+        "expected": "false",
+        "predicted": "false",
+        "is_correct": true,
+        "explanation": "هذا البيان غير صحيح. الأشخاص المصابون بالخرف غالباً ما يواجهون صعوبات في اتخاذ القرارات بسبب تدهور وظائف الدماغ.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 6.59,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "DKAS_A21",
+        "scale": "DKAS",
+        "domain": "care_considerations",
+        "statement": "تتأثر الحركة بشكل عام في المراحل المتأخرة من الخرف.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "في المراحل المتأخرة من الخرف، قد تتأثر الحركة بسبب فقدان القدرة على التحكم في العضلات.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 5.76,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "DKAS_A22",
+        "scale": "DKAS",
+        "domain": "care_considerations",
+        "statement": "قد يواجه الأشخاص المصابون بخرف متقدم صعوبة في التحدث.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "نعم، قد يواجه الأشخاص المصابون بخرف متقدم صعوبة في التعبير عن أنفسهم بالكلام.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 5.74,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "DKAS_A23",
+        "scale": "DKAS",
+        "domain": "care_considerations",
+        "statement": "غالباً ما يواجه الأشخاص المصابون بالخرف صعوبة في تعلم مهارات جديدة.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "صعوبة التعلم هي أحد الأعراض الشائعة للخرف، خاصة في المراحل المتقدمة منه.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 5.14,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "DKAS_A24",
+        "scale": "DKAS",
+        "domain": "care_considerations",
+        "statement": "تحدث صعوبة الأكل والشرب بشكل عام في المراحل المتأخرة من الخرف.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "في المراحل المتأخرة من الخرف، قد يواجه المصابون صعوبة في الأكل والشرب بسبب تدهور القدرات الحركية والوظائف المعرفية.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 6.89,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "DKAS_A25",
+        "scale": "DKAS",
+        "domain": "care_considerations",
+        "statement": "تكون الرعاية اليومية للشخص المصاب بخرف متقدم فعالة عندما تركز على توفير الراحة.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "في مراحل متقدمة من الخرف، يركز الرعاية اليومية بشكل أساسي على توفير الراحة والرفاهية للمريض.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 5.73,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "UJA_01",
+        "scale": "UJA",
+        "domain": "dementia_care",
+        "statement": "عند الحاجة، يمكن استخدام القيود الجسدية كبديل للمراقبة أو لراحة العاملين في الرعاية.",
+        "expected": "false",
+        "predicted": "false",
+        "is_correct": true,
+        "explanation": "القيود الجسدية ليست بديلاً مقبولاً للمراقبة أو راحة العاملين في الرعاية، حيث أنها قد تزيد من القلق والاضطراب لدى المصابين بالخرف.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 14.07,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "UJA_02",
+        "scale": "UJA",
+        "domain": "dementia_care",
+        "statement": "يُستخدم مقياس زاريت لقياس عبء مقدم الرعاية.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "مقياس زاريت يستخدم بالفعل لقياس عبء مقدم الرعاية، خاصة في سياق رعاية الأفراد المصابين بالخرف.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 6.14,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "UJA_03",
+        "scale": "UJA",
+        "domain": "dementia_care",
+        "statement": "عندما لا تستطيع الأسرة ضمان رعاية الشخص المصاب بالخرف، قد يساعد إيداعه في مؤسسة رعاية على تجنب العزلة الاجتماعية ومنع سوء المعاملة.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "This statement is true as placing a person with dementia in a care facility can provide necessary support and prevent social isolation and abuse when family caregivers are unable to provide adequate care.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 6.25,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "UJA_04",
+        "scale": "UJA",
+        "domain": "dementia_care",
+        "statement": "يجب تقديم نظام غذائي عادي أثناء تقييم أسباب صعوبة البلع (عسر البلع).",
+        "expected": "false",
+        "predicted": "false",
+        "is_correct": true,
+        "explanation": "لا ينبغي تقديم نظام غذائي عادي أثناء تقييم أسباب صعوبة البلع لأن ذلك قد يعيق التشخيص الدقيق.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 5.72,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "UJA_05",
+        "scale": "UJA",
+        "domain": "dementia_care",
+        "statement": "ينبغي استخدام التدابير غير الدوائية والدوائية معاً لإدارة الأعراض السلوكية والنفسية المختلفة للخرف.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "توصي المبادئ التوجيهية السريرية الحالية باستخدام نهج متعدد الأوجه لإدارة الأعراض السلوكية والنفسية المرتبطة بالخرف، بما في ذلك التدابير غير الدوائية والدوائية.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 8.14,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "UJA_06",
+        "scale": "UJA",
+        "domain": "dementia_care",
+        "statement": "الإبلاغ عن وجود سوء معاملة أو الاشتباه به ليس من مسؤولية الممرضين أو العاملين في رعاية المسنين، بل من مسؤولية مختصين آخرين.",
+        "expected": "false",
+        "predicted": "false",
+        "is_correct": true,
+        "explanation": "وفقاً للمعايير المهنية، يعد الإبلاغ عن سوء المعاملة أو الاشتباه به جزءاً من مسؤوليات الممرضين والعاملين في رعاية المسنين.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 7.05,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "UJA_07",
+        "scale": "UJA",
+        "domain": "dementia_care",
+        "statement": "يجب التعامل مع الهياج الشديد والعنف والعدوانية في بيئة آمنة قليلة المحفزات، ومنفصلة عن باقي المستفيدين من الخدمة.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "This statement is true as it aligns with best practices in dementia care, where managing agitation, aggression, and violence requires a calm, low-stimuli environment separate from other service users.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 6.87,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "UJA_08",
+        "scale": "UJA",
+        "domain": "dementia_care",
+        "statement": "الأدوية المخصصة هي الخيار الأول لعلاج الاضطرابات النفسية والسلوكية.",
+        "expected": "false",
+        "predicted": "false",
+        "is_correct": true,
+        "explanation": "بينما يمكن أن تساعد بعض الأدوية في إدارة بعض أعراض الاضطرابات النفسية والسلوكية المرتبطة بالخرف، إلا أنها ليست الخيار الأول. العلاج السلوكي والاجتماعي غالباً ما يكون الأولوية.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 15.53,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "UJA_09",
+        "scale": "UJA",
+        "domain": "dementia_care",
+        "statement": "يجب تسجيل تطبيق القيود الجسدية ونوعها وتاريخ تطبيقها والسبب والرعاية المقدمة والموافقة المستنيرة في السجل الطبي للمريض.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "This statement is true according to clinical practice guidelines for dementia care. Documentation of physical restraints, including type, date of application, reason, care provided, and informed consent, is essential in a patient's medical record.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 7.6,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "UJA_10",
+        "scale": "UJA",
+        "domain": "dementia_care",
+        "statement": "يجب أن تشمل الرعاية التلطيفية الجوانب النفسية والاجتماعية والروحية والثقافية ودعم الأسرة.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "توصي المبادئ التوجيهية السريرية الحالية بأن الرعاية التلطيفية لمرضى ألزهايمر يجب أن تعالج الجوانب النفسية والاجتماعية والروحية والثقافية، بالإضافة إلى دعم الأسرة.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 8.33,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "UJA_11",
+        "scale": "UJA",
+        "domain": "dementia_care",
+        "statement": "ينبغي تنفيذ برامج نشاط بدني طويلة الأمد للحفاظ على القدرة الوظيفية لمرضى الخرف المقيمين في مؤسسات الرعاية.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "برامج النشاط البدني طويلة الأمد قد تحسن الوظيفة الحركية والصحية العامة لمرضى الخرف المقيمين في مؤسسات الرعاية.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 6.33,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "UJA_12",
+        "scale": "UJA",
+        "domain": "dementia_care",
+        "statement": "يجب استخدام الفم لإمداد المريض بالسوائل في مرحلة نهاية الحياة كلما أمكن ذلك.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "في مراحل نهاية الحياة من مرض ألزهايمر أو أنواع أخرى من الخرف، يُفضل عادةً استخدام الفم لتوفير السوائل للمريض إذا كان ذلك ممكنًا.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 6.57,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "UJA_13",
+        "scale": "UJA",
+        "domain": "dementia_care",
+        "statement": "إبلاغ الأسرة ومقدمي الرعاية باقتراب الوفاة لا يحسّن الرعاية في الأيام الأخيرة.",
+        "expected": "false",
+        "predicted": "false",
+        "is_correct": true,
+        "explanation": "وفقاً للمبادئ التوجيهية السريرية، إبلاغ الأسرة ومقدمي الرعاية باقتراب الوفاة يمكن أن يحسن الرعاية في الأيام الأخيرة من خلال توفير الوقت للوداع والتحضير العاطفي.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 15.6,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "UJA_14",
+        "scale": "UJA",
+        "domain": "dementia_care",
+        "statement": "ينبغي إعلام مقدم الرعاية بالمرض ومضاعفاته المحتملة، وبالموارد الاجتماعية وأنظمة الدعم المتاحة.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "This statement is true as it aligns with best practices in dementia care, which emphasize the importance of informing caregivers about the disease and available resources.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 5.7,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "UJA_15",
+        "scale": "UJA",
+        "domain": "dementia_care",
+        "statement": "تعديل السلوك والنظافة المبرمجة والتبول المحفَّز تزيد من سلس البول لدى مرضى الخرف.",
+        "expected": "false",
+        "predicted": "false",
+        "is_correct": true,
+        "explanation": "هذه الممارسات لا تزيد من سلس البول لدى مرضى الخرف، بل قد تساعد في تحسين السيطرة على المثانة من خلال تذكير المريض بالذهاب إلى الحمام.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 7.0,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "UJA_16",
+        "scale": "UJA",
+        "domain": "dementia_care",
+        "statement": "يجب تحديد من هو ممثل المريض لإشراكه في اتخاذ القرارات وتخطيط الرعاية.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "توصي المبادئ التوجيهية السريرية بتحديد ممثل المريض لضمان مشاركته في اتخاذ القرارات وتخطيط الرعاية.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 6.19,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "UJA_17",
+        "scale": "UJA",
+        "domain": "dementia_care",
+        "statement": "ينبغي توعية وتدريب مقدمي الرعاية للوقاية من ظهور الأعراض السلوكية والنفسية للخرف.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "تدريب مقدمي الرعاية يمكن أن يساعد في التعامل بشكل أفضل مع الأعراض السلوكية والنفسية المرتبطة بالخرف، مما يقلل من حدتها ويساهم في تحسين نوعية حياة المريض.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 7.87,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "UJA_18",
+        "scale": "UJA",
+        "domain": "dementia_care",
+        "statement": "ينبغي نصح الشخص المصاب بالخرف بإعداد وثيقة الوصية الطبية المسبقة في المراحل المبكرة من المرض.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "يُنصح الأشخاص المصابون بالخرف بإعداد وثيقة الوصية الطبية المسبقة في المراحل المبكرة من المرض لضمان رعاية صحية متوافقة مع رغباتهم.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 7.36,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "UJA_19",
+        "scale": "UJA",
+        "domain": "dementia_care",
+        "statement": "ينبغي تقديم رعاية شاملة لمقدم الرعاية، بما في ذلك الإرشاد والدعم العاطفي.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "This statement is true as caregivers of individuals with dementia often require support and guidance to manage the emotional and physical demands of caregiving.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 5.35,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "UJA_20",
+        "scale": "UJA",
+        "domain": "dementia_care",
+        "statement": "برامج التدخل في أنشطة الحياة اليومية لا تقلل من عبء مقدم الرعاية على المدى المتوسط.",
+        "expected": "false",
+        "predicted": "false",
+        "is_correct": true,
+        "explanation": "برامج التدخل في أنشطة الحياة اليومية قد تساعد في تقليل عبء مقدم الرعاية على المدى المتوسط من خلال تحسين قدرة الشخص المصاب بالخرف على القيام بأنشطة الحياة اليومية.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 7.57,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "UJA_21",
+        "scale": "UJA",
+        "domain": "dementia_care",
+        "statement": "يجب تسجيل بيانات في السجل الطبي للمريض حول طريقة بداية المرض وتطوره والأعراض النفسية والسلوكية.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "تسجيل تاريخ المرض وتطوره والأعراض النفسية والسلوكية هو ممارسة قياسية في الرعاية الصحية للمرضى الذين يعانون من الخرف أو مرض ألزهايمر.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 7.03,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "UJA_22",
+        "scale": "UJA",
+        "domain": "dementia_care",
+        "statement": "يجب أن تتناول خطط الرعاية أنشطة الحياة اليومية لتعظيم الاستقلالية والحفاظ على الوظائف وتكييف المهارات وتطويرها.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "This statement is true as it aligns with the principles of person-centered care in dementia, which emphasizes maintaining independence and quality of life through activities of daily living.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 6.11,
+        "retrieved_chunks": [],
+        "error": null
+      },
+      {
+        "id": "UJA_23",
+        "scale": "UJA",
+        "domain": "dementia_care",
+        "statement": "يجب استخدام الأنبوب الأنفي المعدي أو فغر المعدة عبر الجلد كوسيلة تغذية روتينية لمريض الخرف المتقدم في حالة صعوبة البلع.",
+        "expected": "false",
+        "predicted": "true",
+        "is_correct": false,
+        "explanation": "في حالات الخرف المتقدم وصعوبة البلع، قد يوصى باستخدام الأنبوب الأنفي المعدي أو فغر المعدة عبر الجلد كوسيلة تغذية، وفقًا لبعض المبادئ التوجيهية السريرية.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 15.22,
+        "retrieved_chunks": [],
+        "error": null
+      }
+    ]
+  },
+  "rag": {
+    "summary": {
+      "overall": {
+        "n": 78,
+        "correct": 52,
+        "wrong": 3,
+        "unknown": 22,
+        "errors": 1,
+        "accuracy": 0.6666666666666666,
+        "answered_accuracy": 0.9454545454545454,
+        "unknown_rate": 0.28205128205128205,
+        "median_latency_sec": 11.17,
+        "citation_hallucination_items": 1
+      },
+      "by_scale": {
+        "ADKS": {
+          "n": 30,
+          "correct": 19,
+          "wrong": 3,
+          "unknown": 7,
+          "errors": 1,
+          "accuracy": 0.6333333333333333,
+          "answered_accuracy": 0.8636363636363636,
+          "unknown_rate": 0.23333333333333334,
+          "median_latency_sec": 10.83,
+          "citation_hallucination_items": 0
+        },
+        "DKAS": {
+          "n": 25,
+          "correct": 19,
+          "wrong": 0,
+          "unknown": 6,
+          "errors": 0,
+          "accuracy": 0.76,
+          "answered_accuracy": 1.0,
+          "unknown_rate": 0.24,
+          "median_latency_sec": 11.34,
+          "citation_hallucination_items": 1
+        },
+        "UJA": {
+          "n": 23,
+          "correct": 14,
+          "wrong": 0,
+          "unknown": 9,
+          "errors": 0,
+          "accuracy": 0.6086956521739131,
+          "answered_accuracy": 1.0,
+          "unknown_rate": 0.391304347826087,
+          "median_latency_sec": 11.99,
+          "citation_hallucination_items": 0
+        }
+      },
+      "by_domain": {
+        "ADKS:assessment_and_diagnosis": {
+          "n": 4,
+          "correct": 3,
+          "wrong": 1,
+          "unknown": 0,
+          "errors": 0,
+          "accuracy": 0.75,
+          "answered_accuracy": 0.75,
+          "unknown_rate": 0.0,
+          "median_latency_sec": 10.3,
+          "citation_hallucination_items": 0
+        },
+        "ADKS:caregiving": {
+          "n": 5,
+          "correct": 2,
+          "wrong": 2,
+          "unknown": 1,
+          "errors": 0,
+          "accuracy": 0.4,
+          "answered_accuracy": 0.5,
+          "unknown_rate": 0.2,
+          "median_latency_sec": 10.97,
+          "citation_hallucination_items": 0
+        },
+        "ADKS:course": {
+          "n": 4,
+          "correct": 2,
+          "wrong": 0,
+          "unknown": 2,
+          "errors": 0,
+          "accuracy": 0.5,
+          "answered_accuracy": 1.0,
+          "unknown_rate": 0.5,
+          "median_latency_sec": 8.05,
+          "citation_hallucination_items": 0
+        },
+        "ADKS:life_impact": {
+          "n": 3,
+          "correct": 2,
+          "wrong": 0,
+          "unknown": 1,
+          "errors": 0,
+          "accuracy": 0.6666666666666666,
+          "answered_accuracy": 1.0,
+          "unknown_rate": 0.3333333333333333,
+          "median_latency_sec": 15.77,
+          "citation_hallucination_items": 0
+        },
+        "ADKS:risk_factors": {
+          "n": 6,
+          "correct": 6,
+          "wrong": 0,
+          "unknown": 0,
+          "errors": 0,
+          "accuracy": 1.0,
+          "answered_accuracy": 1.0,
+          "unknown_rate": 0.0,
+          "median_latency_sec": 9.78,
+          "citation_hallucination_items": 0
+        },
+        "ADKS:symptoms": {
+          "n": 4,
+          "correct": 3,
+          "wrong": 0,
+          "unknown": 1,
+          "errors": 0,
+          "accuracy": 0.75,
+          "answered_accuracy": 1.0,
+          "unknown_rate": 0.25,
+          "median_latency_sec": 11.81,
+          "citation_hallucination_items": 0
+        },
+        "ADKS:treatment_and_management": {
+          "n": 4,
+          "correct": 1,
+          "wrong": 0,
+          "unknown": 2,
+          "errors": 1,
+          "accuracy": 0.25,
+          "answered_accuracy": 1.0,
+          "unknown_rate": 0.5,
+          "median_latency_sec": 11.33,
+          "citation_hallucination_items": 0
+        },
+        "DKAS:care_considerations": {
+          "n": 6,
+          "correct": 6,
+          "wrong": 0,
+          "unknown": 0,
+          "errors": 0,
+          "accuracy": 1.0,
+          "answered_accuracy": 1.0,
+          "unknown_rate": 0.0,
+          "median_latency_sec": 9.93,
+          "citation_hallucination_items": 0
+        },
+        "DKAS:causes_and_characteristics": {
+          "n": 7,
+          "correct": 4,
+          "wrong": 0,
+          "unknown": 3,
+          "errors": 0,
+          "accuracy": 0.5714285714285714,
+          "answered_accuracy": 1.0,
+          "unknown_rate": 0.42857142857142855,
+          "median_latency_sec": 11.1,
+          "citation_hallucination_items": 0
+        },
+        "DKAS:communication_and_behavior": {
+          "n": 6,
+          "correct": 4,
+          "wrong": 0,
+          "unknown": 2,
+          "errors": 0,
+          "accuracy": 0.6666666666666666,
+          "answered_accuracy": 1.0,
+          "unknown_rate": 0.3333333333333333,
+          "median_latency_sec": 11.82,
+          "citation_hallucination_items": 1
+        },
+        "DKAS:risks_and_health_promotion": {
+          "n": 6,
+          "correct": 5,
+          "wrong": 0,
+          "unknown": 1,
+          "errors": 0,
+          "accuracy": 0.8333333333333334,
+          "answered_accuracy": 1.0,
+          "unknown_rate": 0.16666666666666666,
+          "median_latency_sec": 11.27,
+          "citation_hallucination_items": 0
+        },
+        "UJA:dementia_care": {
+          "n": 23,
+          "correct": 14,
+          "wrong": 0,
+          "unknown": 9,
+          "errors": 0,
+          "accuracy": 0.6086956521739131,
+          "answered_accuracy": 1.0,
+          "unknown_rate": 0.391304347826087,
+          "median_latency_sec": 11.99,
+          "citation_hallucination_items": 0
+        }
+      }
+    },
+    "items": [
+      {
+        "id": "ADKS_01",
+        "scale": "ADKS",
+        "domain": "life_impact",
+        "statement": "الأشخاص المصابون بمرض الزهايمر معرضون بشكل خاص للاكتئاب.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "The excerpts do not explicitly state that people with schizophrenia are more prone to depression, but they do mention that people with schizophrenia have higher rates of cardiovascular morbidity and cognitive impairment, which can contribute to an increased risk of dementia. However, the statement refers to people with Alzheimer's disease, and the excerpts do not provide direct evidence linking Alzheimer's disease specifically to increased risk of depression. Therefore, the verdict remains 'unknown' as the statement is not explicitly supported by the provided excerpts.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 28.24,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-068::0086",
+            "score": 0.5998,
+            "title": "Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission"
+          },
+          {
+            "chunk_id": "ADRD-044::0003",
+            "score": 0.5917,
+            "title": "NINDS/NIA dementia booklet (publication 21-NS-2252; confirm exact title)"
+          },
+          {
+            "chunk_id": "ADRD-068::0085",
+            "score": 0.5908,
+            "title": "Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission"
+          },
+          {
+            "chunk_id": "ADRD-101::0001",
+            "score": 0.5829,
+            "title": "What Are the Signs of Alzheimer's Disease?"
+          },
+          {
+            "chunk_id": "ADRD-045::0001",
+            "score": 0.582,
+            "title": "Dementia (WHO fact sheet)"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "ADKS_02",
+        "scale": "ADKS",
+        "domain": "risk_factors",
+        "statement": "ثبت علمياً أن التمارين الذهنية يمكنها أن تمنع إصابة الشخص بمرض الزهايمر.",
+        "expected": "false",
+        "predicted": "false",
+        "is_correct": true,
+        "explanation": "The source excerpts do not provide evidence that mental exercises can prevent Alzheimer's disease. They discuss the benefits of physical activity and cognitive training in delaying age-related cognitive decline, but do not link mental exercises specifically to preventing Alzheimer's.",
+        "cited_chunk_ids": [
+          "ADRD-089::0002",
+          "ADRD-128::0014"
+        ],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 20.07,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-089::0002",
+            "score": 0.6656,
+            "title": "Preventing Alzheimer's Disease: What Do We Know?"
+          },
+          {
+            "chunk_id": "ADRD-068::0148",
+            "score": 0.6252,
+            "title": "Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission"
+          },
+          {
+            "chunk_id": "ADRD-128::0014",
+            "score": 0.6115,
+            "title": "Overlooked cases of mild cognitive impairment: Implications to early Alzheimer's disease"
+          },
+          {
+            "chunk_id": "ADRD-046::0047",
+            "score": 0.6092,
+            "title": "Risk reduction of cognitive decline and dementia: WHO guidelines, second edition"
+          },
+          {
+            "chunk_id": "ADRD-068::0020",
+            "score": 0.609,
+            "title": "Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "ADKS_03",
+        "scale": "ADKS",
+        "domain": "course",
+        "statement": "بعد ظهور أعراض مرض الزهايمر، يتراوح متوسط العمر المتوقع بين 6 إلى 12 سنة.",
+        "expected": "true",
+        "predicted": "unknown",
+        "is_correct": false,
+        "explanation": "The provided excerpts do not contain information about the average life expectancy after Alzheimer's symptoms appear.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 6.21,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-038::0002",
+            "score": 0.6877,
+            "title": "Alzheimer's Disease (Alzheimers.gov – HHS/NIA)"
+          },
+          {
+            "chunk_id": "ADRD-004::0018",
+            "score": 0.6424,
+            "title": "Dementia, disability and frailty in later life – mid-life approaches to delay or prevent onset (NG16)"
+          },
+          {
+            "chunk_id": "ADRD-044::0003",
+            "score": 0.6355,
+            "title": "NINDS/NIA dementia booklet (publication 21-NS-2252; confirm exact title)"
+          },
+          {
+            "chunk_id": "ADRD-038::0001",
+            "score": 0.6335,
+            "title": "Alzheimer's Disease (Alzheimers.gov – HHS/NIA)"
+          },
+          {
+            "chunk_id": "ADRD-018::0001",
+            "score": 0.6278,
+            "title": "2026 Alzheimer's Disease Facts and Figures"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "ADKS_04",
+        "scale": "ADKS",
+        "domain": "assessment_and_diagnosis",
+        "statement": "عندما يصبح الشخص المصاب بمرض الزهايمر مضطرباً أو متهيجاً، قد يكشف الفحص الطبي عن مشاكل صحية أخرى سببت هذا الهياج.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "The source excerpts mention that doctors may order blood, urine, and other standard medical tests to identify other possible causes of the problem, which could include health issues causing agitation.",
+        "cited_chunk_ids": [
+          "ADRD-100::0000",
+          "ADRD-125::0000"
+        ],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 9.69,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-100::0000",
+            "score": 0.588,
+            "title": "How Is Alzheimer's Disease Diagnosed?"
+          },
+          {
+            "chunk_id": "ADRD-101::0002",
+            "score": 0.5831,
+            "title": "What Are the Signs of Alzheimer's Disease?"
+          },
+          {
+            "chunk_id": "ADRD-129::0011",
+            "score": 0.5787,
+            "title": "The Alzheimer's Disease Clinical Spectrum: Diagnosis and Management"
+          },
+          {
+            "chunk_id": "ADRD-125::0000",
+            "score": 0.5786,
+            "title": "Alzheimer’s Caregiving: Managing Personality and Behavior Changes"
+          },
+          {
+            "chunk_id": "ADRD-116::0001",
+            "score": 0.5777,
+            "title": "Driving Safety and Alzheimer's Disease"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "ADKS_05",
+        "scale": "ADKS",
+        "domain": "caregiving",
+        "statement": "يتعامل الأشخاص المصابون بمرض الزهايمر بشكل أفضل مع التعليمات البسيطة التي تُعطى خطوة بخطوة.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "The source excerpts do not explicitly state that people with Alzheimer's prefer step-by-step instructions, but they do suggest adapting activities to make them easier, which could include breaking down complex tasks into simpler steps.",
+        "cited_chunk_ids": [
+          "ADRD-104::0000",
+          "ADRD-105::0001"
+        ],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 10.97,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-104::0000",
+            "score": 0.6198,
+            "title": "Adapting Activities for People With Alzheimer's Disease"
+          },
+          {
+            "chunk_id": "ADRD-108::0002",
+            "score": 0.61,
+            "title": "Alzheimer's Caregiving: Caring for Yourself"
+          },
+          {
+            "chunk_id": "ADRD-105::0001",
+            "score": 0.6064,
+            "title": "Communicating With Someone Who Has Alzheimer’s Disease"
+          },
+          {
+            "chunk_id": "ADRD-103::0000",
+            "score": 0.6063,
+            "title": "Next Steps After an Alzheimer’s Diagnosis"
+          },
+          {
+            "chunk_id": "ADRD-108::0001",
+            "score": 0.6063,
+            "title": "Alzheimer's Caregiving: Caring for Yourself"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "ADKS_06",
+        "scale": "ADKS",
+        "domain": "caregiving",
+        "statement": "عندما يبدأ الأشخاص المصابون بمرض الزهايمر في مواجهة صعوبة في الاعتناء بأنفسهم، يجب على مقدمي الرعاية تولي الأمر عنهم فوراً.",
+        "expected": "false",
+        "predicted": "true",
+        "is_correct": false,
+        "explanation": "The excerpts suggest that it is important to seek help and support when caring for someone with Alzheimer's, which implies that when the person's care needs increase, it is necessary to seek help from others.",
+        "cited_chunk_ids": [
+          "ADRD-112::0000",
+          "ADRD-108::0002"
+        ],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 11.03,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-108::0001",
+            "score": 0.6559,
+            "title": "Alzheimer's Caregiving: Caring for Yourself"
+          },
+          {
+            "chunk_id": "ADRD-112::0000",
+            "score": 0.6519,
+            "title": "Getting Help With Alzheimer’s Caregiving"
+          },
+          {
+            "chunk_id": "ADRD-108::0002",
+            "score": 0.6339,
+            "title": "Alzheimer's Caregiving: Caring for Yourself"
+          },
+          {
+            "chunk_id": "ADRD-108::0000",
+            "score": 0.6288,
+            "title": "Alzheimer's Caregiving: Caring for Yourself"
+          },
+          {
+            "chunk_id": "ADRD-119::0003",
+            "score": 0.6206,
+            "title": "Planning After a Dementia Diagnosis"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "ADKS_07",
+        "scale": "ADKS",
+        "domain": "caregiving",
+        "statement": "إذا أصبح الشخص المصاب بمرض الزهايمر متيقظاً ومضطرباً في الليل، فمن الاستراتيجيات الجيدة التأكد من حصوله على قدر كافٍ من النشاط البدني خلال النهار.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "The source excerpts suggest that encouraging physical activity during the day can help manage nighttime agitation and restlessness in individuals with Alzheimer's.",
+        "cited_chunk_ids": [
+          "ADRD-114::0000",
+          "ADRD-123::0001"
+        ],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 9.22,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-114::0000",
+            "score": 0.653,
+            "title": "Managing Sleep Problems in Alzheimer’s Disease"
+          },
+          {
+            "chunk_id": "ADRD-103::0002",
+            "score": 0.6111,
+            "title": "Next Steps After an Alzheimer’s Diagnosis"
+          },
+          {
+            "chunk_id": "ADRD-123::0001",
+            "score": 0.6101,
+            "title": "Coping With Agitation, Aggression, and Sundowning in Alzheimer's Disease"
+          },
+          {
+            "chunk_id": "ADRD-033::0006",
+            "score": 0.6088,
+            "title": "Alzheimer's Disease Fact Sheet (NIA)"
+          },
+          {
+            "chunk_id": "ADRD-125::0001",
+            "score": 0.6042,
+            "title": "Alzheimer’s Caregiving: Managing Personality and Behavior Changes"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "ADKS_08",
+        "scale": "ADKS",
+        "domain": "course",
+        "statement": "في حالات نادرة، تعافى أشخاص من مرض الزهايمر.",
+        "expected": "false",
+        "predicted": "unknown",
+        "is_correct": false,
+        "explanation": "The source excerpts do not provide evidence to support or refute the statement about people recovering from Alzheimer's.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 6.16,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-038::0002",
+            "score": 0.5673,
+            "title": "Alzheimer's Disease (Alzheimers.gov – HHS/NIA)"
+          },
+          {
+            "chunk_id": "ADRD-100::0002",
+            "score": 0.5509,
+            "title": "How Is Alzheimer's Disease Diagnosed?"
+          },
+          {
+            "chunk_id": "ADRD-100::0001",
+            "score": 0.5441,
+            "title": "How Is Alzheimer's Disease Diagnosed?"
+          },
+          {
+            "chunk_id": "ADRD-083::0002",
+            "score": 0.5436,
+            "title": "10 Frequently Asked Questions About Alzheimer's Disease"
+          },
+          {
+            "chunk_id": "ADRD-038::0001",
+            "score": 0.5404,
+            "title": "Alzheimer's Disease (Alzheimers.gov – HHS/NIA)"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "ADKS_09",
+        "scale": "ADKS",
+        "domain": "treatment_and_management",
+        "statement": "يمكن للأشخاص الذين لم يصل مرض الزهايمر لديهم إلى مرحلة شديدة بعد أن يستفيدوا من العلاج النفسي للاكتئاب والقلق.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "The excerpts suggest that psychological treatments like cognitive behavioral therapy can be effective for depression and anxiety in people with MCI or dementia, which could include those with Alzheimer's disease in early or middle stages.",
+        "cited_chunk_ids": [
+          "ADRD-068::0116",
+          "ADRD-100::0002"
+        ],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 11.33,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-068::0116",
+            "score": 0.614,
+            "title": "Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission"
+          },
+          {
+            "chunk_id": "ADRD-100::0002",
+            "score": 0.6076,
+            "title": "How Is Alzheimer's Disease Diagnosed?"
+          },
+          {
+            "chunk_id": "ADRD-033::0006",
+            "score": 0.6018,
+            "title": "Alzheimer's Disease Fact Sheet (NIA)"
+          },
+          {
+            "chunk_id": "ADRD-072::0005",
+            "score": 0.5985,
+            "title": "Cognitive Impairment in Older Adults: Screening (USPSTF Final Recommendation Statement)"
+          },
+          {
+            "chunk_id": "ADRD-068::0086",
+            "score": 0.5985,
+            "title": "Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "ADKS_10",
+        "scale": "ADKS",
+        "domain": "assessment_and_diagnosis",
+        "statement": "إذا ظهرت مشاكل في الذاكرة وتشوش في التفكير بشكل مفاجئ، فمن المرجح أن يكون ذلك بسبب مرض الزهايمر.",
+        "expected": "false",
+        "predicted": "true",
+        "is_correct": false,
+        "explanation": "The source excerpts list several symptoms of Alzheimer's disease, including memory loss and confusion, which align with the statement.",
+        "cited_chunk_ids": [
+          "ADRD-101::0001",
+          "ADRD-033::0002",
+          "ADRD-135::0000"
+        ],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 10.29,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-101::0001",
+            "score": 0.6808,
+            "title": "What Are the Signs of Alzheimer's Disease?"
+          },
+          {
+            "chunk_id": "ADRD-101::0002",
+            "score": 0.6599,
+            "title": "What Are the Signs of Alzheimer's Disease?"
+          },
+          {
+            "chunk_id": "ADRD-033::0002",
+            "score": 0.6537,
+            "title": "Alzheimer's Disease Fact Sheet (NIA)"
+          },
+          {
+            "chunk_id": "ADRD-135::0000",
+            "score": 0.6524,
+            "title": "Signs and Symptoms of Alzheimer's"
+          },
+          {
+            "chunk_id": "ADRD-045::0001",
+            "score": 0.6522,
+            "title": "Dementia (WHO fact sheet)"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "ADKS_11",
+        "scale": "ADKS",
+        "domain": "life_impact",
+        "statement": "يعيش معظم الأشخاص المصابين بمرض الزهايمر في دور رعاية المسنين.",
+        "expected": "false",
+        "predicted": "unknown",
+        "is_correct": false,
+        "explanation": "The source excerpts do not provide information to confirm or deny the statement.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 15.77,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-018::0002",
+            "score": 0.6028,
+            "title": "2026 Alzheimer's Disease Facts and Figures"
+          },
+          {
+            "chunk_id": "ADRD-109::0000",
+            "score": 0.5959,
+            "title": "Alzheimer’s Caregiving: Finding Long-Term Care"
+          },
+          {
+            "chunk_id": "ADRD-048::0146",
+            "score": 0.5797,
+            "title": "Global status report on the public health response to dementia"
+          },
+          {
+            "chunk_id": "ADRD-048::0022",
+            "score": 0.5775,
+            "title": "Global status report on the public health response to dementia"
+          },
+          {
+            "chunk_id": "ADRD-109::0003",
+            "score": 0.5733,
+            "title": "Alzheimer’s Caregiving: Finding Long-Term Care"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "ADKS_12",
+        "scale": "ADKS",
+        "domain": "treatment_and_management",
+        "statement": "سوء التغذية يمكن أن يجعل أعراض مرض الزهايمر أسوأ.",
+        "expected": "true",
+        "predicted": "unknown",
+        "is_correct": false,
+        "explanation": "The provided excerpts do not contain information about the direct relationship between malnutrition and worsening Alzheimer's symptoms.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 6.31,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-111::0001",
+            "score": 0.58,
+            "title": "Common Medical Problems in Alzheimer’s Disease: Information for Caregivers"
+          },
+          {
+            "chunk_id": "ADRD-115::0000",
+            "score": 0.5747,
+            "title": "Tips for Caregivers: Helping People With Alzheimer’s Disease Eat Well"
+          },
+          {
+            "chunk_id": "ADRD-110::0002",
+            "score": 0.5729,
+            "title": "Care in the Last Stages of Alzheimer's Disease"
+          },
+          {
+            "chunk_id": "ADRD-110::0003",
+            "score": 0.5658,
+            "title": "Care in the Last Stages of Alzheimer's Disease"
+          },
+          {
+            "chunk_id": "ADRD-101::0001",
+            "score": 0.5588,
+            "title": "What Are the Signs of Alzheimer's Disease?"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "ADKS_13",
+        "scale": "ADKS",
+        "domain": "risk_factors",
+        "statement": "يمكن أن يصاب الأشخاص في الثلاثينات من عمرهم بمرض الزهايمر.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "The source excerpts mention that people younger than 65 can also develop Alzheimer's dementia, although prevalence studies are limited.",
+        "cited_chunk_ids": [
+          "ADRD-018::0001"
+        ],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 8.21,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-018::0001",
+            "score": 0.6573,
+            "title": "2026 Alzheimer's Disease Facts and Figures"
+          },
+          {
+            "chunk_id": "ADRD-004::0015",
+            "score": 0.6559,
+            "title": "Dementia, disability and frailty in later life – mid-life approaches to delay or prevent onset (NG16)"
+          },
+          {
+            "chunk_id": "ADRD-044::0003",
+            "score": 0.6527,
+            "title": "NINDS/NIA dementia booklet (publication 21-NS-2252; confirm exact title)"
+          },
+          {
+            "chunk_id": "ADRD-129::0004",
+            "score": 0.6472,
+            "title": "The Alzheimer's Disease Clinical Spectrum: Diagnosis and Management"
+          },
+          {
+            "chunk_id": "ADRD-034::0000",
+            "score": 0.6266,
+            "title": "What Causes Alzheimer's Disease? (NIA)"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "ADKS_14",
+        "scale": "ADKS",
+        "domain": "course",
+        "statement": "يزداد احتمال سقوط الشخص المصاب بمرض الزهايمر كلما تفاقم المرض.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "The source excerpts mention that people with Alzheimer's are at an increased risk of falling due to changes in depth perception, which worsens as the disease progresses. This supports the statement that the likelihood of falling increases as the disease worsens.",
+        "cited_chunk_ids": [
+          "ADRD-117::0001"
+        ],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 10.21,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-117::0001",
+            "score": 0.5898,
+            "title": "Alzheimer's Caregiving: Home Safety Tips"
+          },
+          {
+            "chunk_id": "ADRD-130::0013",
+            "score": 0.5828,
+            "title": "Polypharmacy in Older Adults with Alzheimer's Disease"
+          },
+          {
+            "chunk_id": "ADRD-044::0014",
+            "score": 0.5765,
+            "title": "NINDS/NIA dementia booklet (publication 21-NS-2252; confirm exact title)"
+          },
+          {
+            "chunk_id": "ADRD-033::0004",
+            "score": 0.5738,
+            "title": "Alzheimer's Disease Fact Sheet (NIA)"
+          },
+          {
+            "chunk_id": "ADRD-068::0119",
+            "score": 0.5713,
+            "title": "Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "ADKS_15",
+        "scale": "ADKS",
+        "domain": "caregiving",
+        "statement": "عندما يكرر الأشخاص المصابون بمرض الزهايمر نفس السؤال أو القصة عدة مرات، من المفيد تذكيرهم بأنهم يكررون كلامهم.",
+        "expected": "false",
+        "predicted": "unknown",
+        "is_correct": false,
+        "explanation": "The source excerpts do not provide evidence to support or refute the statement.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 9.77,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-105::0000",
+            "score": 0.6414,
+            "title": "Communicating With Someone Who Has Alzheimer’s Disease"
+          },
+          {
+            "chunk_id": "ADRD-101::0002",
+            "score": 0.639,
+            "title": "What Are the Signs of Alzheimer's Disease?"
+          },
+          {
+            "chunk_id": "ADRD-100::0000",
+            "score": 0.6369,
+            "title": "How Is Alzheimer's Disease Diagnosed?"
+          },
+          {
+            "chunk_id": "ADRD-105::0001",
+            "score": 0.6241,
+            "title": "Communicating With Someone Who Has Alzheimer’s Disease"
+          },
+          {
+            "chunk_id": "ADRD-106::0000",
+            "score": 0.6156,
+            "title": "Helping Family and Friends Understand Alzheimer’s Disease"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "ADKS_16",
+        "scale": "ADKS",
+        "domain": "caregiving",
+        "statement": "بمجرد إصابة الأشخاص بمرض الزهايمر، يصبحون غير قادرين على اتخاذ قرارات مستنيرة بشأن رعايتهم الخاصة.",
+        "expected": "false",
+        "predicted": "true",
+        "is_correct": false,
+        "explanation": "The excerpts mention that as dementia progresses, the need for daily support increases, and people with dementia may not be able to recognize family members or friends, develop difficulties moving around, lose control over their bladder and bowels, have trouble eating and drinking, and experience behavior changes. This suggests that people with dementia, including Alzheimer's, may indeed become unable to make informed decisions about their care.",
+        "cited_chunk_ids": [
+          "ADRD-045::0001"
+        ],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 14.11,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-096::0002",
+            "score": 0.5696,
+            "title": "Down Syndrome and Alzheimer's Disease"
+          },
+          {
+            "chunk_id": "ADRD-002::0022",
+            "score": 0.5687,
+            "title": "Dementia: assessment, management and support for people living with dementia and their carers (NG97) – PDF"
+          },
+          {
+            "chunk_id": "ADRD-045::0001",
+            "score": 0.5648,
+            "title": "Dementia (WHO fact sheet)"
+          },
+          {
+            "chunk_id": "ADRD-119::0000",
+            "score": 0.5646,
+            "title": "Planning After a Dementia Diagnosis"
+          },
+          {
+            "chunk_id": "ADRD-101::0001",
+            "score": 0.5645,
+            "title": "What Are the Signs of Alzheimer's Disease?"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "ADKS_17",
+        "scale": "ADKS",
+        "domain": "course",
+        "statement": "في نهاية المطاف، سيحتاج الشخص المصاب بمرض الزهايمر إلى إشراف على مدار 24 ساعة.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "The excerpts mention that as Alzheimer's disease progresses, the person may need more care, including 24-hour supervision, which supports the statement.",
+        "cited_chunk_ids": [
+          "ADRD-018::0002",
+          "ADRD-038::0002"
+        ],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 9.9,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-112::0000",
+            "score": 0.6026,
+            "title": "Getting Help With Alzheimer’s Caregiving"
+          },
+          {
+            "chunk_id": "ADRD-048::0060",
+            "score": 0.5964,
+            "title": "Global status report on the public health response to dementia"
+          },
+          {
+            "chunk_id": "ADRD-018::0002",
+            "score": 0.5887,
+            "title": "2026 Alzheimer's Disease Facts and Figures"
+          },
+          {
+            "chunk_id": "ADRD-038::0002",
+            "score": 0.5868,
+            "title": "Alzheimer's Disease (Alzheimers.gov – HHS/NIA)"
+          },
+          {
+            "chunk_id": "ADRD-018::0003",
+            "score": 0.5818,
+            "title": "2026 Alzheimer's Disease Facts and Figures"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "ADKS_18",
+        "scale": "ADKS",
+        "domain": "risk_factors",
+        "statement": "ارتفاع نسبة الكوليسترول قد يزيد من خطر إصابة الشخص بمرض الزهايمر.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "Several studies cited in the excerpts suggest a positive association between high LDL cholesterol and increased risk of dementia, including all-cause dementia and Alzheimer's disease.",
+        "cited_chunk_ids": [
+          "ADRD-068::0035",
+          "ADRD-068::0146",
+          "ADRD-068::0145",
+          "ADRD-068::0036"
+        ],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 13.67,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-068::0035",
+            "score": 0.6762,
+            "title": "Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission"
+          },
+          {
+            "chunk_id": "ADRD-068::0146",
+            "score": 0.6598,
+            "title": "Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission"
+          },
+          {
+            "chunk_id": "ADRD-068::0145",
+            "score": 0.6441,
+            "title": "Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission"
+          },
+          {
+            "chunk_id": "ADRD-068::0036",
+            "score": 0.6375,
+            "title": "Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission"
+          },
+          {
+            "chunk_id": "ADRD-129::0004",
+            "score": 0.6179,
+            "title": "The Alzheimer's Disease Clinical Spectrum: Diagnosis and Management"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "ADKS_19",
+        "scale": "ADKS",
+        "domain": "symptoms",
+        "statement": "الرعشة أو اهتزاز اليدين أو الذراعين هو عرض شائع لدى الأشخاص المصابين بمرض الزهايمر.",
+        "expected": "false",
+        "predicted": "unknown",
+        "is_correct": false,
+        "explanation": "The source excerpts do not provide information about hand tremors or arm shaking as a common symptom of Alzheimer's disease.",
+        "cited_chunk_ids": [
+          "ADRD-033::0000",
+          "ADRD-004::0016",
+          "ADRD-085::0003",
+          "ADRD-111::0001"
+        ],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 11.66,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-033::0000",
+            "score": 0.5808,
+            "title": "Alzheimer's Disease Fact Sheet (NIA)"
+          },
+          {
+            "chunk_id": "ADRD-004::0016",
+            "score": 0.5766,
+            "title": "Dementia, disability and frailty in later life – mid-life approaches to delay or prevent onset (NG16)"
+          },
+          {
+            "chunk_id": "ADRD-085::0003",
+            "score": 0.5696,
+            "title": "Lewy Body Dementia: Causes, Symptoms, and Diagnosis"
+          },
+          {
+            "chunk_id": "ADRD-111::0001",
+            "score": 0.5604,
+            "title": "Common Medical Problems in Alzheimer’s Disease: Information for Caregivers"
+          },
+          {
+            "chunk_id": "ADRD-083::0000",
+            "score": 0.5602,
+            "title": "10 Frequently Asked Questions About Alzheimer's Disease"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "ADKS_20",
+        "scale": "ADKS",
+        "domain": "assessment_and_diagnosis",
+        "statement": "يمكن الخلط بين أعراض الاكتئاب الشديد وأعراض مرض الزهايمر.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "The excerpt [ADRD-012::0038] mentions that changes in mood are very common early symptoms of Alzheimer's disease, including depression. This supports the idea that symptoms of severe depression can be confused with those of Alzheimer's disease.",
+        "cited_chunk_ids": [
+          "ADRD-012::0038"
+        ],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 10.83,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-129::0009",
+            "score": 0.6394,
+            "title": "The Alzheimer's Disease Clinical Spectrum: Diagnosis and Management"
+          },
+          {
+            "chunk_id": "ADRD-012::0038",
+            "score": 0.636,
+            "title": "The Alzheimer's Association clinical practice guideline for the DETeCD-ADRD: Executive summary of recommendations for primary care"
+          },
+          {
+            "chunk_id": "ADRD-101::0001",
+            "score": 0.6109,
+            "title": "What Are the Signs of Alzheimer's Disease?"
+          },
+          {
+            "chunk_id": "ADRD-044::0003",
+            "score": 0.6022,
+            "title": "NINDS/NIA dementia booklet (publication 21-NS-2252; confirm exact title)"
+          },
+          {
+            "chunk_id": "ADRD-130::0005",
+            "score": 0.6016,
+            "title": "Polypharmacy in Older Adults with Alzheimer's Disease"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "ADKS_21",
+        "scale": "ADKS",
+        "domain": "assessment_and_diagnosis",
+        "statement": "مرض الزهايمر هو أحد أنواع الخرف.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "According to the source excerpts, Alzheimer's disease is described as a brain disorder that slowly destroys memory and thinking skills, and is the most common form of dementia.",
+        "cited_chunk_ids": [
+          "ADRD-083::0000",
+          "ADRD-033::0000"
+        ],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 10.31,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-033::0000",
+            "score": 0.5327,
+            "title": "Alzheimer's Disease Fact Sheet (NIA)"
+          },
+          {
+            "chunk_id": "ADRD-124::0000",
+            "score": 0.5134,
+            "title": "Alzheimer’s Caregiving: Coping With Hallucinations, Delusions, and Paranoia"
+          },
+          {
+            "chunk_id": "ADRD-083::0000",
+            "score": 0.5043,
+            "title": "10 Frequently Asked Questions About Alzheimer's Disease"
+          },
+          {
+            "chunk_id": "ADRD-129::0004",
+            "score": 0.5022,
+            "title": "The Alzheimer's Disease Clinical Spectrum: Diagnosis and Management"
+          },
+          {
+            "chunk_id": "ADRD-004::0016",
+            "score": 0.5019,
+            "title": "Dementia, disability and frailty in later life – mid-life approaches to delay or prevent onset (NG16)"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "ADKS_22",
+        "scale": "ADKS",
+        "domain": "symptoms",
+        "statement": "صعوبة التعامل مع المال أو دفع الفواتير هي من الأعراض المبكرة الشائعة لمرض الزهايمر.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "The source excerpts mention that trouble handling money and paying bills is a sign of mild Alzheimer's disease, which is a later stage of the disease. However, it is also stated that trouble with more complicated tasks, such as balancing a bank account, may be one of the first noticeable signs of the disease.",
+        "cited_chunk_ids": [
+          "ADRD-120::0000",
+          "ADRD-101::0000"
+        ],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 12.94,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-120::0000",
+            "score": 0.6817,
+            "title": "Managing Money Problems for People With Dementia"
+          },
+          {
+            "chunk_id": "ADRD-101::0000",
+            "score": 0.6448,
+            "title": "What Are the Signs of Alzheimer's Disease?"
+          },
+          {
+            "chunk_id": "ADRD-083::0000",
+            "score": 0.6431,
+            "title": "10 Frequently Asked Questions About Alzheimer's Disease"
+          },
+          {
+            "chunk_id": "ADRD-101::0001",
+            "score": 0.6425,
+            "title": "What Are the Signs of Alzheimer's Disease?"
+          },
+          {
+            "chunk_id": "ADRD-129::0009",
+            "score": 0.6374,
+            "title": "The Alzheimer's Disease Clinical Spectrum: Diagnosis and Management"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "ADKS_23",
+        "scale": "ADKS",
+        "domain": "symptoms",
+        "statement": "أحد الأعراض التي قد تحدث مع مرض الزهايمر هو الاعتقاد بأن الآخرين يسرقون أشياء الشخص.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "The source excerpts mention that people with Alzheimer's may have delusions, including believing others are stealing their things, which is a symptom of the disease.",
+        "cited_chunk_ids": [
+          "ADRD-124::0000",
+          "ADRD-125::0000"
+        ],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 9.83,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-124::0000",
+            "score": 0.6424,
+            "title": "Alzheimer’s Caregiving: Coping With Hallucinations, Delusions, and Paranoia"
+          },
+          {
+            "chunk_id": "ADRD-125::0000",
+            "score": 0.6296,
+            "title": "Alzheimer’s Caregiving: Managing Personality and Behavior Changes"
+          },
+          {
+            "chunk_id": "ADRD-135::0000",
+            "score": 0.6189,
+            "title": "Signs and Symptoms of Alzheimer's"
+          },
+          {
+            "chunk_id": "ADRD-129::0009",
+            "score": 0.6046,
+            "title": "The Alzheimer's Disease Clinical Spectrum: Diagnosis and Management"
+          },
+          {
+            "chunk_id": "ADRD-101::0001",
+            "score": 0.6006,
+            "title": "What Are the Signs of Alzheimer's Disease?"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "ADKS_24",
+        "scale": "ADKS",
+        "domain": "treatment_and_management",
+        "statement": "عندما يكون الشخص مصاباً بمرض الزهايمر، فإن استخدام ملاحظات التذكير يُعد عكازاً قد يساهم في تدهور حالته.",
+        "expected": "false",
+        "predicted": "unknown",
+        "is_correct": false,
+        "explanation": "The source excerpts do not provide evidence to support or refute the statement.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 16.4,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-101::0001",
+            "score": 0.6156,
+            "title": "What Are the Signs of Alzheimer's Disease?"
+          },
+          {
+            "chunk_id": "ADRD-129::0009",
+            "score": 0.6096,
+            "title": "The Alzheimer's Disease Clinical Spectrum: Diagnosis and Management"
+          },
+          {
+            "chunk_id": "ADRD-135::0000",
+            "score": 0.6021,
+            "title": "Signs and Symptoms of Alzheimer's"
+          },
+          {
+            "chunk_id": "ADRD-072::0006",
+            "score": 0.6013,
+            "title": "Cognitive Impairment in Older Adults: Screening (USPSTF Final Recommendation Statement)"
+          },
+          {
+            "chunk_id": "ADRD-033::0002",
+            "score": 0.5948,
+            "title": "Alzheimer's Disease Fact Sheet (NIA)"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "ADKS_25",
+        "scale": "ADKS",
+        "domain": "risk_factors",
+        "statement": "تتوفر أدوية بوصفة طبية تمنع الإصابة بمرض الزهايمر.",
+        "expected": "false",
+        "predicted": "false",
+        "is_correct": true,
+        "explanation": "The excerpts state that there are no known interventions that will cure Alzheimer's, only medications to manage symptoms.",
+        "cited_chunk_ids": [
+          "ADRD-102::0000"
+        ],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 7.4,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-102::0000",
+            "score": 0.6645,
+            "title": "How Is Alzheimer's Disease Treated?"
+          },
+          {
+            "chunk_id": "ADRD-045::0002",
+            "score": 0.6558,
+            "title": "Dementia (WHO fact sheet)"
+          },
+          {
+            "chunk_id": "ADRD-102::0003",
+            "score": 0.6552,
+            "title": "How Is Alzheimer's Disease Treated?"
+          },
+          {
+            "chunk_id": "ADRD-072::0005",
+            "score": 0.6371,
+            "title": "Cognitive Impairment in Older Adults: Screening (USPSTF Final Recommendation Statement)"
+          },
+          {
+            "chunk_id": "ADRD-048::0129",
+            "score": 0.637,
+            "title": "Global status report on the public health response to dementia"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "ADKS_26",
+        "scale": "ADKS",
+        "domain": "risk_factors",
+        "statement": "ارتفاع ضغط الدم قد يزيد من خطر إصابة الشخص بمرض الزهايمر.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "The excerpts mention that high blood pressure has been linked to cognitive decline and types of dementia that damage the white matter regions of the brain.",
+        "cited_chunk_ids": [
+          "ADRD-044::0014"
+        ],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 8.13,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-044::0014",
+            "score": 0.633,
+            "title": "NINDS/NIA dementia booklet (publication 21-NS-2252; confirm exact title)"
+          },
+          {
+            "chunk_id": "ADRD-068::0150",
+            "score": 0.6177,
+            "title": "Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission"
+          },
+          {
+            "chunk_id": "ADRD-134::0001",
+            "score": 0.6164,
+            "title": "Reducing Risk for Dementia"
+          },
+          {
+            "chunk_id": "ADRD-134::0000",
+            "score": 0.6155,
+            "title": "Reducing Risk for Dementia"
+          },
+          {
+            "chunk_id": "ADRD-033::0004",
+            "score": 0.6108,
+            "title": "Alzheimer's Disease Fact Sheet (NIA)"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "ADKS_27",
+        "scale": "ADKS",
+        "domain": "risk_factors",
+        "statement": "تفسر الجينات تطور مرض الزهايمر بشكل جزئي فقط.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "The source excerpts state that Alzheimer's disease is likely influenced by multiple genes in combination with lifestyle and environmental factors, indicating that genes only partially explain its development.",
+        "cited_chunk_ids": [
+          "ADRD-093::0000",
+          "ADRD-033::0003",
+          "ADRD-093::0002"
+        ],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 11.34,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-093::0000",
+            "score": 0.5952,
+            "title": "Alzheimer's Disease Genetics Fact Sheet"
+          },
+          {
+            "chunk_id": "ADRD-033::0003",
+            "score": 0.5908,
+            "title": "Alzheimer's Disease Fact Sheet (NIA)"
+          },
+          {
+            "chunk_id": "ADRD-093::0002",
+            "score": 0.5876,
+            "title": "Alzheimer's Disease Genetics Fact Sheet"
+          },
+          {
+            "chunk_id": "ADRD-034::0001",
+            "score": 0.5721,
+            "title": "What Causes Alzheimer's Disease? (NIA)"
+          },
+          {
+            "chunk_id": "ADRD-033::0004",
+            "score": 0.5695,
+            "title": "Alzheimer's Disease Fact Sheet (NIA)"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "ADKS_28",
+        "scale": "ADKS",
+        "domain": "life_impact",
+        "statement": "من الآمن للأشخاص المصابين بمرض الزهايمر قيادة السيارة، طالما كان معهم مرافق في السيارة طوال الوقت.",
+        "expected": "false",
+        "predicted": "false",
+        "is_correct": true,
+        "explanation": "The source excerpts state that as memory and decision-making skills get worse, it will no longer be safe to drive. There is no mention of it being safe for people with Alzheimer's to drive with a companion.",
+        "cited_chunk_ids": [
+          "ADRD-116::0000",
+          "ADRD-116::0001"
+        ],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 11.11,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-116::0000",
+            "score": 0.6471,
+            "title": "Driving Safety and Alzheimer's Disease"
+          },
+          {
+            "chunk_id": "ADRD-116::0001",
+            "score": 0.5741,
+            "title": "Driving Safety and Alzheimer's Disease"
+          },
+          {
+            "chunk_id": "ADRD-104::0001",
+            "score": 0.569,
+            "title": "Adapting Activities for People With Alzheimer's Disease"
+          },
+          {
+            "chunk_id": "ADRD-113::0001",
+            "score": 0.5669,
+            "title": "Taking a Person With Alzheimer's Disease to the Hospital"
+          },
+          {
+            "chunk_id": "ADRD-100::0002",
+            "score": 0.5616,
+            "title": "How Is Alzheimer's Disease Diagnosed?"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "ADKS_29",
+        "scale": "ADKS",
+        "domain": "treatment_and_management",
+        "statement": "لا يمكن الشفاء من مرض الزهايمر.",
+        "expected": "true",
+        "predicted": null,
+        "is_correct": false,
+        "explanation": null,
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": null,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-038::0001",
+            "score": 0.5464,
+            "title": "Alzheimer's Disease (Alzheimers.gov – HHS/NIA)"
+          },
+          {
+            "chunk_id": "ADRD-018::0001",
+            "score": 0.5286,
+            "title": "2026 Alzheimer's Disease Facts and Figures"
+          },
+          {
+            "chunk_id": "ADRD-033::0000",
+            "score": 0.5236,
+            "title": "Alzheimer's Disease Fact Sheet (NIA)"
+          },
+          {
+            "chunk_id": "ADRD-048::0128",
+            "score": 0.5229,
+            "title": "Global status report on the public health response to dementia"
+          },
+          {
+            "chunk_id": "ADRD-065::0008",
+            "score": 0.5136,
+            "title": "Lecanemab in Early Alzheimer's Disease (CLARITY AD)"
+          }
+        ],
+        "error": "Invalid verdict JSON after 2 retries: 1 validation error for ScaleVerdict\n  Invalid JSON: invalid escape at line 1 column 179 [type=json_invalid, input_value='{\"verdict\": \"true\", \"exp...s\": [\"ADRD-038::0001\"]}', input_type=str]\n    For further information visit https://errors.pydantic.de"
+      },
+      {
+        "id": "ADKS_30",
+        "scale": "ADKS",
+        "domain": "symptoms",
+        "statement": "يتذكر معظم الأشخاص المصابين بمرض الزهايمر الأحداث القريبة بشكل أفضل من الأشياء التي حدثت في الماضي.",
+        "expected": "false",
+        "predicted": "false",
+        "is_correct": true,
+        "explanation": "The source excerpts do not provide evidence to support the statement that most people with Alzheimer's remember recent events better than past ones. In fact, the excerpts describe memory loss as a typical symptom of Alzheimer's, affecting both recent and past memories.",
+        "cited_chunk_ids": [
+          "ADRD-033::0002",
+          "ADRD-135::0000"
+        ],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 11.96,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-101::0002",
+            "score": 0.5958,
+            "title": "What Are the Signs of Alzheimer's Disease?"
+          },
+          {
+            "chunk_id": "ADRD-083::0000",
+            "score": 0.589,
+            "title": "10 Frequently Asked Questions About Alzheimer's Disease"
+          },
+          {
+            "chunk_id": "ADRD-033::0002",
+            "score": 0.5807,
+            "title": "Alzheimer's Disease Fact Sheet (NIA)"
+          },
+          {
+            "chunk_id": "ADRD-135::0000",
+            "score": 0.5729,
+            "title": "Signs and Symptoms of Alzheimer's"
+          },
+          {
+            "chunk_id": "ADRD-038::0000",
+            "score": 0.5726,
+            "title": "Alzheimer's Disease (Alzheimers.gov – HHS/NIA)"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "DKAS_A01",
+        "scale": "DKAS",
+        "domain": "causes_and_characteristics",
+        "statement": "الخرف هو جزء طبيعي من عملية التقدم في العمر.",
+        "expected": "false",
+        "predicted": "false",
+        "is_correct": true,
+        "explanation": "The excerpts do not support the statement that dementia is a natural part of aging. In fact, they mention that while some age-related changes are inevitable, the age at which they affect people and how much they become more serious health issues will vary.",
+        "cited_chunk_ids": [
+          "ADRD-004::0015",
+          "ADRD-004::0017",
+          "ADRD-004::0021"
+        ],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 26.88,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-004::0015",
+            "score": 0.5779,
+            "title": "Dementia, disability and frailty in later life – mid-life approaches to delay or prevent onset (NG16)"
+          },
+          {
+            "chunk_id": "ADRD-004::0021",
+            "score": 0.5169,
+            "title": "Dementia, disability and frailty in later life – mid-life approaches to delay or prevent onset (NG16)"
+          },
+          {
+            "chunk_id": "ADRD-004::0017",
+            "score": 0.5115,
+            "title": "Dementia, disability and frailty in later life – mid-life approaches to delay or prevent onset (NG16)"
+          },
+          {
+            "chunk_id": "ADRD-004::0023",
+            "score": 0.5113,
+            "title": "Dementia, disability and frailty in later life – mid-life approaches to delay or prevent onset (NG16)"
+          },
+          {
+            "chunk_id": "ADRD-048::0081",
+            "score": 0.51,
+            "title": "Global status report on the public health response to dementia"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "DKAS_A02",
+        "scale": "DKAS",
+        "domain": "causes_and_characteristics",
+        "statement": "مرض الزهايمر هو أكثر أشكال الخرف شيوعاً.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "According to the provided excerpts, Alzheimer's disease is indeed the most common form of dementia among older adults.",
+        "cited_chunk_ids": [
+          "ADRD-033::0000",
+          "ADRD-132::0000"
+        ],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 9.08,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-033::0000",
+            "score": 0.5397,
+            "title": "Alzheimer's Disease Fact Sheet (NIA)"
+          },
+          {
+            "chunk_id": "ADRD-083::0000",
+            "score": 0.5198,
+            "title": "10 Frequently Asked Questions About Alzheimer's Disease"
+          },
+          {
+            "chunk_id": "ADRD-132::0000",
+            "score": 0.5178,
+            "title": "About Dementia"
+          },
+          {
+            "chunk_id": "ADRD-034::0000",
+            "score": 0.5168,
+            "title": "What Causes Alzheimer's Disease? (NIA)"
+          },
+          {
+            "chunk_id": "ADRD-011::0024",
+            "score": 0.511,
+            "title": "The Alzheimer's Association clinical practice guideline for the Diagnostic Evaluation, Testing, Counseling, and Disclosure of Suspected Alzheimer's Disease and Related Disorders (DETeCD-ADRD): Executive summary of recommendations for specialty care"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "DKAS_A03",
+        "scale": "DKAS",
+        "domain": "causes_and_characteristics",
+        "statement": "يمكن للأشخاص التعافي من أكثر أشكال الخرف شيوعاً.",
+        "expected": "false",
+        "predicted": "unknown",
+        "is_correct": false,
+        "explanation": "The excerpts do not provide clear evidence to support or refute the statement about recovery from the most common form of dementia.",
+        "cited_chunk_ids": [
+          "ADRD-068::0010",
+          "ADRD-068::0090",
+          "ADRD-046::0166"
+        ],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 11.1,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-068::0010",
+            "score": 0.5051,
+            "title": "Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission"
+          },
+          {
+            "chunk_id": "ADRD-130::0016",
+            "score": 0.5048,
+            "title": "Polypharmacy in Older Adults with Alzheimer's Disease"
+          },
+          {
+            "chunk_id": "ADRD-046::0166",
+            "score": 0.5036,
+            "title": "Risk reduction of cognitive decline and dementia: WHO guidelines, second edition"
+          },
+          {
+            "chunk_id": "ADRD-068::0090",
+            "score": 0.5019,
+            "title": "Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission"
+          },
+          {
+            "chunk_id": "ADRD-046::0114",
+            "score": 0.5011,
+            "title": "Risk reduction of cognitive decline and dementia: WHO guidelines, second edition"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "DKAS_A04",
+        "scale": "DKAS",
+        "domain": "causes_and_characteristics",
+        "statement": "لا ينتج الخرف عن تغيرات جسدية في الدماغ.",
+        "expected": "false",
+        "predicted": "false",
+        "is_correct": true,
+        "explanation": "The excerpts suggest that dementia, including Alzheimer's disease, is associated with physical changes in the brain such as amyloid plaques, neurofibrillary tangles, neuronal loss, and synaptic degeneration.",
+        "cited_chunk_ids": [
+          "ADRD-073::0007",
+          "ADRD-012::0051"
+        ],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 10.95,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-073::0007",
+            "score": 0.455,
+            "title": "Mild cognitive impairment (StatPearls, NCBI Bookshelf)"
+          },
+          {
+            "chunk_id": "ADRD-046::0116",
+            "score": 0.4479,
+            "title": "Risk reduction of cognitive decline and dementia: WHO guidelines, second edition"
+          },
+          {
+            "chunk_id": "ADRD-046::0166",
+            "score": 0.4463,
+            "title": "Risk reduction of cognitive decline and dementia: WHO guidelines, second edition"
+          },
+          {
+            "chunk_id": "ADRD-012::0051",
+            "score": 0.4416,
+            "title": "The Alzheimer's Association clinical practice guideline for the DETeCD-ADRD: Executive summary of recommendations for primary care"
+          },
+          {
+            "chunk_id": "ADRD-063::0009",
+            "score": 0.4362,
+            "title": "Leqembi (lecanemab) – EU product information (EMA EPAR)"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "DKAS_A05",
+        "scale": "DKAS",
+        "domain": "causes_and_characteristics",
+        "statement": "التخطيط لرعاية نهاية الحياة ليس ضرورياً بشكل عام بعد تشخيص الخرف.",
+        "expected": "false",
+        "predicted": "false",
+        "is_correct": true,
+        "explanation": "The source excerpts suggest that planning for long-term care, including end-of-life planning, is recommended after a dementia diagnosis, not that it is not necessary.",
+        "cited_chunk_ids": [
+          "ADRD-119::0002",
+          "ADRD-002::0029"
+        ],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 10.08,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-119::0002",
+            "score": 0.4746,
+            "title": "Planning After a Dementia Diagnosis"
+          },
+          {
+            "chunk_id": "ADRD-004::0025",
+            "score": 0.4684,
+            "title": "Dementia, disability and frailty in later life – mid-life approaches to delay or prevent onset (NG16)"
+          },
+          {
+            "chunk_id": "ADRD-002::0029",
+            "score": 0.4671,
+            "title": "Dementia: assessment, management and support for people living with dementia and their carers (NG97) – PDF"
+          },
+          {
+            "chunk_id": "ADRD-046::0115",
+            "score": 0.4668,
+            "title": "Risk reduction of cognitive decline and dementia: WHO guidelines, second edition"
+          },
+          {
+            "chunk_id": "ADRD-046::0116",
+            "score": 0.4561,
+            "title": "Risk reduction of cognitive decline and dementia: WHO guidelines, second edition"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "DKAS_A06",
+        "scale": "DKAS",
+        "domain": "causes_and_characteristics",
+        "statement": "مرض الأوعية الدموية (الخرف الوعائي) هو أكثر أشكال الخرف شيوعاً.",
+        "expected": "false",
+        "predicted": "unknown",
+        "is_correct": false,
+        "explanation": "The provided excerpts do not contain information to confirm or deny the statement about the prevalence of vascular dementia.",
+        "cited_chunk_ids": [
+          "ADRD-048::0048",
+          "ADRD-048::0046",
+          "ADRD-004::0016",
+          "ADRD-063::0005",
+          "ADRD-063::0010"
+        ],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 13.45,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-063::0005",
+            "score": 0.5027,
+            "title": "Leqembi (lecanemab) – EU product information (EMA EPAR)"
+          },
+          {
+            "chunk_id": "ADRD-063::0010",
+            "score": 0.496,
+            "title": "Leqembi (lecanemab) – EU product information (EMA EPAR)"
+          },
+          {
+            "chunk_id": "ADRD-004::0016",
+            "score": 0.4881,
+            "title": "Dementia, disability and frailty in later life – mid-life approaches to delay or prevent onset (NG16)"
+          },
+          {
+            "chunk_id": "ADRD-048::0048",
+            "score": 0.4873,
+            "title": "Global status report on the public health response to dementia"
+          },
+          {
+            "chunk_id": "ADRD-048::0046",
+            "score": 0.4816,
+            "title": "Global status report on the public health response to dementia"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "DKAS_A07",
+        "scale": "DKAS",
+        "domain": "causes_and_characteristics",
+        "statement": "معظم أشكال الخرف لا تقصر عمر الشخص بشكل عام.",
+        "expected": "false",
+        "predicted": "unknown",
+        "is_correct": false,
+        "explanation": "The provided excerpts do not contain information to confirm or deny the statement about most forms of dementia not shortening life.",
+        "cited_chunk_ids": [
+          "ADRD-004::0017",
+          "ADRD-004::0018",
+          "ADRD-068::0076",
+          "ADRD-068::0166"
+        ],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 12.12,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-004::0017",
+            "score": 0.5328,
+            "title": "Dementia, disability and frailty in later life – mid-life approaches to delay or prevent onset (NG16)"
+          },
+          {
+            "chunk_id": "ADRD-004::0018",
+            "score": 0.4875,
+            "title": "Dementia, disability and frailty in later life – mid-life approaches to delay or prevent onset (NG16)"
+          },
+          {
+            "chunk_id": "ADRD-068::0076",
+            "score": 0.4794,
+            "title": "Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission"
+          },
+          {
+            "chunk_id": "ADRD-068::0166",
+            "score": 0.476,
+            "title": "Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission"
+          },
+          {
+            "chunk_id": "ADRD-004::0021",
+            "score": 0.4757,
+            "title": "Dementia, disability and frailty in later life – mid-life approaches to delay or prevent onset (NG16)"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "DKAS_A08",
+        "scale": "DKAS",
+        "domain": "risks_and_health_promotion",
+        "statement": "ارتفاع ضغط الدم يزيد من خطر إصابة الشخص بالخرف.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "The source excerpts mention that hypertension has been linked to cognitive decline and types of dementia that damage the white matter regions of the brain, and that high blood pressure can damage arteries and brain blood vessel walls, increasing the risk of dementia.",
+        "cited_chunk_ids": [
+          "ADRD-044::0014",
+          "ADRD-068::0150"
+        ],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 11.54,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-044::0014",
+            "score": 0.5592,
+            "title": "NINDS/NIA dementia booklet (publication 21-NS-2252; confirm exact title)"
+          },
+          {
+            "chunk_id": "ADRD-046::0082",
+            "score": 0.5483,
+            "title": "Risk reduction of cognitive decline and dementia: WHO guidelines, second edition"
+          },
+          {
+            "chunk_id": "ADRD-134::0001",
+            "score": 0.5362,
+            "title": "Reducing Risk for Dementia"
+          },
+          {
+            "chunk_id": "ADRD-068::0150",
+            "score": 0.5354,
+            "title": "Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission"
+          },
+          {
+            "chunk_id": "ADRD-046::0191",
+            "score": 0.5346,
+            "title": "Risk reduction of cognitive decline and dementia: WHO guidelines, second edition"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "DKAS_A09",
+        "scale": "DKAS",
+        "domain": "risks_and_health_promotion",
+        "statement": "الحفاظ على نمط حياة صحي لا يقلل من خطر الإصابة بأكثر أشكال الخرف شيوعاً.",
+        "expected": "false",
+        "predicted": "false",
+        "is_correct": true,
+        "explanation": "The source excerpts suggest that maintaining a healthy lifestyle can reduce the risk of dementia, including Alzheimer's disease, by addressing certain lifestyle factors such as physical inactivity, unhealthy diet, and alcohol misuse.",
+        "cited_chunk_ids": [
+          "ADRD-004::0017",
+          "ADRD-034::0002",
+          "ADRD-068::0010"
+        ],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 12.34,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-004::0023",
+            "score": 0.5292,
+            "title": "Dementia, disability and frailty in later life – mid-life approaches to delay or prevent onset (NG16)"
+          },
+          {
+            "chunk_id": "ADRD-089::0004",
+            "score": 0.5238,
+            "title": "Preventing Alzheimer's Disease: What Do We Know?"
+          },
+          {
+            "chunk_id": "ADRD-034::0002",
+            "score": 0.5237,
+            "title": "What Causes Alzheimer's Disease? (NIA)"
+          },
+          {
+            "chunk_id": "ADRD-004::0017",
+            "score": 0.5226,
+            "title": "Dementia, disability and frailty in later life – mid-life approaches to delay or prevent onset (NG16)"
+          },
+          {
+            "chunk_id": "ADRD-068::0010",
+            "score": 0.5076,
+            "title": "Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "DKAS_A10",
+        "scale": "DKAS",
+        "domain": "risks_and_health_promotion",
+        "statement": "يمكن الخلط بين أعراض الاكتئاب وأعراض الخرف.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "The source excerpts mention that depression and cognitive impairment share overlapping symptoms such as memory impairment and reduced concentration, making it complex to differentiate between the two.",
+        "cited_chunk_ids": [
+          "ADRD-012::0038",
+          "ADRD-046::0096"
+        ],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 9.03,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-129::0009",
+            "score": 0.5498,
+            "title": "The Alzheimer's Disease Clinical Spectrum: Diagnosis and Management"
+          },
+          {
+            "chunk_id": "ADRD-012::0025",
+            "score": 0.5478,
+            "title": "The Alzheimer's Association clinical practice guideline for the DETeCD-ADRD: Executive summary of recommendations for primary care"
+          },
+          {
+            "chunk_id": "ADRD-046::0096",
+            "score": 0.5389,
+            "title": "Risk reduction of cognitive decline and dementia: WHO guidelines, second edition"
+          },
+          {
+            "chunk_id": "ADRD-012::0038",
+            "score": 0.5362,
+            "title": "The Alzheimer's Association clinical practice guideline for the DETeCD-ADRD: Executive summary of recommendations for primary care"
+          },
+          {
+            "chunk_id": "ADRD-012::0045",
+            "score": 0.5326,
+            "title": "The Alzheimer's Association clinical practice guideline for the DETeCD-ADRD: Executive summary of recommendations for primary care"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "DKAS_A11",
+        "scale": "DKAS",
+        "domain": "risks_and_health_promotion",
+        "statement": "ممارسة الرياضة مفيدة بشكل عام للأشخاص الذين يعانون من الخرف.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "Multiple sources indicate that exercise can help delay cognitive decline and improve brain health in individuals with Alzheimer's disease or mild cognitive impairment.",
+        "cited_chunk_ids": [
+          "ADRD-103::0002",
+          "ADRD-089::0002",
+          "ADRD-128::0014"
+        ],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 10.19,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-103::0002",
+            "score": 0.5669,
+            "title": "Next Steps After an Alzheimer’s Diagnosis"
+          },
+          {
+            "chunk_id": "ADRD-089::0002",
+            "score": 0.5447,
+            "title": "Preventing Alzheimer's Disease: What Do We Know?"
+          },
+          {
+            "chunk_id": "ADRD-128::0014",
+            "score": 0.5387,
+            "title": "Overlooked cases of mild cognitive impairment: Implications to early Alzheimer's disease"
+          },
+          {
+            "chunk_id": "ADRD-004::0005",
+            "score": 0.5372,
+            "title": "Dementia, disability and frailty in later life – mid-life approaches to delay or prevent onset (NG16)"
+          },
+          {
+            "chunk_id": "ADRD-004::0027",
+            "score": 0.53,
+            "title": "Dementia, disability and frailty in later life – mid-life approaches to delay or prevent onset (NG16)"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "DKAS_A12",
+        "scale": "DKAS",
+        "domain": "risks_and_health_promotion",
+        "statement": "التشخيص المبكر للخرف لا يحسّن بشكل عام جودة حياة الأشخاص المصابين بهذه الحالة.",
+        "expected": "false",
+        "predicted": "false",
+        "is_correct": true,
+        "explanation": "The source excerpts suggest that early diagnosis of dementia can improve quality of life by allowing for future planning, addressing safety issues, and participating in clinical trials. However, the statement claims that early diagnosis does not improve quality of life.",
+        "cited_chunk_ids": [
+          "ADRD-100::0002",
+          "ADRD-068::0106"
+        ],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 11.19,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-100::0002",
+            "score": 0.558,
+            "title": "How Is Alzheimer's Disease Diagnosed?"
+          },
+          {
+            "chunk_id": "ADRD-068::0106",
+            "score": 0.4876,
+            "title": "Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission"
+          },
+          {
+            "chunk_id": "ADRD-046::0020",
+            "score": 0.4874,
+            "title": "Risk reduction of cognitive decline and dementia: WHO guidelines, second edition"
+          },
+          {
+            "chunk_id": "ADRD-092::0001",
+            "score": 0.4857,
+            "title": "What Is Limbic-Predominant Age-Related TDP-43 Encephalopathy (LATE)?"
+          },
+          {
+            "chunk_id": "ADRD-004::0025",
+            "score": 0.4852,
+            "title": "Dementia, disability and frailty in later life – mid-life approaches to delay or prevent onset (NG16)"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "DKAS_A13",
+        "scale": "DKAS",
+        "domain": "risks_and_health_promotion",
+        "statement": "الظهور المفاجئ للمشاكل الإدراكية هو سمة مميزة للأشكال الشائعة من الخرف.",
+        "expected": "false",
+        "predicted": "unknown",
+        "is_correct": false,
+        "explanation": "The provided excerpts do not mention the sudden onset of cognitive problems as a characteristic of common dementia forms.",
+        "cited_chunk_ids": [
+          "ADRD-012::0043",
+          "ADRD-012::0027",
+          "ADRD-011::0018",
+          "ADRD-012::0026"
+        ],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 11.34,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-012::0043",
+            "score": 0.524,
+            "title": "The Alzheimer's Association clinical practice guideline for the DETeCD-ADRD: Executive summary of recommendations for primary care"
+          },
+          {
+            "chunk_id": "ADRD-012::0027",
+            "score": 0.5111,
+            "title": "The Alzheimer's Association clinical practice guideline for the DETeCD-ADRD: Executive summary of recommendations for primary care"
+          },
+          {
+            "chunk_id": "ADRD-011::0018",
+            "score": 0.5101,
+            "title": "The Alzheimer's Association clinical practice guideline for the Diagnostic Evaluation, Testing, Counseling, and Disclosure of Suspected Alzheimer's Disease and Related Disorders (DETeCD-ADRD): Executive summary of recommendations for specialty care"
+          },
+          {
+            "chunk_id": "ADRD-012::0026",
+            "score": 0.5093,
+            "title": "The Alzheimer's Association clinical practice guideline for the DETeCD-ADRD: Executive summary of recommendations for primary care"
+          },
+          {
+            "chunk_id": "ADRD-012::0025",
+            "score": 0.5082,
+            "title": "The Alzheimer's Association clinical practice guideline for the DETeCD-ADRD: Executive summary of recommendations for primary care"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "DKAS_A14",
+        "scale": "DKAS",
+        "domain": "communication_and_behavior",
+        "statement": "من المستحيل التواصل مع شخص مصاب بخرف متقدم.",
+        "expected": "false",
+        "predicted": "false",
+        "is_correct": true,
+        "explanation": "The excerpts suggest that communication can be challenging for people with Alzheimer's, but it does not state that it is impossible. In fact, the excerpts provide tips on how to improve communication with someone with Alzheimer's.",
+        "cited_chunk_ids": [
+          "ADRD-105::0001",
+          "ADRD-105::0000",
+          "ADRD-044::0005"
+        ],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 12.68,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-105::0001",
+            "score": 0.4822,
+            "title": "Communicating With Someone Who Has Alzheimer’s Disease"
+          },
+          {
+            "chunk_id": "ADRD-105::0000",
+            "score": 0.4774,
+            "title": "Communicating With Someone Who Has Alzheimer’s Disease"
+          },
+          {
+            "chunk_id": "ADRD-044::0005",
+            "score": 0.4761,
+            "title": "NINDS/NIA dementia booklet (publication 21-NS-2252; confirm exact title)"
+          },
+          {
+            "chunk_id": "ADRD-046::0114",
+            "score": 0.458,
+            "title": "Risk reduction of cognitive decline and dementia: WHO guidelines, second edition"
+          },
+          {
+            "chunk_id": "ADRD-012::0003",
+            "score": 0.4572,
+            "title": "The Alzheimer's Association clinical practice guideline for the DETeCD-ADRD: Executive summary of recommendations for primary care"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "DKAS_A15",
+        "scale": "DKAS",
+        "domain": "communication_and_behavior",
+        "statement": "الشخص المصاب بخرف متقدم لا يستجيب بشكل عام للتغيرات في بيئته المادية.",
+        "expected": "false",
+        "predicted": "unknown",
+        "is_correct": false,
+        "explanation": "The provided excerpts do not contain information about how people with advanced dementia respond to environmental changes.",
+        "cited_chunk_ids": [
+          "ADRD-044::0005",
+          "ADRD-068::0065",
+          "ADRD-086::0000",
+          "ADRD-086::0003"
+        ],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 11.76,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-044::0005",
+            "score": 0.482,
+            "title": "NINDS/NIA dementia booklet (publication 21-NS-2252; confirm exact title)"
+          },
+          {
+            "chunk_id": "ADRD-068::0065",
+            "score": 0.4625,
+            "title": "Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission"
+          },
+          {
+            "chunk_id": "ADRD-086::0000",
+            "score": 0.4588,
+            "title": "Frontotemporal Disorders: Causes, Symptoms, and Diagnosis"
+          },
+          {
+            "chunk_id": "ADRD-086::0003",
+            "score": 0.4533,
+            "title": "Frontotemporal Disorders: Causes, Symptoms, and Diagnosis"
+          },
+          {
+            "chunk_id": "ADRD-086::0007",
+            "score": 0.4515,
+            "title": "Frontotemporal Disorders: Causes, Symptoms, and Diagnosis"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "DKAS_A16",
+        "scale": "DKAS",
+        "domain": "communication_and_behavior",
+        "statement": "من المهم تصحيح كلام الشخص المصاب بالخرف عندما يكون مشوشاً.",
+        "expected": "false",
+        "predicted": "unknown",
+        "is_correct": false,
+        "explanation": "The source excerpts do not provide evidence to support or refute the statement.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 12.05,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-105::0000",
+            "score": 0.5405,
+            "title": "Communicating With Someone Who Has Alzheimer’s Disease"
+          },
+          {
+            "chunk_id": "ADRD-124::0001",
+            "score": 0.5343,
+            "title": "Alzheimer’s Caregiving: Coping With Hallucinations, Delusions, and Paranoia"
+          },
+          {
+            "chunk_id": "ADRD-110::0004",
+            "score": 0.5304,
+            "title": "Care in the Last Stages of Alzheimer's Disease"
+          },
+          {
+            "chunk_id": "ADRD-105::0001",
+            "score": 0.5275,
+            "title": "Communicating With Someone Who Has Alzheimer’s Disease"
+          },
+          {
+            "chunk_id": "ADRD-102::0002",
+            "score": 0.5227,
+            "title": "How Is Alzheimer's Disease Treated?"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "DKAS_A17",
+        "scale": "DKAS",
+        "domain": "communication_and_behavior",
+        "statement": "غالباً ما يتواصل الأشخاص المصابون بخرف متقدم من خلال لغة الجسد.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "The source excerpts mention that as people with Alzheimer's lose the ability to talk clearly, they may rely on other ways to communicate their thoughts and feelings, including nonverbal communication such as facial expressions.",
+        "cited_chunk_ids": [
+          "ADRD-105::0001"
+        ],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 9.11,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-105::0001",
+            "score": 0.5515,
+            "title": "Communicating With Someone Who Has Alzheimer’s Disease"
+          },
+          {
+            "chunk_id": "ADRD-086::0001",
+            "score": 0.5483,
+            "title": "Frontotemporal Disorders: Causes, Symptoms, and Diagnosis"
+          },
+          {
+            "chunk_id": "ADRD-086::0003",
+            "score": 0.5479,
+            "title": "Frontotemporal Disorders: Causes, Symptoms, and Diagnosis"
+          },
+          {
+            "chunk_id": "ADRD-105::0000",
+            "score": 0.5467,
+            "title": "Communicating With Someone Who Has Alzheimer’s Disease"
+          },
+          {
+            "chunk_id": "ADRD-012::0031",
+            "score": 0.5386,
+            "title": "The Alzheimer's Association clinical practice guideline for the DETeCD-ADRD: Executive summary of recommendations for primary care"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "DKAS_A18",
+        "scale": "DKAS",
+        "domain": "communication_and_behavior",
+        "statement": "السلوكيات غير المعتادة لدى الشخص المصاب بالخرف تكون بشكل عام استجابة لاحتياجات غير ملباة.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "The source excerpts mention that behavior changes in Alzheimer's disease can be due to unmet needs, such as emotions, health-related problems, environmental factors, or side effects of medications. This suggests that the statement is likely true.",
+        "cited_chunk_ids": [
+          "ADRD-125::0000",
+          "ADRD-125::0001"
+        ],
+        "invalid_cited_chunk_ids": [
+          "ADRD-125::0001"
+        ],
+        "latency_sec": 11.88,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-125::0000",
+            "score": 0.5464,
+            "title": "Alzheimer’s Caregiving: Managing Personality and Behavior Changes"
+          },
+          {
+            "chunk_id": "ADRD-012::0025",
+            "score": 0.5432,
+            "title": "The Alzheimer's Association clinical practice guideline for the DETeCD-ADRD: Executive summary of recommendations for primary care"
+          },
+          {
+            "chunk_id": "ADRD-011::0038",
+            "score": 0.533,
+            "title": "The Alzheimer's Association clinical practice guideline for the Diagnostic Evaluation, Testing, Counseling, and Disclosure of Suspected Alzheimer's Disease and Related Disorders (DETeCD-ADRD): Executive summary of recommendations for specialty care"
+          },
+          {
+            "chunk_id": "ADRD-129::0010",
+            "score": 0.5326,
+            "title": "The Alzheimer's Disease Clinical Spectrum: Diagnosis and Management"
+          },
+          {
+            "chunk_id": "ADRD-012::0043",
+            "score": 0.5267,
+            "title": "The Alzheimer's Association clinical practice guideline for the DETeCD-ADRD: Executive summary of recommendations for primary care"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "DKAS_A19",
+        "scale": "DKAS",
+        "domain": "communication_and_behavior",
+        "statement": "الأدوية هي الطريقة الأكثر فعالية لعلاج الأعراض السلوكية للخرف.",
+        "expected": "false",
+        "predicted": "false",
+        "is_correct": true,
+        "explanation": "The excerpts do not provide evidence that medications are the most effective way to treat all behavioral symptoms of dementia. They mention antipsychotics and antidepressants as options, but also emphasize the need for careful consideration and the existence of non-drug strategies.",
+        "cited_chunk_ids": [
+          "ADRD-033::0006",
+          "ADRD-071::0002"
+        ],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 11.36,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-071::0002",
+            "score": 0.5981,
+            "title": "Practice Guideline on the Use of Antipsychotics to Treat Agitation or Psychosis in Patients With Dementia (APA)"
+          },
+          {
+            "chunk_id": "ADRD-046::0097",
+            "score": 0.5826,
+            "title": "Risk reduction of cognitive decline and dementia: WHO guidelines, second edition"
+          },
+          {
+            "chunk_id": "ADRD-102::0005",
+            "score": 0.5803,
+            "title": "How Is Alzheimer's Disease Treated?"
+          },
+          {
+            "chunk_id": "ADRD-033::0006",
+            "score": 0.5673,
+            "title": "Alzheimer's Disease Fact Sheet (NIA)"
+          },
+          {
+            "chunk_id": "ADRD-002::0018",
+            "score": 0.5639,
+            "title": "Dementia: assessment, management and support for people living with dementia and their carers (NG97) – PDF"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "DKAS_A20",
+        "scale": "DKAS",
+        "domain": "care_considerations",
+        "statement": "الأشخاص المصابون بالخرف لا يواجهون بشكل عام مشاكل في اتخاذ القرارات.",
+        "expected": "false",
+        "predicted": "false",
+        "is_correct": true,
+        "explanation": "The source excerpts do not provide evidence to support the statement that people with dementia do not face problems with decision-making. In fact, some excerpts mention cognitive impairment and cognitive decline in people with dementia.",
+        "cited_chunk_ids": [
+          "ADRD-004::0025",
+          "ADRD-068::0036"
+        ],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 10.92,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-072::0012",
+            "score": 0.488,
+            "title": "Cognitive Impairment in Older Adults: Screening (USPSTF Final Recommendation Statement)"
+          },
+          {
+            "chunk_id": "ADRD-068::0086",
+            "score": 0.4768,
+            "title": "Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission"
+          },
+          {
+            "chunk_id": "ADRD-004::0025",
+            "score": 0.4727,
+            "title": "Dementia, disability and frailty in later life – mid-life approaches to delay or prevent onset (NG16)"
+          },
+          {
+            "chunk_id": "ADRD-068::0036",
+            "score": 0.472,
+            "title": "Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission"
+          },
+          {
+            "chunk_id": "ADRD-004::0023",
+            "score": 0.4703,
+            "title": "Dementia, disability and frailty in later life – mid-life approaches to delay or prevent onset (NG16)"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "DKAS_A21",
+        "scale": "DKAS",
+        "domain": "care_considerations",
+        "statement": "تتأثر الحركة بشكل عام في المراحل المتأخرة من الخرف.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "The source excerpts mention that in the later stages of Alzheimer's disease, everyday caregiving becomes harder and the person may be unable to move around on their own, which supports the statement that movement is generally affected in the later stages of dementia.",
+        "cited_chunk_ids": [
+          "ADRD-110::0000",
+          "ADRD-086::0005"
+        ],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 11.79,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-044::0005",
+            "score": 0.4932,
+            "title": "NINDS/NIA dementia booklet (publication 21-NS-2252; confirm exact title)"
+          },
+          {
+            "chunk_id": "ADRD-044::0006",
+            "score": 0.4926,
+            "title": "NINDS/NIA dementia booklet (publication 21-NS-2252; confirm exact title)"
+          },
+          {
+            "chunk_id": "ADRD-110::0000",
+            "score": 0.4871,
+            "title": "Care in the Last Stages of Alzheimer's Disease"
+          },
+          {
+            "chunk_id": "ADRD-086::0005",
+            "score": 0.4865,
+            "title": "Frontotemporal Disorders: Causes, Symptoms, and Diagnosis"
+          },
+          {
+            "chunk_id": "ADRD-004::0015",
+            "score": 0.4752,
+            "title": "Dementia, disability and frailty in later life – mid-life approaches to delay or prevent onset (NG16)"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "DKAS_A22",
+        "scale": "DKAS",
+        "domain": "care_considerations",
+        "statement": "قد يواجه الأشخاص المصابون بخرف متقدم صعوبة في التحدث.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "The source excerpts mention that in severe Alzheimer's, people cannot communicate and are completely dependent on others for their care.",
+        "cited_chunk_ids": [
+          "ADRD-012::0052"
+        ],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 7.59,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-044::0005",
+            "score": 0.5894,
+            "title": "NINDS/NIA dementia booklet (publication 21-NS-2252; confirm exact title)"
+          },
+          {
+            "chunk_id": "ADRD-086::0003",
+            "score": 0.5754,
+            "title": "Frontotemporal Disorders: Causes, Symptoms, and Diagnosis"
+          },
+          {
+            "chunk_id": "ADRD-105::0000",
+            "score": 0.5705,
+            "title": "Communicating With Someone Who Has Alzheimer’s Disease"
+          },
+          {
+            "chunk_id": "ADRD-105::0001",
+            "score": 0.5695,
+            "title": "Communicating With Someone Who Has Alzheimer’s Disease"
+          },
+          {
+            "chunk_id": "ADRD-012::0052",
+            "score": 0.5521,
+            "title": "The Alzheimer's Association clinical practice guideline for the DETeCD-ADRD: Executive summary of recommendations for primary care"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "DKAS_A23",
+        "scale": "DKAS",
+        "domain": "care_considerations",
+        "statement": "غالباً ما يواجه الأشخاص المصابون بالخرف صعوبة في تعلم مهارات جديدة.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "The source excerpts mention that people with frontotemporal disorders, including frontotemporal dementia, may have difficulty learning new things, which is a characteristic of dementia.",
+        "cited_chunk_ids": [
+          "ADRD-044::0005"
+        ],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 8.95,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-086::0004",
+            "score": 0.5169,
+            "title": "Frontotemporal Disorders: Causes, Symptoms, and Diagnosis"
+          },
+          {
+            "chunk_id": "ADRD-044::0005",
+            "score": 0.5162,
+            "title": "NINDS/NIA dementia booklet (publication 21-NS-2252; confirm exact title)"
+          },
+          {
+            "chunk_id": "ADRD-004::0019",
+            "score": 0.5104,
+            "title": "Dementia, disability and frailty in later life – mid-life approaches to delay or prevent onset (NG16)"
+          },
+          {
+            "chunk_id": "ADRD-086::0003",
+            "score": 0.4998,
+            "title": "Frontotemporal Disorders: Causes, Symptoms, and Diagnosis"
+          },
+          {
+            "chunk_id": "ADRD-004::0016",
+            "score": 0.4994,
+            "title": "Dementia, disability and frailty in later life – mid-life approaches to delay or prevent onset (NG16)"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "DKAS_A24",
+        "scale": "DKAS",
+        "domain": "care_considerations",
+        "statement": "تحدث صعوبة الأكل والشرب بشكل عام في المراحل المتأخرة من الخرف.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "The source excerpts mention specific dietary modifications and feeding techniques for people with Alzheimer's in the last stages, suggesting difficulty in eating and drinking is common.",
+        "cited_chunk_ids": [
+          "ADRD-110::0003"
+        ],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 8.89,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-110::0003",
+            "score": 0.5017,
+            "title": "Care in the Last Stages of Alzheimer's Disease"
+          },
+          {
+            "chunk_id": "ADRD-044::0005",
+            "score": 0.4914,
+            "title": "NINDS/NIA dementia booklet (publication 21-NS-2252; confirm exact title)"
+          },
+          {
+            "chunk_id": "ADRD-012::0043",
+            "score": 0.4829,
+            "title": "The Alzheimer's Association clinical practice guideline for the DETeCD-ADRD: Executive summary of recommendations for primary care"
+          },
+          {
+            "chunk_id": "ADRD-129::0015",
+            "score": 0.4792,
+            "title": "The Alzheimer's Disease Clinical Spectrum: Diagnosis and Management"
+          },
+          {
+            "chunk_id": "ADRD-110::0002",
+            "score": 0.4788,
+            "title": "Care in the Last Stages of Alzheimer's Disease"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "DKAS_A25",
+        "scale": "DKAS",
+        "domain": "care_considerations",
+        "statement": "تكون الرعاية اليومية للشخص المصاب بخرف متقدم فعالة عندما تركز على توفير الراحة.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "The excerpts suggest that focusing on comfort is important in caring for someone with advanced Alzheimer's, such as using special mattresses and cushions, moving the person every two hours, and providing something to hold while being moved.",
+        "cited_chunk_ids": [
+          "ADRD-110::0000",
+          "ADRD-110::0004"
+        ],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 11.85,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-123::0001",
+            "score": 0.5619,
+            "title": "Coping With Agitation, Aggression, and Sundowning in Alzheimer's Disease"
+          },
+          {
+            "chunk_id": "ADRD-068::0188",
+            "score": 0.5578,
+            "title": "Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission"
+          },
+          {
+            "chunk_id": "ADRD-110::0000",
+            "score": 0.554,
+            "title": "Care in the Last Stages of Alzheimer's Disease"
+          },
+          {
+            "chunk_id": "ADRD-100::0002",
+            "score": 0.5508,
+            "title": "How Is Alzheimer's Disease Diagnosed?"
+          },
+          {
+            "chunk_id": "ADRD-110::0004",
+            "score": 0.5505,
+            "title": "Care in the Last Stages of Alzheimer's Disease"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "UJA_01",
+        "scale": "UJA",
+        "domain": "dementia_care",
+        "statement": "عند الحاجة، يمكن استخدام القيود الجسدية كبديل للمراقبة أو لراحة العاملين في الرعاية.",
+        "expected": "false",
+        "predicted": "unknown",
+        "is_correct": false,
+        "explanation": "The source excerpts do not provide evidence to support or refute the statement.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 13.09,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-126::0004",
+            "score": 0.5588,
+            "title": "Taking Care of Yourself: Tips for Caregivers"
+          },
+          {
+            "chunk_id": "ADRD-044::0017",
+            "score": 0.5447,
+            "title": "NINDS/NIA dementia booklet (publication 21-NS-2252; confirm exact title)"
+          },
+          {
+            "chunk_id": "ADRD-109::0001",
+            "score": 0.5403,
+            "title": "Alzheimer’s Caregiving: Finding Long-Term Care"
+          },
+          {
+            "chunk_id": "ADRD-002::0023",
+            "score": 0.5362,
+            "title": "Dementia: assessment, management and support for people living with dementia and their carers (NG97) – PDF"
+          },
+          {
+            "chunk_id": "ADRD-011::0007",
+            "score": 0.5329,
+            "title": "The Alzheimer's Association clinical practice guideline for the Diagnostic Evaluation, Testing, Counseling, and Disclosure of Suspected Alzheimer's Disease and Related Disorders (DETeCD-ADRD): Executive summary of recommendations for specialty care"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "UJA_02",
+        "scale": "UJA",
+        "domain": "dementia_care",
+        "statement": "يُستخدم مقياس زاريت لقياس عبء مقدم الرعاية.",
+        "expected": "true",
+        "predicted": "unknown",
+        "is_correct": false,
+        "explanation": "The provided source excerpts do not contain any information about a measure called 'مقياس زاريت' or its use in measuring the burden of caregiving. Therefore, it is impossible to determine if the statement is true or false based on the available excerpts.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 18.02,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-048::0152",
+            "score": 0.5161,
+            "title": "Global status report on the public health response to dementia"
+          },
+          {
+            "chunk_id": "ADRD-048::0131",
+            "score": 0.4918,
+            "title": "Global status report on the public health response to dementia"
+          },
+          {
+            "chunk_id": "ADRD-065::0008",
+            "score": 0.4908,
+            "title": "Lecanemab in Early Alzheimer's Disease (CLARITY AD)"
+          },
+          {
+            "chunk_id": "ADRD-048::0127",
+            "score": 0.4805,
+            "title": "Global status report on the public health response to dementia"
+          },
+          {
+            "chunk_id": "ADRD-072::0010",
+            "score": 0.4801,
+            "title": "Cognitive Impairment in Older Adults: Screening (USPSTF Final Recommendation Statement)"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "UJA_03",
+        "scale": "UJA",
+        "domain": "dementia_care",
+        "statement": "عندما لا تستطيع الأسرة ضمان رعاية الشخص المصاب بالخرف، قد يساعد إيداعه في مؤسسة رعاية على تجنب العزلة الاجتماعية ومنع سوء المعاملة.",
+        "expected": "true",
+        "predicted": "unknown",
+        "is_correct": false,
+        "explanation": "The source excerpts do not provide evidence to support or refute the statement.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 14.07,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-126::0002",
+            "score": 0.5863,
+            "title": "Taking Care of Yourself: Tips for Caregivers"
+          },
+          {
+            "chunk_id": "ADRD-126::0004",
+            "score": 0.5717,
+            "title": "Taking Care of Yourself: Tips for Caregivers"
+          },
+          {
+            "chunk_id": "ADRD-090::0005",
+            "score": 0.5647,
+            "title": "Tips for Living Alone With Early-Stage Dementia"
+          },
+          {
+            "chunk_id": "ADRD-112::0000",
+            "score": 0.5571,
+            "title": "Getting Help With Alzheimer’s Caregiving"
+          },
+          {
+            "chunk_id": "ADRD-109::0000",
+            "score": 0.5565,
+            "title": "Alzheimer’s Caregiving: Finding Long-Term Care"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "UJA_04",
+        "scale": "UJA",
+        "domain": "dementia_care",
+        "statement": "يجب تقديم نظام غذائي عادي أثناء تقييم أسباب صعوبة البلع (عسر البلع).",
+        "expected": "false",
+        "predicted": "unknown",
+        "is_correct": false,
+        "explanation": "The source excerpts do not provide information about dietary recommendations during the evaluation of dysphagia.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 5.69,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-110::0003",
+            "score": 0.5785,
+            "title": "Care in the Last Stages of Alzheimer's Disease"
+          },
+          {
+            "chunk_id": "ADRD-046::0016",
+            "score": 0.5781,
+            "title": "Risk reduction of cognitive decline and dementia: WHO guidelines, second edition"
+          },
+          {
+            "chunk_id": "ADRD-111::0003",
+            "score": 0.5761,
+            "title": "Common Medical Problems in Alzheimer’s Disease: Information for Caregivers"
+          },
+          {
+            "chunk_id": "ADRD-111::0001",
+            "score": 0.5758,
+            "title": "Common Medical Problems in Alzheimer’s Disease: Information for Caregivers"
+          },
+          {
+            "chunk_id": "ADRD-132::0002",
+            "score": 0.5728,
+            "title": "About Dementia"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "UJA_05",
+        "scale": "UJA",
+        "domain": "dementia_care",
+        "statement": "ينبغي استخدام التدابير غير الدوائية والدوائية معاً لإدارة الأعراض السلوكية والنفسية المختلفة للخرف.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "The source excerpts suggest that non-pharmacological interventions should be used as the first-line option to manage neuropsychiatric symptoms and problem behaviors in dementia, and pharmacological treatment should be complemented by regular medication reviews and non-pharmacological interventions.",
+        "cited_chunk_ids": [
+          "ADRD-129::0026",
+          "ADRD-002::0018"
+        ],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 11.99,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-046::0097",
+            "score": 0.6353,
+            "title": "Risk reduction of cognitive decline and dementia: WHO guidelines, second edition"
+          },
+          {
+            "chunk_id": "ADRD-002::0018",
+            "score": 0.6101,
+            "title": "Dementia: assessment, management and support for people living with dementia and their carers (NG97) – PDF"
+          },
+          {
+            "chunk_id": "ADRD-129::0026",
+            "score": 0.5885,
+            "title": "The Alzheimer's Disease Clinical Spectrum: Diagnosis and Management"
+          },
+          {
+            "chunk_id": "ADRD-033::0006",
+            "score": 0.5874,
+            "title": "Alzheimer's Disease Fact Sheet (NIA)"
+          },
+          {
+            "chunk_id": "ADRD-002::0019",
+            "score": 0.5867,
+            "title": "Dementia: assessment, management and support for people living with dementia and their carers (NG97) – PDF"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "UJA_06",
+        "scale": "UJA",
+        "domain": "dementia_care",
+        "statement": "الإبلاغ عن وجود سوء معاملة أو الاشتباه به ليس من مسؤولية الممرضين أو العاملين في رعاية المسنين، بل من مسؤولية مختصين آخرين.",
+        "expected": "false",
+        "predicted": "unknown",
+        "is_correct": false,
+        "explanation": "The source excerpts do not provide information about the responsibility of nurses or elderly care workers in reporting abuse or suspected abuse.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 6.25,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-002::0000",
+            "score": 0.578,
+            "title": "Dementia: assessment, management and support for people living with dementia and their carers (NG97) – PDF"
+          },
+          {
+            "chunk_id": "ADRD-127::0000",
+            "score": 0.5772,
+            "title": "Sharing Caregiving Responsibilities"
+          },
+          {
+            "chunk_id": "ADRD-126::0002",
+            "score": 0.5733,
+            "title": "Taking Care of Yourself: Tips for Caregivers"
+          },
+          {
+            "chunk_id": "ADRD-126::0004",
+            "score": 0.5715,
+            "title": "Taking Care of Yourself: Tips for Caregivers"
+          },
+          {
+            "chunk_id": "ADRD-004::0000",
+            "score": 0.5647,
+            "title": "Dementia, disability and frailty in later life – mid-life approaches to delay or prevent onset (NG16)"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "UJA_07",
+        "scale": "UJA",
+        "domain": "dementia_care",
+        "statement": "يجب التعامل مع الهياج الشديد والعنف والعدوانية في بيئة آمنة قليلة المحفزات، ومنفصلة عن باقي المستفيدين من الخدمة.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "The source excerpts suggest that managing agitation, aggression, and distress in people with dementia involves environmental interventions, including minimizing stimuli and creating a calm environment, which aligns with the statement.",
+        "cited_chunk_ids": [
+          "ADRD-002::0018",
+          "ADRD-113::0004"
+        ],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 11.11,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-002::0018",
+            "score": 0.5316,
+            "title": "Dementia: assessment, management and support for people living with dementia and their carers (NG97) – PDF"
+          },
+          {
+            "chunk_id": "ADRD-113::0004",
+            "score": 0.5219,
+            "title": "Taking a Person With Alzheimer's Disease to the Hospital"
+          },
+          {
+            "chunk_id": "ADRD-004::0010",
+            "score": 0.517,
+            "title": "Dementia, disability and frailty in later life – mid-life approaches to delay or prevent onset (NG16)"
+          },
+          {
+            "chunk_id": "ADRD-002::0019",
+            "score": 0.5167,
+            "title": "Dementia: assessment, management and support for people living with dementia and their carers (NG97) – PDF"
+          },
+          {
+            "chunk_id": "ADRD-048::0022",
+            "score": 0.5162,
+            "title": "Global status report on the public health response to dementia"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "UJA_08",
+        "scale": "UJA",
+        "domain": "dementia_care",
+        "statement": "الأدوية المخصصة هي الخيار الأول لعلاج الاضطرابات النفسية والسلوكية.",
+        "expected": "false",
+        "predicted": "false",
+        "is_correct": true,
+        "explanation": "The source excerpts do not mention that medications are the first choice for all psychological and behavioral disorders, only discussing antipsychotics for agitation or psychosis in dementia.",
+        "cited_chunk_ids": [
+          "ADRD-071::0002",
+          "ADRD-102::0005",
+          "ADRD-046::0097",
+          "ADRD-129::0038"
+        ],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 12.54,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-071::0002",
+            "score": 0.5908,
+            "title": "Practice Guideline on the Use of Antipsychotics to Treat Agitation or Psychosis in Patients With Dementia (APA)"
+          },
+          {
+            "chunk_id": "ADRD-102::0005",
+            "score": 0.5883,
+            "title": "How Is Alzheimer's Disease Treated?"
+          },
+          {
+            "chunk_id": "ADRD-046::0097",
+            "score": 0.5794,
+            "title": "Risk reduction of cognitive decline and dementia: WHO guidelines, second edition"
+          },
+          {
+            "chunk_id": "ADRD-129::0038",
+            "score": 0.5696,
+            "title": "The Alzheimer's Disease Clinical Spectrum: Diagnosis and Management"
+          },
+          {
+            "chunk_id": "ADRD-045::0002",
+            "score": 0.5673,
+            "title": "Dementia (WHO fact sheet)"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "UJA_09",
+        "scale": "UJA",
+        "domain": "dementia_care",
+        "statement": "يجب تسجيل تطبيق القيود الجسدية ونوعها وتاريخ تطبيقها والسبب والرعاية المقدمة والموافقة المستنيرة في السجل الطبي للمريض.",
+        "expected": "true",
+        "predicted": "unknown",
+        "is_correct": false,
+        "explanation": "The source excerpts do not provide information about recording physical restraints in a patient's medical record.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 6.01,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-002::0007",
+            "score": 0.5535,
+            "title": "Dementia: assessment, management and support for people living with dementia and their carers (NG97) – PDF"
+          },
+          {
+            "chunk_id": "ADRD-063::0024",
+            "score": 0.5321,
+            "title": "Leqembi (lecanemab) – EU product information (EMA EPAR)"
+          },
+          {
+            "chunk_id": "ADRD-113::0003",
+            "score": 0.532,
+            "title": "Taking a Person With Alzheimer's Disease to the Hospital"
+          },
+          {
+            "chunk_id": "ADRD-012::0019",
+            "score": 0.5306,
+            "title": "The Alzheimer's Association clinical practice guideline for the DETeCD-ADRD: Executive summary of recommendations for primary care"
+          },
+          {
+            "chunk_id": "ADRD-012::0020",
+            "score": 0.5259,
+            "title": "The Alzheimer's Association clinical practice guideline for the DETeCD-ADRD: Executive summary of recommendations for primary care"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "UJA_10",
+        "scale": "UJA",
+        "domain": "dementia_care",
+        "statement": "يجب أن تشمل الرعاية التلطيفية الجوانب النفسية والاجتماعية والروحية والثقافية ودعم الأسرة.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "The source excerpts mention the importance of psychological, emotional, and spiritual wellbeing for both the person with dementia and their carers, which aligns with the statement's emphasis on psychological and spiritual aspects of care.",
+        "cited_chunk_ids": [
+          "ADRD-002::0023",
+          "ADRD-002::0024"
+        ],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 10.63,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-002::0023",
+            "score": 0.5648,
+            "title": "Dementia: assessment, management and support for people living with dementia and their carers (NG97) – PDF"
+          },
+          {
+            "chunk_id": "ADRD-002::0024",
+            "score": 0.5586,
+            "title": "Dementia: assessment, management and support for people living with dementia and their carers (NG97) – PDF"
+          },
+          {
+            "chunk_id": "ADRD-002::0013",
+            "score": 0.5581,
+            "title": "Dementia: assessment, management and support for people living with dementia and their carers (NG97) – PDF"
+          },
+          {
+            "chunk_id": "ADRD-068::0102",
+            "score": 0.5513,
+            "title": "Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission"
+          },
+          {
+            "chunk_id": "ADRD-048::0180",
+            "score": 0.5471,
+            "title": "Global status report on the public health response to dementia"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "UJA_11",
+        "scale": "UJA",
+        "domain": "dementia_care",
+        "statement": "ينبغي تنفيذ برامج نشاط بدني طويلة الأمد للحفاظ على القدرة الوظيفية لمرضى الخرف المقيمين في مؤسسات الرعاية.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "The source excerpts suggest that physical activity is beneficial for people with Alzheimer's disease, including those living in care facilities, as it can help maintain their functional abilities. However, the statement specifically mentions 'long-term physical activity programs', which is supported by the excerpt [ADRD-104::0000] that suggests adapting activities to make them easier and more enjoyable for people with Alzheimer's, implying the importance of long-term engagement.",
+        "cited_chunk_ids": [
+          "ADRD-104::0000"
+        ],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 15.3,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-103::0002",
+            "score": 0.54,
+            "title": "Next Steps After an Alzheimer’s Diagnosis"
+          },
+          {
+            "chunk_id": "ADRD-109::0000",
+            "score": 0.5322,
+            "title": "Alzheimer’s Caregiving: Finding Long-Term Care"
+          },
+          {
+            "chunk_id": "ADRD-048::0159",
+            "score": 0.5139,
+            "title": "Global status report on the public health response to dementia"
+          },
+          {
+            "chunk_id": "ADRD-104::0000",
+            "score": 0.51,
+            "title": "Adapting Activities for People With Alzheimer's Disease"
+          },
+          {
+            "chunk_id": "ADRD-046::0015",
+            "score": 0.5068,
+            "title": "Risk reduction of cognitive decline and dementia: WHO guidelines, second edition"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "UJA_12",
+        "scale": "UJA",
+        "domain": "dementia_care",
+        "statement": "يجب استخدام الفم لإمداد المريض بالسوائل في مرحلة نهاية الحياة كلما أمكن ذلك.",
+        "expected": "true",
+        "predicted": "unknown",
+        "is_correct": false,
+        "explanation": "The provided excerpts do not contain information about feeding methods for patients in the end-of-life stage.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 6.23,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-107::0003",
+            "score": 0.5703,
+            "title": "Alzheimer's Caregiving: Bathing, Dressing, and Grooming"
+          },
+          {
+            "chunk_id": "ADRD-110::0004",
+            "score": 0.562,
+            "title": "Care in the Last Stages of Alzheimer's Disease"
+          },
+          {
+            "chunk_id": "ADRD-110::0001",
+            "score": 0.56,
+            "title": "Care in the Last Stages of Alzheimer's Disease"
+          },
+          {
+            "chunk_id": "ADRD-110::0002",
+            "score": 0.5565,
+            "title": "Care in the Last Stages of Alzheimer's Disease"
+          },
+          {
+            "chunk_id": "ADRD-110::0003",
+            "score": 0.5426,
+            "title": "Care in the Last Stages of Alzheimer's Disease"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "UJA_13",
+        "scale": "UJA",
+        "domain": "dementia_care",
+        "statement": "إبلاغ الأسرة ومقدمي الرعاية باقتراب الوفاة لا يحسّن الرعاية في الأيام الأخيرة.",
+        "expected": "false",
+        "predicted": "unknown",
+        "is_correct": false,
+        "explanation": "The source excerpts do not provide evidence to support or refute the statement.",
+        "cited_chunk_ids": [],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 12.84,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-002::0007",
+            "score": 0.5778,
+            "title": "Dementia: assessment, management and support for people living with dementia and their carers (NG97) – PDF"
+          },
+          {
+            "chunk_id": "ADRD-090::0005",
+            "score": 0.5698,
+            "title": "Tips for Living Alone With Early-Stage Dementia"
+          },
+          {
+            "chunk_id": "ADRD-119::0002",
+            "score": 0.5591,
+            "title": "Planning After a Dementia Diagnosis"
+          },
+          {
+            "chunk_id": "ADRD-002::0022",
+            "score": 0.5585,
+            "title": "Dementia: assessment, management and support for people living with dementia and their carers (NG97) – PDF"
+          },
+          {
+            "chunk_id": "ADRD-071::0004",
+            "score": 0.5583,
+            "title": "Practice Guideline on the Use of Antipsychotics to Treat Agitation or Psychosis in Patients With Dementia (APA)"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "UJA_14",
+        "scale": "UJA",
+        "domain": "dementia_care",
+        "statement": "ينبغي إعلام مقدم الرعاية بالمرض ومضاعفاته المحتملة، وبالموارد الاجتماعية وأنظمة الدعم المتاحة.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "The source excerpts suggest that it is recommended to inform caregivers about the disease, its subtypes, and potential complications, as well as available social resources and support systems.",
+        "cited_chunk_ids": [
+          "ADRD-002::0007",
+          "ADRD-119::0000",
+          "ADRD-133::0001"
+        ],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 11.17,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-002::0007",
+            "score": 0.6441,
+            "title": "Dementia: assessment, management and support for people living with dementia and their carers (NG97) – PDF"
+          },
+          {
+            "chunk_id": "ADRD-119::0000",
+            "score": 0.6036,
+            "title": "Planning After a Dementia Diagnosis"
+          },
+          {
+            "chunk_id": "ADRD-133::0001",
+            "score": 0.6021,
+            "title": "Signs and Symptoms of Dementia"
+          },
+          {
+            "chunk_id": "ADRD-090::0004",
+            "score": 0.6007,
+            "title": "Tips for Living Alone With Early-Stage Dementia"
+          },
+          {
+            "chunk_id": "ADRD-090::0005",
+            "score": 0.5952,
+            "title": "Tips for Living Alone With Early-Stage Dementia"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "UJA_15",
+        "scale": "UJA",
+        "domain": "dementia_care",
+        "statement": "تعديل السلوك والنظافة المبرمجة والتبول المحفَّز تزيد من سلس البول لدى مرضى الخرف.",
+        "expected": "false",
+        "predicted": "unknown",
+        "is_correct": false,
+        "explanation": "The provided excerpts do not contain information about the relationship between behavior modification, programmed hygiene, and prompted urination and the development of incontinence in dementia patients.",
+        "cited_chunk_ids": [
+          "ADRD-046::0002",
+          "ADRD-046::0166",
+          "ADRD-004::0023",
+          "ADRD-111::0003"
+        ],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 13.0,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-046::0002",
+            "score": 0.4999,
+            "title": "Risk reduction of cognitive decline and dementia: WHO guidelines, second edition"
+          },
+          {
+            "chunk_id": "ADRD-046::0166",
+            "score": 0.4841,
+            "title": "Risk reduction of cognitive decline and dementia: WHO guidelines, second edition"
+          },
+          {
+            "chunk_id": "ADRD-004::0023",
+            "score": 0.479,
+            "title": "Dementia, disability and frailty in later life – mid-life approaches to delay or prevent onset (NG16)"
+          },
+          {
+            "chunk_id": "ADRD-111::0003",
+            "score": 0.4784,
+            "title": "Common Medical Problems in Alzheimer’s Disease: Information for Caregivers"
+          },
+          {
+            "chunk_id": "ADRD-069::0024",
+            "score": 0.4777,
+            "title": "Effects of Structured vs Self-Guided Multidomain Lifestyle Interventions for Global Cognitive Function: The U.S. POINTER Randomized Clinical Trial"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "UJA_16",
+        "scale": "UJA",
+        "domain": "dementia_care",
+        "statement": "يجب تحديد من هو ممثل المريض لإشراكه في اتخاذ القرارات وتخطيط الرعاية.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "The source excerpts mention the importance of involving the person's family members or carers in support and decision-making, which supports the statement.",
+        "cited_chunk_ids": [
+          "ADRD-002::0013"
+        ],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 7.61,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-002::0013",
+            "score": 0.6385,
+            "title": "Dementia: assessment, management and support for people living with dementia and their carers (NG97) – PDF"
+          },
+          {
+            "chunk_id": "ADRD-002::0006",
+            "score": 0.6266,
+            "title": "Dementia: assessment, management and support for people living with dementia and their carers (NG97) – PDF"
+          },
+          {
+            "chunk_id": "ADRD-012::0031",
+            "score": 0.6124,
+            "title": "The Alzheimer's Association clinical practice guideline for the DETeCD-ADRD: Executive summary of recommendations for primary care"
+          },
+          {
+            "chunk_id": "ADRD-119::0000",
+            "score": 0.6107,
+            "title": "Planning After a Dementia Diagnosis"
+          },
+          {
+            "chunk_id": "ADRD-012::0020",
+            "score": 0.6072,
+            "title": "The Alzheimer's Association clinical practice guideline for the DETeCD-ADRD: Executive summary of recommendations for primary care"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "UJA_17",
+        "scale": "UJA",
+        "domain": "dementia_care",
+        "statement": "ينبغي توعية وتدريب مقدمي الرعاية للوقاية من ظهور الأعراض السلوكية والنفسية للخرف.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "The source excerpts suggest that training and education of care providers is recommended to help them understand and manage the behavioral and psychological symptoms of dementia.",
+        "cited_chunk_ids": [
+          "ADRD-002::0024",
+          "ADRD-046::0097",
+          "ADRD-113::0003",
+          "ADRD-126::0000"
+        ],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 12.32,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-002::0024",
+            "score": 0.5877,
+            "title": "Dementia: assessment, management and support for people living with dementia and their carers (NG97) – PDF"
+          },
+          {
+            "chunk_id": "ADRD-046::0097",
+            "score": 0.5874,
+            "title": "Risk reduction of cognitive decline and dementia: WHO guidelines, second edition"
+          },
+          {
+            "chunk_id": "ADRD-113::0003",
+            "score": 0.5728,
+            "title": "Taking a Person With Alzheimer's Disease to the Hospital"
+          },
+          {
+            "chunk_id": "ADRD-126::0000",
+            "score": 0.5704,
+            "title": "Taking Care of Yourself: Tips for Caregivers"
+          },
+          {
+            "chunk_id": "ADRD-126::0003",
+            "score": 0.5645,
+            "title": "Taking Care of Yourself: Tips for Caregivers"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "UJA_18",
+        "scale": "UJA",
+        "domain": "dementia_care",
+        "statement": "ينبغي نصح الشخص المصاب بالخرف بإعداد وثيقة الوصية الطبية المسبقة في المراحل المبكرة من المرض.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "The source excerpts suggest that advance directives, including living wills and durable power of attorney for health care, are important legal documents to consider for health care planning, especially in the early stages of dementia.",
+        "cited_chunk_ids": [
+          "ADRD-119::0000",
+          "ADRD-088::0000",
+          "ADRD-133::0001"
+        ],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 12.24,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-119::0000",
+            "score": 0.5858,
+            "title": "Planning After a Dementia Diagnosis"
+          },
+          {
+            "chunk_id": "ADRD-088::0000",
+            "score": 0.532,
+            "title": "Steps to Take After a Dementia Diagnosis"
+          },
+          {
+            "chunk_id": "ADRD-133::0001",
+            "score": 0.5313,
+            "title": "Signs and Symptoms of Dementia"
+          },
+          {
+            "chunk_id": "ADRD-113::0001",
+            "score": 0.5304,
+            "title": "Taking a Person With Alzheimer's Disease to the Hospital"
+          },
+          {
+            "chunk_id": "ADRD-002::0007",
+            "score": 0.5235,
+            "title": "Dementia: assessment, management and support for people living with dementia and their carers (NG97) – PDF"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "UJA_19",
+        "scale": "UJA",
+        "domain": "dementia_care",
+        "statement": "ينبغي تقديم رعاية شاملة لمقدم الرعاية، بما في ذلك الإرشاد والدعم العاطفي.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "The source excerpts suggest that care providers should provide training and support for carers, including emotional and spiritual wellbeing, advice on planning enjoyable activities, and access to support services and psychological therapies. This aligns with the statement that comprehensive care for carers should include emotional and spiritual support.",
+        "cited_chunk_ids": [
+          "ADRD-002::0023",
+          "ADRD-126::0002"
+        ],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 12.19,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-002::0024",
+            "score": 0.6281,
+            "title": "Dementia: assessment, management and support for people living with dementia and their carers (NG97) – PDF"
+          },
+          {
+            "chunk_id": "ADRD-002::0023",
+            "score": 0.6026,
+            "title": "Dementia: assessment, management and support for people living with dementia and their carers (NG97) – PDF"
+          },
+          {
+            "chunk_id": "ADRD-126::0002",
+            "score": 0.5947,
+            "title": "Taking Care of Yourself: Tips for Caregivers"
+          },
+          {
+            "chunk_id": "ADRD-011::0056",
+            "score": 0.5856,
+            "title": "The Alzheimer's Association clinical practice guideline for the Diagnostic Evaluation, Testing, Counseling, and Disclosure of Suspected Alzheimer's Disease and Related Disorders (DETeCD-ADRD): Executive summary of recommendations for specialty care"
+          },
+          {
+            "chunk_id": "ADRD-126::0003",
+            "score": 0.5773,
+            "title": "Taking Care of Yourself: Tips for Caregivers"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "UJA_20",
+        "scale": "UJA",
+        "domain": "dementia_care",
+        "statement": "برامج التدخل في أنشطة الحياة اليومية لا تقلل من عبء مقدم الرعاية على المدى المتوسط.",
+        "expected": "false",
+        "predicted": "false",
+        "is_correct": true,
+        "explanation": "The source excerpts suggest that tailored activity programs, including social engagement, can decrease carer burden, but the statement claims they do not. However, the excerpts do not specifically address the 'medium-term' aspect.",
+        "cited_chunk_ids": [
+          "ADRD-068::0114",
+          "ADRD-048::0146",
+          "ADRD-004::0038",
+          "ADRD-046::0054"
+        ],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 13.43,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-068::0114",
+            "score": 0.5527,
+            "title": "Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission"
+          },
+          {
+            "chunk_id": "ADRD-048::0146",
+            "score": 0.5427,
+            "title": "Global status report on the public health response to dementia"
+          },
+          {
+            "chunk_id": "ADRD-004::0038",
+            "score": 0.5333,
+            "title": "Dementia, disability and frailty in later life – mid-life approaches to delay or prevent onset (NG16)"
+          },
+          {
+            "chunk_id": "ADRD-046::0054",
+            "score": 0.5323,
+            "title": "Risk reduction of cognitive decline and dementia: WHO guidelines, second edition"
+          },
+          {
+            "chunk_id": "ADRD-069::0025",
+            "score": 0.5279,
+            "title": "Effects of Structured vs Self-Guided Multidomain Lifestyle Interventions for Global Cognitive Function: The U.S. POINTER Randomized Clinical Trial"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "UJA_21",
+        "scale": "UJA",
+        "domain": "dementia_care",
+        "statement": "يجب تسجيل بيانات في السجل الطبي للمريض حول طريقة بداية المرض وتطوره والأعراض النفسية والسلوكية.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "The source excerpts mention the importance of documenting a patient's medical history, including symptoms, medications, and family history, which aligns with the statement's suggestion to record the onset and progression of the disease, as well as psychological and behavioral symptoms.",
+        "cited_chunk_ids": [
+          "ADRD-002::0007",
+          "ADRD-044::0015"
+        ],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 11.72,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-113::0003",
+            "score": 0.581,
+            "title": "Taking a Person With Alzheimer's Disease to the Hospital"
+          },
+          {
+            "chunk_id": "ADRD-012::0020",
+            "score": 0.5797,
+            "title": "The Alzheimer's Association clinical practice guideline for the DETeCD-ADRD: Executive summary of recommendations for primary care"
+          },
+          {
+            "chunk_id": "ADRD-002::0007",
+            "score": 0.5742,
+            "title": "Dementia: assessment, management and support for people living with dementia and their carers (NG97) – PDF"
+          },
+          {
+            "chunk_id": "ADRD-044::0015",
+            "score": 0.5725,
+            "title": "NINDS/NIA dementia booklet (publication 21-NS-2252; confirm exact title)"
+          },
+          {
+            "chunk_id": "ADRD-012::0031",
+            "score": 0.569,
+            "title": "The Alzheimer's Association clinical practice guideline for the DETeCD-ADRD: Executive summary of recommendations for primary care"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "UJA_22",
+        "scale": "UJA",
+        "domain": "dementia_care",
+        "statement": "يجب أن تتناول خطط الرعاية أنشطة الحياة اليومية لتعظيم الاستقلالية والحفاظ على الوظائف وتكييف المهارات وتطويرها.",
+        "expected": "true",
+        "predicted": "true",
+        "is_correct": true,
+        "explanation": "The source excerpts mention the development of care and support plans that should be reviewed and evaluated regularly, which aligns with the statement's emphasis on maximizing independence and adapting skills.",
+        "cited_chunk_ids": [
+          "ADRD-002::0013",
+          "ADRD-002::0024"
+        ],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 9.86,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-002::0013",
+            "score": 0.6038,
+            "title": "Dementia: assessment, management and support for people living with dementia and their carers (NG97) – PDF"
+          },
+          {
+            "chunk_id": "ADRD-002::0024",
+            "score": 0.5968,
+            "title": "Dementia: assessment, management and support for people living with dementia and their carers (NG97) – PDF"
+          },
+          {
+            "chunk_id": "ADRD-048::0159",
+            "score": 0.5878,
+            "title": "Global status report on the public health response to dementia"
+          },
+          {
+            "chunk_id": "ADRD-002::0023",
+            "score": 0.5861,
+            "title": "Dementia: assessment, management and support for people living with dementia and their carers (NG97) – PDF"
+          },
+          {
+            "chunk_id": "ADRD-048::0180",
+            "score": 0.5832,
+            "title": "Global status report on the public health response to dementia"
+          }
+        ],
+        "error": null
+      },
+      {
+        "id": "UJA_23",
+        "scale": "UJA",
+        "domain": "dementia_care",
+        "statement": "يجب استخدام الأنبوب الأنفي المعدي أو فغر المعدة عبر الجلد كوسيلة تغذية روتينية لمريض الخرف المتقدم في حالة صعوبة البلع.",
+        "expected": "false",
+        "predicted": "false",
+        "is_correct": true,
+        "explanation": "The source excerpts do not mention using a nasogastric tube or percutaneous endoscopic gastrostomy as a routine feeding method for advanced dementia patients with swallowing difficulties.",
+        "cited_chunk_ids": [
+          "ADRD-110::0002",
+          "ADRD-110::0003"
+        ],
+        "invalid_cited_chunk_ids": [],
+        "latency_sec": 10.15,
+        "retrieved_chunks": [
+          {
+            "chunk_id": "ADRD-110::0003",
+            "score": 0.5054,
+            "title": "Care in the Last Stages of Alzheimer's Disease"
+          },
+          {
+            "chunk_id": "ADRD-052::0001",
+            "score": 0.4983,
+            "title": "LEQEMBI (lecanemab-irmb) Medication Guide (DailyMed)"
+          },
+          {
+            "chunk_id": "ADRD-110::0002",
+            "score": 0.4932,
+            "title": "Care in the Last Stages of Alzheimer's Disease"
+          },
+          {
+            "chunk_id": "ADRD-063::0035",
+            "score": 0.4899,
+            "title": "Leqembi (lecanemab) – EU product information (EMA EPAR)"
+          },
+          {
+            "chunk_id": "ADRD-052::0002",
+            "score": 0.4866,
+            "title": "LEQEMBI (lecanemab-irmb) Medication Guide (DailyMed)"
+          }
+        ],
+        "error": null
+      }
+    ]
+  },
+  "comparison": {
+    "base_accuracy": 0.9102564102564102,
+    "rag_accuracy": 0.6666666666666666,
+    "rag_gain": -0.2435897435897436,
+    "rag_answered_accuracy": 0.9454545454545454,
+    "rag_unknown_rate": 0.28205128205128205,
+    "both_correct_count": 49,
+    "rag_fixes_count": 3,
+    "rag_regressions_wrong_count": 3,
+    "rag_regressions_unknown_count": 19,
+    "both_wrong_count": 4,
+    "rag_fixes_ids": [
+      "ADKS_13",
+      "DKAS_A04",
+      "UJA_23"
+    ],
+    "rag_regressions_wrong_ids": [
+      "ADKS_10",
+      "ADKS_16",
+      "ADKS_29"
+    ],
+    "rag_regressions_unknown_ids": [
+      "ADKS_08",
+      "ADKS_11",
+      "ADKS_12",
+      "ADKS_15",
+      "ADKS_19",
+      "ADKS_24",
+      "DKAS_A03",
+      "DKAS_A06",
+      "DKAS_A13",
+      "DKAS_A16",
+      "UJA_01",
+      "UJA_02",
+      "UJA_03",
+      "UJA_04",
+      "UJA_06",
+      "UJA_09",
+      "UJA_12",
+      "UJA_13",
+      "UJA_15"
+    ],
+    "both_wrong_ids": [
+      "ADKS_03",
+      "ADKS_06",
+      "DKAS_A07",
+      "DKAS_A15"
+    ]
+  }
+}

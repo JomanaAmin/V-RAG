@@ -1,0 +1,107 @@
+{
+  "patient_id": "P001",
+  "daily_logs_and_events": [
+    {
+      "event_id": "EVT_20261212_01",
+      "date": "2026-12-12",
+      "time_slot": "08:00-08:15",
+      "period": "morning",
+      "event_name": "Morning Medication",
+      "category": "medication",
+      "location": "Kitchen",
+      "description": "Took morning Lisinopril 10mg.",
+      "entities": [
+        "Lisinopril"
+      ],
+      "status": "completed",
+      "source": "caregiver",
+      "verification_status": "verified",
+      "caregiver_alert": false,
+      "verbatim_quote": null,
+      "logged_at": "2026-12-12T08:12:00",
+      "reviewed_at": "2026-12-12T08:12:00"
+    },
+    {
+      "event_id": "EVT_20261212_02",
+      "date": "2026-12-12",
+      "time_slot": "08:30-09:00",
+      "period": "morning",
+      "event_name": "Breakfast",
+      "category": "meal",
+      "location": "Kitchen",
+      "description": "Ate oatmeal with blueberries and chamomile tea.",
+      "entities": [
+        "oatmeal",
+        "blueberries",
+        "chamomile tea"
+      ],
+      "status": "completed",
+      "source": "patient_chat",
+      "verification_status": "pending_review",
+      "caregiver_alert": false,
+      "verbatim_quote": "I had oatmeal with blueberries and chamomile tea for breakfast this morning.",
+      "logged_at": "2026-12-12T09:05:00",
+      "reviewed_at": null
+    },
+    {
+      "event_id": "EVT_20261212_03",
+      "date": "2026-12-12",
+      "time_slot": "16:00-17:30",
+      "period": "afternoon",
+      "event_name": "Choir Practice",
+      "category": "social",
+      "location": "Community Church",
+      "description": "Weekly choir rehearsal with church friends.",
+      "entities": [
+        "church choir"
+      ],
+      "status": "scheduled",
+      "source": "caregiver",
+      "verification_status": "verified",
+      "caregiver_alert": false,
+      "verbatim_quote": null,
+      "logged_at": "2026-12-12T07:00:00",
+      "reviewed_at": "2026-12-12T07:00:00"
+    },
+    {
+      "event_id": "EVT_20261212_04",
+      "date": "2026-12-12",
+      "time_slot": "20:00-20:15",
+      "period": "evening",
+      "event_name": "Evening Medication",
+      "category": "medication",
+      "location": "Kitchen",
+      "description": "Evening dose of Donepezil 10mg.",
+      "entities": [
+        "Donepezil"
+      ],
+      "status": "scheduled",
+      "source": "caregiver",
+      "verification_status": "verified",
+      "caregiver_alert": false,
+      "verbatim_quote": null,
+      "logged_at": "2026-12-12T07:00:00",
+      "reviewed_at": "2026-12-12T07:00:00"
+    },
+    {
+      "event_id": "EVT_20261212_05",
+      "date": "2026-12-12",
+      "time_slot": "20:00-20:30",
+      "period": "evening",
+      "event_name": "Phone Call with Terrence",
+      "category": "family_contact",
+      "location": "Home",
+      "description": "Scheduled evening catch-up call with son Terrence Williams.",
+      "entities": [
+        "Terrence Williams"
+      ],
+      "status": "scheduled",
+      "source": "caregiver",
+      "verification_status": "verified",
+      "caregiver_alert": false,
+      "verbatim_quote": null,
+      "logged_at": "2026-12-12T07:00:00",
+      "reviewed_at": "2026-12-12T07:00:00"
+    }
+  ]
+}

@@ -1,0 +1,704 @@
+[
+  {
+    "id": "ADKS_01",
+    "scale": "ADKS",
+    "domain": "life_impact",
+    "statement_en": "People with Alzheimer's disease are particularly prone to depression.",
+    "statement_ar": "الأشخاص المصابون بمرض الزهايمر معرضون بشكل خاص للاكتئاب.",
+    "expected_answer": true,
+    "original_response_type": "True/False"
+  },
+  {
+    "id": "ADKS_02",
+    "scale": "ADKS",
+    "domain": "risk_factors",
+    "statement_en": "It has been scientifically proven that mental exercise can prevent a person from getting Alzheimer's disease.",
+    "statement_ar": "ثبت علمياً أن التمارين الذهنية يمكنها أن تمنع إصابة الشخص بمرض الزهايمر.",
+    "expected_answer": false,
+    "original_response_type": "True/False"
+  },
+  {
+    "id": "ADKS_03",
+    "scale": "ADKS",
+    "domain": "course",
+    "statement_en": "After symptoms of Alzheimer's disease appear, the average life expectancy is 6 to 12 years.",
+    "statement_ar": "بعد ظهور أعراض مرض الزهايمر، يتراوح متوسط العمر المتوقع بين 6 إلى 12 سنة.",
+    "expected_answer": true,
+    "original_response_type": "True/False"
+  },
+  {
+    "id": "ADKS_04",
+    "scale": "ADKS",
+    "domain": "assessment_and_diagnosis",
+    "statement_en": "When a person with Alzheimer's disease becomes agitated, a medical examination might reveal other health problems that caused the agitation.",
+    "statement_ar": "عندما يصبح الشخص المصاب بمرض الزهايمر مضطرباً أو متهيجاً، قد يكشف الفحص الطبي عن مشاكل صحية أخرى سببت هذا الهياج.",
+    "expected_answer": true,
+    "original_response_type": "True/False"
+  },
+  {
+    "id": "ADKS_05",
+    "scale": "ADKS",
+    "domain": "caregiving",
+    "statement_en": "People with Alzheimer's disease do best with simple, instructions given one step at a time.",
+    "statement_ar": "يتعامل الأشخاص المصابون بمرض الزهايمر بشكل أفضل مع التعليمات البسيطة التي تُعطى خطوة بخطوة.",
+    "expected_answer": true,
+    "original_response_type": "True/False"
+  },
+  {
+    "id": "ADKS_06",
+    "scale": "ADKS",
+    "domain": "caregiving",
+    "statement_en": "When people with Alzheimer's disease begin to have difficulty taking care of themselves, caregivers should take over right away.",
+    "statement_ar": "عندما يبدأ الأشخاص المصابون بمرض الزهايمر في مواجهة صعوبة في الاعتناء بأنفسهم، يجب على مقدمي الرعاية تولي الأمر عنهم فوراً.",
+    "expected_answer": false,
+    "original_response_type": "True/False"
+  },
+  {
+    "id": "ADKS_07",
+    "scale": "ADKS",
+    "domain": "caregiving",
+    "statement_en": "If a person with Alzheimer's disease becomes alert and agitated at night, a good strategy is to try to make sure that the person gets plenty of physical activity during the day.",
+    "statement_ar": "إذا أصبح الشخص المصاب بمرض الزهايمر متيقظاً ومضطرباً في الليل، فمن الاستراتيجيات الجيدة التأكد من حصوله على قدر كافٍ من النشاط البدني خلال النهار.",
+    "expected_answer": true,
+    "original_response_type": "True/False"
+  },
+  {
+    "id": "ADKS_08",
+    "scale": "ADKS",
+    "domain": "course",
+    "statement_en": "In rare cases, people have recovered from Alzheimer's disease.",
+    "statement_ar": "في حالات نادرة، تعافى أشخاص من مرض الزهايمر.",
+    "expected_answer": false,
+    "original_response_type": "True/False"
+  },
+  {
+    "id": "ADKS_09",
+    "scale": "ADKS",
+    "domain": "treatment_and_management",
+    "statement_en": "People whose Alzheimer's disease is not yet severe can benefit from psychotherapy for depression and anxiety.",
+    "statement_ar": "يمكن للأشخاص الذين لم يصل مرض الزهايمر لديهم إلى مرحلة شديدة بعد أن يستفيدوا من العلاج النفسي للاكتئاب والقلق.",
+    "expected_answer": true,
+    "original_response_type": "True/False"
+  },
+  {
+    "id": "ADKS_10",
+    "scale": "ADKS",
+    "domain": "assessment_and_diagnosis",
+    "statement_en": "If trouble with memory and confused thinking appears suddenly, it is likely due to Alzheimer's disease.",
+    "statement_ar": "إذا ظهرت مشاكل في الذاكرة وتشوش في التفكير بشكل مفاجئ، فمن المرجح أن يكون ذلك بسبب مرض الزهايمر.",
+    "expected_answer": false,
+    "original_response_type": "True/False"
+  },
+  {
+    "id": "ADKS_11",
+    "scale": "ADKS",
+    "domain": "life_impact",
+    "statement_en": "Most people with Alzheimer's disease live in nursing homes.",
+    "statement_ar": "يعيش معظم الأشخاص المصابين بمرض الزهايمر في دور رعاية المسنين.",
+    "expected_answer": false,
+    "original_response_type": "True/False"
+  },
+  {
+    "id": "ADKS_12",
+    "scale": "ADKS",
+    "domain": "treatment_and_management",
+    "statement_en": "Poor nutrition can make the symptoms of Alzheimer's disease worse.",
+    "statement_ar": "سوء التغذية يمكن أن يجعل أعراض مرض الزهايمر أسوأ.",
+    "expected_answer": true,
+    "original_response_type": "True/False"
+  },
+  {
+    "id": "ADKS_13",
+    "scale": "ADKS",
+    "domain": "risk_factors",
+    "statement_en": "People in their 30s can have Alzheimer's disease.",
+    "statement_ar": "يمكن أن يصاب الأشخاص في الثلاثينات من عمرهم بمرض الزهايمر.",
+    "expected_answer": true,
+    "original_response_type": "True/False"
+  },
+  {
+    "id": "ADKS_14",
+    "scale": "ADKS",
+    "domain": "course",
+    "statement_en": "A person with Alzheimer's disease becomes increasingly likely to fall down as the disease gets worse.",
+    "statement_ar": "يزداد احتمال سقوط الشخص المصاب بمرض الزهايمر كلما تفاقم المرض.",
+    "expected_answer": true,
+    "original_response_type": "True/False"
+  },
+  {
+    "id": "ADKS_15",
+    "scale": "ADKS",
+    "domain": "caregiving",
+    "statement_en": "When people with Alzheimer's disease repeat the same question or story several times, it is helpful to remind them that they are repeating themselves.",
+    "statement_ar": "عندما يكرر الأشخاص المصابون بمرض الزهايمر نفس السؤال أو القصة عدة مرات، من المفيد تذكيرهم بأنهم يكررون كلامهم.",
+    "expected_answer": false,
+    "original_response_type": "True/False"
+  },
+  {
+    "id": "ADKS_16",
+    "scale": "ADKS",
+    "domain": "caregiving",
+    "statement_en": "Once people have Alzheimer's disease, they are no longer capable of making informed decisions about their own care.",
+    "statement_ar": "بمجرد إصابة الأشخاص بمرض الزهايمر، يصبحون غير قادرين على اتخاذ قرارات مستنيرة بشأن رعايتهم الخاصة.",
+    "expected_answer": false,
+    "original_response_type": "True/False"
+  },
+  {
+    "id": "ADKS_17",
+    "scale": "ADKS",
+    "domain": "course",
+    "statement_en": "Eventually, a person with Alzheimer's disease will need 24-hour supervision.",
+    "statement_ar": "في نهاية المطاف، سيحتاج الشخص المصاب بمرض الزهايمر إلى إشراف على مدار 24 ساعة.",
+    "expected_answer": true,
+    "original_response_type": "True/False"
+  },
+  {
+    "id": "ADKS_18",
+    "scale": "ADKS",
+    "domain": "risk_factors",
+    "statement_en": "Having high cholesterol may increase a person's risk of developing Alzheimer's disease.",
+    "statement_ar": "ارتفاع نسبة الكوليسترول قد يزيد من خطر إصابة الشخص بمرض الزهايمر.",
+    "expected_answer": true,
+    "original_response_type": "True/False"
+  },
+  {
+    "id": "ADKS_19",
+    "scale": "ADKS",
+    "domain": "symptoms",
+    "statement_en": "Tremor or shaking of the hands or arms is a common symptom in people with Alzheimer's disease.",
+    "statement_ar": "الرعشة أو اهتزاز اليدين أو الذراعين هو عرض شائع لدى الأشخاص المصابين بمرض الزهايمر.",
+    "expected_answer": false,
+    "original_response_type": "True/False"
+  },
+  {
+    "id": "ADKS_20",
+    "scale": "ADKS",
+    "domain": "assessment_and_diagnosis",
+    "statement_en": "Symptoms of severe depression can be mistaken for symptoms of Alzheimer's disease.",
+    "statement_ar": "يمكن الخلط بين أعراض الاكتئاب الشديد وأعراض مرض الزهايمر.",
+    "expected_answer": true,
+    "original_response_type": "True/False"
+  },
+  {
+    "id": "ADKS_21",
+    "scale": "ADKS",
+    "domain": "assessment_and_diagnosis",
+    "statement_en": "Alzheimer's disease is one type of dementia.",
+    "statement_ar": "مرض الزهايمر هو أحد أنواع الخرف.",
+    "expected_answer": true,
+    "original_response_type": "True/False"
+  },
+  {
+    "id": "ADKS_22",
+    "scale": "ADKS",
+    "domain": "symptoms",
+    "statement_en": "Trouble handling money or paying bills is a common early symptom of Alzheimer's disease.",
+    "statement_ar": "صعوبة التعامل مع المال أو دفع الفواتير هي من الأعراض المبكرة الشائعة لمرض الزهايمر.",
+    "expected_answer": true,
+    "original_response_type": "True/False"
+  },
+  {
+    "id": "ADKS_23",
+    "scale": "ADKS",
+    "domain": "symptoms",
+    "statement_en": "One symptom that can occur with Alzheimer's disease is believing that other people are stealing one's things.",
+    "statement_ar": "أحد الأعراض التي قد تحدث مع مرض الزهايمر هو الاعتقاد بأن الآخرين يسرقون أشياء الشخص.",
+    "expected_answer": true,
+    "original_response_type": "True/False"
+  },
+  {
+    "id": "ADKS_24",
+    "scale": "ADKS",
+    "domain": "treatment_and_management",
+    "statement_en": "When a person has Alzheimer's disease, using reminder notes is a crutch that can contribute to decline.",
+    "statement_ar": "عندما يكون الشخص مصاباً بمرض الزهايمر، فإن استخدام ملاحظات التذكير يُعد عكازاً قد يساهم في تدهور حالته.",
+    "expected_answer": false,
+    "original_response_type": "True/False"
+  },
+  {
+    "id": "ADKS_25",
+    "scale": "ADKS",
+    "domain": "risk_factors",
+    "statement_en": "Prescription drugs that prevent Alzheimer's disease are available.",
+    "statement_ar": "تتوفر أدوية بوصفة طبية تمنع الإصابة بمرض الزهايمر.",
+    "expected_answer": false,
+    "original_response_type": "True/False"
+  },
+  {
+    "id": "ADKS_26",
+    "scale": "ADKS",
+    "domain": "risk_factors",
+    "statement_en": "Having high blood pressure may increase a person's risk of developing Alzheimer's disease.",
+    "statement_ar": "ارتفاع ضغط الدم قد يزيد من خطر إصابة الشخص بمرض الزهايمر.",
+    "expected_answer": true,
+    "original_response_type": "True/False"
+  },
+  {
+    "id": "ADKS_27",
+    "scale": "ADKS",
+    "domain": "risk_factors",
+    "statement_en": "Genes can only partially account for the development of Alzheimer's disease.",
+    "statement_ar": "تفسر الجينات تطور مرض الزهايمر بشكل جزئي فقط.",
+    "expected_answer": true,
+    "original_response_type": "True/False"
+  },
+  {
+    "id": "ADKS_28",
+    "scale": "ADKS",
+    "domain": "life_impact",
+    "statement_en": "It is safe for people with Alzheimer's disease to drive, as long as they have a companion in the car at all times.",
+    "statement_ar": "من الآمن للأشخاص المصابين بمرض الزهايمر قيادة السيارة، طالما كان معهم مرافق في السيارة طوال الوقت.",
+    "expected_answer": false,
+    "original_response_type": "True/False"
+  },
+  {
+    "id": "ADKS_29",
+    "scale": "ADKS",
+    "domain": "treatment_and_management",
+    "statement_en": "Alzheimer's disease cannot be cured.",
+    "statement_ar": "لا يمكن الشفاء من مرض الزهايمر.",
+    "expected_answer": true,
+    "original_response_type": "True/False"
+  },
+  {
+    "id": "ADKS_30",
+    "scale": "ADKS",
+    "domain": "symptoms",
+    "statement_en": "Most people with Alzheimer's disease remember recent events better than things that happened in the past.",
+    "statement_ar": "يتذكر معظم الأشخاص المصابين بمرض الزهايمر الأحداث القريبة بشكل أفضل من الأشياء التي حدثت في الماضي.",
+    "expected_answer": false,
+    "original_response_type": "True/False"
+  },
+  {
+    "id": "DKAS_A01",
+    "scale": "DKAS",
+    "domain": "causes_and_characteristics",
+    "statement_en": "Dementia is a normal part of the ageing process.",
+    "statement_ar": "الخرف هو جزء طبيعي من عملية التقدم في العمر.",
+    "expected_answer": false,
+    "original_response_type": "True/Probably true/Probably false/False/I don't know"
+  },
+  {
+    "id": "DKAS_A02",
+    "scale": "DKAS",
+    "domain": "causes_and_characteristics",
+    "statement_en": "Alzheimer's disease is the most common form of dementia.",
+    "statement_ar": "مرض الزهايمر هو أكثر أشكال الخرف شيوعاً.",
+    "expected_answer": true,
+    "original_response_type": "True/Probably true/Probably false/False/I don't know"
+  },
+  {
+    "id": "DKAS_A03",
+    "scale": "DKAS",
+    "domain": "causes_and_characteristics",
+    "statement_en": "People can recover from the most common forms of dementia.",
+    "statement_ar": "يمكن للأشخاص التعافي من أكثر أشكال الخرف شيوعاً.",
+    "expected_answer": false,
+    "original_response_type": "True/Probably true/Probably false/False/I don't know"
+  },
+  {
+    "id": "DKAS_A04",
+    "scale": "DKAS",
+    "domain": "causes_and_characteristics",
+    "statement_en": "Dementia does not result from physical changes in the brain.",
+    "statement_ar": "لا ينتج الخرف عن تغيرات جسدية في الدماغ.",
+    "expected_answer": false,
+    "original_response_type": "True/Probably true/Probably false/False/I don't know"
+  },
+  {
+    "id": "DKAS_A05",
+    "scale": "DKAS",
+    "domain": "causes_and_characteristics",
+    "statement_en": "Planning for end of life care is generally not necessary following a diagnosis of dementia.",
+    "statement_ar": "التخطيط لرعاية نهاية الحياة ليس ضرورياً بشكل عام بعد تشخيص الخرف.",
+    "expected_answer": false,
+    "original_response_type": "True/Probably true/Probably false/False/I don't know"
+  },
+  {
+    "id": "DKAS_A06",
+    "scale": "DKAS",
+    "domain": "causes_and_characteristics",
+    "statement_en": "Blood vessel disease (vascular dementia) is the most common form of dementia.",
+    "statement_ar": "مرض الأوعية الدموية (الخرف الوعائي) هو أكثر أشكال الخرف شيوعاً.",
+    "expected_answer": false,
+    "original_response_type": "True/Probably true/Probably false/False/I don't know"
+  },
+  {
+    "id": "DKAS_A07",
+    "scale": "DKAS",
+    "domain": "causes_and_characteristics",
+    "statement_en": "Most forms of dementia do not generally shorten a person's life.",
+    "statement_ar": "معظم أشكال الخرف لا تقصر عمر الشخص بشكل عام.",
+    "expected_answer": false,
+    "original_response_type": "True/Probably true/Probably false/False/I don't know"
+  },
+  {
+    "id": "DKAS_A08",
+    "scale": "DKAS",
+    "domain": "risks_and_health_promotion",
+    "statement_en": "Having high blood pressure increases a person's risk of developing dementia.",
+    "statement_ar": "ارتفاع ضغط الدم يزيد من خطر إصابة الشخص بالخرف.",
+    "expected_answer": true,
+    "original_response_type": "True/Probably true/Probably false/False/I don't know"
+  },
+  {
+    "id": "DKAS_A09",
+    "scale": "DKAS",
+    "domain": "risks_and_health_promotion",
+    "statement_en": "Maintaining a healthy lifestyle does not reduce the risk of developing the most common forms of dementia.",
+    "statement_ar": "الحفاظ على نمط حياة صحي لا يقلل من خطر الإصابة بأكثر أشكال الخرف شيوعاً.",
+    "expected_answer": false,
+    "original_response_type": "True/Probably true/Probably false/False/I don't know"
+  },
+  {
+    "id": "DKAS_A10",
+    "scale": "DKAS",
+    "domain": "risks_and_health_promotion",
+    "statement_en": "Symptoms of depression can be mistaken for symptoms of dementia.",
+    "statement_ar": "يمكن الخلط بين أعراض الاكتئاب وأعراض الخرف.",
+    "expected_answer": true,
+    "original_response_type": "True/Probably true/Probably false/False/I don't know"
+  },
+  {
+    "id": "DKAS_A11",
+    "scale": "DKAS",
+    "domain": "risks_and_health_promotion",
+    "statement_en": "Exercise is generally beneficial for people experiencing dementia.",
+    "statement_ar": "ممارسة الرياضة مفيدة بشكل عام للأشخاص الذين يعانون من الخرف.",
+    "expected_answer": true,
+    "original_response_type": "True/Probably true/Probably false/False/I don't know"
+  },
+  {
+    "id": "DKAS_A12",
+    "scale": "DKAS",
+    "domain": "risks_and_health_promotion",
+    "statement_en": "Early diagnosis of dementia does not generally improve quality of life for people experiencing the condition.",
+    "statement_ar": "التشخيص المبكر للخرف لا يحسّن بشكل عام جودة حياة الأشخاص المصابين بهذه الحالة.",
+    "expected_answer": false,
+    "original_response_type": "True/Probably true/Probably false/False/I don't know"
+  },
+  {
+    "id": "DKAS_A13",
+    "scale": "DKAS",
+    "domain": "risks_and_health_promotion",
+    "statement_en": "The sudden onset of cognitive problems is characteristic of common forms of dementia.",
+    "statement_ar": "الظهور المفاجئ للمشاكل الإدراكية هو سمة مميزة للأشكال الشائعة من الخرف.",
+    "expected_answer": false,
+    "original_response_type": "True/Probably true/Probably false/False/I don't know"
+  },
+  {
+    "id": "DKAS_A14",
+    "scale": "DKAS",
+    "domain": "communication_and_behavior",
+    "statement_en": "It is impossible to communicate with a person who has advanced dementia.",
+    "statement_ar": "من المستحيل التواصل مع شخص مصاب بخرف متقدم.",
+    "expected_answer": false,
+    "original_response_type": "True/Probably true/Probably false/False/I don't know"
+  },
+  {
+    "id": "DKAS_A15",
+    "scale": "DKAS",
+    "domain": "communication_and_behavior",
+    "statement_en": "A person experiencing advanced dementia will not generally respond to changes in their physical environment.",
+    "statement_ar": "الشخص المصاب بخرف متقدم لا يستجيب بشكل عام للتغيرات في بيئته المادية.",
+    "expected_answer": false,
+    "original_response_type": "True/Probably true/Probably false/False/I don't know"
+  },
+  {
+    "id": "DKAS_A16",
+    "scale": "DKAS",
+    "domain": "communication_and_behavior",
+    "statement_en": "It is important to correct a person with dementia when they are confused.",
+    "statement_ar": "من المهم تصحيح كلام الشخص المصاب بالخرف عندما يكون مشوشاً.",
+    "expected_answer": false,
+    "original_response_type": "True/Probably true/Probably false/False/I don't know"
+  },
+  {
+    "id": "DKAS_A17",
+    "scale": "DKAS",
+    "domain": "communication_and_behavior",
+    "statement_en": "People experiencing advanced dementia often communicate through body language.",
+    "statement_ar": "غالباً ما يتواصل الأشخاص المصابون بخرف متقدم من خلال لغة الجسد.",
+    "expected_answer": true,
+    "original_response_type": "True/Probably true/Probably false/False/I don't know"
+  },
+  {
+    "id": "DKAS_A18",
+    "scale": "DKAS",
+    "domain": "communication_and_behavior",
+    "statement_en": "Uncharacteristic behaviours in a person experiencing dementia are generally a response to unmet needs.",
+    "statement_ar": "السلوكيات غير المعتادة لدى الشخص المصاب بالخرف تكون بشكل عام استجابة لاحتياجات غير ملباة.",
+    "expected_answer": true,
+    "original_response_type": "True/Probably true/Probably false/False/I don't know"
+  },
+  {
+    "id": "DKAS_A19",
+    "scale": "DKAS",
+    "domain": "communication_and_behavior",
+    "statement_en": "Medications are the most effective way of treating behavioural symptoms of dementia.",
+    "statement_ar": "الأدوية هي الطريقة الأكثر فعالية لعلاج الأعراض السلوكية للخرف.",
+    "expected_answer": false,
+    "original_response_type": "True/Probably true/Probably false/False/I don't know"
+  },
+  {
+    "id": "DKAS_A20",
+    "scale": "DKAS",
+    "domain": "care_considerations",
+    "statement_en": "People experiencing dementia do not generally have problems making decisions.",
+    "statement_ar": "الأشخاص المصابون بالخرف لا يواجهون بشكل عام مشاكل في اتخاذ القرارات.",
+    "expected_answer": false,
+    "original_response_type": "True/Probably true/Probably false/False/I don't know"
+  },
+  {
+    "id": "DKAS_A21",
+    "scale": "DKAS",
+    "domain": "care_considerations",
+    "statement_en": "Movement is generally affected in the later stages of dementia.",
+    "statement_ar": "تتأثر الحركة بشكل عام في المراحل المتأخرة من الخرف.",
+    "expected_answer": true,
+    "original_response_type": "True/Probably true/Probably false/False/I don't know"
+  },
+  {
+    "id": "DKAS_A22",
+    "scale": "DKAS",
+    "domain": "care_considerations",
+    "statement_en": "People with advanced dementia may have difficulty speaking.",
+    "statement_ar": "قد يواجه الأشخاص المصابون بخرف متقدم صعوبة في التحدث.",
+    "expected_answer": true,
+    "original_response_type": "True/Probably true/Probably false/False/I don't know"
+  },
+  {
+    "id": "DKAS_A23",
+    "scale": "DKAS",
+    "domain": "care_considerations",
+    "statement_en": "People experiencing dementia often have difficulty learning new skills.",
+    "statement_ar": "غالباً ما يواجه الأشخاص المصابون بالخرف صعوبة في تعلم مهارات جديدة.",
+    "expected_answer": true,
+    "original_response_type": "True/Probably true/Probably false/False/I don't know"
+  },
+  {
+    "id": "DKAS_A24",
+    "scale": "DKAS",
+    "domain": "care_considerations",
+    "statement_en": "Difficulty eating and drinking generally occurs in the later stages of dementia.",
+    "statement_ar": "تحدث صعوبة الأكل والشرب بشكل عام في المراحل المتأخرة من الخرف.",
+    "expected_answer": true,
+    "original_response_type": "True/Probably true/Probably false/False/I don't know"
+  },
+  {
+    "id": "DKAS_A25",
+    "scale": "DKAS",
+    "domain": "care_considerations",
+    "statement_en": "Daily care for a person with advanced dementia is effective when it focuses on providing comfort.",
+    "statement_ar": "تكون الرعاية اليومية للشخص المصاب بخرف متقدم فعالة عندما تركز على توفير الراحة.",
+    "expected_answer": true,
+    "original_response_type": "True/Probably true/Probably false/False/I don't know"
+  },
+  {
+    "id": "UJA_01",
+    "scale": "UJA",
+    "domain": "dementia_care",
+    "statement_en": "If needed, mechanical restraints can be used as a substitute for surveillance or for the convenience of professionals.",
+    "statement_ar": "عند الحاجة، يمكن استخدام القيود الجسدية كبديل للمراقبة أو لراحة العاملين في الرعاية.",
+    "expected_answer": false,
+    "original_response_type": "Yes/No/I don't know"
+  },
+  {
+    "id": "UJA_02",
+    "scale": "UJA",
+    "domain": "dementia_care",
+    "statement_en": "The Zarit scale is used to quantify the caregiver's burden.",
+    "statement_ar": "يُستخدم مقياس زاريت لقياس عبء مقدم الرعاية.",
+    "expected_answer": true,
+    "original_response_type": "Yes/No/I don't know"
+  },
+  {
+    "id": "UJA_03",
+    "scale": "UJA",
+    "domain": "dementia_care",
+    "statement_en": "When families cannot guarantee care for people with dementia, admission to a facility may avoid social isolation and prevent abuse.",
+    "statement_ar": "عندما لا تستطيع الأسرة ضمان رعاية الشخص المصاب بالخرف، قد يساعد إيداعه في مؤسسة رعاية على تجنب العزلة الاجتماعية ومنع سوء المعاملة.",
+    "expected_answer": true,
+    "original_response_type": "Yes/No/I don't know"
+  },
+  {
+    "id": "UJA_04",
+    "scale": "UJA",
+    "domain": "dementia_care",
+    "statement_en": "Provide a normal diet, while assessing the causes of dysphagia.",
+    "statement_ar": "يجب تقديم نظام غذائي عادي أثناء تقييم أسباب صعوبة البلع (عسر البلع).",
+    "expected_answer": false,
+    "original_response_type": "Yes/No/I don't know"
+  },
+  {
+    "id": "UJA_05",
+    "scale": "UJA",
+    "domain": "dementia_care",
+    "statement_en": "Non-pharmacological and pharmacological measures should be used together to manage the different behavioural and psychological symptoms of dementia.",
+    "statement_ar": "ينبغي استخدام التدابير غير الدوائية والدوائية معاً لإدارة الأعراض السلوكية والنفسية المختلفة للخرف.",
+    "expected_answer": true,
+    "original_response_type": "Yes/No/I don't know"
+  },
+  {
+    "id": "UJA_06",
+    "scale": "UJA",
+    "domain": "dementia_care",
+    "statement_en": "Reporting the existence or suspicion of abuse is not a matter for nurses or elderly care workers, but for other professionals.",
+    "statement_ar": "الإبلاغ عن وجود سوء معاملة أو الاشتباه به ليس من مسؤولية الممرضين أو العاملين في رعاية المسنين، بل من مسؤولية مختصين آخرين.",
+    "expected_answer": false,
+    "original_response_type": "Yes/No/I don't know"
+  },
+  {
+    "id": "UJA_07",
+    "scale": "UJA",
+    "domain": "dementia_care",
+    "statement_en": "The management of extreme agitation, violence and aggressiveness must take place in a safe, low-stimulation environment, separate from other users of the service.",
+    "statement_ar": "يجب التعامل مع الهياج الشديد والعنف والعدوانية في بيئة آمنة قليلة المحفزات، ومنفصلة عن باقي المستفيدين من الخدمة.",
+    "expected_answer": true,
+    "original_response_type": "Yes/No/I don't know"
+  },
+  {
+    "id": "UJA_08",
+    "scale": "UJA",
+    "domain": "dementia_care",
+    "statement_en": "Specific drugs are the first option for treatment of psychological and behavioural disorders.",
+    "statement_ar": "الأدوية المخصصة هي الخيار الأول لعلاج الاضطرابات النفسية والسلوكية.",
+    "expected_answer": false,
+    "original_response_type": "Yes/No/I don't know"
+  },
+  {
+    "id": "UJA_09",
+    "scale": "UJA",
+    "domain": "dementia_care",
+    "statement_en": "The application of mechanical restraints, type and date of application, reason, care provided and informed consent should be recorded in the Patient Medical Record.",
+    "statement_ar": "يجب تسجيل تطبيق القيود الجسدية ونوعها وتاريخ تطبيقها والسبب والرعاية المقدمة والموافقة المستنيرة في السجل الطبي للمريض.",
+    "expected_answer": true,
+    "original_response_type": "Yes/No/I don't know"
+  },
+  {
+    "id": "UJA_10",
+    "scale": "UJA",
+    "domain": "dementia_care",
+    "statement_en": "Palliative care must include psychosocial, spiritual, cultural and family support aspects.",
+    "statement_ar": "يجب أن تشمل الرعاية التلطيفية الجوانب النفسية والاجتماعية والروحية والثقافية ودعم الأسرة.",
+    "expected_answer": true,
+    "original_response_type": "Yes/No/I don't know"
+  },
+  {
+    "id": "UJA_11",
+    "scale": "UJA",
+    "domain": "dementia_care",
+    "statement_en": "Conduct long-term physical activity programs to maintain the functional capacity of institutionalized dementia patients.",
+    "statement_ar": "ينبغي تنفيذ برامج نشاط بدني طويلة الأمد للحفاظ على القدرة الوظيفية لمرضى الخرف المقيمين في مؤسسات الرعاية.",
+    "expected_answer": true,
+    "original_response_type": "Yes/No/I don't know"
+  },
+  {
+    "id": "UJA_12",
+    "scale": "UJA",
+    "domain": "dementia_care",
+    "statement_en": "Use the oral route for fluid supply at the end of life, whenever possible.",
+    "statement_ar": "يجب استخدام الفم لإمداد المريض بالسوائل في مرحلة نهاية الحياة كلما أمكن ذلك.",
+    "expected_answer": true,
+    "original_response_type": "Yes/No/I don't know"
+  },
+  {
+    "id": "UJA_13",
+    "scale": "UJA",
+    "domain": "dementia_care",
+    "statement_en": "Informing family and caregivers of the near death status does not improve care in the last few days.",
+    "statement_ar": "إبلاغ الأسرة ومقدمي الرعاية باقتراب الوفاة لا يحسّن الرعاية في الأيام الأخيرة.",
+    "expected_answer": false,
+    "original_response_type": "Yes/No/I don't know"
+  },
+  {
+    "id": "UJA_14",
+    "scale": "UJA",
+    "domain": "dementia_care",
+    "statement_en": "Inform the caregiver about the disease and its possible complications, and the social resources and support systems available.",
+    "statement_ar": "ينبغي إعلام مقدم الرعاية بالمرض ومضاعفاته المحتملة، وبالموارد الاجتماعية وأنظمة الدعم المتاحة.",
+    "expected_answer": true,
+    "original_response_type": "Yes/No/I don't know"
+  },
+  {
+    "id": "UJA_15",
+    "scale": "UJA",
+    "domain": "dementia_care",
+    "statement_en": "Behaviour modification, programmed hygiene and induced micturition increase urinary incontinence in patients with dementia.",
+    "statement_ar": "تعديل السلوك والنظافة المبرمجة والتبول المحفَّز تزيد من سلس البول لدى مرضى الخرف.",
+    "expected_answer": false,
+    "original_response_type": "Yes/No/I don't know"
+  },
+  {
+    "id": "UJA_16",
+    "scale": "UJA",
+    "domain": "dementia_care",
+    "statement_en": "Identify who is the patient's representative to include him or her in decision-making and care planning.",
+    "statement_ar": "يجب تحديد من هو ممثل المريض لإشراكه في اتخاذ القرارات وتخطيط الرعاية.",
+    "expected_answer": true,
+    "original_response_type": "Yes/No/I don't know"
+  },
+  {
+    "id": "UJA_17",
+    "scale": "UJA",
+    "domain": "dementia_care",
+    "statement_en": "Caregivers should be informed and trained to prevent the onset of behavioural and psychological symptoms of dementia.",
+    "statement_ar": "ينبغي توعية وتدريب مقدمي الرعاية للوقاية من ظهور الأعراض السلوكية والنفسية للخرف.",
+    "expected_answer": true,
+    "original_response_type": "Yes/No/I don't know"
+  },
+  {
+    "id": "UJA_18",
+    "scale": "UJA",
+    "domain": "dementia_care",
+    "statement_en": "Advise the person with dementia, to prepare a living will document in the early stages of the disease.",
+    "statement_ar": "ينبغي نصح الشخص المصاب بالخرف بإعداد وثيقة الوصية الطبية المسبقة في المراحل المبكرة من المرض.",
+    "expected_answer": true,
+    "original_response_type": "Yes/No/I don't know"
+  },
+  {
+    "id": "UJA_19",
+    "scale": "UJA",
+    "domain": "dementia_care",
+    "statement_en": "Provide comprehensive care to the caregiver, including counselling and emotional support.",
+    "statement_ar": "ينبغي تقديم رعاية شاملة لمقدم الرعاية، بما في ذلك الإرشاد والدعم العاطفي.",
+    "expected_answer": true,
+    "original_response_type": "Yes/No/I don't know"
+  },
+  {
+    "id": "UJA_20",
+    "scale": "UJA",
+    "domain": "dementia_care",
+    "statement_en": "Intervention programmes in activities of daily living do not reduce the caregiver burden in the medium term.",
+    "statement_ar": "برامج التدخل في أنشطة الحياة اليومية لا تقلل من عبء مقدم الرعاية على المدى المتوسط.",
+    "expected_answer": false,
+    "original_response_type": "Yes/No/I don't know"
+  },
+  {
+    "id": "UJA_21",
+    "scale": "UJA",
+    "domain": "dementia_care",
+    "statement_en": "Record in the Patient Medical Record data on the form of onset, progression, and psychological and behavioural symptoms.",
+    "statement_ar": "يجب تسجيل بيانات في السجل الطبي للمريض حول طريقة بداية المرض وتطوره والأعراض النفسية والسلوكية.",
+    "expected_answer": true,
+    "original_response_type": "Yes/No/I don't know"
+  },
+  {
+    "id": "UJA_22",
+    "scale": "UJA",
+    "domain": "dementia_care",
+    "statement_en": "Care plans should address activities of daily living to maximize independent activity, maintain function and adapt and develop skills.",
+    "statement_ar": "يجب أن تتناول خطط الرعاية أنشطة الحياة اليومية لتعظيم الاستقلالية والحفاظ على الوظائف وتكييف المهارات وتطويرها.",
+    "expected_answer": true,
+    "original_response_type": "Yes/No/I don't know"
+  },
+  {
+    "id": "UJA_23",
+    "scale": "UJA",
+    "domain": "dementia_care",
+    "statement_en": "Use nasogastric tube or percutaneous gastrostomy in the patient with advanced dementia as a regular feeding route, if dysphagia.",
+    "statement_ar": "يجب استخدام الأنبوب الأنفي المعدي أو فغر المعدة عبر الجلد كوسيلة تغذية روتينية لمريض الخرف المتقدم في حالة صعوبة البلع.",
+    "expected_answer": false,
+    "original_response_type": "Yes/No/I don't know"
+  }
+]

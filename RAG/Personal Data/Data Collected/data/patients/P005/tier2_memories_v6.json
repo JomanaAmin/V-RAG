@@ -1,0 +1,70 @@
+[
+  {
+    "memory_id": "MEM_P005_001",
+    "text": "سنة 1987، تلاميذ أبلة فاطمة في المدرسة الابتدائية بالمنصورة كسبوا المركز الأول على مستوى محافظة الدقهلية في مسابقة الإلقاء والشعر العربي، ولسه بتفتخر باليوم ده لما بتشوف صور المدرسة.",
+    "payload": {
+      "patient_id": "P005",
+      "memory_type": "life_story",
+      "topic": "career",
+      "people": ["فاطمة الخولي"],
+      "place": "المنصورة، الدقهلية",
+      "event_date": "1987-04-12",
+      "emotional_tone": "proud",
+      "verbatim_quote": null,
+      "speaker": "caregiver",
+      "timestamp": "2026-12-01T10:00:00",
+      "media_path": null
+    }
+  },
+  {
+    "memory_id": "MEM_P005_002",
+    "text": "صورة عائلية دافية من فرح نهى المصري سنة 2016 في المنصورة، أبلة فاطمة قاعدة بين منى العطار وعزة العطار وهي بتدعي لنهى ووشها منوّر من الفرحة.",
+    "payload": {
+      "patient_id": "P005",
+      "memory_type": "photo_memory",
+      "topic": "family",
+      "people": ["فاطمة الخولي", "منى العطار", "عزة العطار", "نهى المصري"],
+      "place": "المنصورة، الدقهلية",
+      "event_date": "2016-07-22",
+      "emotional_tone": "joyful",
+      "verbatim_quote": null,
+      "speaker": "caregiver",
+      "timestamp": "2026-12-01T10:05:00",
+      "media_path": "images/memories/P005_noha_wedding_2016.jpg"
+    }
+  },
+  {
+    "memory_id": "MEM_P005_003",
+    "text": "لما عزة العطار فتحت مكتبتها في المشاية بالمنصورة سنة 1998، جابت لمامتها طبعات فاخرة من روايات نجيب محفوظ وطه حسين، ومن يومها وأبلة فاطمة بتعتز بالكتب دي وتخليها دايماً جنبها.",
+    "payload": {
+      "patient_id": "P005",
+      "memory_type": "life_story",
+      "topic": "books_and_family",
+      "people": ["فاطمة الخولي", "عزة العطار"],
+      "place": "توريل، المنصورة",
+      "event_date": "1998-09",
+      "emotional_tone": "warm",
+      "verbatim_quote": null,
+      "speaker": "caregiver",
+      "timestamp": "2026-12-01T10:10:00",
+      "media_path": null
+    }
+  },
+  {
+    "memory_id": "MEM_P005_004",
+    "text": "يوم 9 ديسمبر 2026، أبلة فاطمة حكت إنها مبسوطة جداً بفكرة تسجيل الحكايات الشعبية مع عزة عشان ولاد نهى الصغيرين يفضلوا يسمعوا صوتها، وافتكرت ضحكهم على فيلم إسماعيل ياسين.",
+    "payload": {
+      "patient_id": "P005",
+      "memory_type": "chat_fact",
+      "topic": "storytelling_and_family",
+      "people": ["عزة العطار", "نهى المصري"],
+      "place": "شقة توريل، المنصورة",
+      "event_date": "2026-12-09",
+      "emotional_tone": "happy",
+      "verbatim_quote": "تسجيل الحكايات مع عزة مخلّيني حاسة إن صوتي هيفضل مع ولاد نهى على طول، وعايزة أحكيلهم حكاية الشاطر حسن يوم الحد الجاي.",
+      "speaker": "patient",
+      "timestamp": "2026-12-09T18:05:00",
+      "media_path": null
+    }
+  }
+]

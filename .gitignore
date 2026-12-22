@@ -1,1 +1,22 @@
 *.gguf
+# Generated datasets and evaluation artifacts
+RAG/Medical Data/Data Pipeline/Evaluation/MedicalEvalDataset/datasets/
+RAG/Medical Data/Data Pipeline/Evaluation/MedicalEvalDataset/intermediate_datasets/
+RAG/Medical Data/Data Pipeline/Evaluation/MedicalEvalDataset/output/
+
+# Vector databases and generated stores
+**/stores/
+
+# Database files
+*.sqlite
+*.db
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDE files
+.idea/
+
+# Temporary files
+*.lock

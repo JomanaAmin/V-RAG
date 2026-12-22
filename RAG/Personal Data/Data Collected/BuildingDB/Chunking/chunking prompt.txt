@@ -1,0 +1,86 @@
+Write a clean, well-structured Python 3 script named `chunk_personal_data.py` using only the Python standard library (`json`, `pathlib`, `argparse`, `typing`).
+
+### Goal
+Convert per-patient v6 JSON files into natural-language, object-level text chunks saved as JSONL (`personal_all_chunked.jsonl`) for a vector/hybrid RAG ablation baseline (using Qdrant with `BAAI/bge-m3` dense vectors + `Qdrant/bm25` sparse vectors).
+
+### Input Directory Layout
+The input directory (`--input-dir`, e.g., `data/patients/`) contains one subfolder per patient (e.g., `P001/`, `P002/`, ...), each holding three JSON files:
+1. `profile_v6.json`
+2. `daily_logs_v6.json`
+3. `tier2_memories_v6.json`
+
+### Exact Schemas of the 3 Input Files
+
+1. `profile_v6.json`:
+- `patient_id`: str (e.g., `"P001"`)
+- `user_profile`: `name`, `preferred_name`, `nickname`, `gender`, `age`, `birthday`, `birthplace`, `ethnicity`, `religion`, `first_language`, `location`, `living_situation`
+- `life_history_and_preferences`: `former_career`, `daily_habits` (list[str]), `hobbies_and_skills` (list[str]), `favorites` (`music`, `movies`, `food_and_drink` — each list[str]), `future_aspirations`
+- `medical_profile`:
+  - `diagnosis`, `diagnosis_date` (nullable ISO str), `comorbidities` (list[str]), `allergies` (list[str]), `treatments` (list[str]), `behavioral_and_memory_challenges` (list[str])
+  - `medications`: list of objects with `med_id`, `name`, `dosage`, `frequency`, `time`, `period`, `purpose`, `instructions`, `verification_status`, `source`, `last_updated_at`
+- `care_and_safety`: `comfort_preferences` (list[str]), `emotional_triggers` (list[str]), `support_networks` (list[str]), `emergency_contact` (`name`, `relation`, `phone`)
+- `people`: list of objects with `person_id`, `name`, `relation`, `role`, `age` (nullable), `occupation`, `phone`, `location`, `typical_schedule`, `current_whereabouts` (nullable), `whereabouts_updated_at` (nullable), `whereabouts_source` (nullable), `image_path` (nullable)
+- `daily_routine`: list of objects with `routine_id`, `activity_name`, `days_of_week` (list[str]), `time_slot`, `period`, `category`, `location`, `notes`
+- `item_locations`: list of objects with `item_id`, `item_name`, `default_location`, `room`, `last_known_location` (nullable), `last_updated_at` (nullable), `source`
+
+2. `daily_logs_v6.json`:
+- `patient_id`: str
+- `daily_logs_and_events`: list of objects with `event_id`, `date`, `time_slot`, `period`, `event_name`, `category`, `location`, `description`, `entities` (list[str]), `status`, `source`, `verification_status`, `caregiver_alert` (bool), `verbatim_quote` (nullable), `logged_at`, `reviewed_at` (nullable)
+
+3. `tier2_memories_v6.json`:
+- Top-level list of objects, each with:
+  - `memory_id`: str (e.g., `"MEM_P001_001"`)
+  - `text`: str
+  - `payload`: `patient_id`, `memory_type`, `topic`, `people` (list[str]), `place`, `event_date`, `emotional_tone`, `verbatim_quote` (nullable), `speaker`, `timestamp`, `media_path` (nullable)
+
+### Chunking & Linearization Rules
+1. Do NOT use character/token window splitting and do NOT dump raw JSON strings. Write clean, readable natural-language sentences for each discrete object.
+2. Produce exactly one chunk per unit using these deterministic `chunk_id` values:
+   - `user_profile` -> `"{patient_id}_PROFILE"` (`record_id`: `"PROFILE"`)
+   - `life_history_and_preferences` -> `"{patient_id}_PREFERENCES"` (`record_id`: `"PREFERENCES"`)
+   - `medical_profile` (excluding `medications`) -> `"{patient_id}_MEDICAL_BASELINE"` (`record_id`: `"MEDICAL_BASELINE"`)
+   - Each item in `medical_profile.medications` -> `"{patient_id}_{med_id}"` (`record_id`: `med_id`)
+   - `care_and_safety` -> `"{patient_id}_CARE_SAFETY"` (`record_id`: `"CARE_SAFETY"`)
+   - Each item in `people` -> `"{patient_id}_{person_id}"` (`record_id`: `person_id`)
+   - Each item in `daily_routine` -> `"{patient_id}_{routine_id}"` (`record_id`: `routine_id`)
+   - Each item in `item_locations` -> `"{patient_id}_{item_id}"` (`record_id`: `item_id`)
+   - Each item in `daily_logs_and_events` -> `"{patient_id}_{event_id}"` (`record_id`: `event_id`)
+   - Each item in `tier2_memories_v6.json` -> `memory_id` if `patient_id` is already inside `memory_id`, else `"{patient_id}_{memory_id}"` (`record_id`: `memory_id`)
+3. Start every chunk's `text` with a consistent header so each chunk is self-contained:
+   `"Patient: {name} (Preferred name: {preferred_name}, ID: {patient_id}). "`
+4. Handle `None` / empty lists gracefully—never print `"None"` or `"[]"` in the linearized text. Omit null optional fields cleanly (e.g., if `last_known_location` is null, only state `default_location`; if `current_whereabouts` is null, only state `typical_schedule`).
+5. Always preserve provenance, timestamps, and verification/review status inside BOTH the linearized `text` and `metadata` whenever present:
+   - Medications: include `verification_status`, `source`, and `last_updated_at`.
+   - People: if `current_whereabouts` is present, include `whereabouts_source` and `whereabouts_updated_at`.
+   - Item locations: if `last_known_location` is present, include `last_updated_at` and `source`.
+   - Daily logs: include `status`, `source`, `verification_status`, `caregiver_alert`, `logged_at`, `reviewed_at` (or `"unreviewed"` if null), and `verbatim_quote` (if present).
+   - Tier 2 memories: include `memory_type`, `topic`, `people`, `place`, `event_date`, `speaker`, `timestamp`, and `verbatim_quote` (if present).
+
+### Output JSONL Schema
+Write UTF-8 JSONL (`ensure_ascii=False`) where every line is a JSON object with this exact structure:
+{
+  "chunk_id": "P001_MED001",
+  "record_id": "MED001",
+  "patient_id": "P001",
+  "source_file": "profile_v6.json",
+  "section": "medications",
+  "text": "Patient: Linda Williams (Preferred name: Lin, ID: P001). Medication: Lisinopril 10mg ...",
+  "metadata": {
+    "patient_id": "P001",
+    "section": "medications",
+    "record_id": "MED001",
+    "source": "caregiver",
+    "verification_status": "verified",
+    "last_updated_at": "2026-12-01T09:00:00",
+    "period": "morning"
+  }
+}
+
+### CLI & Validation Requirements
+- CLI arguments:
+  - `--input-dir`: root folder containing patient subfolders (required)
+  - `--output`: path to combined output JSONL file (default: `personal_all_chunked.jsonl`)
+  - `--per-patient-dir`: optional folder to also export one `{patient_id}_chunks.jsonl` per patient
+- Validate that `patient_id` matches across all three files in each patient folder and raise a clear error if any required file is missing or malformed.
+- Ensure no duplicate `chunk_id` values exist across the output.
+- Print a clean summary report at the end showing total patients processed, total chunks written, and chunk count broken down by `section`, plus a preview of the first 2 chunks.
