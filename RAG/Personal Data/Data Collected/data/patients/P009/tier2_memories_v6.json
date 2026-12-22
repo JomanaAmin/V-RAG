@@ -1,0 +1,70 @@
+[
+  {
+    "memory_id": "MEM_P009_001",
+    "text": "من سنة 1972 ولأكتر من أربعين سنة، أدارت فيريال عازر محل العطارة المشهور بتاعها في العطارين بالإسكندرية، وكان الناس ييجوا لها مخصوص عشان خلطة بهارات المحشي والحبهان والكمون المحمّصين على إيديها.",
+    "payload": {
+      "patient_id": "P009",
+      "memory_type": "life_story",
+      "topic": "career",
+      "people": ["فيريال عازر"],
+      "place": "العطارين، الإسكندرية",
+      "event_date": "1972-05",
+      "emotional_tone": "proud",
+      "verbatim_quote": null,
+      "speaker": "caregiver",
+      "timestamp": "2026-12-01T10:00:00",
+      "media_path": null
+    }
+  },
+  {
+    "memory_id": "MEM_P009_002",
+    "text": "صورة عائلية مبهجة من افتتاح مطعم عماد سيدهم في ستانلي سنة 2006، فيها ماما فيريال واقفة بفخر وسط ولادها التلاتة نبيل وعماد ورامي ومعاهم مرفت وكريستين وهي طفلة صغيرة.",
+    "payload": {
+      "patient_id": "P009",
+      "memory_type": "photo_memory",
+      "topic": "family_and_career",
+      "people": ["فيريال عازر", "نبيل سيدهم", "عماد سيدهم", "رامي سيدهم", "مرفت توفيق", "كريستين سيدهم"],
+      "place": "ستانلي، الإسكندرية",
+      "event_date": "2006-06-15",
+      "emotional_tone": "joyful",
+      "verbatim_quote": null,
+      "speaker": "caregiver",
+      "timestamp": "2026-12-01T10:05:00",
+      "media_path": "images/memories/P009_emad_restaurant_2006.jpg"
+    }
+  },
+  {
+    "memory_id": "MEM_P009_003",
+    "text": "في مطبخ شقة سبورتنج، كانت ماما فيريال تخلّي عماد وكريستين يغمّضوا عينيهم ويشمّوا برطمانات التوابل عشان يتعلّموا يفرّقوا بين الكمون والكزبرة والقرفة والحبهان بالريحة زيها.",
+    "payload": {
+      "patient_id": "P009",
+      "memory_type": "life_story",
+      "topic": "family_and_cooking",
+      "people": ["فيريال عازر", "عماد سيدهم", "كريستين سيدهم"],
+      "place": "سبورتنج، الإسكندرية",
+      "event_date": "2014",
+      "emotional_tone": "warm",
+      "verbatim_quote": null,
+      "speaker": "caregiver",
+      "timestamp": "2026-12-01T10:10:00",
+      "media_path": null
+    }
+  },
+  {
+    "memory_id": "MEM_P009_004",
+    "text": "يوم 10 ديسمبر 2026، ماما فيريال قالت إنها مرتاحة ومبسوطة إن عماد وكريستين بيجمعوا وصفاتها وخلطات العطارة في كتاب العيلة، وحكت إنها بتحب تطرز مفارش الورد وهي بتسمع عمر خيرت.",
+    "payload": {
+      "patient_id": "P009",
+      "memory_type": "chat_fact",
+      "topic": "recipes_and_hobbies",
+      "people": ["عماد سيدهم", "كريستين سيدهم"],
+      "place": "شقة سبورتنج، الإسكندرية",
+      "event_date": "2026-12-10",
+      "emotional_tone": "happy",
+      "verbatim_quote": "مبسوطة أوي إن عماد وكريستين بيكتبوا وصفات العطارة والأكل بتاعتي في كتاب عشان تفضل للبنات، وبحب أقعد أطرّز الورد على موسيقى عمر خيرت.",
+      "speaker": "patient",
+      "timestamp": "2026-12-10T16:40:00",
+      "media_path": null
+    }
+  }
+]

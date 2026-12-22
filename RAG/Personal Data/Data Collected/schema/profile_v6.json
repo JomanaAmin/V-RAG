@@ -1,0 +1,218 @@
+{
+  "patient_id": "P001",
+
+  "user_profile": {
+    "name": "Linda Williams",
+    "preferred_name": "Lin",
+    "gender": "Female",
+    "age": 73,
+    "birthday": "1953-04-12",
+    "birthplace": "Savannah, Georgia",
+    "ethnicity": "African American",
+    "religion": "Baptist",
+    "first_language": "English",
+    "location": "Urban Atlanta, Georgia",
+    "living_situation": "Lives alone in an apartment complex"
+  },
+
+  "life_history_and_preferences": {
+    "former_career": "Librarian",
+    "daily_habits": [
+      "Morning tea on the balcony",
+      "Afternoon reading"
+    ],
+    "hobbies_and_skills": [
+      "Baking",
+      "Singing in church choir",
+      "Gardening"
+    ],
+    "favorites": {
+      "music": ["Gospel music (Aretha Franklin)"],
+      "movies": ["The Sound of Music"],
+      "food_and_drink": ["Peach cobbler", "Chamomile tea"]
+    },
+    "future_aspirations": "Remain active in her community and maintain her current routines"
+  },
+
+  "medical_profile": {
+    "diagnosis": "Alzheimer's Disease (Mild-to-Moderate)",
+    "diagnosis_date": "2023-06-15",
+    "comorbidities": [ "Hypertension" ],
+    "allergies": [ "Penicillin" ],
+    "medications": [
+      {
+        "med_id": "MED001",
+        "name": "Lisinopril",
+        "dosage": "10mg",
+        "frequency": "once_daily",
+        "time": "08:00",
+        "period": "morning",
+        "purpose": "Blood pressure",
+        "instructions": "Take with water before breakfast",
+        "verification_status": "verified",
+        "source": "caregiver",
+        "last_updated_at": "2026-12-01T09:00:00"
+      },
+      {
+        "med_id": "MED002",
+        "name": "Donepezil",
+        "dosage": "10mg",
+        "frequency": "once_daily",
+        "time": "20:00",
+        "period": "evening",
+        "purpose": "Cognitive support",
+        "instructions": "Take in the evening before bed",
+        "verification_status": "verified",
+        "source": "caregiver",
+        "last_updated_at": "2026-12-01T09:00:00"
+      }
+    ],
+    "treatments": [ "Weekly cognitive reminiscence therapy" ],
+    "behavioral_and_memory_challenges": [
+      "Forgetting song lyrics during choir practice",
+      "Repeating stories already told",
+      "Once left the oven on after baking"
+    ]
+  },
+
+  "care_and_safety": {
+    "comfort_preferences": [
+      "Listening to choir music when frustrated",
+      "Sharing stories from her time as a librarian"
+    ],
+    "emotional_triggers": [
+      "Feeling embarrassed when forgetting lyrics",
+      "Discussions about losing independence or moving to a nursing home"
+    ],
+    "support_networks": [
+      "Church choir community",
+      "Son calls regularly and visits quarterly"
+    ],
+    "emergency_contact": {
+      "name": "Terrence Williams",
+      "relation": "Son",
+      "phone": "+1-555-0192"
+    }
+  },
+
+  "people": [
+    {
+      "person_id": "PER001",
+      "name": "Terrence Williams",
+      "relation": "Son",
+      "role": "Primary Caregiver (Remote)",
+      "age": 49,
+      "occupation": "Software Engineer",
+      "phone": "+1-555-0192",
+      "location": "San Francisco, California",
+      "typical_schedule": "Works weekdays in San Francisco (9:00–17:00 PT) and calls Linda every Wednesday and Saturday evening.",
+      "current_whereabouts": "At his office in San Francisco",
+      "whereabouts_updated_at": "2026-12-12T13:00:00",
+      "whereabouts_source": "caregiver",
+      "image_path": "images/people/terrence.jpg"
+    },
+    {
+      "person_id": "PER002",
+      "name": "James Williams",
+      "relation": "Brother",
+      "role": "Family",
+      "age": 75,
+      "occupation": "Retired Banker",
+      "phone": "+1-555-0148",
+      "location": "Orlando, Florida",
+      "typical_schedule": "Goes on morning walks every day and spends the rest of the day at home.",
+      "current_whereabouts": "At home in Orlando, Florida",
+      "whereabouts_updated_at": "2026-12-12T09:30:00",
+      "whereabouts_source": "caregiver",
+      "image_path": "images/people/james.jpg"
+    },
+    {
+      "person_id": "PER003",
+      "name": "Dr. Evelyn Carter",
+      "relation": "Primary Physician",
+      "role": "Physician",
+      "age": null,
+      "occupation": "Geriatric Neurologist",
+      "phone": "+1-555-0177",
+      "location": "Atlanta Memory Clinic",
+      "typical_schedule": "Available Monday to Friday, 09:00–16:00.",
+      "current_whereabouts": null,
+      "whereabouts_updated_at": null,
+      "whereabouts_source": null,
+      "image_path": null
+    }
+  ],
+
+  "daily_routine": [
+    {
+      "routine_id": "RTN001",
+      "activity_name": "Morning Medication & Tea",
+      "days_of_week": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+      "time_slot": "08:00-08:30",
+      "period": "morning",
+      "category": "medication",
+      "location": "Kitchen / Balcony",
+      "notes": "Take Lisinopril 10mg, then have chamomile tea on the balcony."
+    },
+    {
+      "routine_id": "RTN002",
+      "activity_name": "Afternoon Reading",
+      "days_of_week": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+      "time_slot": "14:00-15:00",
+      "period": "afternoon",
+      "category": "leisure",
+      "location": "Living room armchair",
+      "notes": "Reads fiction or community newsletters."
+    },
+    {
+      "routine_id": "RTN003",
+      "activity_name": "Choir Practice",
+      "days_of_week": ["Sat"],
+      "time_slot": "16:00-17:30",
+      "period": "afternoon",
+      "category": "social",
+      "location": "Community Church",
+      "notes": "Weekly church choir rehearsal."
+    },
+    {
+      "routine_id": "RTN004",
+      "activity_name": "Evening Medication",
+      "days_of_week": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+      "time_slot": "20:00-20:15",
+      "period": "evening",
+      "category": "medication",
+      "location": "Kitchen",
+      "notes": "Take Donepezil 10mg before winding down for bed."
+    }
+  ],
+
+  "item_locations": [
+    {
+      "item_id": "ITM001",
+      "item_name": "Reading glasses",
+      "default_location": "Bedroom nightstand",
+      "room": "Bedroom",
+      "last_known_location": "Living room coffee table",
+      "last_updated_at": "2026-12-12T14:15:00",
+      "source": "patient_chat"
+    },
+    {
+      "item_id": "ITM002",
+      "item_name": "Weekly pill organizer",
+      "default_location": "Kitchen counter next to the kettle",
+      "room": "Kitchen",
+      "last_known_location": "Kitchen counter next to the kettle",
+      "last_updated_at": "2026-12-12T08:10:00",
+      "source": "caregiver"
+    },
+    {
+      "item_id": "ITM003",
+      "item_name": "Apartment keys",
+      "default_location": "Blue ceramic bowl by the front door",
+      "room": "Entryway",
+      "last_known_location": null,
+      "last_updated_at": null,
+      "source": "caregiver"
+    }
+  ]
+}

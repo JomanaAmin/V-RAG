@@ -1,0 +1,70 @@
+[
+  {
+    "memory_id": "MEM_P003_001",
+    "text": "سنة 1979، وجدي ميخائيل قاد بعثة استكشاف جيولوجي في الصحرا الشرقية ولاقى عرق كوارتز نقي جداً، واحتفظ بأكبر بلورة منه في دولاب الصخور بتاعه لحد النهارده.",
+    "payload": {
+      "patient_id": "P003",
+      "memory_type": "life_story",
+      "topic": "career",
+      "people": ["وجدي ميخائيل"],
+      "place": "الصحراء الشرقية، مصر",
+      "event_date": "1979-03-10",
+      "emotional_tone": "proud",
+      "verbatim_quote": null,
+      "speaker": "caregiver",
+      "timestamp": "2026-12-01T10:00:00",
+      "media_path": null
+    }
+  },
+  {
+    "memory_id": "MEM_P003_002",
+    "text": "صورة قديمة من رحلة غطس في البحر الأحمر قرب الغردقة سنة 1986، فيها عمو وجدي بيشرح لمينا وبيشوي وهم صغيرين عن الشعب المرجانية والأسماك الملونة، ودي الرحلة اللي حبّبت مينا في دراسة الأحياء البحرية.",
+    "payload": {
+      "patient_id": "P003",
+      "memory_type": "photo_memory",
+      "topic": "family_and_diving",
+      "people": ["وجدي ميخائيل", "مينا وجدي", "بيشوي وجدي"],
+      "place": "الغردقة، البحر الأحمر",
+      "event_date": "1986-08-14",
+      "emotional_tone": "joyful",
+      "verbatim_quote": null,
+      "speaker": "caregiver",
+      "timestamp": "2026-12-01T10:05:00",
+      "media_path": "images/memories/P003_red_sea_diving_1986.jpg"
+    }
+  },
+  {
+    "memory_id": "MEM_P003_003",
+    "text": "مراته الراحلة كانت دايماً تعمله طبق بليلة سخنة يوم الحد بعد ما يرجعوا من قداس كنيسة مارمرقس، وكانت بتساعده يرتّب ويلمّع عينات الصخور بعد ما يرجع من رحلات سينا.",
+    "payload": {
+      "patient_id": "P003",
+      "memory_type": "life_story",
+      "topic": "family",
+      "people": ["وجدي ميخائيل"],
+      "place": "شقة شبرا، القاهرة",
+      "event_date": "1992",
+      "emotional_tone": "tender",
+      "verbatim_quote": null,
+      "speaker": "caregiver",
+      "timestamp": "2026-12-01T10:10:00",
+      "media_path": null
+    }
+  },
+  {
+    "memory_id": "MEM_P003_004",
+    "text": "يوم 10 ديسمبر 2026، عمو وجدي حكى بحماس إنه عايز يورّي كيرلس قطعة حجر قديمة جابها من جنوب سينا، وقال إنه نفسه يزور متحف الأحياء المائية في إسكندرية مع مينا في الصيف الجاي.",
+    "payload": {
+      "patient_id": "P003",
+      "memory_type": "chat_fact",
+      "topic": "hobbies_and_plans",
+      "people": ["كيرلس بيشوي", "مينا وجدي"],
+      "place": "شقة شبرا، القاهرة",
+      "event_date": "2026-12-10",
+      "emotional_tone": "happy",
+      "verbatim_quote": "لازم أطلّع لكيرلس الحجر اللي جبته من جنوب سينا عشان يشوفه، ونفسي الصيف الجاي أروح مع مينا متحف الأحياء المائية في إسكندرية.",
+      "speaker": "patient",
+      "timestamp": "2026-12-10T16:45:00",
+      "media_path": null
+    }
+  }
+]

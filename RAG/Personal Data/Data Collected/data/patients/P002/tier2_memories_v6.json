@@ -1,0 +1,70 @@
+[
+  {
+    "memory_id": "MEM_P002_001",
+    "text": "سنة 1988، محمود الشاذلي كسب مسابقة تصميم معماري على مستوى القاهرة لمركز ثقافي بيضم مشربيات خشب محفورة بالإيد بتلطّف جو الفناء الداخلي بشكل طبيعي.",
+    "payload": {
+      "patient_id": "P002",
+      "memory_type": "life_story",
+      "topic": "career",
+      "people": ["محمود الشاذلي"],
+      "place": "القاهرة، مصر",
+      "event_date": "1988-05-20",
+      "emotional_tone": "proud",
+      "verbatim_quote": null,
+      "speaker": "caregiver",
+      "timestamp": "2026-12-01T10:00:00",
+      "media_path": null
+    }
+  },
+  {
+    "memory_id": "MEM_P002_002",
+    "text": "صورة عائلية قديمة من سنة 1993 في الكوربة بمصر الجديدة يوم ما محمود ونادية نقلوا شقتهم المشمسة، وكانوا دينا وطارق وهم صغيرين قاعدين على صناديق ملفوف فيها لوحات ورسومات هندسية.",
+    "payload": {
+      "patient_id": "P002",
+      "memory_type": "photo_memory",
+      "topic": "family",
+      "people": ["محمود الشاذلي", "نادية عبد الرحمن", "دينا الشاذلي", "طارق الشاذلي"],
+      "place": "الكوربة، مصر الجديدة، القاهرة",
+      "event_date": "1993-09-12",
+      "emotional_tone": "nostalgic",
+      "verbatim_quote": null,
+      "speaker": "caregiver",
+      "timestamp": "2026-12-01T10:05:00",
+      "media_path": "images/memories/P002_korba_move_1993.jpg"
+    }
+  },
+  {
+    "memory_id": "MEM_P002_003",
+    "text": "محمود علّم دينا وطارق في إجازات الصيف إزاي يرسموا النجمة الإسلامية الثمانية على ورق شفاف فوق مكتب الرسم الخشب بتاعه في أوضة المكتب.",
+    "payload": {
+      "patient_id": "P002",
+      "memory_type": "life_story",
+      "topic": "family_and_art",
+      "people": ["دينا الشاذلي", "طارق الشاذلي"],
+      "place": "أوضة المكتب في شقة مصر الجديدة",
+      "event_date": "1995-07",
+      "emotional_tone": "warm",
+      "verbatim_quote": null,
+      "speaker": "caregiver",
+      "timestamp": "2026-12-01T10:10:00",
+      "media_path": null
+    }
+  },
+  {
+    "memory_id": "MEM_P002_004",
+    "text": "يوم 9 ديسمبر 2026، محمود افتكر إنه غلب طارق مرتين في الطاولة الويك إند اللي فات وقال إنه عايز يرسم إطار مشربية مثمّن جديد لمجموعة شيلان الشتا بتاعة دينا.",
+    "payload": {
+      "patient_id": "P002",
+      "memory_type": "chat_fact",
+      "topic": "hobbies_and_family",
+      "people": ["طارق الشاذلي", "دينا الشاذلي"],
+      "place": "شقة مصر الجديدة",
+      "event_date": "2026-12-09",
+      "emotional_tone": "happy",
+      "verbatim_quote": "قولي لدينا إن لسه في دماغي رسمة إطار مشربية مثمّن حلوة أوي لقماش الشتا، وما تخلّيش طارق ينسى إني غلبته دورين طاولة!",
+      "speaker": "patient",
+      "timestamp": "2026-12-09T17:30:00",
+      "media_path": null
+    }
+  }
+]

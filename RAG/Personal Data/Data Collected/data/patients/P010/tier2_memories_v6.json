@@ -1,0 +1,70 @@
+[
+  {
+    "memory_id": "MEM_P010_001",
+    "text": "سنة 1996، كسب جلال البنا بطولة الدلتا المفتوحة للشطرنج في نادي طنطا الرياضي بعد دور نهائي مثير افتتحه بالدفاع الصقلي، ولسه بيحتفظ بكراسة نقلات البطولة دي بفخر.",
+    "payload": {
+      "patient_id": "P010",
+      "memory_type": "life_story",
+      "topic": "career_and_chess",
+      "people": ["جلال البنا"],
+      "place": "نادي طنطا الرياضي، طنطا",
+      "event_date": "1996-11-22",
+      "emotional_tone": "proud",
+      "verbatim_quote": null,
+      "speaker": "caregiver",
+      "timestamp": "2026-12-01T10:00:00",
+      "media_path": null
+    }
+  },
+  {
+    "memory_id": "MEM_P010_002",
+    "text": "صورة عائلية دافية من سنة 2021 في بلكونة شقة طنطا لما ياسين البنا كان عنده سبع سنين، فيها جدو جلال بيعلمه أول نقلة بالحصان على رقعة الشطرنج الخشب وسوسن وأشرف وأميرة بيتفرجوا عليهم ومبتسمين.",
+    "payload": {
+      "patient_id": "P010",
+      "memory_type": "photo_memory",
+      "topic": "family_and_chess",
+      "people": ["جلال البنا", "ياسين البنا", "سوسن عبد الرحمن", "أشرف البنا", "أميرة البنا"],
+      "place": "طنطا، الغربية",
+      "event_date": "2021-06-14",
+      "emotional_tone": "joyful",
+      "verbatim_quote": null,
+      "speaker": "caregiver",
+      "timestamp": "2026-12-01T10:05:00",
+      "media_path": "images/memories/P010_yassin_first_chess_2021.jpg"
+    }
+  },
+  {
+    "memory_id": "MEM_P010_003",
+    "text": "على مدار أكتر من عشرين سنة في نادي طنطا الرياضي، درّب أبو أشرف عشرات الناشئين على الشطرنج، ولحد النهارده لاعبي النادي المخضرمين بيزوروه من وقت للتاني يسلموا عليه ويسترجعوا أيام البطولات.",
+    "payload": {
+      "patient_id": "P010",
+      "memory_type": "life_story",
+      "topic": "career",
+      "people": ["جلال البنا"],
+      "place": "نادي طنطا الرياضي، طنطا",
+      "event_date": "2012",
+      "emotional_tone": "warm",
+      "verbatim_quote": null,
+      "speaker": "caregiver",
+      "timestamp": "2026-12-01T10:10:00",
+      "media_path": null
+    }
+  },
+  {
+    "memory_id": "MEM_P010_004",
+    "text": "يوم 10 ديسمبر 2026، أبو أشرف حكى بفخر إن ياسين بقى بيلعب الشطرنج أحسن بكتير، وقال إن نفسه يدخل معاه بطولة شطرنج ودية في طنطا وهم قاعدين جنب بعض.",
+    "payload": {
+      "patient_id": "P010",
+      "memory_type": "chat_fact",
+      "topic": "chess_and_family",
+      "people": ["ياسين البنا", "سوسن عبد الرحمن"],
+      "place": "شقة طنطا، الغربية",
+      "event_date": "2026-12-10",
+      "emotional_tone": "happy",
+      "verbatim_quote": "ياسين مستواه في الشطرنج بقى ممتاز ما شاء الله، ونفسي ندخل أنا وهو بطولة ودية في طنطا وهو قاعد جنبي.",
+      "speaker": "patient",
+      "timestamp": "2026-12-10T17:10:00",
+      "media_path": null
+    }
+  }
+]

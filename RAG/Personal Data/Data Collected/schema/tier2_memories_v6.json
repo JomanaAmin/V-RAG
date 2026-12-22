@@ -1,0 +1,53 @@
+[
+  {
+    "memory_id": "MEM_P001_001",
+    "text": "Linda worked as a head librarian in Atlanta for 32 years and started a summer reading program for neighborhood children, which remains one of her proudest achievements.",
+    "payload": {
+      "patient_id": "P001",
+      "memory_type": "life_story",
+      "topic": "career",
+      "people": ["Linda Williams"],
+      "place": "Atlanta Public Library",
+      "event_date": "1980-2012",
+      "emotional_tone": "proud",
+      "verbatim_quote": null,
+      "speaker": "caregiver",
+      "timestamp": "2026-12-01T10:00:00",
+      "media_path": null
+    }
+  },
+  {
+    "memory_id": "MEM_P001_002",
+    "text": "Photo from Terrence's university graduation in 1999 in Georgia, where Linda baked her famous peach cobbler and her brother James drove up from Florida to celebrate.",
+    "payload": {
+      "patient_id": "P001",
+      "memory_type": "photo_memory",
+      "topic": "family",
+      "people": ["Terrence Williams", "James Williams", "Linda Williams"],
+      "place": "Atlanta, Georgia",
+      "event_date": "1999-05-15",
+      "emotional_tone": "joyful",
+      "verbatim_quote": null,
+      "speaker": "caregiver",
+      "timestamp": "2026-12-01T10:05:00",
+      "media_path": "images/memories/terrence_graduation_1999.jpg"
+    }
+  },
+  {
+    "memory_id": "MEM_P001_003",
+    "text": "On December 10, Linda enjoyed listening to Aretha Franklin's gospel album after lunch and mentioned wanting to bake peach cobbler when Terrence visits next.",
+    "payload": {
+      "patient_id": "P001",
+      "memory_type": "chat_fact",
+      "topic": "preferences_and_plans",
+      "people": ["Terrence Williams"],
+      "place": "Home",
+      "event_date": "2026-12-10",
+      "emotional_tone": "happy",
+      "verbatim_quote": "I put on that Aretha gospel record after lunch today, it really lifted my spirits. Next time Terrence comes down I want to make him my peach cobbler.",
+      "speaker": "patient",
+      "timestamp": "2026-12-10T15:22:00",
+      "media_path": null
+    }
+  }
+]

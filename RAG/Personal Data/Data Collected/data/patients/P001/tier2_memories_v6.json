@@ -1,0 +1,70 @@
+[
+  {
+    "memory_id": "MEM_P001_001",
+    "text": "مديحة الجمل درّبت فرقة شباب على رقصة التحطيب والرقص الشعبي في احتفالية المركز الثقافي في القاهرة سنة 1994، ولسه بتفتخر بالتصفيق الكبير يوم العرض.",
+    "payload": {
+      "patient_id": "P001",
+      "memory_type": "life_story",
+      "topic": "career",
+      "people": ["مديحة الجمل", "سيد البنا"],
+      "place": "المركز الثقافي، القاهرة",
+      "event_date": "1994-10-15",
+      "emotional_tone": "proud",
+      "verbatim_quote": null,
+      "speaker": "caregiver",
+      "timestamp": "2026-12-01T10:00:00",
+      "media_path": null
+    }
+  },
+  {
+    "memory_id": "MEM_P001_002",
+    "text": "صورة قديمة من فرح حنان البنا سنة 2009 في القاهرة، تيتا مديحة كانت بترقص في نص الدايرة وسط أصحابها من فرقة الفنون الشعبية وسيد البنا بيضحك جنبها.",
+    "payload": {
+      "patient_id": "P001",
+      "memory_type": "photo_memory",
+      "topic": "family",
+      "people": ["مديحة الجمل", "حنان البنا", "سيد البنا"],
+      "place": "القاهرة",
+      "event_date": "2009-06-18",
+      "emotional_tone": "joyful",
+      "verbatim_quote": null,
+      "speaker": "caregiver",
+      "timestamp": "2026-12-01T10:05:00",
+      "media_path": "images/memories/P001_hanan_wedding_2009.jpg"
+    }
+  },
+  {
+    "memory_id": "MEM_P001_003",
+    "text": "مديحة اتربت في السيدة زينب وكانت بتحب تقف مع مامتها في المطبخ قبل صلاة الجمعة تتعلم تظبط طشة الملوخية بالثوم والكزبرة.",
+    "payload": {
+      "patient_id": "P001",
+      "memory_type": "life_story",
+      "topic": "childhood_and_cooking",
+      "people": ["مديحة الجمل"],
+      "place": "السيدة زينب، القاهرة",
+      "event_date": "1970",
+      "emotional_tone": "nostalgic",
+      "verbatim_quote": null,
+      "speaker": "caregiver",
+      "timestamp": "2026-12-01T10:10:00",
+      "media_path": null
+    }
+  },
+  {
+    "memory_id": "MEM_P001_004",
+    "text": "يوم 8 ديسمبر 2026، تيتا مديحة حكت إنها اتبسطت أوي لما اتفرجت على فيلم لإسماعيل ياسين مع حنان، وقالت إن نفسها تسجل لجنى طريقة طشة الملوخية مظبوطة.",
+    "payload": {
+      "patient_id": "P001",
+      "memory_type": "chat_fact",
+      "topic": "family_and_recipes",
+      "people": ["حنان البنا", "جنى الخولي"],
+      "place": "شقة المعادي",
+      "event_date": "2026-12-08",
+      "emotional_tone": "happy",
+      "verbatim_quote": "يوم التلات لما حنان جت اتفرجنا على فيلم لإسماعيل ياسين وضحكنا من قلبنا، ونفسي أسجل لجنى سر طشة الملوخية عشان تفضل فاكراها.",
+      "speaker": "patient",
+      "timestamp": "2026-12-08T19:40:00",
+      "media_path": null
+    }
+  }
+]

@@ -1,0 +1,70 @@
+[
+  {
+    "memory_id": "MEM_P006_001",
+    "text": "في أبريل 2015 لما نبيلة تادرس طلعت على المعاش كمديرة مدرسة ثانوية في القاهرة، المدرسين الشباب اللي كانت بتوجّههم وطلابها عملولها حفلة تكريم كبيرة وقدّمولها ألبوم صور تذكاري لسه بتحتفظ بيه بفخر.",
+    "payload": {
+      "patient_id": "P006",
+      "memory_type": "life_story",
+      "topic": "career",
+      "people": ["نبيلة تادرس", "فوزي منصور"],
+      "place": "القاهرة، مصر",
+      "event_date": "2015-04-10",
+      "emotional_tone": "proud",
+      "verbatim_quote": null,
+      "speaker": "caregiver",
+      "timestamp": "2026-12-01T10:00:00",
+      "media_path": null
+    }
+  },
+  {
+    "memory_id": "MEM_P006_002",
+    "text": "صورة عائلية مبهجة من حفل تخرّج جرجس منصور من كلية الهندسة قسم عمارة سنة 2017، فيها بيبا واقفة بين فوزي وعايدة وهي شايلة بوكيه ورد وفرحانة جداً بابنها.",
+    "payload": {
+      "patient_id": "P006",
+      "memory_type": "photo_memory",
+      "topic": "family",
+      "people": ["نبيلة تادرس", "فوزي منصور", "جرجس منصور", "عايدة تادرس"],
+      "place": "القاهرة، مصر",
+      "event_date": "2017-07-15",
+      "emotional_tone": "joyful",
+      "verbatim_quote": null,
+      "speaker": "caregiver",
+      "timestamp": "2026-12-01T10:05:00",
+      "media_path": "images/memories/P006_girgis_graduation_2017.jpg"
+    }
+  },
+  {
+    "memory_id": "MEM_P006_003",
+    "text": "قبل ما فوزي منصور يطلع على المعاش من تجارة البن والتوابل سنة 2012، كان دايماً يجيب لبيبا بن محمّص طازة وجريدة الكلمات المتقاطعة كل يوم جمعة الصبح عشان يشربوا القهوة سوا في بلكونة الزمالك.",
+    "payload": {
+      "patient_id": "P006",
+      "memory_type": "life_story",
+      "topic": "family_and_habits",
+      "people": ["نبيلة تادرس", "فوزي منصور"],
+      "place": "الزمالك، القاهرة",
+      "event_date": "2010",
+      "emotional_tone": "warm",
+      "verbatim_quote": null,
+      "speaker": "caregiver",
+      "timestamp": "2026-12-01T10:10:00",
+      "media_path": null
+    }
+  },
+  {
+    "memory_id": "MEM_P006_004",
+    "text": "يوم 9 ديسمبر 2026، بيبا قالت إنها متحمسة جداً تسافر إسكندرية مع فوزي وعايدة يوم مناقشة ماجستير جرجس، وقالت إن سماع مقطوعات عمر خيرت وألحان كيهك بيهدّيها جداً.",
+    "payload": {
+      "patient_id": "P006",
+      "memory_type": "chat_fact",
+      "topic": "family_and_music",
+      "people": ["فوزي منصور", "جرجس منصور", "عايدة تادرس"],
+      "place": "شقة الزمالك، القاهرة",
+      "event_date": "2026-12-09",
+      "emotional_tone": "happy",
+      "verbatim_quote": "نفسي أوي نسافر إسكندرية أنا وفوزي وعايدة يوم ما جرجس يناقش الماجستير بتاعه، ولما بسمع عمر خيرت أو ألحان كيهك بحس براحة كبيرة.",
+      "speaker": "patient",
+      "timestamp": "2026-12-09T17:45:00",
+      "media_path": null
+    }
+  }
+]

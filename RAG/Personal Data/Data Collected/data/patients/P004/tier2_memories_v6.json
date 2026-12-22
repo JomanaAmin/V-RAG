@@ -1,0 +1,70 @@
+[
+  {
+    "memory_id": "MEM_P004_001",
+    "text": "سنة 2008 يوم ما أبلة كوثر طلعت على المعاش بعد خمسة وتلاتين سنة في تدريس اللغة العربية في إسكندرية، طلابها القدامى وزملائها في المدرسة عملولها ألبوم صور وكتبولها فيه أبيات شعر شكر لسه محتفظة بيه بفخر.",
+    "payload": {
+      "patient_id": "P004",
+      "memory_type": "life_story",
+      "topic": "career",
+      "people": ["كوثر الشناوي"],
+      "place": "الإسكندرية، مصر",
+      "event_date": "2008-03-28",
+      "emotional_tone": "proud",
+      "verbatim_quote": null,
+      "speaker": "caregiver",
+      "timestamp": "2026-12-01T10:00:00",
+      "media_path": null
+    }
+  },
+  {
+    "memory_id": "MEM_P004_002",
+    "text": "صورة عائلية دافية من سنة 2001 في بلكونة شقة سموحة، أبلة كوثر وجوزها الراحل قاعدين وسط ولادهم الأربعة نجلاء وهبة ورانيا وكريم، وكريم بيعزف على العود أغنية لسيد درويش بعد غدا المحشي والمكرونة بالبشاميل.",
+    "payload": {
+      "patient_id": "P004",
+      "memory_type": "photo_memory",
+      "topic": "family",
+      "people": ["كوثر الشناوي", "نجلاء منصور", "هبة منصور", "رانيا منصور", "كريم منصور"],
+      "place": "سموحة، الإسكندرية",
+      "event_date": "2001-05-11",
+      "emotional_tone": "joyful",
+      "verbatim_quote": null,
+      "speaker": "caregiver",
+      "timestamp": "2026-12-01T10:05:00",
+      "media_path": "images/memories/P004_balcony_family_2001.jpg"
+    }
+  },
+  {
+    "memory_id": "MEM_P004_003",
+    "text": "أبلة كوثر جابت أول أصيص ياسمين وريحان لبلكونة سموحة من مشتل في محرم بك سنة 1989، ومن يومها بقت البلكونة أكتر مكان بيهدّيها خصوصاً مع نسمة هوا العصر.",
+    "payload": {
+      "patient_id": "P004",
+      "memory_type": "life_story",
+      "topic": "gardening",
+      "people": ["كوثر الشناوي"],
+      "place": "سموحة، الإسكندرية",
+      "event_date": "1989-04",
+      "emotional_tone": "peaceful",
+      "verbatim_quote": null,
+      "speaker": "caregiver",
+      "timestamp": "2026-12-01T10:10:00",
+      "media_path": null
+    }
+  },
+  {
+    "memory_id": "MEM_P004_004",
+    "text": "يوم 9 ديسمبر 2026، أبلة كوثر قالت إنها بتفرح جداً لما كريم يعزفلها على العود يوم الجمعة، وإنها مستنية تقعد مع هبة في البلكونة يلعبوا دور طاولة ويشربوا سحلب دافي.",
+    "payload": {
+      "patient_id": "P004",
+      "memory_type": "chat_fact",
+      "topic": "family_and_hobbies",
+      "people": ["كريم منصور", "هبة منصور"],
+      "place": "شقة سموحة، الإسكندرية",
+      "event_date": "2026-12-09",
+      "emotional_tone": "happy",
+      "verbatim_quote": "أكتر حاجة بتفرح قلبي لما كريم يمسك العود يوم الجمعة، ومستنية هبة نقعد في البلكونة نلعب دور طاولة ونشرب سحلب سخن.",
+      "speaker": "patient",
+      "timestamp": "2026-12-09T17:15:00",
+      "media_path": null
+    }
+  }
+]

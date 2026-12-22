@@ -1,0 +1,70 @@
+[
+  {
+    "memory_id": "MEM_P007_001",
+    "text": "سنة 1989 فتحت نوال البدوي مطعمها المصري الصغير في الإسكندرية، واشتهر جداً بخلطة توابل السمك المشوي والمحشي، ولحد النهارده زباين المطعم القدامى بيتصلوا يسلموا عليها.",
+    "payload": {
+      "patient_id": "P007",
+      "memory_type": "life_story",
+      "topic": "career",
+      "people": ["نوال البدوي", "عادل منصور"],
+      "place": "الإسكندرية، مصر",
+      "event_date": "1989-06-01",
+      "emotional_tone": "proud",
+      "verbatim_quote": null,
+      "speaker": "caregiver",
+      "timestamp": "2026-12-01T10:00:00",
+      "media_path": null
+    }
+  },
+  {
+    "memory_id": "MEM_P007_002",
+    "text": "صورة تذكارية دافية من سنة 2020 في آخر يوم شغل بمطعم الإسكندرية قبل ما تطلع على المعاش وتنقل لمدينة 6 أكتوبر، فيها أم هشام وعادل واقفين قدام المطبخ وسط ولادهم الأربعة ياسمين وهشام ودعاء ويوسف.",
+    "payload": {
+      "patient_id": "P007",
+      "memory_type": "photo_memory",
+      "topic": "family_and_career",
+      "people": ["نوال البدوي", "عادل منصور", "ياسمين منصور", "هشام منصور", "دعاء منصور", "يوسف منصور"],
+      "place": "الإسكندرية، مصر",
+      "event_date": "2020-09-18",
+      "emotional_tone": "nostalgic",
+      "verbatim_quote": null,
+      "speaker": "caregiver",
+      "timestamp": "2026-12-01T10:05:00",
+      "media_path": "images/memories/P007_alexandria_restaurant_2020.jpg"
+    }
+  },
+  {
+    "memory_id": "MEM_P007_003",
+    "text": "أيام المطعم في إسكندرية، كان هشام وهو صغير بيقف جنب مامته يتعلّم منها يفرّق بين أنواع السمك الطازة، ودعاء كانت بتقعد على ترابيزة جانبية تكتب وصفاتها في كراسة صغيرة.",
+    "payload": {
+      "patient_id": "P007",
+      "memory_type": "life_story",
+      "topic": "family_and_cooking",
+      "people": ["نوال البدوي", "هشام منصور", "دعاء منصور"],
+      "place": "الإسكندرية، مصر",
+      "event_date": "2002-07",
+      "emotional_tone": "warm",
+      "verbatim_quote": null,
+      "speaker": "caregiver",
+      "timestamp": "2026-12-01T10:10:00",
+      "media_path": null
+    }
+  },
+  {
+    "memory_id": "MEM_P007_004",
+    "text": "يوم 10 ديسمبر 2026، أم هشام قالت إنها مبسوطة جداً بالشغل مع دعاء وهشام على كتاب الطبخ التراثي، وقالت إن نفسها تصوّر مع ولادها فيديوهات طبخ بسيطة للسمك المشوي الإسكندراني والمحشي.",
+    "payload": {
+      "patient_id": "P007",
+      "memory_type": "chat_fact",
+      "topic": "cookbook_and_plans",
+      "people": ["دعاء منصور", "هشام منصور"],
+      "place": "شقة 6 أكتوبر، الجيزة",
+      "event_date": "2026-12-10",
+      "emotional_tone": "happy",
+      "verbatim_quote": "نفسي أخلّص كتاب الوصفات مع دعاء وهشام، وبعدها نصوّر سوا فيديوهات بسيطة في المطبخ لطريقة السمك المشوي الإسكندراني والمحشي.",
+      "speaker": "patient",
+      "timestamp": "2026-12-10T17:20:00",
+      "media_path": null
+    }
+  }
+]

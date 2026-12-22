@@ -1,0 +1,70 @@
+[
+  {
+    "memory_id": "MEM_P008_001",
+    "text": "سنة 1985، أثناء فترة عمل مصطفى المنصوري الدبلوماسي في فيينا، التقط بكاميرته الـ 35 ملم مجموعة صور أبيض وأسود للميادين القديمة اتعرضت في أمسية ثقافية بالسفارة المصرية ولسه بيعتز بيها جداً.",
+    "payload": {
+      "patient_id": "P008",
+      "memory_type": "life_story",
+      "topic": "career_and_photography",
+      "people": ["مصطفى المنصوري"],
+      "place": "فيينا، النمسا",
+      "event_date": "1985-11-04",
+      "emotional_tone": "proud",
+      "verbatim_quote": null,
+      "speaker": "caregiver",
+      "timestamp": "2026-12-01T10:00:00",
+      "media_path": null
+    }
+  },
+  {
+    "memory_id": "MEM_P008_002",
+    "text": "صورة فوتوغرافية دافية من سنة 1990 في شقة الدقي يوم ما العيلة رجعت القاهرة من بعثة باريس، فيها أبو حازم ماسك كاميرته وحواليه حازم وخالد وليلى وهم بيضحكوا وسط ألبومات صور السفر.",
+    "payload": {
+      "patient_id": "P008",
+      "memory_type": "photo_memory",
+      "topic": "family",
+      "people": ["مصطفى المنصوري", "حازم المنصوري", "خالد المنصوري", "ليلى المنصوري"],
+      "place": "الدقي، الجيزة",
+      "event_date": "1990-07-19",
+      "emotional_tone": "joyful",
+      "verbatim_quote": null,
+      "speaker": "caregiver",
+      "timestamp": "2026-12-01T10:05:00",
+      "media_path": "images/memories/P008_dokki_return_1990.jpg"
+    }
+  },
+  {
+    "memory_id": "MEM_P008_003",
+    "text": "مصطفى المنصوري كان دايماً يعلّم ولاده التلاتة تحيات مهذبة بالفرنساوي والإنجليزي وقت الغدا ويحكيلهم عن عادات الشعوب اللي قابلها في أكتر من خمسين دولة.",
+    "payload": {
+      "patient_id": "P008",
+      "memory_type": "life_story",
+      "topic": "family_and_travel",
+      "people": ["مصطفى المنصوري", "حازم المنصوري", "خالد المنصوري", "ليلى المنصوري"],
+      "place": "الدقي، الجيزة",
+      "event_date": "1994",
+      "emotional_tone": "warm",
+      "verbatim_quote": null,
+      "speaker": "caregiver",
+      "timestamp": "2026-12-01T10:10:00",
+      "media_path": null
+    }
+  },
+  {
+    "memory_id": "MEM_P008_004",
+    "text": "يوم 10 ديسمبر 2026، أبو حازم قال إنه متحمّس جداً يختار مع ليلى أحلى صور السفر عشان تتطبع في كتاب الذكريات لأحفاده، وحكى إنه بيستمتع بقعدة السحلب مع إبراهيم بعد الضهر.",
+    "payload": {
+      "patient_id": "P008",
+      "memory_type": "chat_fact",
+      "topic": "photography_and_plans",
+      "people": ["ليلى المنصوري", "إبراهيم صالح"],
+      "place": "شقة الدقي، الجيزة",
+      "event_date": "2026-12-10",
+      "emotional_tone": "happy",
+      "verbatim_quote": "عايز أختار مع ليلى أحلى صور الكاميرا القديمة عشان نطبعها في كتاب للأحفاد يفضل معاهم طول العمر.",
+      "speaker": "patient",
+      "timestamp": "2026-12-10T16:50:00",
+      "media_path": null
+    }
+  }
+]
